@@ -1,0 +1,18 @@
+# netlist for KW12-0-CLTB rev A CLTB CLOCK TIME BASE
+# net : slot-pin(direction) ...
++3V D22U1 H : F19-R1(in) F19-U2(in)
+CLTB 00 (0)H : F19-P1(in) F19-U1(out) F19-S2(in)
+CLTB 100 HERTZ H : D28-P1(out)
+CLTB 100 HERTZ L : F22-B1(in) D28-N1(out)
+CLTB 100K HERTZ (0)H : F19-T2(in) F19-V1(out)
+CLTB 100K HERTZ (1)H : F19-V2(out) F20-H1(in)
+CLTB 10K HERTZ H : D28-J1(out) F21-H1(in)
+CLTB 10K HERTZ L : F20-B1(in) D28-K1(out)
+CLTB 1K HERTZ H : D28-L1(out) F22-H1(in)
+CLTB 1K HERTZ L : F21-B1(in) D28-M1(out)
+CLTB 400K HERTZ H : F18-D2(out) F19-N1(in)
+CLTB 400K HERTZ L : F18-E2(out)
+CLTB TB 13 (1)H : F20-A1(out) D28-E1(in) D28-E2(in)
+CLTB TB 23 (1)H : F21-A1(out) D28-S1(in) D28-S2(in)
+CLTB TB 33 (1)H : F22-A1(out) D28-R1(in) D28-R2(in)
+GND : F18-J2(in)

@@ -1,0 +1,77 @@
+# check report for TC12-F-LTP8 rev D
+gates: 30   parts: 11   nets: 58
+
+ERRORS (0)
+
+WARNINGS (1)
+  net 'VCC': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (3)
+  line 21: '-LWN WINDOW DATA IN L' -> 'LWN WINDOW DATA IN H'
+  line 50: 'PRF AC 11 (1)L' -> 'PRF AC 11 (0)H'
+  line 55: 'LTP8 TAPE (1)L' -> 'LTP8 TAPE (0)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  W9..W2 and BLOCK, WRITE are drawn with an inverted D input; outputs are named as printed (the printed 1 side is the module's 0 contact).
+  W9 D is printed -LWN WINDOW DATA IN L (= LWN WINDOW DATA IN H, LWN A35 F2). WRITE D is typed in as PRF AC11 (1)L (= PRF AC 11 (0)H).
+  C29 K1 is printed LTS TTS4 (1)H; LTS drives it as LTS TTS 04 (1)H, used here.
+  M112 C24 U1 and V1 are pull-ups drawn on LTP8 TAPE (1)L and LTP8 WRITE (0)H.
+  IOT 6152: AC4(1) clear block; AC5(1) set backward; AC6(1) select unit 1; AC7(1) set forward; AC9(1) set 8 motion and forward if motion = 0; AC10(1) select 8 tape and AC11 to write. SKL 14 = skip on 8 block; SKL 17 = skip on 8 word. Tape preset: 0 to write, 0 to motion, deselect 8 tape.
+
+SIGNALS COMING FROM OTHER SHEETS (15)
+  +3V C22U1 H
+  LIP TAPE PRESET H
+  LIP TAPE PRESET L
+  LTM CLEAR TAPE WORD L
+  LTMR IOT 6152 H
+  LTS LC 00 (0)H
+  LTS LC 01 (1)H
+  LTS TTS 04 (1)H
+  LTT CLOSE WINDOW L
+  LTT TP3 H
+  LTT TP4 H
+  LWN WINDOW DATA IN H
+  PRE AC 09 (1)H
+  PRF AC 10 (1)H
+  PRF AC 11 (0)H
+
+SIGNALS GENERATED HERE (38)
+  +3V A33U1 H
+  +3V A33V1 H
+  LTP8 BLOCK (0)H
+  LTP8 BLOCK (1)H
+  LTP8 BM L
+  LTP8 CLOSE 8 WIND H
+  LTP8 CLOSE 8 WIND L
+  LTP8 EN RWB L
+  LTP8 LD TAC L
+  LTP8 SET 8 MTN L
+  LTP8 SET 8 TAPE L
+  LTP8 TAPE (0)H
+  LTP8 TAPE (1)H
+  LTP8 TAPE SEL H
+  LTP8 TAPE WORD H
+  LTP8 TAPE WORD L
+  LTP8 W1 (0)H
+  LTP8 W1 (1)H
+  LTP8 W2 (0)H
+  LTP8 W2 (1)H
+  LTP8 W3 (0)H
+  LTP8 W3 (1)H
+  LTP8 W4 (0)H
+  LTP8 W4 (1)H
+  LTP8 W5 (0)H
+  LTP8 W5 (1)H
+  LTP8 W6 (0)H
+  LTP8 W6 (1)H
+  LTP8 W7 (0)H
+  LTP8 W7 (1)H
+  LTP8 W8 (0)H
+  LTP8 W8 (1)H
+  LTP8 W9 (0)H
+  LTP8 W9 (1)H
+  LTP8 WRITE (0)H
+  LTP8 WRITE (1)H
+  LTP8 WRITE SEL H
+  VCC
+

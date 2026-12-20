@@ -1,0 +1,65 @@
+# check report for KE12-0-EAES rev 00
+gates: 29   parts: 9   nets: 56
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (4)
+  line 22: 'EAET MQ LOAD (1)L' -> 'EAET MQ LOAD (0)H'
+  line 23: '-INS N EQ 05 H' -> 'INS N EQ 05 L'
+  line 23: '-INS N EQ 07 H' -> 'INS N EQ 07 L'
+  line 41: '-EAET DIV OVFLOW H' -> 'EAET DIV OVFLOW L'
+
+NOTES FROM TRANSCRIPTION (4)
+  The SC flops have inverted D inputs and are labelled with F1/J2/M1/R2/U1 at the 1 side and E1/H2/L1/P2/S1 at the 0 side (the reverse of the M216's usual Q/NQ contacts); the nets follow the print. SC 04 is in M216 J29 (its S1 section; J29's shared reset K2 is +3V M34U1 H, placed on another sheet).
+  M160 inputs drawn boxed are tied to the neighbouring input (M35 R1 C1 with B1, P1 with D1's EAET ON B (1)H; M36 R1 C1 with B1); unused AND groups are grounded. M36 T2 F2 is drawn without a source and is tied to E2 here.
+  M34 V2's output is printed "EAES SC 3 EQ 0 L" (and "-EAES SC0-3 EQ 0 H" on KE12-0-EAEC); named EAES SC0-3 EQ 0 L. The M34 P2 output also feeds M35 T2 F2 (dashed line). D-input connections drawn dashed (M35 T2 to SC 00, M36 T2 to SC 01, M36 R1 to SC 02, M35 R1 to SC 03, M36 V2 to SC 04) are as drawn.
+  Instruction codes: N=01 NOP, 03 SCL, 05 MUY, 07 DVI, 11 NMI, 13 SHL, 15 ASR, 17 LSR.
+
+SIGNALS COMING FROM OTHER SHEETS (21)
+  +3V M34U1 H
+  CPT T5 RECYCLE (1)H
+  CPTP TP4 H
+  EAEC DIV EXECUTE L
+  EAEC EXECUTE H
+  EAEC EXECUTE L
+  EAEC NMI H
+  EAEC NMI L
+  EAET DIV OVFLOW L
+  EAET MQ LOAD (0)H
+  EAET ON (1)H
+  EAET ON B (1)H
+  INS N EQ 05 L
+  INS N EQ 07 L
+  INS N EQ 13 L
+  PRD MB 07 (0)H
+  PRE MB 08 (0)H
+  PRE MB 09 (0)H
+  PRF MB 10 (0)H
+  PRF MB 11 (0)H
+  SLA EX TS4 H
+
+SIGNALS GENERATED HERE (21)
+  +3V M33U1 H
+  EAES (SC 03*SC 04)H
+  EAES (SC 03*SC 04)L
+  EAES EA MQ SH L 1 L
+  EAES EA MQ SH L 2 L
+  EAES EN MB TO SC H
+  EAES LOAD SC H
+  EAES SC 00 (0)H
+  EAES SC 00 (1)H
+  EAES SC 01 (0)H
+  EAES SC 01 (1)H
+  EAES SC 02 (0)H
+  EAES SC 02 (1)H
+  EAES SC 03 (0)H
+  EAES SC 03 (1)H
+  EAES SC 04 (0)H
+  EAES SC 04 (1)H
+  EAES SC EQ 0 L
+  EAES SC FULL L
+  EAES SC0-3 EQ 0 H
+  EAES SC0-3 EQ 0 L
+

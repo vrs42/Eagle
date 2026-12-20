@@ -1,0 +1,3 @@
+# parts list for VC12-0-DSY
+# slot module  gates used  |  spare gates
+EF36 A615   DA                             | 

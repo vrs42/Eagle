@@ -1,0 +1,79 @@
+# check report for EP12-0-SKH rev C
+gates: 27   parts: 15   nets: 77
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (3)
+  line 57: 'CPS FETCH (1)L' -> 'CPS FETCH (0)H'
+  line 57: 'CPS INTER (1)L' -> 'CPS INTER (0)H'
+  line 58: '-CSI KEY CONT H' -> 'CSI KEY CONT L'
+
+NOTES FROM TRANSCRIPTION (4)
+  J29 E1 ("SKH SKIP") and J29 H2 ("SKH H") are drawn the dec-m way; outputs run off unnamed, so implied names are used. J29 E1's A1 = SKH CLR SKIPS L clears both (EP12-0-CPS places a J29 E1 stub for the same A1 net, which matches). SKH H's D (E2) and clock (D2) are grounded: it is set only through F2.
+  rev C: K33 S2 drives J27 S1 directly; no M905 at P02 and no PRG CLEAR SKIPS H (added in rev D with PRG).
+  K37 D2/E2 are bracketed to SKL I SENSE L; N2/P2 to SKL X SENSE L.
+  H33 M1 is printed "IOC*IO STROBE H" (read as IOC IO STROBE H). J27 V1 is printed "-CSI KEY CCNT H" (read as CONT).
+
+SIGNALS COMING FROM OTHER SHEETS (47)
+  CPR L MODE H
+  CPS DEFER B (1)H
+  CPS EXECUTE B (1)H
+  CPS FETCH (0)H
+  CPS INTER (0)H
+  CPTP TP3 H
+  CPTP TP4 H
+  CPTP TP5 H
+  CSI KEY CONT L
+  CST MFTP0 H
+  FLK LINK (1)H
+  INR IR 07 B (0)H
+  INR IR 07 B (1)H
+  INS ISZ H
+  INS SHD H
+  INS SKP H
+  INS SKP L
+  INS SXL H
+  INS SXL L
+  IOB IO SKIP H
+  IOC IO STROBE H
+  IOC IOP SAMPLE (1)H
+  PRA AC 00 (0)H
+  PRA AC 00 (1)H
+  PRA AC 01 (0)H
+  PRA CARRY 00 H
+  PRA MB 00 (1)H
+  PRB AC 02 (0)H
+  PRB AC 03 (0)H
+  PRC AC 04 (0)H
+  PRC AC 05 (0)H
+  PRC MB 05 (1)H
+  PRD AC 06 (0)H
+  PRD AC 07 (0)H
+  PRD MB 06 (1)H
+  PRD MB 07 (1)H
+  PRE AC 08 (0)H
+  PRE AC 09 (0)H
+  PRE MB 08 (0)H
+  PRE MB 08 (1)H
+  PRF AC 10 (0)H
+  PRF AC 11 (0)H
+  SKL I SENSE L
+  SKL LINC EX SKIP H
+  SKL LINC EX SKIP L
+  SKL X SENSE L
+  SLA OPR2 H
+
+SIGNALS GENERATED HERE (10)
+  +3V K33U1 H
+  SKH AC EQ 0 L
+  SKH CLR SKIPS L
+  SKH H (0)H
+  SKH H (1)H
+  SKH L FETCH SKIP L
+  SKH LINC EX SKIP L
+  SKH LOW AC EQ 0 H
+  SKH SKIP (0)H
+  SKH SKIP (1)H
+

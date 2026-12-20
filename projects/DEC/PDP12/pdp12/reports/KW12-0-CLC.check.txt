@@ -1,0 +1,74 @@
+# check report for KW12-0-CLC rev E
+gates: 32   parts: 11   nets: 66
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 49: '-CLC SYNC STROBE 2 H' -> 'CLC SYNC STROBE 2 L'
+  line 57: 'CLR MODE 1 (1)L' -> 'CLR MODE 1 (0)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  M719 (F20, F21) has no module print; its sections are provisional (see the library description). On this sheet: F20 E1 (D1 to E1), F20 D2 (E2 to D2), F20 T2, F20 U1 (18K to +5V, the D27 one-shot timing) and F20 B2 (capacitor to ground on the sync delay node); F21 E1.
+  M617 D17 inputs drawn boxed are tied to the gate's driven input (E1: B1 with A1; L1: H1/J1/K1 with F1; S1: N1/P1/R1 with M1; J2: E2/F2/H2 with D2; P2: L2/M2 with N2 on +3V D29U1 H).
+  M103 D25: unused decoder inputs L2/N2 are tied to the D29 V1 pull-up; U2 is marked +3V by hand, taken as the same pull-up.
+  +5V D27 H / +5V D28 H are the M304 timing contacts tied to +5V, as printed.
+
+SIGNALS COMING FROM OTHER SHEETS (23)
+  +3V D29U1 H
+  +3V D29V1 H
+  CLEA CNT TO BUF L
+  CLEB CNT TO BUF L
+  CLEC CNT TO BUF L
+  CLR MODE 1 (0)H
+  CLR MODE 2 (1)H
+  IOC IO PRESET L
+  IOC IOP 1 L
+  IOC IOP 2 L
+  IOC IOP 4 L
+  PRB MB 03 (0)H
+  PRC MB 04 (0)H
+  PRC MB 05 (1)H
+  PRD MB 06 (0)H
+  PRD MB 07 (1)H
+  PRE MB 08 (1)H
+  PRE MB 09 (0)H
+  PRE MB 09 (1)H
+  PRF MB 10 (0)H
+  PRF MB 10 (1)H
+  PRF MB 11 (0)H
+  PRF MB 11 (1)H
+
+SIGNALS GENERATED HERE (30)
+  +5V D27 H
+  +5V D28 H
+  CLC AC TO BUF H
+  CLC BUF TO AC H
+  CLC CLOCK PRESET H
+  CLC CLOCK PRESET L
+  CLC CLR BUF L
+  CLC CLR CNT H
+  CLC CLR CNT L
+  CLC CLR STATUS L
+  CLC CNT TO BUF H
+  CLC EN STATUS TO AC L
+  CLC IOC IOP 1 H
+  CLC IOC IOP 2 H
+  CLC IOC IOP 4 H
+  CLC IOP 1 H
+  CLC IOP 1 L
+  CLC IOP 2 H
+  CLC IOP 2 L
+  CLC IOP 4 H
+  CLC IOP 4 L
+  CLC IOT SELECT H
+  CLC LD CTRL 1 H
+  CLC LD CTRL 1 L
+  CLC LD CTRL 2 H
+  CLC STROBE EVENTS H
+  CLC SYNC STROBE 1 H
+  CLC SYNC STROBE 1 L
+  CLC SYNC STROBE 2 H
+  CLC SYNC STROBE 2 L
+

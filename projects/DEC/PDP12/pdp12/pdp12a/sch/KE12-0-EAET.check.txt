@@ -1,0 +1,79 @@
+# check report for KE12-0-EAET rev 00
+gates: 28   parts: 10   nets: 70
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (9)
+  line 20: 'CPT TS5 (0)L' -> 'CPT TS5 (1)H'
+  line 21: '-EAET DIV OVFLOW H' -> 'EAET DIV OVFLOW L'
+  line 26: 'EAET ON (1)L' -> 'EAET ON (0)H'
+  line 32: '-PRA CARRY 00 H' -> 'PRA CARRY 00 L'
+  line 38: '-EAET DIVIDE STOP H' -> 'EAET DIVIDE STOP L'
+  line 38: '-EAES SC FULL H' -> 'EAES SC FULL L'
+  line 40: '-INS N EQ 03 H' -> 'INS N EQ 03 L'
+  line 47: 'PRB AC 03 (0)L' -> 'PRB AC 03 (1)H'
+  line 48: '-EAET NMI GO L' -> 'EAET NMI GO H'
+
+NOTES FROM TRANSCRIPTION (3)
+  The MQ LOAD (V2) and EAE ON (S1) flops of M216 M37 are labelled with V1/U1 at the 1 side and V2/S1 at the 0 side; the nets follow the print. MQ LOAD's reset is the shared K2 (+3V M33U1 H, as on KE12-0-EAES).
+  The DIVIDE STOP gate is printed "M113 L35"; all ten L35 sections are used on KE12-0-EAEC, and L36 F2 is the free section on these sheets, so L36 F2 is used. The EAE ON input gate is printed "M113 M23" with contacts D2/F2; it is M33 F2 (D2/E2), the free M113 section of M33. "EAET UN NMI H" is EAET ON NMI H; "CPTP TPS H" is CPTP TP5 H; "-PRH CARRY 00 H" is -PRA CARRY 00 H; "+3V M33U7 H" is +3V M33U1 H.
+  Boxed inputs are tied to the gate's driven input (L30 V2 T2/U2 with S2; L31 L1 H1 with F1 and K1 with J1; L31 E1 B1 with A1 and D1 with C1).
+
+SIGNALS COMING FROM OTHER SHEETS (40)
+  +3V M33U1 H
+  CPT T5 RECYCLE (1)H
+  CPT TS5 (1)H
+  CPTP OFF PAUSE H
+  CPTP TP2 L
+  CPTP TP5 H
+  EAEC DIV EXECUTE H
+  EAEC EXECUTE H
+  EAEC INST H
+  EAEC NMI H
+  EAES (SC 03*SC 04)H
+  EAES SC 01 (1)H
+  EAES SC 02 (1)H
+  EAES SC 04 (0)H
+  EAES SC FULL L
+  EAES SC0-3 EQ 0 H
+  INS N EQ 03 L
+  INS N EQ 05 H
+  INS N EQ 07 H
+  MQR MQ 00 (0)H
+  MQR MQ 01 (0)H
+  MQR MQ 02 (0)H
+  MQR MQ 03 (0)H
+  MQR MQ 04 (0)H
+  MQR MQ 05 (0)H
+  MQR MQ 06 (0)H
+  MQR MQ 07 (0)H
+  MQR MQ 08 (0)H
+  MQR MQ 09 (0)H
+  MQR MQ 10 (0)H
+  MQR MQ 11 (0)H
+  PRA AC 00 (0)H
+  PRA AC 00 (1)H
+  PRA AC 01 (0)H
+  PRA AC 01 (1)H
+  PRA CARRY 00 L
+  PRB AC 02 (0)H
+  PRB AC 02 (1)H
+  PRB AC 03 (1)H
+  SKH LOW AC EQ 0 H
+
+SIGNALS GENERATED HERE (12)
+  EAET DIV OVFLOW L
+  EAET DIVIDE STOP L
+  EAET MQ LOAD (0)H
+  EAET MQ LOAD (1)H
+  EAET NMI GO H
+  EAET NMI RCY GO H
+  EAET ON (0)H
+  EAET ON (1)H
+  EAET ON B (1)H
+  EAET ON NMI H
+  EAET RECYCLE L
+  EAET TP L
+

@@ -1,0 +1,77 @@
+# check report for TC12-0-LMU rev B
+gates: 25   parts: 12   nets: 65
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (4)
+  line 41: 'LTRF TAC 10 (1)L' -> 'LTRF TAC 10 (0)H'
+  line 44: '-LIN TAC EQ 7777 H' -> 'LIN TAC EQ 7777 L'
+  line 52: 'CPR RUN (0)L' -> 'CPR RUN (1)H'
+  line 53: '-LCS TAPE OK H' -> 'LCS TAPE OK L'
+
+NOTES FROM TRANSCRIPTION (4)
+  E18 B1/D2 are printed LCX LOAD EX OP REG H; spelled as LCX drives it, LCX LOAD EXT OP REG H.
+  The MOTION flop (D19 P2) is drawn upside down; its 1/0 names follow the print. The PRE U and U flop outputs are named after the flops.
+  The C26 L1 gate and its inputs are very faint on the print; read as M121 C26 F1/H1/J1/K1 -> L1.
+  D19 K2 (shared clear of D19 P2/S1/V2) is LMU FAIL SET MTN L.
+
+SIGNALS COMING FROM OTHER SHEETS (33)
+  CPR RUN (1)H
+  INR IR 08 (1)H
+  LCS TAPE OK H
+  LCS TAPE OK L
+  LCS TURN ARND (1)H
+  LCX HOLD MOTION (1)H
+  LCX LOAD EXT OP REG H
+  LIN I (0)H
+  LIN MTB H
+  LIN MTB L
+  LIN TAC EQ 7777 L
+  LIP CLR PROGRESS H
+  LIP MTP SETUP H
+  LIP TAPE PRESET L
+  LRL (BM*SEARCH)H
+  LTD MTN DLY 1 H
+  LTD MTN DLY 2 H
+  LTD MTN DLY 3 H
+  LTD MTN DLY 4 L
+  LTD TAPE FAIL H
+  LTM SET FORWARD L
+  LTM SET UNIT 1 L
+  LTMR IOT 6152 H
+  LTRA TAC 00 (0)H
+  LTRA TAC 00 (1)H
+  LTRF TAC 10 (0)H
+  LTT TP1 H
+  LTT TP2 H
+  LWN BM H
+  LWN EM H
+  PRD AC 07 (1)H
+  PRF AC 10 (1)H
+  PRF AC 11 (1)H
+
+SIGNALS GENERATED HERE (21)
+  +3V E19V1 H
+  LMU DIRECTION (0)H
+  LMU DIRECTION (1)H
+  LMU FAIL SET MTN L
+  LMU MOTION (0)H
+  LMU MOTION (1)H
+  LMU NEW UNIT H
+  LMU PRE U0 (0)H
+  LMU PRE U0 (1)H
+  LMU PRE U1 (0)H
+  LMU PRE U1 (1)H
+  LMU PRE U2 (0)H
+  LMU PRE U2 (1)H
+  LMU U0 (0)H
+  LMU U0 (1)H
+  LMU U1 (0)H
+  LMU U1 (1)H
+  LMU U2 (0)H
+  LMU U2 (1)H
+  LMU UNIT EN (0)H
+  LMU UNIT EN (1)H
+

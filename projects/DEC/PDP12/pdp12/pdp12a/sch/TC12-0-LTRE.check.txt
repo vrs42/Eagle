@@ -1,0 +1,85 @@
+# check report for TC12-0-LTRE rev B
+gates: 5   parts: 3   nets: 64
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 13: '-LTS PHASE H' -> 'LTS PHASE L'
+  line 16: 'LCX NO PAUSE (1)L' -> 'LCX NO PAUSE (0)H'
+
+NOTES FROM TRANSCRIPTION (7)
+  M222 AB21 (printed A21, B21) holds bits 08 and 09. Test-point contacts BN1, AN2, BB1, BB2 are not placed; BM1 is drawn with a capacitor stub and is not placed.
+  BM2 is printed LIN I H, BL1 LRE EN CPCNT H, BE1/AE1 LGP GPCNT 0 (1)H and B16 U2 LGP GP 0 (1)H; spelled as driven: LIN I (1)H, LRE EN GPCNT H, LGP GPCNT 0 (1)H, LGP GP 00 (1)H.
+  BC1 is printed LTS TTOK H; spelled as LTD drives it, LTD TTOK H.
+  The RWB 09 serial input is drawn from LTRF RWB 10 OUT H without a contact name; placed on AV1 as on LTRB.
+  The print draws the TBN 08 and TBN 09 flops twice.
+  BM1 is drawn with a GND symbol turned on its side; tied to GND.
+  2026-12-13: M222 AB21 redrawn as the one-symbol dec-m M222 (was 15 separate gates, now dec-m M222X); SCALE 2.0 (D size) to fit it.
+
+SIGNALS COMING FROM OTHER SHEETS (42)
+  LCX HOLD MOTION (1)H
+  LCX NO PAUSE (0)H
+  LGP GP 00 (1)H
+  LGP GP EQ GPC (1)H
+  LGP GPCNT 0 (1)H
+  LIN I (1)H
+  LMU DIRECTION (1)H
+  LMU MOTION (1)H
+  LRE EN AC H
+  LRE EN EX OP BUF H
+  LRE EN EX OP BUF L
+  LRE EN GPCNT H
+  LRE EN MB 3-11 H
+  LRE EN RWB H
+  LRE EN TAC H
+  LRE EN TB H
+  LRE EN TBN H
+  LRE EN TMA H
+  LRE EN TMA SETUP H
+  LRL LOAD TAC H
+  LRL LOAD TB H
+  LRL LOAD TBN H
+  LRL LOAD TMA H
+  LRL LOAD TMA SET UP H
+  LRL SHIFT RWB H
+  LRL TB TO RWB H
+  LTD ACIP H
+  LTD TTOK H
+  LTM EN INSTR H
+  LTM EN MARK WIND H
+  LTM EN STATES H
+  LTM EN STATUS 1 H
+  LTM EN UNITS H
+  LTRF CARRY OUT 10 L
+  LTRF RWB 10 OUT H
+  LTS PHASE L
+  LWN DM H
+  LWN FM H
+  PRE AC 08 (1)H
+  PRE AC 09 (1)H
+  PRE MB 08 (1)H
+  PRE MB 09 (1)H
+
+SIGNALS GENERATED HERE (19)
+  LTRE CARRY OUT 08 L
+  LTRE MSC IN 08 H
+  LTRE MSC IN 09 H
+  LTRE RWB 08 OUT H
+  LTRE RWB 09 (1)H
+  LTRE TAC 08 (0)H
+  LTRE TAC 08 (1)H
+  LTRE TAC 09 (0)H
+  LTRE TAC 09 (1)H
+  LTRE TAPE BUS 08 H
+  LTRE TAPE BUS 09 H
+  LTRE TB 08 (1)H
+  LTRE TB 09 (1)H
+  LTRE TBN 08 (1)H
+  LTRE TBN 09 (1)H
+  LTRE TMA 08 (1)H
+  LTRE TMA 09 (1)H
+  LTRE TMA SETUP 08 (1)H
+  LTRE TMA SETUP 09 (1)H
+

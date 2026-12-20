@@ -1,0 +1,104 @@
+# check report for EP12-0-CST rev K
+gates: 48   parts: 23   nets: 90
+
+ERRORS (0)
+
+WARNINGS (5)
+  F17 R303 gate D2: input V2 unconnected (NC on print)
+  net 'CST N25 M1': name does not end in H or L
+  net 'CST+5V': name does not end in H or L
+  net 'CST K33 F1': name does not end in H or L
+  net 'CST L22 S1': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (7)
+  line 34: '-SLA 2 WORD FORMAT L' -> 'SLA 2 WORD FORMAT H'
+  line 34: 'CST DO (0)L' -> 'CST DO (1)H'
+  line 34: 'CPS FETCH B (0)L' -> 'CPS FETCH B (1)H'
+  line 49: '-CPR EN RUN L' -> 'CPR EN RUN H'
+  line 60: '-CSI KEY AUTO L' -> 'CSI KEY AUTO H'
+  line 60: 'CST FILL STEP (0)L' -> 'CST FILL STEP (1)H'
+  line 73: 'CPR RUN (0)L' -> 'CPR RUN (1)H'
+
+NOTES FROM TRANSCRIPTION (9)
+  M39 E1 (CST EN MEM) is drawn inverted: the print's 1 output is F1 and its top (set) bubble is A1. Output names follow the print.
+  L39 T2 and U2 are both printed "CSI(KEY STEP EX MFTS0) L"; transcribed with CSI's spelling "CSI (KEY STEP EX*MFTS0) L", which CSI drives from two gates.
+  The M700 (K32/L32) is drawn with its internals; pins as printed: KS2 KR2 KP2 KN2 KM2 KT2 KE2 LD2 KL2 KJ2 KK2 KF2 KH2 (dec-m pads AS2 ... BD2). "CST MFTS 2 (1)L" and "CST MFTP2 L" inside the dashed box are internal to the module.
+  KR2 (PWF RESTART L) also has a pull-up labelled "+3V K33V1 H"; the K33 V1 pull-up is placed on the PWF RESTART L net.
+  J29 K2 is "+3V M34U1 H": the U1 pull-up of the M117 in M34 (type from the backplane). M34 is placed here with just its pull-up (first use, p50); RCA uses the same name.
+  Unlabelled resistors are drawn from the M38 (M111) body to the CST SET AUTO L line and above the W603 N26 output; not modelled.
+  N25 L1 and L2, N25 H1, N26 V2, F17 V2 and E2 and the F17 timing pins P2 R2 S2 J2 K2 L2 M2 N2 are drawn with no connection.
+  N25 B1 is labelled "CST +5V".
+  The unnamed nets N25 M1 -> H38 M1/N1, K33 F1 -> M700 KP2 and L22 S1 -> M700 KS2 are given names ("CST N25 M1", "CST K33 F1", "CST L22 S1") so they can join by label.
+
+SIGNALS COMING FROM OTHER SHEETS (27)
+  CPR EN RUN H
+  CPR HALT L
+  CPR RUN (1)H
+  CPS FETCH B (1)H
+  CPTP TP4 H
+  CPTP TP5 L
+  CPTP TP5D H
+  CSI (FILL+EXAM)H
+  CSI (FILLS+EXAMS)L
+  CSI (KEY STEP EX*MFTS0)L
+  CSI KEY (DO+CONT)L
+  CSI KEY (E+F STOP)L
+  CSI KEY AUTO H
+  CSI KEY DO H
+  CSI KEY DO L
+  CSI KEY FILL STEP H
+  CSI KEY FILL STEP L
+  CSI KEY IO PRESET H
+  CSI KEY IO PRESET L
+  CSI KEY SS L
+  CSI KEY STARTS L
+  CSI KEY STEP EXAM IN H
+  CSI KEY STOP H
+  LIP PROGRESS (1)H
+  LIP TAPE PAUSE H
+  MCT PWR CLR L
+  SLA 2 WORD FORMAT H
+
+SIGNALS GENERATED HERE (41)
+  +3V H38U1 H
+  +3V L38U1 H
+  +3V M34U1 H
+  CST (FILL ST+EX ST+DO)H
+  CST 0 TO AC L
+  CST A ENAB (0)H
+  CST A ENAB (1)H
+  CST AUTO (0)H
+  CST AUTO (1)H
+  CST AUTO DEL L
+  CST AUTO RESTART H
+  CST AUTO RESTART L
+  CST DO (0)H
+  CST DO (1)H
+  CST EN MEM (0)H
+  CST EN MEM (1)H
+  CST FILL STEP (0)H
+  CST FILL STEP (1)H
+  CST IO PRESET H
+  CST IO PRESET L
+  CST K33 F1
+  CST L22 S1
+  CST MFTP0 H
+  CST MFTP1 H
+  CST MFTP1 L
+  CST MFTP2 H
+  CST MFTP2 L
+  CST MFTS0 H
+  CST MFTS0 L
+  CST MFTS1 (0)H
+  CST MFTS1 (1)H
+  CST MFTS2 (0)H
+  CST MFTS2 (1)H
+  CST N25 M1
+  CST SET AUTO L
+  CST SET DO L
+  CST SET KEYS H
+  CST STEP EXAM (0)H
+  CST STEP EXAM (1)H
+  CST+5V
+  PWF RESTART L
+

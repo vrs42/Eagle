@@ -1,0 +1,104 @@
+# check report for EP12-0-CSI rev C
+gates: 100   parts: 13   nets: 83
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 25: 'CST STEP EXAM (1)L' -> 'CST STEP EXAM (0)H'
+  line 25: 'CST FILL STEP (1)L' -> 'CST FILL STEP (0)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  G793 N33-N36 are the console cable connectors; G916 N37 puts a capacitor from each switch line to ground (drawn beside the connectors on the print, drawn here as a separate block joined by name). Both were added to dec-m for this sheet.
+  L39 N2 is printed "CSI KEY STEP EXAM L"; the connector carries CSI KEY STEP EXAM IN L (N34 L2), and the M111 buffer makes CSI KEY STEP EXAM IN H. Kept as printed.
+  L40 is an M113 on this sheet; that identifies the "+3V L40U1 H" pull-up used on EP12-0-RCD (L40 U1).
+  CSI KEY MARK L (N34 J2) has no gate on this sheet.
+
+SIGNALS COMING FROM OTHER SHEETS (3)
+  CST FILL STEP (0)H
+  CST MFTS0 H
+  CST STEP EXAM (0)H
+
+SIGNALS GENERATED HERE (80)
+  CSI (FILL+EX STEP)H
+  CSI (FILL+EX STEP)L
+  CSI (FILL+EXAM)H
+  CSI (FILLS+EX) MFTS0 H
+  CSI (FILLS+EX) MFTS0 L
+  CSI (FILLS+EXAMS)H
+  CSI (FILLS+EXAMS)L
+  CSI (KEY FS+SE)H
+  CSI (KEY STEP EX*MFTS0)L
+  CSI FILLS H
+  CSI IF SW 0 H
+  CSI IF SW 1 H
+  CSI IF SW 2 H
+  CSI KEY (DO+CONT)H
+  CSI KEY (DO+CONT)L
+  CSI KEY (E+F STOP)L
+  CSI KEY AUTO H
+  CSI KEY AUTO L
+  CSI KEY CONT L
+  CSI KEY DO H
+  CSI KEY DO L
+  CSI KEY E STOP H
+  CSI KEY E STOP L
+  CSI KEY EXAM L
+  CSI KEY F STOP H
+  CSI KEY F STOP L
+  CSI KEY FILL L
+  CSI KEY FILL STEP H
+  CSI KEY FILL STEP L
+  CSI KEY IO PRESET H
+  CSI KEY IO PRESET L
+  CSI KEY LINC H
+  CSI KEY LINC L
+  CSI KEY MARK L
+  CSI KEY SS L
+  CSI KEY ST 20 H
+  CSI KEY ST 20 L
+  CSI KEY ST 400 H
+  CSI KEY ST 400 L
+  CSI KEY ST LSW H
+  CSI KEY ST LSW L
+  CSI KEY STARTS H
+  CSI KEY STARTS L
+  CSI KEY STEP EXAM H
+  CSI KEY STEP EXAM IN H
+  CSI KEY STEP EXAM IN L
+  CSI KEY STEP EXAM L
+  CSI KEY STOP H
+  CSI KEY STOP L
+  CSI KEYS CLEAR H
+  CSI LSW 00 H
+  CSI LSW 01 H
+  CSI LSW 02 H
+  CSI LSW 03 H
+  CSI LSW 04 H
+  CSI LSW 05 H
+  CSI LSW 06 H
+  CSI LSW 07 H
+  CSI LSW 08 H
+  CSI LSW 09 H
+  CSI LSW 10 H
+  CSI LSW 11 H
+  CSI RSW 00 H
+  CSI RSW 01 H
+  CSI RSW 02 H
+  CSI RSW 03 H
+  CSI RSW 04 H
+  CSI RSW 05 H
+  CSI RSW 06 H
+  CSI RSW 07 H
+  CSI RSW 08 H
+  CSI RSW 09 H
+  CSI RSW 10 H
+  CSI RSW 11 H
+  CSI SNS 00 H
+  CSI SNS 01 H
+  CSI SNS 02 H
+  CSI SNS 03 H
+  CSI SNS 04 H
+  CSI SNS 05 H
+

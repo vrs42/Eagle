@@ -1,0 +1,48 @@
+# Transcription of D-BS-AD12-0-YAD rev D  "A-D CONVERTER YAD"  (AD12 A-D converter)
+# Source: PDP-12 Maint. Manual Vol III (Mar 69), PDF page 207 (rev C); edited from the Jun 72 rev D transcription
+
+SHEET AD12-0-YAD C "A-D CONVERTER YAD"
+SCALE 1.2
+
+PART F33 G783
+PART D34 A215
+PART D33 A131
+PART EF34 A404
+PART CD35 A811
+PART E35 W023
+
+# ---- parameter pot cable (G783 F33): pots on the analog panel between -7V (D1) and +7V (C1), wipers on E1-P1 ----
+GATE F33 E1 @500,400   E1="YAD ANALOG CHAN 7"
+GATE F33 H1 @500,520   H1="YAD ANALOG CHAN 6"
+GATE F33 J1 @500,640   J1="YAD ANALOG CHAN 5"
+GATE F33 K1 @500,760   K1="YAD ANALOG CHAN 4"
+GATE F33 L1 @500,880   L1="YAD ANALOG CHAN 3"
+GATE F33 M1 @500,1000  M1="YAD ANALOG CHAN 2"
+GATE F33 N1 @500,1120  N1="YAD ANALOG CHAN 1"
+GATE F33 P1 @500,1240  P1="YAD ANALOG CHAN 0"
+GATE F33 D1 @500,1400  D1="YAD -7V"
+GATE F33 C1 @500,1520  C1="YAD +7V"
+GATE F33 F1 @500,1640  F1=GND
+GATE F33 R1 @500,1760  R1=GND
+
+# ---- analog buffer (A215 D34): channel filter capacitors, node buffer and return, pot references ----
+GATE D34 BUF @1350,900  R2="YAD ANALOG CHAN 7" S1="YAD ANALOG CHAN 6" P1="YAD ANALOG CHAN 5" T2="YAD ANALOG CHAN 4" M1="YAD ANALOG CHAN 3" L2="YAD ANALOG CHAN 2" K1="YAD ANALOG CHAN 1" N2="YAD ANALOG CHAN 0" P2="YAD MPX NODE H" D2="+15V REG" E2="-15V REG" F2="HQ GND" V2="YAD BUF OUT" U2="YAD MPX RTN H" H2="YAD +7V" J2="YAD -7V"
+
+# ---- multiplexer, channels 0-7 (A131 D33) ----
+GATE D33 MUX @2300,900  R2="YAD ANALOG CHAN 7" S1="YAD ANALOG CHAN 6" P1="YAD ANALOG CHAN 5" T2="YAD ANALOG CHAN 4" M1="YAD ANALOG CHAN 3" L2="YAD ANALOG CHAN 2" K1="YAD ANALOG CHAN 1" N2="YAD ANALOG CHAN 0" B1="YADC IR 11 (1)H" F1="YADC IR 11 (0)H" D1="YADC IR 10 (1)H" E1="YADC IR 10 (0)H" C1="YADC IR 09 (1)H" A1="YADC IR 09 (0)H" H1="YADC N EQ 00 L" U1="YAD MPX RTN H" D2="+15V REG" E2="-15V REG" F2="HQ GND" V2="YAD MPX NODE H"
+
+# ---- sample and hold (A404 E/F34) ----
+GATE EF34 SH @3300,900  AS2="YAD BUF OUT" BF2="YADC HOLD (1)L" AU2="YAD S+H JMP" BJ2="YAD S+H JMP" AD2="+15V REG" BL2="+15V REG" AE2="-15V REG" BM2="-15V REG" AF2="HQ GND" BK2="HQ GND" AH2=NC AJ2=NC BH2=GND AV2="YAD S+H OUT"
+
+# ---- A-D converter (A811 C/D35) ----
+GATE CD35 ADC @3300,2100  BV2="YAD S+H OUT" AH2="YADC START H" BU2="+15V REG" AV2="-15V REG" BN2="HQ GND" AE2="YAD AD 02 (1)H" AD2="YAD AD 03 (1)H" AN2="YAD AD 04 (1)H" AM2="YAD AD 05 (1)H" BL2="YAD AD 06 (1)H" BR2="YAD AD 07 (1)H" BK2="YAD AD 08 (1)H" BP2="YAD AD 09 (1)H" BS2="YAD AD 10 (1)H" BT2="YAD AD 11 (1)H" BM2="YAD DONE H"
+
+# ---- external start / panel power (W023 E35) ----
+GATE E35 S @500,2400  S2=NC
+
+NOTE A131, A215, A404 and A811 have no module prints; each is placed as one provisional block, contacts labelled by function. Quad modules: E34 and C35 rows are the A side (AX), F34 and D35 the B side (BX).
+NOTE The eight parameter pots are on the analog panel (7005964): each between YAD -7V (A215 J2, from -15V) and YAD +7V (A215 H2, from +15V) through G783 F33 D1/C1, wipers returning on E1-P1 as YAD ANALOG CHAN 7-0.
+NOTE A404 EV2 reaches the A811 input DV2 through a resistor on the backplane; drawn as one net (YAD S+H OUT). A215 V2 feeds A404 ES2 (YAD BUF OUT). A404 EU2-FJ2 is a backplane jumper. (Rev D adds the A405 note for EM12 rev V and later; not on rev C.)
+NOTE W023 E35 carries the external A-D start and the panel's 120 VAC (switch 12-03185-2): F2/H2/J2/K2 black, L2 orange, D2 red, E2 blue, M2 green. Its S2 is drawn with no connection on rev C (rev D brings CLR EXT A-D START H in on S2); the gate is kept so the W023 is placed.
+NOTE YAD MPX NODE H joins the four A131 V2 outputs (passive); YAD MPX RTN H (A215 U2) returns to every A131 U1.
+NOTE A811 D35 +15V REG is DU2 (printed smudged; read as DJ2 before). The A811-0-1 print has +15V on BU (2026-12-13).

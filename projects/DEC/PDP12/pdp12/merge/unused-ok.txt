@@ -1,0 +1,7 @@
+# Placed gates whose outputs are all unused, accepted on purpose (read by tools/erc.py).
+# PART GATE  reason
+R34 E1   KF12 CON: placed only to carry the shared clear A1 of the M207X (CON ADV flop is gate H2)
+M06 BL2  TTI: M706 BL2 drawn with no connection (pin-only gate)
+MN09 BL2 DTTI: M706 BL2 drawn with no connection (pin-only gate)
+A38 D1   TC12 LWN: M212 bit-0 stage, not drawn; placed only to carry the shared selects/clock/clear (U2 N1 P1 L1 C1 B1)
+P08 K1   KF12 IO1: PENDING hardware check (is P08 K1 bare?). IO1 IOT SET LEV H is an inverted copy of IO1 IOT 2 L; PA2 loads the level register from IO1 IOT 2 L directly (P38 H2), so this output has no load in Vol III

@@ -1,0 +1,35 @@
+# Transcription of D-BS-KE12-0-EAED rev A  "EAE DISABLE"
+# Source: PDP-12 Maint. Manual Vol III (Mar 69), PDF page 161 (rev A). Not in the Jun 72 set.
+
+SHEET KE12-0-EAED A "EAE DISABLE"
+
+PART K27 M906
+
+GATE K27 B1 @900,450  B1="EAEC EN LD MQ L"
+GATE K27 D1 @900,600  D1="EAEC ENABLE -AC L"
+GATE K27 E1 @900,750  E1="EAEC AC TO MQ EN L"
+GATE K27 H1 @900,900  H1="EAEC ENABLE AC L"
+GATE K27 J1 @900,1050  J1="EAEC ENABLE MQ L"
+GATE K27 L1 @900,1200  L1="EAEC LAST DIV L"
+GATE K27 V2 @900,1350  V2="EAET MQ LOAD (0)H"
+GATE K27 P1 @900,1500  P1="EAEC LINK LD EN H"
+GATE K27 S1 @900,1650  S1="EAEC MUL ADD L"
+GATE K27 D2 @900,1800  D2="EAEC R SH EN L"
+GATE K27 E2 @900,1950  E2="EAEC SETUP L"
+GATE K27 H2 @900,2100  H2="EAEC SH L EN L"
+GATE K27 K2 @900,2250  K2="EAET ON (0)H"
+GATE K27 M2 @900,2400  M2="EAET RECYCLE L"
+GATE K27 P2 @900,2550  P2="FLE K28 K2"
+GATE K27 N2 @1500,900  N2="EAEC LINK DISABLE H"
+GATE K27 R2 @1720,900  R2="EAEC LONG INST H"
+GATE K27 F1 @1940,900  F1="EAEC EN MB H"
+GATE K27 K1 @2160,900  K1="EAEC ENABLE SC H"
+GATE K27 N1 @2380,900  N1="EAEC INST H"
+GATE K27 R1 @2600,900  R1="EAEC MQ 11 INSERT H"
+GATE K27 F2 @2820,900  F2="RCS EN MQ SH LEFT H"
+GATE K27 J2 @3040,900  J2="EAET ON (1)H"
+
+NOTE K27 M906 is inserted only when the system does NOT have a KE12 (print note; module utilization chart EP12-0-1 marks K27 "EAE OPTION", use only if KE12 is not installed). It terminates the EAE control lines (L signals) and grounds the EAE H signals through its ground contacts, so the processor sees a permanently idle EAE.
+NOTE This sheet is an alternative to KE12-0-EAEC/EAES/EAET and is not merged into the PDP12A master, which includes the KE12 (merging both would put the M906 grounds on nets the KE12 drives).
+NOTE N2 is printed "EAEC LINC DISABLE H"; the driver spelling EAEC LINK DISABLE H is used. P1 is printed "EAEC LINK LD EN" (no polarity), taken as EAEC LINK LD EN H. P2 is printed "FLE K28K2": the FLE K28 K2 output, a local net on EP12-0-FLE.
+NOTE V2 is printed EAET MQ LOAD (0)H and K2 EAET ON (0)H.

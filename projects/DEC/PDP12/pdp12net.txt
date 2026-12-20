@@ -1,0 +1,1025 @@
+Netlist
+
+Exported from pdp12.sch at 7/27/2023 11:24:30 PM
+
+EAGLE Version 6.6.0 Copyright (c) 1988-2014 CadSoft
+
+Net      Part     Pad      Pin        Sheet
+
+!-CSI_KEY_IO_PRESET L10      E1       IN2        3
+
+!CPR_8_HALT L08      J1       OUT        3
+         L09      B1       IN2        3
+
+!CPR_HALT L10      C1       OUT        3
+
+!CPR_IF_SW_0 K38      H2       OUT        3
+
+!CPR_IF_SW_1 K38      F2       OUT        3
+
+!CPR_IF_SW_2 K39      H2       OUT        3
+
+!CPR_IOT_6141 J09      N1       IN         3
+         K10      V2       OUT        3
+
+!CPR_L_HALT L08      D1       OUT        3
+         L09      A1       IN1        3
+
+!CPR_L_MODE N32      M1       1          2
+
+!CPR_MATCH K05      F2       IN3        3
+         K10      P2       OUT        3
+
+!CPR_RUN L07      V1       0          3
+         N32      L1       1          2
+
+!CPR_SET_RUN L07      U2       S          3
+         L10      F2       OUT        3
+
+!CPS_BREAK N31      F1       1          2
+
+!CPS_CA  N31      N2       1          2
+
+!CPS_DEFER N30      M1       1          2
+
+!CPS_EN_TRAP N32      B1       1          2
+
+!CPS_EXC_2 N31      V2       1          2
+
+!CPS_EXECUTE N30      K1       1          2
+
+!CPS_FETCH L09      M2       IN2        3
+         N30      F1       1          2
+
+!CPS_INTER N31      J2       1          2
+
+!CPS_T_BREAK N32      R1       1          2
+
+!CPS_WC  N31      K2       1          2
+
+!CPT_INT_PAUSE N32      D1       1          2
+
+!CPT_IOT_PAUSE N32      E1       1          2
+
+!CPT_T5_RECYCLE K08      D1       IN1D       3
+
+!CP_8_MODE N32      F1       1          2
+
+!CSI_KEY_SS K05      E2       IN2        3
+
+!CST_AUTO L10      A1       IN1        3
+         N32      K1       1          2
+
+!CST_FILL_STEP K05      D2       IN1        3
+
+!CST_MFTP2 L10      D1       IN1        3
+
+!FLE_FLOW N32      K2       1          2
+
+!FLK_LINK N31      S1       1          2
+
+!INR_IR_00 N29      D2       1          2
+
+!INR_IR_01 N29      S1       1          2
+
+!INR_IR_02 N29      R2       1          2
+
+!INR_IR_03 N29      N1       1          2
+
+!INR_IR_04 N29      E1       1          2
+
+!INR_IR_05 N30      T2       1          2
+
+!INR_IR_06 N29      N2       1          2
+
+!INR_IR_07 N29      K1       1          2
+
+!INR_IR_08 N29      M1       1          2
+
+!INR_IR_09 N30      U2       1          2
+
+!INR_IR_10 N30      V2       1          2
+
+!INR_IR_11 N30      P2       1          2
+
+!IOC_INT_EN N32      A1       1          2
+
+!IOR_R_00 N29      C1       1          2
+
+!IOR_R_01 N29      L1       1          2
+
+!IOR_R_02 N29      F1       1          2
+
+!IOR_R_03 N30      J2       1          2
+
+!IOR_R_04 N30      R1       1          2
+
+!IOR_R_05 N30      S2       1          2
+
+!LCS_BLOCK N30      N2       1          2
+
+!LCS_CHK_WRD N31      R1       1          2
+
+!LCS_IDLE N30      L1       1          2
+
+!LCS_SEARCH N30      C1       1          2
+
+!LCS_TURN_ARND N31      S2       1          2
+
+!LCX_EX_ADD_FORMAT N31      C1       1          2
+
+!LCX_MARK N32      U2       1          2
+
+!LCX_NO_PAUSE N31      M1       1          2
+
+!LIN_TINR_09 N32      S2       1          2
+
+!LIN_TINR_10 N32      F2       1          2
+
+!LIN_TINR_11 N32      C1       1          2
+
+!LIP_PROGRESS K08      C1       IN1C       3
+         K08      M1       IN5A       3
+         N31      F2       1          2
+
+!MBR_MQ_10 N32      J1       1          2
+
+!MCT_PWR_STOP K05      H2       IN4        3
+
+!MEM_EXTN_PRESET M38      R1       IN         3
+
+!MPG_DF_03 N29      J1       1          2
+
+!MPG_DF_04 N29      A1       1          2
+
+!MPG_IF_03 N29      F2       1          2
+
+!MPG_IF_04 N29      K2       1          2
+
+!MQR_MQ_00 N30      J1       1          2
+
+!MQR_MQ_01 N30      F2       1          2
+
+!MQR_MQ_02 N30      K2       1          2
+
+!MQR_MQ_03 N31      U2       1          2
+
+!MQR_MQ_04 N31      P2       1          2
+
+!MQR_MQ_05 N31      J1       1          2
+
+!MQR_MQ_06 N31      L1       1          2
+
+!MQR_MQ_07 N31      K1       1          2
+
+!MQR_MQ_08 N32      J2       1          2
+
+!MQR_MQ_09 N32      P2       1          2
+
+!MQR_MQ_11 N32      N2       1          2
+
+!MXR_DF_00 N29      P2       1          2
+
+!MXR_DF_01 N29      V2       1          2
+
+!MXR_DF_02 N29      U2       1          2
+
+!MXR_IF_00 N29      S2       1          2
+
+!MXR_IF_01 N29      R1       1          2
+
+!MXR_IF_02 N29      J2       1          2
+
+!PRA_AC_00 N31      R2       1          2
+
+!PRA_AC_01 N31      H2       1          2
+
+!PRA_MA_00 N29      L2       1          2
+
+!PRA_MA_01 N29      T2       1          2
+
+!PRA_MB_01 N31      M2       1          2
+
+!PRA_PC_00 N29      H2       1          2
+
+!PRA_PC_01 N29      M2       1          2
+
+!PRB_AC_02 N31      D2       1          2
+
+!PRB_AC_03 N31      E2       1          2
+
+!PRB_MA_02 N29      P1       1          2
+
+!PRB_MA_03 N29      B1       1          2
+
+!PRB_MB_02 N31      T2       1          2
+
+!PRB_MB_03 K10      M1       IN1        3
+
+!PRB_MB_04 K10      N1       IN2        3
+
+!PRB_MB_07 K10      R2       IN5        3
+
+!PRB_PC_02 N29      E2       1          2
+
+!PRB_PC_03 N29      H1       1          2
+
+!PRC_AC_04 N31      H1       1          2
+
+!PRC_AC_05 N31      A1       1          2
+
+!PRC_AC_06 N31      D1       1          2
+
+!PRC_MA_04 N30      M2       1          2
+
+!PRC_MA_05 N30      R2       1          2
+
+!PRC_MB_00 N31      P1       1          2
+
+!PRC_MB_03 N31      N1       1          2
+
+!PRC_MB_04 N31      B1       1          2
+
+!PRC_MB_05 N31      E1       1          2
+
+!PRC_PC_04 N29      D1       1          2
+
+!PRC_PC_05 N30      P1       1          2
+
+!PRD_AC_07 N32      T2       1          2
+
+!PRD_MA_06 N30      L2       1          2
+
+!PRD_MA_07 N30      D2       1          2
+
+!PRD_MB_06 N32      M2       1          2
+
+!PRD_MB_07 N32      P1       1          2
+
+!PRD_PC_06 N30      S1       1          2
+
+!PRD_PC_07 N30      H2       1          2
+
+!PRE_AC_08 N32      R2       1          2
+
+!PRE_AC_09 N32      L2       1          2
+
+!PRE_MA_08 N30      N1       1          2
+
+!PRE_MA_09 N30      B1       1          2
+
+!PRE_MB_08 N32      S1       1          2
+
+!PRE_MB_09 N32      H2       1          2
+
+!PRE_PC_08 N30      E2       1          2
+
+!PRE_PC_09 N30      H1       1          2
+
+!PRF_AC_10 N32      D2       1          2
+
+!PRF_AC_11 N32      N1       1          2
+
+!PRF_MA_10 N30      E1       1          2
+
+!PRF_MA_11 N31      L2       1          2
+
+!PRF_MB_10 N32      E2       1          2
+
+!PRF_MB_11 N32      H1       1          2
+
+!PRF_PC_10 N30      A1       1          2
+
+!PRF_PC_11 N30      D1       1          2
+
+!RES_SET_8_MODE K12      P1       IN3        3
+
+!RES_SET_L_MODE K12      J1       IN3        3
+
+!SKH_SKIP N32      V2       1          2
+
+!TSS_DF  K08      L1       IN4B       3
+
++3VK10U1 K10      U2       IN8        3
+
+-15V     N01      B2       -15V       * none *
+
+-CPR_IF_SW_0 K38      U2       IN1        3
+
+-CPR_IF_SW_1 K39      U2       IN1        3
+
+-CPR_IF_SW_2 K40      U2       IN1        3
+
+-CSI_KEY_LINC L09      J2       IN2        3
+
+-MXF_EA_0 K39      M1       IN1B       3
+
+-MXF_EA_1 K39      M2       IN2B       3
+
+-MXF_EA_2 K39      V1       IN3B       3
+
+CPR_8_MODE K12      K1       IN4        3
+         K12      S1       OUT        3
+
+CPR_ENABLE_RUN K08      R1       OUT        3
+         L07      T2       D          3
+
+CPR_HALT K08      K1       IN4A       3
+         L09      C1       OUT        3
+         L10      B1       IN2        3
+
+CPR_IOT_6141 J09      P1       OUT        3
+         L09      D2       IN1        3
+
+CPR_L_MODE K12      L1       OUT        3
+         K12      M1       IN1        3
+
+CPR_RUN  L07      V2       1          3
+
+CPR_SET_MODE L09      D1       IN1        3
+         L09      H2       IN1        3
+         M38      S1       OUT        3
+
+CPS_FETCH_8 L09      M1       IN2        3
+
+CPS_FETCH_B L08      C1       IN3        3
+         L08      H1       IN3        3
+
+CPS_GNI  K08      A1       IN1A       3
+         K08      P1       IN5C       3
+
+CPTP_TP1 K13      D2       IN1        3
+         L09      E2       IN2        3
+
+CPTP_TPS L07      S2       C          3
+
+CSI_(FILLS+EXAMS) K08      H1       IN3A       3
+
+CSI_IF_SW_0 K38      E2       IN         3
+         K39      L1       IN1A       3
+
+CSI_IF_SW_1 K38      D2       IN         3
+         K39      L2       IN2A       3
+
+CSI_IF_SW_2 K39      E2       IN         3
+         K39      U1       IN3A       3
+
+CSI_KEY_E_STOP L09      L2       IN1        3
+
+CSI_KEY_F_STOP L09      L1       IN1        3
+
+CSI_KEY_LINC L09      E1       IN2        3
+
+CSI_KEY_STOP K08      N1       IN5B       3
+
+CST_AUTO_RESTART L10      E2       IN2        3
+
+CST_DO   K08      B1       IN1B       3
+
+CST_MFTS0 K08      J1       IN3B       3
+
+GND      H02      A1       GND        * none *
+         H02      C1       GND        * none *
+         H02      C2       GND        * none *
+         H02      F1       GND        * none *
+         H02      F2       GND        * none *
+         H02      J2       GND        * none *
+         H02      K1       GND        * none *
+         H02      L2       GND        * none *
+         H02      N1       GND        * none *
+         H02      N2       GND        * none *
+         H02      R1       GND        * none *
+         H02      R2       GND        * none *
+         H02      T1       GND        * none *
+         H02      U2       GND        * none *
+         J01      A1       GND        * none *
+         J01      C1       GND        * none *
+         J01      C2       GND        * none *
+         J01      F1       GND        * none *
+         J01      F2       GND        * none *
+         J01      J2       GND        * none *
+         J01      K1       GND        * none *
+         J01      L2       GND        * none *
+         J01      N1       GND        * none *
+         J01      N2       GND        * none *
+         J01      R1       GND        * none *
+         J01      R2       GND        * none *
+         J01      T1       GND        * none *
+         J01      U2       GND        * none *
+         J02      A1       GND        * none *
+         J02      C1       GND        * none *
+         J02      C2       GND        * none *
+         J02      F1       GND        * none *
+         J02      F2       GND        * none *
+         J02      J2       GND        * none *
+         J02      K1       GND        * none *
+         J02      L2       GND        * none *
+         J02      N1       GND        * none *
+         J02      N2       GND        * none *
+         J02      R1       GND        * none *
+         J02      R2       GND        * none *
+         J02      T1       GND        * none *
+         J02      U2       GND        * none *
+         J09      C2       GND        * none *
+         J09      T1       GND        * none *
+         K01      A1       GND        * none *
+         K01      C1       GND        * none *
+         K01      C2       GND        * none *
+         K01      F1       GND        * none *
+         K01      F2       GND        * none *
+         K01      J2       GND        * none *
+         K01      K1       GND        * none *
+         K01      L2       GND        * none *
+         K01      N1       GND        * none *
+         K01      N2       GND        * none *
+         K01      R1       GND        * none *
+         K01      R2       GND        * none *
+         K01      T1       GND        * none *
+         K01      U2       GND        * none *
+         K02      A1       GND        * none *
+         K02      C1       GND        * none *
+         K02      C2       GND        * none *
+         K02      F1       GND        * none *
+         K02      F2       GND        * none *
+         K02      J2       GND        * none *
+         K02      K1       GND        * none *
+         K02      L2       GND        * none *
+         K02      N1       GND        * none *
+         K02      N2       GND        * none *
+         K02      R1       GND        * none *
+         K02      R2       GND        * none *
+         K02      T1       GND        * none *
+         K02      U2       GND        * none *
+         K05      C2       GND        * none *
+         K05      T1       GND        * none *
+         K08      C2       GND        * none *
+         K08      T1       GND        * none *
+         K10      C2       GND        * none *
+         K10      T1       GND        * none *
+         K12      C2       GND        * none *
+         K12      T1       GND        * none *
+         K13      C2       GND        * none *
+         K13      T1       GND        * none *
+         K38      C2       GND        * none *
+         K38      T1       GND        * none *
+         K39      C2       GND        * none *
+         K39      T1       GND        * none *
+         K40      C2       GND        * none *
+         K40      T1       GND        * none *
+         L01      A1       GND        * none *
+         L01      C1       GND        * none *
+         L01      C2       GND        * none *
+         L01      F1       GND        * none *
+         L01      F2       GND        * none *
+         L01      J2       GND        * none *
+         L01      K1       GND        * none *
+         L01      L2       GND        * none *
+         L01      N1       GND        * none *
+         L01      N2       GND        * none *
+         L01      R1       GND        * none *
+         L01      R2       GND        * none *
+         L01      T1       GND        * none *
+         L01      U2       GND        * none *
+         L07      C2       GND        * none *
+         L07      T1       GND        * none *
+         L08      C2       GND        * none *
+         L08      T1       GND        * none *
+         L09      C2       GND        * none *
+         L09      T1       GND        * none *
+         L10      C2       GND        * none *
+         L10      T1       GND        * none *
+         M38      C2       GND        * none *
+         M38      T1       GND        * none *
+         N01      C2       GND        * none *
+         N29      C2       GND        * none *
+         N29      T1       GND        * none *
+         N30      C2       GND        * none *
+         N30      T1       GND        * none *
+         N31      C2       GND        * none *
+         N31      T1       GND        * none *
+         N32      C2       GND        * none *
+         N32      T1       GND        * none *
+
+INS_IO7  K10      T2       IN7        3
+
+INS_MSC  K13      E2       IN2        3
+         L08      A1       IN1        3
+
+INS_N_EQ_00 L08      B1       IN2        3
+
+INS_N_EQ_01 K10      S2       IN6        3
+
+INS_N_EQ_02 K13      F2       IN3        3
+
+MXF_EA_0 K38      V2       IN2        3
+
+MXF_EA_1 K39      V2       IN2        3
+
+MXF_EA_2 K40      V2       IN2        3
+
+N$1      H01      C1       P$2        20
+
+N$2      H01      K2       P$2        20
+
+N$3      H01      K1       P$2        20
+
+N$4      H01      J2       P$2        20
+
+N$5      H01      J1       P$2        20
+
+N$6      H01      H2       P$2        20
+
+N$7      H01      H1       P$2        20
+
+N$8      H01      F2       P$2        20
+
+N$9      H01      F1       P$2        20
+
+N$10     H01      A1       P$2        20
+
+N$11     H01      B1       P$2        20
+
+N$12     H01      B2       P$2        20
+
+N$13     H01      E2       P$2        20
+
+N$14     H01      E1       P$2        20
+
+N$15     H01      D2       P$2        20
+
+N$16     H01      D1       P$2        20
+
+N$17     H01      C2       P$2        20
+
+N$18     H01      A2       P$2        20
+
+N$19     H01      N1       P$2        20
+
+N$20     H01      V2       P$2        20
+
+N$21     H01      V1       P$2        20
+
+N$22     H01      U2       P$2        20
+
+N$23     H01      U1       P$2        20
+
+N$24     H01      T2       P$2        20
+
+N$25     H01      T1       P$2        20
+
+N$26     H01      S2       P$2        20
+
+N$27     H01      S1       P$2        20
+
+N$28     H01      L1       P$2        20
+
+N$29     H01      M1       P$2        20
+
+N$30     H01      M2       P$2        20
+
+N$31     H01      R2       P$2        20
+
+N$32     K05      J2       OUT        3
+         K08      E1       IN2A       3
+         K08      F1       IN2B       3
+
+N$33     L10      D2       IN1        3
+         L10      F1       OUT        3
+
+N$34     K10      F1       IN1        3
+         L09      S1       OUT        3
+
+N$35     L09      N1       OUT        3
+         L09      P1       IN1        3
+
+N$36     L09      N2       OUT        3
+         L09      R1       IN2        3
+
+N$37     K10      N2       IN8        3
+         K38      T2       OUT        3
+         K39      K1       OUT        3
+         K39      T2       OUT        3
+         K40      T2       OUT        3
+
+N$61     K12      F1       IN1        3
+         L09      F1       OUT        3
+
+N$62     K12      H1       IN2        3
+         L09      F2       OUT        3
+
+N$65     K12      N1       IN2        3
+         K13      H2       OUT        3
+
+N$66     K12      R1       IN4        3
+         L09      K2       OUT        3
+
+N$122    H01      R1       P$2        20
+
+N$123    H01      P2       P$2        20
+
+N$124    H01      P1       P$2        20
+
+N$125    H01      N2       P$2        20
+
+N$126    H01      L2       P$2        20
+
+N$127    J01      S1       P$2        20
+
+N$128    J01      B1       P$2        20
+
+N$129    J01      J1       P$2        20
+
+N$130    J01      M1       P$2        20
+
+N$131    J01      T2       P$2        20
+
+N$132    J01      P2       P$2        20
+
+N$133    J01      K2       P$2        20
+
+N$134    J01      E2       P$2        20
+
+N$135    J01      E1       P$2        20
+
+N$136    J01      D2       P$2        20
+
+N$137    J01      D1       P$2        20
+
+N$138    J01      L1       P$2        20
+
+N$139    J01      P1       P$2        20
+
+N$140    J01      V2       P$2        20
+
+N$141    J01      S2       P$2        20
+
+N$142    J01      M2       P$2        20
+
+N$143    J01      H2       P$2        20
+
+N$144    J01      H1       P$2        20
+
+N$145    K01      S1       P$2        20
+
+N$146    K01      B1       P$2        20
+
+N$147    K01      J1       P$2        20
+
+N$148    K01      M1       P$2        20
+
+N$149    K01      T2       P$2        20
+
+N$150    K01      P2       P$2        20
+
+N$151    K01      K2       P$2        20
+
+N$152    K01      E2       P$2        20
+
+N$153    K01      E1       P$2        20
+
+N$154    K01      D2       P$2        20
+
+N$155    K01      D1       P$2        20
+
+N$156    K01      L1       P$2        20
+
+N$157    K01      P1       P$2        20
+
+N$158    K01      V2       P$2        20
+
+N$159    K01      S2       P$2        20
+
+N$160    K01      M2       P$2        20
+
+N$161    K01      H2       P$2        20
+
+N$162    K01      H1       P$2        20
+
+N$163    L01      S1       P$2        20
+
+N$164    L01      B1       P$2        20
+
+N$165    L01      J1       P$2        20
+
+N$166    L01      M1       P$2        20
+
+N$167    L01      T2       P$2        20
+
+N$168    L01      P2       P$2        20
+
+N$169    L01      K2       P$2        20
+
+N$170    L01      E2       P$2        20
+
+N$171    L01      E1       P$2        20
+
+N$172    L01      D2       P$2        20
+
+N$173    L01      D1       P$2        20
+
+N$174    L01      L1       P$2        20
+
+N$175    L01      P1       P$2        20
+
+N$176    L01      V2       P$2        20
+
+N$177    L01      S2       P$2        20
+
+N$178    L01      M2       P$2        20
+
+N$179    L01      H2       P$2        20
+
+N$180    L01      H1       P$2        20
+
+N$181    J02      S1       P$2        20
+
+N$182    H02      S1       P$2        20
+
+N$183    H02      B1       P$2        20
+
+N$184    H02      J1       P$2        20
+
+N$185    H02      M1       P$2        20
+
+N$186    H02      T2       P$2        20
+
+N$187    H02      P2       P$2        20
+
+N$188    H02      K2       P$2        20
+
+N$189    H02      E2       P$2        20
+
+N$190    H02      E1       P$2        20
+
+N$191    H02      D2       P$2        20
+
+N$192    H02      D1       P$2        20
+
+N$193    H02      L1       P$2        20
+
+N$194    H02      P1       P$2        20
+
+N$195    H02      V2       P$2        20
+
+N$196    H02      S2       P$2        20
+
+N$197    H02      M2       P$2        20
+
+N$198    H02      H2       P$2        20
+
+N$199    H02      H1       P$2        20
+
+N$200    M02      C1       P$2        20
+
+N$201    M02      K2       P$2        20
+
+N$202    M02      K1       P$2        20
+
+N$203    M02      J2       P$2        20
+
+N$204    M02      J1       P$2        20
+
+N$205    M02      H2       P$2        20
+
+N$206    M02      H1       P$2        20
+
+N$207    M02      F2       P$2        20
+
+N$208    M02      F1       P$2        20
+
+N$209    M02      A1       P$2        20
+
+N$210    M02      B1       P$2        20
+
+N$211    M02      B2       P$2        20
+
+N$212    M02      E2       P$2        20
+
+N$213    M02      E1       P$2        20
+
+N$214    M02      D2       P$2        20
+
+N$215    M02      D1       P$2        20
+
+N$216    M02      C2       P$2        20
+
+N$217    M02      A2       P$2        20
+
+N$218    M02      N1       P$2        20
+
+N$219    M02      V2       P$2        20
+
+N$220    M02      V1       P$2        20
+
+N$221    M02      U2       P$2        20
+
+N$222    M02      U1       P$2        20
+
+N$223    M02      T2       P$2        20
+
+N$224    M02      T1       P$2        20
+
+N$225    M02      S2       P$2        20
+
+N$226    M02      S1       P$2        20
+
+N$227    M02      L1       P$2        20
+
+N$228    M02      M1       P$2        20
+
+N$229    M02      M2       P$2        20
+
+N$230    M02      R2       P$2        20
+
+N$231    M02      R1       P$2        20
+
+N$232    M02      P2       P$2        20
+
+N$233    M02      P1       P$2        20
+
+N$234    M02      N2       P$2        20
+
+N$235    J02      B1       P$2        20
+
+N$236    J02      J1       P$2        20
+
+N$237    J02      M1       P$2        20
+
+N$238    J02      T2       P$2        20
+
+N$239    J02      P2       P$2        20
+
+N$240    J02      K2       P$2        20
+
+N$241    J02      E2       P$2        20
+
+N$242    J02      E1       P$2        20
+
+N$243    J02      D2       P$2        20
+
+N$244    J02      D1       P$2        20
+
+N$245    J02      L1       P$2        20
+
+N$246    J02      P1       P$2        20
+
+N$247    J02      V2       P$2        20
+
+N$248    J02      S2       P$2        20
+
+N$249    J02      M2       P$2        20
+
+N$250    J02      H2       P$2        20
+
+N$251    J02      H1       P$2        20
+
+N$252    K02      S1       P$2        20
+
+N$253    K02      B1       P$2        20
+
+N$254    K02      J1       P$2        20
+
+N$255    K02      M1       P$2        20
+
+N$256    K02      T2       P$2        20
+
+N$257    K02      P2       P$2        20
+
+N$258    K02      K2       P$2        20
+
+N$259    K02      E2       P$2        20
+
+N$260    K02      E1       P$2        20
+
+N$261    K02      D2       P$2        20
+
+N$262    K02      D1       P$2        20
+
+N$263    K02      L1       P$2        20
+
+N$264    K02      P1       P$2        20
+
+N$265    K02      V2       P$2        20
+
+N$266    K02      S2       P$2        20
+
+N$267    K02      M2       P$2        20
+
+N$268    K02      H2       P$2        20
+
+N$269    K02      H1       P$2        20
+
+N$343    L02      C1       P$2        20
+
+N$344    L02      K2       P$2        20
+
+N$345    L02      K1       P$2        20
+
+N$346    L02      J2       P$2        20
+
+N$347    L02      J1       P$2        20
+
+N$348    L02      H2       P$2        20
+
+N$349    L02      H1       P$2        20
+
+N$350    L02      F2       P$2        20
+
+N$351    L02      F1       P$2        20
+
+N$352    L02      A1       P$2        20
+
+N$353    L02      B1       P$2        20
+
+N$354    L02      B2       P$2        20
+
+N$355    L02      E2       P$2        20
+
+N$356    L02      E1       P$2        20
+
+N$357    L02      D2       P$2        20
+
+N$358    L02      D1       P$2        20
+
+N$359    L02      C2       P$2        20
+
+N$360    L02      A2       P$2        20
+
+N$361    L02      N1       P$2        20
+
+N$362    L02      V2       P$2        20
+
+N$363    L02      V1       P$2        20
+
+N$364    L02      U2       P$2        20
+
+N$365    L02      U1       P$2        20
+
+N$366    L02      T2       P$2        20
+
+N$367    L02      T1       P$2        20
+
+N$368    L02      S2       P$2        20
+
+N$369    L02      S1       P$2        20
+
+N$370    L02      L1       P$2        20
+
+N$371    L02      M1       P$2        20
+
+N$372    L02      M2       P$2        20
+
+N$373    L02      R2       P$2        20
+
+N$374    L02      R1       P$2        20
+
+N$375    L02      P2       P$2        20
+
+N$376    L02      P1       P$2        20
+
+N$377    L02      N2       P$2        20
+
+N$378    L02      L2       P$2        20
+
+N$379    M02      L2       P$2        20
+
+PRA_ADDRESS_MATCH_0-1 K10      H1       IN2        3
+
+PRB_ADDRESS_MATCH_2-3 K10      J1       IN3        3
+
+PRB_MB_05 K10      P1       IN3        3
+
+PRB_MB_06 K10      R1       IN4        3
+
+PRC_ADDRESS_MATCH_4-5 K10      K1       IN4        3
+
+PRD_ADDRESS_MATCH_6-7 K10      K2       IN5        3
+
+PRE_ADDRESS_MATCH_8-9 K10      L2       IN6        3
+
+PRF_ADDR_MATCH_10-11 K10      M2       IN7        3
+
+PRF_MB_10 L08      F1       IN2        3
+
+SLA_OPR2 L08      E1       IN1        3
+
+VCC      J09      A2       VCC        * none *
+         K05      A2       VCC        * none *
+         K08      A2       VCC        * none *
+         K10      A2       VCC        * none *
+         K12      A2       VCC        * none *
+         K13      A2       VCC        * none *
+         K38      A2       VCC        * none *
+         K39      A2       VCC        * none *
+         K40      A2       VCC        * none *
+         L07      A2       VCC        * none *
+         L08      A2       VCC        * none *
+         L09      A2       VCC        * none *
+         L10      A2       VCC        * none *
+         M38      A2       VCC        * none *
+         N01      A2       VCC        * none *
+         N29      A2       VCC        * none *
+         N30      A2       VCC        * none *
+         N31      A2       VCC        * none *
+         N32      A2       VCC        * none *
+

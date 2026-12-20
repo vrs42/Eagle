@@ -1,0 +1,7 @@
+# approvals applied to old/merge/PDP12A-master.sch: 0 kept (0 re-anchored), 0 dropped as resolved, 0 dropped (sheet/part/gate gone)
+
+RESOLVED (no longer an ERC item) (0)
+
+RE-ANCHORED (moved) (0)
+
+GONE (0)

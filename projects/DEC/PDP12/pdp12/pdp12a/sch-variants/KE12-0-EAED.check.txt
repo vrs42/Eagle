@@ -1,0 +1,43 @@
+# check report for KE12-0-EAED rev A
+gates: 23   parts: 1   nets: 23
+
+ERRORS (0)
+
+WARNINGS (1)
+  net 'FLE K28 K2': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  K27 M906 is inserted only when the system does NOT have a KE12 (print note; module utilization chart EP12-0-1 marks K27 "EAE OPTION", use only if KE12 is not installed). It terminates the EAE control lines (L signals) and grounds the EAE H signals through its ground contacts, so the processor sees a permanently idle EAE.
+  This sheet is an alternative to KE12-0-EAEC/EAES/EAET and is not merged into the PDP12A master, which includes the KE12 (merging both would put the M906 grounds on nets the KE12 drives).
+  N2 is printed "EAEC LINC DISABLE H"; the driver spelling EAEC LINK DISABLE H is used. P1 is printed "EAEC LINK LD EN" (no polarity), taken as EAEC LINK LD EN H. P2 is printed "FLE K28K2": the FLE K28 K2 output, a local net on EP12-0-FLE.
+  V2 is printed EAET MQ LOAD (0)H and K2 EAET ON (0)H.
+
+SIGNALS COMING FROM OTHER SHEETS (8)
+  EAEC EN MB H
+  EAEC ENABLE SC H
+  EAEC INST H
+  EAEC LINK DISABLE H
+  EAEC LONG INST H
+  EAEC MQ 11 INSERT H
+  EAET ON (1)H
+  RCS EN MQ SH LEFT H
+
+SIGNALS GENERATED HERE (15)
+  EAEC AC TO MQ EN L
+  EAEC EN LD MQ L
+  EAEC ENABLE -AC L
+  EAEC ENABLE AC L
+  EAEC ENABLE MQ L
+  EAEC LAST DIV L
+  EAEC LINK LD EN H
+  EAEC MUL ADD L
+  EAEC R SH EN L
+  EAEC SETUP L
+  EAEC SH L EN L
+  EAET MQ LOAD (0)H
+  EAET ON (0)H
+  EAET RECYCLE L
+  FLE K28 K2
+

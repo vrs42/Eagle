@@ -1,0 +1,65 @@
+# check report for TC12-0-LIN rev 00
+gates: 10   parts: 7   nets: 51
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  A29 decoder outputs 8 and 9 (P1/P2, R1/R2) are drawn but unused; input 2^3 (U1) is grounded and the enables (S1, S2, T2) go to +3V C22V1 H.
+  A28 is shared with LCS (S1 WRITE CYCLE, V2 IDLE); its K2 shared clear (+3V A34V1 H) is set through the LIN I (P2) gate here.
+
+SIGNALS COMING FROM OTHER SHEETS (21)
+  +3V A34V1 H
+  +3V C22V1 H
+  INR IR 07 (1)H
+  INR IR 09 (1)H
+  INR IR 10 (1)H
+  INR IR 11 (1)H
+  LIP MTP SETUP H
+  LIP TAPE PRESET L
+  LMU DIRECTION (1)H
+  LTRA TAC 00 (1)H
+  LTRA TAC 01 (1)H
+  LTRB TAC 02 (1)H
+  LTRB TAC 03 (1)H
+  LTRC TAC 04 (1)H
+  LTRC TAC 05 (1)H
+  LTRD TAC 06 (1)H
+  LTRD TAC 07 (1)H
+  LTRE TAC 08 (1)H
+  LTRE TAC 09 (1)H
+  LTRF TAC 10 (1)H
+  LTRF TAC 11 (1)H
+
+SIGNALS GENERATED HERE (27)
+  LIN CHK H
+  LIN CHK L
+  LIN I (0)H
+  LIN I (1)H
+  LIN MTB H
+  LIN MTB L
+  LIN RDC H
+  LIN RDC L
+  LIN RDE H
+  LIN RDE L
+  LIN RDG H
+  LIN RDG L
+  LIN TAC EQ (7777*FWD)L
+  LIN TAC EQ 7777 H
+  LIN TAC EQ 7777 L
+  LIN TINR 09 (0)H
+  LIN TINR 09 (1)H
+  LIN TINR 10 (0)H
+  LIN TINR 10 (1)H
+  LIN TINR 11 (0)H
+  LIN TINR 11 (1)H
+  LIN WRC H
+  LIN WRC L
+  LIN WRG H
+  LIN WRG L
+  LIN WRI H
+  LIN WRI L
+

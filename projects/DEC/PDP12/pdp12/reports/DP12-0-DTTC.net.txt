@@ -1,0 +1,14 @@
+# netlist for DP12-0-DTTC rev B DTTC DATAPHONE CLOCK
+# net : slot-pin(direction) ...
++3V M08V1 H : M08-V1(pas) N12-D1(in) N12-A1(in) N12-F2(in) N12-K1(in) N12-N2(in) N12-K2(in) N12-R1(in) N12-U2(in)
++5V N25K2 H : N25-K2(pas)
+DTTC C00 (0)H : N12-C1(in) N12-F1(out) N12-D2(in)
+DTTC C01 (0)H : N12-E2(in) N12-J2(out) N12-H1(in)
+DTTC C02 (0)H : N12-J1(in) N12-M1(out) N12-L2(in)
+DTTC C03 (0)H : N12-M2(in) N12-R2(out) N12-N1(in)
+DTTC C03 (1)H : N12-P2(out) N25-E1(in) N25-E2(in)
+DTTC C04 (0)H : N12-P1(in) N12-U1(out) N12-S2(in)
+DTTC C05 (0)H : N12-T2(in) N12-V1(out)
+DTTC CLOCK H : N11-D2(out) N12-B1(in)
+DTTC TTI CLOCK H : N25-J1(out)
+GND : N11-J2(in)

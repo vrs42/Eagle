@@ -1,0 +1,115 @@
+# check report for AD12-0-YADB rev A
+gates: 60   parts: 12   nets: 62
+
+ERRORS (0)
+
+WARNINGS (35)
+  net 'AN CHAN 27 HI': name does not end in H or L
+  net 'AN CHAN 27 LO': name does not end in H or L
+  net 'AN CHAN 26 HI': name does not end in H or L
+  net 'AN CHAN 26 LO': name does not end in H or L
+  net 'AN CHAN 25 HI': name does not end in H or L
+  net 'AN CHAN 25 LO': name does not end in H or L
+  net 'AN CHAN 24 HI': name does not end in H or L
+  net 'AN CHAN 24 LO': name does not end in H or L
+  net 'AN CHAN 23 HI': name does not end in H or L
+  net 'AN CHAN 23 LO': name does not end in H or L
+  net 'AN CHAN 22 HI': name does not end in H or L
+  net 'AN CHAN 22 LO': name does not end in H or L
+  net 'AN CHAN 21 HI': name does not end in H or L
+  net 'AN CHAN 21 LO': name does not end in H or L
+  net 'AN CHAN 20 HI': name does not end in H or L
+  net 'AN CHAN 20 LO': name does not end in H or L
+  net '+15V REG': name does not end in H or L
+  net '-15V REG': name does not end in H or L
+  net 'HQ GND': name does not end in H or L
+  net 'AN CHAN 37 HI': name does not end in H or L
+  net 'AN CHAN 37 LO': name does not end in H or L
+  net 'AN CHAN 36 HI': name does not end in H or L
+  net 'AN CHAN 36 LO': name does not end in H or L
+  net 'AN CHAN 35 HI': name does not end in H or L
+  net 'AN CHAN 35 LO': name does not end in H or L
+  net 'AN CHAN 34 HI': name does not end in H or L
+  net 'AN CHAN 34 LO': name does not end in H or L
+  net 'AN CHAN 33 HI': name does not end in H or L
+  net 'AN CHAN 33 LO': name does not end in H or L
+  net 'AN CHAN 32 HI': name does not end in H or L
+  net 'AN CHAN 32 LO': name does not end in H or L
+  net 'AN CHAN 31 HI': name does not end in H or L
+  net 'AN CHAN 31 LO': name does not end in H or L
+  net 'AN CHAN 30 HI': name does not end in H or L
+  net 'AN CHAN 30 LO': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  A214 and A131 have no module prints; each is placed as one provisional block, contacts labelled by function. Each channel arrives on a G783 contact pair (centre HI, shield LO, named AN CHAN nn HI/LO here) and the preamp output is AN CHAN nn H.
+  The G783 side-2 contact pairs between channels (T2-S2, P2-M2, K2-H2, E2-D2) run to the preamp boxes as guard lines with no contact named at the far end; they are not placed. The other side-2 contacts and R1/F1 are grounded.
+  A214 supplies as drawn: D2/V2 +15V REG, E2 -15V REG, F2/U2 HQ GND; A2 +10V or +5V (VCC). When the preamps are not used (e.g. with the AG12), the cable is a W021 or equivalent.
+  The E26 preamp is printed "A216"; all the other preamps are A214, so A214 is used. Decode inputs are the buffered YADC IR B 09-11 (one D30 label is printed "YADC IR B 11 (0)" without H).
+
+SIGNALS COMING FROM OTHER SHEETS (44)
+  +15V REG
+  -15V REG
+  AN CHAN 20 HI
+  AN CHAN 20 LO
+  AN CHAN 21 HI
+  AN CHAN 21 LO
+  AN CHAN 22 HI
+  AN CHAN 22 LO
+  AN CHAN 23 HI
+  AN CHAN 23 LO
+  AN CHAN 24 HI
+  AN CHAN 24 LO
+  AN CHAN 25 HI
+  AN CHAN 25 LO
+  AN CHAN 26 HI
+  AN CHAN 26 LO
+  AN CHAN 27 HI
+  AN CHAN 27 LO
+  AN CHAN 30 HI
+  AN CHAN 30 LO
+  AN CHAN 31 HI
+  AN CHAN 31 LO
+  AN CHAN 32 HI
+  AN CHAN 32 LO
+  AN CHAN 33 HI
+  AN CHAN 33 LO
+  AN CHAN 34 HI
+  AN CHAN 34 LO
+  AN CHAN 35 HI
+  AN CHAN 35 LO
+  AN CHAN 36 HI
+  AN CHAN 36 LO
+  AN CHAN 37 HI
+  AN CHAN 37 LO
+  HQ GND
+  YAD MPX RTN H
+  YADC IR B 09 (0)H
+  YADC IR B 09 (1)H
+  YADC IR B 10 (0)H
+  YADC IR B 10 (1)H
+  YADC IR B 11 (0)H
+  YADC IR B 11 (1)H
+  YADC N EQ 20 L
+  YADC N EQ 30 L
+
+SIGNALS GENERATED HERE (17)
+  AN CHAN 20 H
+  AN CHAN 21 H
+  AN CHAN 22 H
+  AN CHAN 23 H
+  AN CHAN 24 H
+  AN CHAN 25 H
+  AN CHAN 26 H
+  AN CHAN 27 H
+  AN CHAN 30 H
+  AN CHAN 31 H
+  AN CHAN 32 H
+  AN CHAN 33 H
+  AN CHAN 34 H
+  AN CHAN 35 H
+  AN CHAN 36 H
+  AN CHAN 37 H
+  YAD MPX NODE H
+

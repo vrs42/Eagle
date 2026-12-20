@@ -1,0 +1,74 @@
+# Transcription of D-BS-EP12-0-RCC rev B  "REGISTER CONTROL C"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 77
+#
+# SHEET <drawing number> <rev> "<title>"
+# PART  <slot> <module>
+# GATE  <slot> <gate> @<x>,<y> <pin>=<net> ...
+#   x,y = position of the gate body on the 300 dpi scan (pixels, origin top-left)
+#   net names are as printed, in double quotes; Ø is written 0
+#   $name = local net drawn only as a wire (no name on the print)
+#   NC    = input left unconnected on the print
+# WIRED <net> : <slot>.<pin> ...   pins the print joins with drawn wire
+#                                  (all other uses of a named net are by name)
+# NOTE  free text, flagged for review
+
+SHEET EP12-0-RCC B "REGISTER CONTROL C"
+
+PART H10 M113
+PART H23 M617
+PART H24 M113
+PART H25 M115
+PART H34 M111
+PART J10 M112
+PART J24 M121
+PART J28 M160
+PART K23 M617
+PART K30 M113
+
+# ---- columns 8-7 (left) ----
+GATE J28 T2 @1150,770  D2="SLA MUL GO H" E2="INS N EQ 17 H" F2="PRA AC 00 (1)H" H2="SLA (MSC*TS5) H" J2="INS N EQ 17 H" K2="INS AND H" L2="RCC (EXTS4 + EXTS5) H" M2="SLA MUL GO H" N2="INS N EQ 01 H" P2="FLK LINK (1)H" R2="RCC J28 R2 TIE" S2="RCC J28 R2 TIE" T2="RCC T5 COMP AC L"
+GATE H25 D1 @1010,1180 A1="SLA OPR1 H" B1="CPT TS4 (1)H" C1="PRD MB 06 (1)H" D1=$H25_D1
+GATE H23 P2 @1010,1450 K2=$H25_D1 L2=$H25_D1 M2="RCC T5 COMP AC L" N2="EAEC ENABLE -AC L" P2="RCC EN =AC H"
+GATE H10 S1 @1010,1719 P1="SLA EX TS4 L" R1="SLA EX TS5 L" S1="RCC (EXTS4 + EXTS5) H"
+GATE K23 E1 @1010,2124 A1="CPT IOT PAUSE (1)L" B1="CPT IOT PAUSE (1)L" C1="CPT IOT PAUSE (1)L" D1="CPT IOT PAUSE (1)L" E1="RCC EN IO BUS H"
+
+# ---- columns 6-4 (middle) ----
+GATE J24 E1 @2029,760  A1="RCB (LJMP + JMS) H" B1="SLA EX TS3 H" C1="CPT TS3 (1)H" D1="CPS INTER (1)H" E1="RCC TS3 JMPS+INTER L"
+GATE H24 C1 @2364,475  A1="CPR 8 MODE H" B1="RCC EN PC 2-11 H" C1=$H24_C1
+GATE H24 F2 @2779,500  D2=$H24_C1 E2="PRG EN PC L" F2="RCC EN PC 0-1 H"
+GATE H24 K1 @2779,795  H1="PRG EN PC L" J1=$H25_J1 K1="RCC EN PC 2-11 H"
+GATE H25 J1 @2364,1040 E1="CST MFTS1 (0)H" F1="CPT TS1 (1)H" H1="RCC PC FOR MA H" J1=$H25_J1
+GATE H24 F1 @2364,1285 D1="CPS FETCH SET L" E1=$H24_N1 F1="RCC PC FOR MA H"
+GATE H24 N1 @2364,1580 L1="CPS FETCH B (1)H" M1="SLA 2 WORD FORMAT H" N1=$H24_N1
+GATE J10 N2 @2364,1844 L2="RCB (JMP*SAVE PC) L" M2="SLA EX TS3 L" N2="RCC SET PC 0-1 H"
+GATE H34 M1 @2379,2074 L1="RCC ST LSW EN L" M1="RCC ST LSW EN H"
+GATE H34 S1 @2379,2344 R1="RCC EN LSW H" S1="RCC EN LSW L"
+
+# ---- columns 3-1 (right) ----
+GATE H24 K2 @3976,367  H2="INS BCL H" J2=NC K2=$H24_K2
+GATE H24 N2 @3976,556  L2="SLA EX TS4 H" M2="INS BCO H" N2=$H24_N2
+GATE H24 S1 @3976,772  P1="SLA EX TS4 H" R1="INS AND H" S1=$H24_S1
+GATE H24 S2 @3976,1040 P2="INS BSE H" R2="SLA EX TS4 H" S2="RCC BSE EN AC L"
+GATE H23 E1 @4384,729  A1=$H24_K2 B1=$H24_K2 C1=$H24_N2 D1=$H24_S1 E1="RCC EN BCL H"
+GATE H23 L1 @4384,1025 F1=$H24_N2 H1=$H24_S1 J1="RCC BSE EN AC L" K1="RCC BSE EN AC L" L1="RCC EN BSE H"
+GATE H25 N1 @3976,1309 K1="SLA MUL GO H" L1="SKH H (0)H" M1="INS N EQ 02 H" N1=$H25_N1
+GATE H23 S1 @4384,1441 M1=$H25_N1 N1="PRG EN MQ L" P1="EAEC ENABLE MQ L" R1=$H24_V2 S1="RCC EN MQ H"
+GATE H24 V2 @3976,1576 T2="SLA (MSC*TS5) H" U2="INS N EQ 05 H" V2=$H24_V2
+GATE J24 L1 @3976,1841 F1="SLA (LOPR*TS5) H" H1="INS N EQ 17 H" J1="CST MFTS2 (1)H" K1="CSI (FILL+EXAM) H" L1="RCC LSW EN1 L"
+GATE H23 J2 @4384,1977 D2="RCC LSW EN1 L" E2="RCC LSW EN1 L" F2="RCC ST LSW EN L" H2="RCC EN DO LSW L" J2="RCC EN LSW H"
+GATE K30 N2 @3976,2111 L2="CSI KEY ST LSW H" M2="CST MFTS1 (1)H" N2="RCC ST LSW EN L"
+GATE H25 U1 @3976,2297 P1="CPT TS3 (1)H" R1="CST DO (1)H" S1="CPS FETCH (1)H" U1="RCC EN DO LSW L"
+
+WIRED "PRG EN PC L"        : H24.E2 H24.H1
+WIRED "RCC PC FOR MA H"    : H24.F1 H25.H1
+WIRED "RCC BSE EN AC L"    : H24.S2 H23.J1 H23.K1
+WIRED "RCC LSW EN1 L"      : J24.L1 H23.D2 H23.E2
+WIRED "RCC ST LSW EN L"    : K30.N2 H23.F2
+WIRED "RCC EN DO LSW L"    : H25.U1 H23.H2
+WIRED "CPT IOT PAUSE (1)L" : K23.A1 K23.B1 K23.C1 K23.D1
+
+NOTE J28 R2,S2 are tied together and run off to the left with no signal name (likely tied high or to a pull-up; not shown). Named "RCC J28 R2 TIE" here so the open question stays visible.
+NOTE H24 J2 has no connection drawn; a floating TTL input reads high, so K2 = NOT(INS BCL H).
+NOTE H10 R1 printed "SLA EC TS5 L"; transcribed as SLA EX TS5 L - EP12-0-SLA (J08 P2) makes SLA EX TS5 L.
+NOTE "RCC EN =AC H" printed with '='; companion signal is "EAEC ENABLE -AC L" - confirm against the sheets that use it.
+NOTE "SKH H (0)H" printed as shown.

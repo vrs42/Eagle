@@ -1,0 +1,135 @@
+Older PDP-12 (Mar69 Vol III) vs current transcription (Jun72): sheet plan.
+Old revisions read from each sheet's title block (old/old-revs.txt); current revisions from the SHEET lines.
+SAME: copy the current transcription. DIFFERENT: re-read from the older print (start from a copy of the current one
+and edit). OLDER ONLY: transcribe from scratch. CURRENT ONLY: leave out of the older machine.
+
+## SAME REVISION: 65
+  AD12-0-YADA A
+  AD12-0-YADB A
+  DP12-0-DTTC B
+  DP12-0-DTTI B
+  EM12-0-MCS A
+  EM12-0-MCT C
+  EM12-0-MCX B
+  EM12-0-MCY B
+  EP12-0-CPT E
+  EP12-0-CPTP F
+  EP12-0-CSI C?
+  EP12-0-INR C
+  EP12-0-IOA A
+  EP12-0-IOR B
+  EP12-0-MEA H
+  EP12-0-MQR B
+  EP12-0-PMA B
+  EP12-0-PMB A
+  EP12-0-PRA D
+  EP12-0-PRB C
+  EP12-0-PRC C
+  EP12-0-PRD C
+  EP12-0-PRE C
+  EP12-0-PRF C
+  EP12-0-SKL C
+  EP12-0-SLA A
+  EP12-0-TTI B
+  EP12-0-TTO -
+  KE12-0-EAEC B
+  KE12-0-EAES 00
+  KE12-0-EAET 00
+  KP12-0-PWF -
+  KW12-0-CLKA -
+  KW12-0-CLKB -
+  KW12-0-CLTB A
+  MC12-0-MXB D
+  MC12-0-MXF L
+  MC12-0-MXI A
+  MC12-0-MXX B
+  MC12-0-MXY B
+  TC12-0-LCS E
+  TC12-0-LCX B
+  TC12-0-LCXF A
+  TC12-0-LGP C
+  TC12-0-LIN 00
+  TC12-0-LMU B
+  TC12-0-LRE C
+  TC12-0-LRL A
+  TC12-0-LTC C
+  TC12-0-LTD H
+  TC12-0-LTM A
+  TC12-0-LTMR A
+  TC12-0-LTR B
+  TC12-0-LTRA E
+  TC12-0-LTRB D
+  TC12-0-LTRC C
+  TC12-0-LTRD B
+  TC12-0-LTRE B
+  TC12-0-LTRF E
+  TC12-0-LTS D
+  TC12-0-LTT C
+  TC12-0-LWN D
+  TC12-F-LTP8 D
+  VC12-0-DSI 00
+  VC12-0-DSY B
+
+## DIFFERENT REVISION: 34
+  AD12-0-YAD old C -> new D  (old p.207)
+  AD12-0-YADC old D -> new E  (old p.210)
+  DP12-0-DTTO old - -> new C  (old p.173)
+  EP12-0-CIN old C -> new D  (old p.41)
+  EP12-0-CPR old E -> new H  (old p.42)
+  EP12-0-CPS old L -> new R  (old p.43)
+  EP12-0-CST old J -> new K  (old p.47)
+  EP12-0-CYI old A -> new B  (old p.48)
+  EP12-0-FLE old A -> new C  (old p.49)
+  EP12-0-FLK old B -> new D  (old p.50)
+  EP12-0-ICB old E -> new H  (old p.51)
+  EP12-0-INS old E -> new H  (old p.53)
+  EP12-0-IOB old B -> new F  (old p.55)
+  EP12-0-IOC old F -> new H  (old p.56)
+  EP12-0-IPC old J -> new K  (old p.59)
+  EP12-0-MPG old J -> new L  (old p.61)
+  EP12-0-RCB old C -> new D  (old p.72)
+  EP12-0-RCC old A -> new B  (old p.73)
+  EP12-0-RCD old B -> new D  (old p.74)
+  EP12-0-RCL old E -> new H  (old p.75)
+  EP12-0-RCS old 00 -> new B  (old p.76)
+  EP12-0-SKH old C -> new D  (old p.77)
+  KT12-0-TSS old C -> new D  (old p.169)
+  KW12-0-CLC old D -> new E  (old p.180)
+  KW12-0-CLEA old D -> new E  (old p.181)
+  KW12-0-CLEB old C -> new D  (old p.182)
+  KW12-0-CLEC old C -> new D  (old p.183)
+  KW12-0-CLIO old A -> new B  (old p.184)
+  KW12-0-CLR old D -> new E  (old p.187)
+  MC12-0-MXR old D -> new F  (old p.110)
+  TC12-0-LIP old D -> new E  (old p.127)
+  VC12-0-DSC old D -> new F  (old p.148)
+  VC12-0-DSX old C -> new F  (old p.149)
+  XY12-0-PCL old - -> new A  (old p.165)
+
+## ONLY IN THE OLDER SET: 4
+  EM12-0-IPCM H (old p.101)
+  EP12-0-IOD A (old p.57)
+  KE12-0-EAED A (old p.161)
+  KW12-0-CLUB A (old p.201)
+
+## ONLY IN THE CURRENT SET: 19
+  DM12-0-MUX3 -
+  DM12-0-MUX4 -
+  EP12-0-IOO A
+  EP12-0-PRG B
+  EP12-0-RCA A
+  EP12-0-SRF A
+  KF12-0-CON B
+  KF12-0-IO1 B
+  KF12-0-MAIN -
+  KF12-0-MUX D
+  KF12-0-MUX1 -
+  KF12-0-MUX2 -
+  KF12-0-PA1 A
+  KF12-0-PA2 -
+  KF12-0-PTRS -
+  KF12-0-PUSH -
+  KF12-0-RES B
+  KF12-0-SSB -
+  VC12-C-COL A
+

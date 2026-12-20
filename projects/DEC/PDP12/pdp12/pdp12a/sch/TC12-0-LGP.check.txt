@@ -1,0 +1,57 @@
+# check report for TC12-0-LGP rev C
+gates: 30   parts: 13   nets: 51
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (3)
+  line 25: 'LGP GPCNT 1 (0)L' -> 'LGP GPCNT 1 (1)H'
+  line 25: 'LGP GPCNT 2 (0)L' -> 'LGP GPCNT 2 (1)H'
+  line 37: 'LIN TINR 11 (0)L' -> 'LIN TINR 11 (1)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  A31 (M119, see LIP) supplies +3V A31U1 H, first used here.
+  B37 K2 (shared clear of B37 P2/S1/V2) is drawn as LIP TAPE PRESET L on this print and as LTMR TAPE PRESET L on LTMR. Both are buffers (B28 P2 / B28 L1) of LIP TAPE PRESET H, so they are equivalent; it is placed on LTMR as LTMR TAPE PRESET L, as drawn there.
+  The GP and GPCNT flop outputs are named after the flops (the print labels only the comparator inputs).
+  B31 T2 is printed PRA MB 02 (1)H; bit 02 is on PRB, so it is PRB MB 02 (1)H.
+
+SIGNALS COMING FROM OTHER SHEETS (14)
+  LCS (CM*CHK WRD)H
+  LCS WRITE CYCLE (0)H
+  LCS WRITE CYCLE (1)H
+  LIN RDC L
+  LIN TAC EQ 7777 H
+  LIN TINR 11 (1)H
+  LIN WRG H
+  LIP MTP SETUP 2 H
+  LIP MTP SETUP L
+  LTT TP0 H
+  LTT TP2 H
+  PRA MB 00 (1)H
+  PRA MB 01 (1)H
+  PRB MB 02 (1)H
+
+SIGNALS GENERATED HERE (21)
+  +3V A31U1 H
+  +3V B32U1 H
+  +3V B32V1 H
+  LGP 0 TO GPCNT L
+  LGP COUNT GPCNT H
+  LGP GP 00 (0)H
+  LGP GP 00 (1)H
+  LGP GP 01 (0)H
+  LGP GP 01 (1)H
+  LGP GP 02 (0)H
+  LGP GP 02 (1)H
+  LGP GP EQ GPC (0)H
+  LGP GP EQ GPC (1)H
+  LGP GPCNT 0 (0)H
+  LGP GPCNT 0 (1)H
+  LGP GPCNT 1 (0)H
+  LGP GPCNT 1 (1)H
+  LGP GPCNT 2 (0)H
+  LGP GPCNT 2 (1)H
+  LGP GPCNT STROBE H
+  LGP GPCNT STROBE L
+

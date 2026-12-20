@@ -1,0 +1,68 @@
+# check report for TC12-0-LTS rev D
+gates: 21   parts: 12   nets: 51
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 30: 'LCX MARK (1)L' -> 'LCX MARK (0)H'
+  line 44: '-LTD ACIP H' -> 'LTD ACIP L'
+
+NOTES FROM TRANSCRIPTION (4)
+  LMU FAIL SET MTN serves no logical function for LC 01 and LC 00 (print note). It reaches them on D19 K2, the shared clear placed with the MOTION flop (D19 P2) on LMU. E20 K2 (LTMR TAPE PRESET L) is placed with E20 P2 on LCX.
+  TTS 04 U2 is printed +3V C23V1 L; taken as +3V C23V1 H.
+  The M401 E21 mark clock frequency is set as on LTD (MARK CLOCK 7.5 us); its N2 is strapped to S2, R2/T2/P2 are drawn as stubs.
+  TC 00, TC 01, LC 00 and LC 01 toggle: each flop's D input is its own 0 output.
+
+SIGNALS COMING FROM OTHER SHEETS (19)
+  +3V E19V1 H
+  LCS CHK WRD (0)H
+  LCS CHK WRD (1)H
+  LCS TAPE OK H
+  LCX MARK (0)H
+  LMU MOTION (1)H
+  LTD ACIP L
+  LTD TTOK H
+  LTMR MAINT (0)H
+  LTMR TAPE PRESET L
+  LTP8 BM L
+  LTT TP0 H
+  LTT TP0 L
+  LTT TP1 L
+  LTT TP2 L
+  LTT TP3 L
+  LTT TP4 H
+  LTT TP4 L
+  LWN BM L
+
+SIGNALS GENERATED HERE (28)
+  +3V C23V1 H
+  LTS (BM*TP4)L
+  LTS LC 00 (0)H
+  LTS LC 00 (1)H
+  LTS LC 01 (0)H
+  LTS LC 01 (1)H
+  LTS LC 02 (0)H
+  LTS LC 02 (1)H
+  LTS MARK CLOCK H
+  LTS PHASE H
+  LTS PHASE L
+  LTS TC 00 (0)H
+  LTS TC 00 (1)H
+  LTS TC 01 (0)H
+  LTS TC 01 (1)H
+  LTS TIME WRITE L
+  LTS TIMING OK H
+  LTS TIMING OK L
+  LTS TTS 00 (0)H
+  LTS TTS 00 (1)H
+  LTS TTS 01 (0)H
+  LTS TTS 01 (1)H
+  LTS TTS 02 (0)H
+  LTS TTS 02 (1)H
+  LTS TTS 03 (0)H
+  LTS TTS 03 (1)H
+  LTS TTS 04 (0)H
+  LTS TTS 04 (1)H
+

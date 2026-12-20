@@ -1,0 +1,92 @@
+# check report for TC12-0-LTRA rev E
+gates: 18   parts: 3   nets: 70
+
+ERRORS (0)
+
+WARNINGS (1)
+  AB17 M222 gate BV2: input BN2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (3)
+  line 13: '-LTC UNIT 8 H' -> 'LTC UNIT 8 L'
+  line 14: '-LTS PHASE H' -> 'LTS PHASE L'
+  line 21: '-LTC UNIT 1 H' -> 'LTC UNIT 1 L'
+
+NOTES FROM TRANSCRIPTION (4)
+  M222 AB17 (printed A17, B17) holds TAC, TB, TBN, TMA, TMA SETUP and RWB bits 00 and 01 with their input gating and the adder; only its contacts are placed. Internal test-point contacts BN1, AN2, BB1, BB2 and the unlabelled BN2 are not placed.
+  The RWB 01 shift input is drawn from LTRB RWB 02 OUT H without a contact name; placed on AV1, the RWB serial-input contact LTRB names.
+  A16 M1 P1 is printed LIN RCG H, with a pencilled "RDG ?"; taken as LIN RDG H (decoded on LIN).
+  BM2 is drawn to ground.
+
+SIGNALS COMING FROM OTHER SHEETS (49)
+  LCS IDLE (1)H
+  LCX TDF 03 (1)H
+  LCX TDF 04 (1)H
+  LCX TIF 03 (1)H
+  LCX TIF 04 (1)H
+  LCXF TF 00 (1)H
+  LCXF TF 01 (1)H
+  LIN RDC H
+  LIN RDG H
+  LIN TAC EQ 7777 H
+  LIP IN PROGRESS (1)H
+  LRE EN AC H
+  LRE EN EX OP BUF H
+  LRE EN MB 0-2 H
+  LRE EN RWB H
+  LRE EN TAC H
+  LRE EN TB H
+  LRE EN TBN H
+  LRE EN TDF H
+  LRE EN TIF H
+  LRE EN TMA H
+  LRE EN TMA SETUP H
+  LRL LOAD TAC H
+  LRL LOAD TB H
+  LRL LOAD TBN H
+  LRL LOAD TMA H
+  LRL LOAD TMA SET UP H
+  LRL SHIFT RWB H
+  LRL TB TO RWB H
+  LTC UNIT 1 L
+  LTC UNIT 8 L
+  LTM EN INSTR H
+  LTM EN MARK WIND H
+  LTM EN STATES H
+  LTM EN STATUS 1 H
+  LTM EN STATUS 2 H
+  LTM EN UNITS H
+  LTP8 TAPE SEL H
+  LTP8 WRITE SEL H
+  LTRB CARRY OUT 02 L
+  LTRB RWB 02 OUT H
+  LTS PHASE H
+  LTS PHASE L
+  LWN WIND 00 (1)H
+  LWN WIND SHADE (1)H
+  PRA AC 00 (1)H
+  PRA AC 01 (1)H
+  PRA MB 00 (1)H
+  PRA MB 01 (1)H
+
+SIGNALS GENERATED HERE (20)
+  +3V B16U1 H
+  LTRA CARRY OUT 00 L
+  LTRA MSC IN 00 H
+  LTRA MSC IN 01 H
+  LTRA RWB 00 OUT H
+  LTRA RWB 01 (1)H
+  LTRA TAC 00 (0)H
+  LTRA TAC 00 (1)H
+  LTRA TAC 01 (0)H
+  LTRA TAC 01 (1)H
+  LTRA TAPE BUS 00 H
+  LTRA TAPE BUS 01 H
+  LTRA TB 00 (1)H
+  LTRA TB 01 (1)H
+  LTRA TBN 00 (1)H
+  LTRA TBN 01 (1)H
+  LTRA TMA 00 (1)H
+  LTRA TMA 01 (1)H
+  LTRA TMA SETUP 00 (1)H
+  LTRA TMA SETUP 01 (1)H
+

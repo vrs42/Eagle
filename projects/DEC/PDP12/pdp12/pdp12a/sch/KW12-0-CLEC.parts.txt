@@ -1,0 +1,5 @@
+# parts list for KW12-0-CLEC
+# slot module  gates used  |  spare gates
+F25  G783   K1 J1 N1 C1 D1                 | 
+F24  M503   REF ST1 PA1 HQ                 | ST2 PA2
+F22  M719   CH                             | CNT E1 D2 T2 M2

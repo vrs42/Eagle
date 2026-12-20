@@ -1,0 +1,5 @@
+# parts list for DP12-0-DTTO
+# slot module  gates used  |  spare gates
+MN10 M707   G$1                            | 
+L13  M117   V1                             | E1 L1 S1 J2 P2 V2
+N03  W076   H                              | 

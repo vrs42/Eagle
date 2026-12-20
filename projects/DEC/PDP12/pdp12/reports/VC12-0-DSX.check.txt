@@ -1,0 +1,60 @@
+# check report for VC12-0-DSX rev F
+gates: 19   parts: 3   nets: 33
+
+ERRORS (0)
+
+WARNINGS (4)
+  net '+15V HQ': name does not end in H or L
+  net '-15V HQ': name does not end in H or L
+  net 'HQ GND 37': name does not end in H or L
+  net 'HQ GND 36': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (5)
+  line 12: 'PRD MB 07 (1)L' -> 'PRD MB 07 (0)H'
+  line 12: 'PRE MB 08 (1)L' -> 'PRE MB 08 (0)H'
+  line 12: 'PRE MB 09 (1)L' -> 'PRE MB 09 (0)H'
+  line 12: 'PRF MB 10 (1)L' -> 'PRF MB 10 (0)H'
+  line 12: 'PRF MB 11 (1)L' -> 'PRF MB 11 (0)H'
+
+NOTES FROM TRANSCRIPTION (6)
+  A615 (E/F37) has no module print; it is placed as one provisional block. Contacts on the E row are the A side (AX), on the F row the B side (BX). H3-H11 are the input register, CHAN the channel flop, HA9/HA10 toggle flops; all ladder outputs sum into OUTPUT (EJ2) and, through a resistor, EH2.
+  Bits 7 and 8 reach the ladder through EP2/ER2, jumpered here to their 0 outputs ET2/FF1. The clears EV2 and FK1 are tied to +3V; the print shows +3V with no source, so +3V B35U1 H (VC12-0-DSI) is used.
+  HQ power for this module and E/F36 comes from the HQ supply on AD12-0-YAD.
+  Scope cable: W028 F38 and F39 are drawn wired in parallel, both carried here. The print offers a G783 cable assembly as an alternative (A1-V1: DSX CHAN (0)H, DSC Z DRIVER L, HQ GND 37, DSX X DEF L, HQ GND 36, DSY Y DEF L, COL RED L, DSC 503 INTEN L); it is not placed.
+  S2 carries COL RED L (VC12-C) or S611 INT H; V2 carries DSC 503 INTEN L or ERASE DONE.
+  HA9 C is printed DSC SHIFT H; the driver (VC12-0-DSC, D37 N1) spelling DSC SHFT H is used.
+
+SIGNALS COMING FROM OTHER SHEETS (23)
+  +15V HQ
+  +3V B35U1 H
+  -15V HQ
+  COL RED L
+  DSC 503 INTEN L
+  DSC HA 10 H
+  DSC INITIALIZE L
+  DSC LD HORZ H
+  DSC SHFT H
+  DSC Z DRIVER H
+  DSY Y OUT L
+  HQ GND 36
+  HQ GND 37
+  PRA MB 00 (1)H
+  PRB MB 03 (1)H
+  PRC MB 04 (1)H
+  PRC MB 05 (1)H
+  PRD MB 06 (1)H
+  PRD MB 07 (0)H
+  PRE MB 08 (0)H
+  PRE MB 09 (0)H
+  PRF MB 10 (0)H
+  PRF MB 11 (0)H
+
+SIGNALS GENERATED HERE (7)
+  DSX CHAN (0)H
+  DSX CHAN (1)H
+  DSX HA 10 (0)H
+  DSX HA 9 (0)H
+  DSX HA 9 (1)H
+  DSX X DEF L
+  DSX X OUT L
+

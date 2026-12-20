@@ -1,0 +1,7 @@
+# parts list for AD12-0-YADC
+# slot module  gates used  |  spare gates
+C31  M216   E1 H2 L1 P2 S1                 | V2
+C36  M7600  CTL                            | 
+D29  M113   U1 V1 C1 F1 F2 K1              | K2 N1 N2 S1 S2 V2
+C34  M111   V2 B1 D2 E1 H1 K1 M1 P1 S1 U1 T2 R2 N2 L2 J2 F2 | 
+L03  M119   V1                             | J2 P2 V2

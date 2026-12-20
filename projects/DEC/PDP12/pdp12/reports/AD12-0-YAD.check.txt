@@ -1,0 +1,76 @@
+# check report for AD12-0-YAD rev D
+gates: 17   parts: 6   nets: 40
+
+ERRORS (0)
+
+WARNINGS (16)
+  net 'YAD ANALOG CHAN 7': name does not end in H or L
+  net 'YAD ANALOG CHAN 6': name does not end in H or L
+  net 'YAD ANALOG CHAN 5': name does not end in H or L
+  net 'YAD ANALOG CHAN 4': name does not end in H or L
+  net 'YAD ANALOG CHAN 3': name does not end in H or L
+  net 'YAD ANALOG CHAN 2': name does not end in H or L
+  net 'YAD ANALOG CHAN 1': name does not end in H or L
+  net 'YAD ANALOG CHAN 0': name does not end in H or L
+  net 'YAD -7V': name does not end in H or L
+  net 'YAD+7V': name does not end in H or L
+  net '+15V REG': name does not end in H or L
+  net '-15V REG': name does not end in H or L
+  net 'HQ GND': name does not end in H or L
+  net 'YAD BUF OUT': name does not end in H or L
+  net 'YAD S+H JMP': name does not end in H or L
+  net 'YAD S+H OUT': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 35: 'YADC HOLD (1)L' -> 'YADC HOLD (0)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  A131, A215, A404 and A811 have no module prints; each is placed as one provisional block, contacts labelled by function. Quad modules: E34 and C35 rows are the A side (AX), F34 and D35 the B side (BX).
+  The eight parameter pots are on the analog panel (7005964): each between YAD -7V (A215 J2, from -15V) and YAD +7V (A215 H2, from +15V) through G783 F33 D1/C1, wipers returning on E1-P1 as YAD ANALOG CHAN 7-0.
+  A404 EV2 reaches the A811 input DV2 through a resistor on the backplane; drawn as one net (YAD S+H OUT). A215 V2 feeds A404 ES2 (YAD BUF OUT). A404 EU2-FJ2 is a backplane jumper. AD12s pre-wired to EM12 rev V or higher use an A405 instead of the A404.
+  W023 E35 carries the external A-D start and the panel's 120 VAC (switch 12-03185-2): F2/H2/J2/K2 black, L2 orange, D2 red, E2 blue, M2 green. Only S2 (CLR EXT A-D START H) is placed.
+  YAD MPX NODE H joins the four A131 V2 outputs (passive); YAD MPX RTN H (A215 U2) returns to every A131 U1.
+
+SIGNALS COMING FROM OTHER SHEETS (13)
+  +15V REG
+  -15V REG
+  CLR EXT A-D START H
+  HQ GND
+  YADC HOLD (0)H
+  YADC IR 09 (0)H
+  YADC IR 09 (1)H
+  YADC IR 10 (0)H
+  YADC IR 10 (1)H
+  YADC IR 11 (0)H
+  YADC IR 11 (1)H
+  YADC N EQ 00 L
+  YADC START H
+
+SIGNALS GENERATED HERE (26)
+  YAD -7V
+  YAD AD 02 (1)H
+  YAD AD 03 (1)H
+  YAD AD 04 (1)H
+  YAD AD 05 (1)H
+  YAD AD 06 (1)H
+  YAD AD 07 (1)H
+  YAD AD 08 (1)H
+  YAD AD 09 (1)H
+  YAD AD 10 (1)H
+  YAD AD 11 (1)H
+  YAD ANALOG CHAN 0
+  YAD ANALOG CHAN 1
+  YAD ANALOG CHAN 2
+  YAD ANALOG CHAN 3
+  YAD ANALOG CHAN 4
+  YAD ANALOG CHAN 5
+  YAD ANALOG CHAN 6
+  YAD ANALOG CHAN 7
+  YAD BUF OUT
+  YAD DONE H
+  YAD MPX NODE H
+  YAD MPX RTN H
+  YAD S+H JMP
+  YAD S+H OUT
+  YAD+7V
+

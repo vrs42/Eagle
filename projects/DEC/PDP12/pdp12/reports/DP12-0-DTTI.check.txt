@@ -1,0 +1,60 @@
+# check report for DP12-0-DTTI rev B
+gates: 12   parts: 6   nets: 41
+
+ERRORS (0)
+
+WARNINGS (1)
+  MN09 M706 gate G$3: input BP2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (3)
+  line 15: 'DTTI IN STOP 2 (1)L' -> 'DTTI IN STOP 2 (0)H'
+  line 22: 'DTTO TPR FLG (1)L' -> 'DTTO TPR FLG (0)H'
+  line 22: 'DTTI KEYBOARD FLAG (1)L' -> 'DTTI KEYBOARD FLAG (0)H'
+
+NOTES FROM TRANSCRIPTION (3)
+  The receiver is the same circuit as EP12-0-TTI (one M706, here M09/N09), drawn gate by gate; it is placed as dec-m's M706 with the TTI contact assignments and DTTI names. Differences from TTI: device code MD2 PRB MB 03 (1)H, MH2 PRD MB 07 (0)H, MJ1 PRE MB 08 (0)H; NR1 and MP1 are +3V M08V1 H; the clock MN1 is DTTC TTI CLOCK H (one input is also printed "DTTO TTI CLOCK H"); serial input NM2 from N03 E2 (DTTI DATA L); MU2 drives N03 M2 (DTTI B READER RUN H).
+  DTTI SKIP L (NH2) is pulled up by M117 L13 U1; DTTI TT AC CLEAR L (NE2) by M113 L21 V1; DTTI TT INT L by M113 K22 U1. NR2 is relabelled in pencil "DTTI IN STOP 2 (1)L" (typed STOP 2, struck); the pencil is used.
+  N03 is a W076 with DP12-A or an M850 level converter with DP12-B; with neither, a G700YA dataphone-disable module is installed. W076 is placed. MK1 (DTTI 2 1 output) is drawn into MJ2, named DTTI DTTI 2 (1)H as on TTI.
+
+SIGNALS COMING FROM OTHER SHEETS (17)
+  +3V M08V1 H
+  DTTC TTI CLOCK H
+  DTTI DATA L
+  DTTI IN STOP 2 (0)H
+  DTTI KEYBOARD SELECT H
+  DTTO SKIP L
+  DTTO TPR FLG (0)H
+  IOC IO PRESET H
+  IOC IOP 1 H
+  IOC IOP 2 H
+  PRB MB 03 (1)H
+  PRC MB 04 (0)H
+  PRC MB 05 (0)H
+  PRD MB 06 (0)H
+  PRD MB 07 (0)H
+  PRE MB 08 (0)H
+  RCA EN TT INT (0)H
+
+SIGNALS GENERATED HERE (21)
+  DTTI B READER RUN H
+  DTTI CLOCK SCALE 2 (1)H
+  DTTI DATA H
+  DTTI DTTI 2 (1)H
+  DTTI KCC L
+  DTTI KEYBOARD FLAG (0)H
+  DTTI REC PRESET L
+  DTTI SHIFT H
+  DTTI SHIFT L
+  DTTI SKIP L
+  DTTI SKIP TO BUS L
+  DTTI TT AC CLEAR L
+  DTTI TT INT L
+  DTTI TT0 L
+  DTTI TT1 L
+  DTTI TT2 L
+  DTTI TT3 L
+  DTTI TT4 L
+  DTTI TT5 L
+  DTTI TT6 L
+  DTTI TT7 L
+

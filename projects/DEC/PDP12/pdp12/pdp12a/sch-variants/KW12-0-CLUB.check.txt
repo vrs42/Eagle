@@ -1,0 +1,46 @@
+# check report for KW12-0-CLUB rev A
+gates: 8   parts: 4   nets: 27
+
+ERRORS (0)
+
+WARNINGS (2)
+  F18 M401 gate E2: input K2 unconnected (NC on print)
+  D25 M103 gate V2: input U2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  KW12B/KW12C simple clock (slots D25, D29, F18, F25). It is an alternative to the KW12A real-time clock (KW12-0-CLC and the rest), which uses the same D25/D29/F18 and a G783 cable at F25, so this sheet is built but not merged into the PDP12A master (old/variants.txt).
+  F18 holds an M401 for the KW12B and an M405 for the KW12C (print note 1); the M401 is placed. Print note 2: the KW12B M401 is nominally set to 1.75-17.5 kHz by jumpering N2-T2 as drawn ("CLUB 1.25 KHZ"); N2-R2 gives 175 kHz-1.75 MHz, N2-S2 17.5-175 kHz, N2-P2 175 Hz-1.75 kHz, none 1.5-10 MHz (not recommended). F18 J2 is grounded; K2 and E2 are drawn open.
+  F25 is printed "M870 F-25" with its logic drawn inside a dashed box (enable flop, clock flag flop, interrupt-enable latch, skip and interrupt gates). Placed as the provisional dec-m M870 block (tools/gen_m870.py); contacts N2 D2 K2 E2 M2 L2 J2 H2 F2 as printed. H2 and F2 are open collector onto INT SKIP BUS L and INT INT RQST BUS L.
+  The D29/D25 device selector is drawn as on KW12-0-CLC; its internal nets (D29 S2/V2/K2 to D25 P2/R2/S2) take CLC's names. D25 U2 and V2 are drawn open here.
+
+SIGNALS COMING FROM OTHER SHEETS (11)
+  IOC IO PRESET L
+  IOC IOP 1 L
+  IOC IOP 2 L
+  IOC IOP 4 L
+  PRB MB 03 (0)H
+  PRC MB 04 (0)H
+  PRC MB 05 (1)H
+  PRD MB 06 (0)H
+  PRD MB 07 (1)H
+  PRE MB 08 (1)H
+  PRF MB 11 (1)H
+
+SIGNALS GENERATED HERE (14)
+  +3V D29U1 H
+  +3V D29V1 H
+  CLC IOC IOP 1 H
+  CLC IOC IOP 2 H
+  CLC IOC IOP 4 H
+  CLC IOP 1 H
+  CLC IOP 1 L
+  CLC IOP 2 H
+  CLC IOP 2 L
+  CLC IOP 4 H
+  CLC IOP 4 L
+  CLT B 400 KHZ H
+  INT INT RQST BUS L
+  INT SKIP BUS L
+

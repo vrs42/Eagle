@@ -1,0 +1,59 @@
+# check report for VC12-0-DSI rev 00
+gates: 25   parts: 4   nets: 52
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  C38 (M101): the shared enable C1 (DSC LD IN H) is drawn on every gate; it is a pin of gate B1 only. All eleven gates are labelled C38 except two printed C39; one M101 holds them all.
+  The print (a later CAD redraw) labels the flops of each row with mixed slots: top row E38/E39, bottom row D38/D39. Each row uses all six flops of one M216, placed as E38 (DSI IN 06-11) and D38 (DSI IN 00-05), the majority labels.
+  The 1 outputs are printed E1 for IN 06 (labelled F1 on the print, which is its 0 contact). DSI IN 00 D (C1) is grounded. The resets (A1, K2) are tied to +3V B35V1 H (top) and +3V B35U1 H (bottom).
+  The MB bits are loaded interleaved (IN 00..05 = MB 06, 00, 07, 01, 08, 02; IN 06..10 = MB 09, 03, 10, 04, 11; IN 11 from DSC SET IN 11 L), as printed.
+
+SIGNALS COMING FROM OTHER SHEETS (14)
+  DSC LD IN H
+  DSC SET IN 11 L
+  DSC SHFT H
+  PRA MB 00 (1)H
+  PRA MB 01 (1)H
+  PRB MB 02 (1)H
+  PRB MB 03 (1)H
+  PRC MB 04 (1)H
+  PRD MB 06 (1)H
+  PRD MB 07 (1)H
+  PRE MB 08 (1)H
+  PRE MB 09 (1)H
+  PRF MB 10 (1)H
+  PRF MB 11 (1)H
+
+SIGNALS GENERATED HERE (26)
+  +3V B35U1 H
+  +3V B35V1 H
+  DSI IN 00 (0)H
+  DSI IN 00 (1)H
+  DSI IN 01 (0)H
+  DSI IN 01 (1)H
+  DSI IN 02 (0)H
+  DSI IN 02 (1)H
+  DSI IN 03 (0)H
+  DSI IN 03 (1)H
+  DSI IN 04 (0)H
+  DSI IN 04 (1)H
+  DSI IN 05 (0)H
+  DSI IN 05 (1)H
+  DSI IN 06 (0)H
+  DSI IN 06 (1)H
+  DSI IN 07 (0)H
+  DSI IN 07 (1)H
+  DSI IN 08 (0)H
+  DSI IN 08 (1)H
+  DSI IN 09 (0)H
+  DSI IN 09 (1)H
+  DSI IN 10 (0)H
+  DSI IN 10 (1)H
+  DSI IN 11 (0)H
+  DSI IN 11 (1)H
+

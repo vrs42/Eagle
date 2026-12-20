@@ -1,0 +1,87 @@
+# check report for EP12-0-CPTP rev F
+gates: 36   parts: 17   nets: 51
+
+ERRORS (0)
+
+WARNINGS (15)
+  net 'CPTP H05 L2': name does not end in H or L
+  net 'CPTP H05 M2': name does not end in H or L
+  net 'CPTP H06 K2': name does not end in H or L
+  net 'CPTP H06 R2': name does not end in H or L
+  net 'CPTP H06 J1': name does not end in H or L
+  net 'CPTP H07 M2': name does not end in H or L
+  net 'CPTP H07 N2': name does not end in H or L
+  net 'CPTP H07 T2': name does not end in H or L
+  net 'CPTP H07 V2': name does not end in H or L
+  net 'CPTP H09 J2': name does not end in H or L
+  net 'CPTP H09 K2': name does not end in H or L
+  net 'CPTP H09 N2': name does not end in H or L
+  net 'CPTP H09 P2': name does not end in H or L
+  net 'CPTP H09 R2': name does not end in H or L
+  net 'CPTP H09 S2': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 33: 'CST EN MEM (1)L' -> 'CST EN MEM (0)H'
+  line 56: '-CPT EN INT PAUSE H' -> 'CPT EN INT PAUSE L'
+
+NOTES FROM TRANSCRIPTION (7)
+  Drawing number in the title block is EP12-0-CPTP (title spelled "PROSESSOR").
+  G718 (H08) is a jumper module, transcribed the normal way round: each section's common pin is on the same net as its normal input. Turned over, the alternate input is used instead - per the print note this runs the timing about 150 ns faster, beyond guaranteed operation but useful for special maintenance.
+  G718 sections (normal / alternate -> common): H05 M2 / H05 L2 -> J2 (set cycle done); H07 N2 / H07 M2 -> M2 (TP3); H07 V2 / H07 T2 -> R2 (TP4); H09 K2 / H09 J2 -> E2 (off pause); H09 P2 / H09 N2 -> U2 (TP5); H09 R2 / H09 P2 -> B1 (TP5D).
+  The delay-line tap nets are named "CPTP <slot> <tap>" here and joined by labels (the router cannot draw from the vertical tap pins). M310 delay taps used: H05 L2, M2; H06 K2, R2; H07 M2, N2, T2 and V2 (end of line); H09 J2, K2, N2, P2, R2, S2.
+  KL32 (M700, double-width) pin BF2 (gate DF2) is drawn as a resistor on MCT STROBE L, with "470" pencilled beside it.
+  J10 B1 is printed "CST EN MEN (1)L" (read as CST EN MEM (1)L); this area is circled in pencil on the print.
+  L05 M2 and N2 are both printed "CPT MEM IDLE (1)H".
+
+SIGNALS COMING FROM OTHER SHEETS (11)
+  CPR RUN (1)H
+  CPT CYCLE DONE (1)H
+  CPT EN INT PAUSE L
+  CPT INT PAUSE (0)H
+  CPT INT PAUSE (1)H
+  CPT MEM IDLE (1)H
+  CPT T5 RECYCLE (1)H
+  CPT TS1 (1)H
+  CPT TS5 (1)H
+  CST EN MEM (0)H
+  CST MFTP2 H
+
+SIGNALS GENERATED HERE (37)
+  CPTP H05 L2
+  CPTP H05 M2
+  CPTP H06 J1
+  CPTP H06 K2
+  CPTP H06 R2
+  CPTP H07 M2
+  CPTP H07 N2
+  CPTP H07 T2
+  CPTP H07 V2
+  CPTP H09 J2
+  CPTP H09 K2
+  CPTP H09 N2
+  CPTP H09 P2
+  CPTP H09 R2
+  CPTP H09 S2
+  CPTP LTP5 H
+  CPTP LTP5 L
+  CPTP OFF PAUSE H
+  CPTP SET CYCLE DONE H
+  CPTP SET CYCLE DONE L
+  CPTP START MEMORY H
+  CPTP START MEMORY L
+  CPTP TP1 H
+  CPTP TP1 L
+  CPTP TP1D H
+  CPTP TP2 H
+  CPTP TP2 L
+  CPTP TP3 H
+  CPTP TP3 L
+  CPTP TP4 H
+  CPTP TP4 L
+  CPTP TP5 H
+  CPTP TP5 L
+  CPTP TP5D H
+  CPTP TP5S H
+  CPTP TP5S L
+  MCT STROBE L
+

@@ -1,0 +1,37 @@
+# Transcription of D-BS-DP12-0-DTTI rev B  "DTTI TELETYPE RECEIVER"  (DP12 TTY/Dataphone)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 203
+
+SHEET DP12-0-DTTI B "DTTI TELETYPE RECEIVER"
+SCALE 1.2
+
+PART MN09 M706
+PART M08 M113
+PART L13 M117
+PART L21 M113
+PART K22 M113
+PART N03 W076
+
+# ---- receiver (M706 M09/N09), drawn gate by gate; one gate by contact ----
+GATE MN09 G$3 @2400,1300 AK2="DTTI TT0 L" AR2="DTTI TT1 L" AS2="DTTI TT2 L" AL1="DTTI TT3 L" AM1="DTTI TT4 L" AP2="DTTI TT5 L" AT2="DTTI TT6 L" AN2="DTTI TT7 L" BH2="DTTI SKIP L" BD2="IOC IOP 1 H" AL2="IOC IOP 4 H" AF2="DTTI KEYBOARD FLAG (0)H" AR1="DTTI DATA H" AM2="DTTI DATA H" AK1="DTTI DTTI 2 (1)H" AJ2="DTTI DTTI 2 (1)H" BJ2="IOC IOP 2 H" BE2="DTTI TT AC CLEAR L" BD1=GND BF2="IOC IO PRESET H" AE2="DTTI KCC L" AV2="DTTI KCC L" AD2="PRB MB 03 (1)H" AE1="PRC MB 04 (0)H" AF1="PRC MB 05 (0)H" AH1="PRD MB 06 (0)H" AH2="PRD MB 07 (0)H" AJ1="PRE MB 08 (0)H" BR1="+3V M08V1 H" BS2="DTTI REC PRESET L" BU1="DTTI CLOCK SCALE 2 (1)H" BT2="DTTI CLOCK SCALE 2 (1)H" AS1="DTTI SHIFT H" AN1="DTTC TTI CLOCK H" BM2="DTTI DATA L" BS1=NC BP2="DTTI CLOCK SCALE 2 (1)H" BU2=NC BV2="DTTI IN STOP 2 (0)H" BN2=NC BR2="DTTI IN STOP 2 (1)L" AU2="DTTI B READER RUN H"
+GATE MN09 AP1 @3700,1830 AP1="+3V M08V1 H"
+GATE MN09 BL2 @4150,2120 BL2=NC
+
+# ---- skip and interrupt (M113 M08) and pull-ups ----
+GATE M08 N1 @700,2500 L1="DTTI SKIP L" M1="DTTO SKIP L" N1=$M08_N1
+GATE M08 N2 @1300,2500 L2=$M08_N1 M2=$M08_N1 N2="DTTI SKIP TO BUS L"
+GATE M08 S1 @700,2800 P1="DTTO TPR FLG (1)L" R1="DTTI KEYBOARD FLAG (1)L" S1=$M08_S1
+GATE M08 S2 @1300,2800 P2=$M08_S1 R2="RCA EN TT INT (0)H" S2="DTTI TT INT L"
+GATE K22 U1 @1900,2800 U1="DTTI TT INT L"
+GATE L13 U1 @4400,500 U1="DTTI SKIP L"
+GATE L21 V1 @4400,800 V1="DTTI TT AC CLEAR L"
+
+# ---- teletype / level-converter module (W076 N03 with DP12-A, M850 with DP12-B) ----
+GATE N03 E @300,1300 E2="DTTI DATA L"
+GATE N03 M @300,1600 M2="DTTI B READER RUN H"
+
+NOTE The receiver is the same circuit as EP12-0-TTI (one M706, here M09/N09), drawn gate by gate; it is placed as dec-m's M706 with the TTI contact assignments and DTTI names. Differences from TTI: device code MD2 PRB MB 03 (1)H, MH2 PRD MB 07 (0)H, MJ1 PRE MB 08 (0)H; NR1 and MP1 are +3V M08V1 H; the clock MN1 is DTTC TTI CLOCK H (one input is also printed "DTTO TTI CLOCK H"); serial input NM2 from N03 E2 (DTTI DATA L); MU2 drives N03 M2 (DTTI B READER RUN H).
+NOTE DTTI SKIP L (NH2) is pulled up by M117 L13 U1; DTTI TT AC CLEAR L (NE2) by M113 L21 V1; DTTI TT INT L by M113 K22 U1. NR2 is relabelled in pencil "DTTI IN STOP 2 (1)L" (typed STOP 2, struck); the pencil is used.
+NOTE N03 is a W076 with DP12-A or an M850 level converter with DP12-B; with neither, a G700YA dataphone-disable module is installed. W076 is placed. MK1 (DTTI 2 1 output) is drawn into MJ2, named DTTI DTTI 2 (1)H as on TTI.
+NOTE MN09 AL2 (dec-m M706X AL2 is an input) is IOC IOP 4 H; BV2 is DTTI IN STOP 2 (0)H (2026-12-12 user reading).
+NOTE M706 BK2 (DTTI SHIFT L) dropped: only the prototype M706 drives BK2 (2026-12-12 user).
+NOTE MN09 BP2 (NP2) is the IN STOP flops' clock input, fed from NT2 like TTI: BP2 = DTTI CLOCK SCALE 2 (1)H (2026-12-13; was NC, a missed wire).

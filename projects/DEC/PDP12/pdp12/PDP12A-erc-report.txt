@@ -1,0 +1,31 @@
+# erc of old/merge/PDP12A-master.sch: 105 sheets, 3196 nets, 3469 placed gates
+
+MULTIPLE DRIVERS (0) (4 more approved)
+
+ONLY INPUT PINS (2)
+  COL_BUSY+TP5_H: EF36.BT2(s81)
+  COL_RED_(0)H: EF36.BS2(s81)
+
+UNCONNECTED INPUTS (2) (12 more approved)
+  D25 V2.U2 (s86)
+  M32 V2.X (s51)
+
+PULL-UP NETS WHOSE PULL-UP GATE IS NOT PLACED (0)
+
+ONLY ONE PIN (14) (232 more approved)
+  CLC_IOP_4_L: D25.F1(out,s86)
+  CLR_EXT_A-D_START_L: D27.OUTN(out,s91)
+  COL_BUSY+TP5_H: EF36.BT2(in,s81)
+  COL_RED_(0)H: EF36.BS2(in,s81)
+  CPS_BREAK_SYNC_(0)H: K07.0(out,s6)
+  DSC_BUSY_L: CD37.BM2(out,s79)
+  DSC_INTEN_H: CD37.BU1(out,s79)
+  DSX_CHAN_(0)H: EF37.BV2(out,s80)
+  DSY_CHAN_(0)H: EF36.BV2(out,s81)
+  INS_LDF_L: J37.!O5(out,s15)
+  INS_LIF_L: J37.!O4(out,s15)
+  IOC_WC_OVERFLOW_(0)H: K11.1(out,s18)
+  RCD_SAVE_PC_(0)H: J12.1(out,s37)
+  TSS_U_INT_(0)H: H29.1(out,s84)
+
+NO OUTPUT USED (0) (3 more accepted in unused-ok.txt)

@@ -1,0 +1,52 @@
+dec-m.lbr changes from the PDP-12 Vol III transcription work
+=============================================================
+
+2026-12-04
+
+1. M161 symbol made compact (outputs still 0 at top)
+   - Decoder box 10.16 mm wide (was 15.24); enable gate butts onto the box.
+   - EN1/EN2/EN3 pins: x -33.02 -> -25.40, length middle -> short.
+   - IN*/IN2/IN1/IN0 pins: x -22.86 -> -15.24, length middle -> short.
+   - Output pins unchanged (x 2.54, same y, same names/bubbles).
+   - >Part/>Value now appear only in the enable gate (module type above slot, as on DEC
+     prints); the duplicate pair inside the decoder box was removed.
+   Effect on existing schematics: after Eagle's library UPDATE, M161 inputs move 7.62 mm
+   (enables) or 7.62 mm (weights) to the right relative to the part origin. Nets attached
+   to those pins will need their wire ends re-joined (Eagle keeps them as unconnected
+   stubs, ERC will flag them). Outputs are unaffected.
+
+2. M617: gate "U2" renamed "V2"
+   - The sixth NAND (inputs R2 S2 T2 U2, output V2) is now named after its output pin,
+     like every other M617 gate (E1 L1 S1 J2 P2 V2).
+   Effect on existing schematics: an instance of gate U2 of an M617 will not match after
+   UPDATE. Easiest fix: in those schematics run UPDATE, then re-add/replace that gate.
+   Schematics to check: any using an M617's sixth gate.
+
+Noted, not changed
+------------------
+3. M051 has a gate named "E`" (stray backtick; output pad E1). Probably meant "E1".
+4. 105 other gates are not named after their output pad, but follow a consistent
+   convention of their own (letter-only names on M5xx/R/W modules, G$n defaults), so
+   they were left alone.
+
+M611 (new deviceset, PROVISIONAL)
+  High Speed Power Inverter, H807 package, INVERTER-P gates named by output pin.
+  Only the ten inverters used on EP12-0-PRG are defined:
+    A1->B1, D1->E1, F1->H1, J1->K1, L1->M1, R1->S1, E2->F2, H2->J2, K2->L2, S2->T2.
+  The input pin for S1 is unlabelled on the print; R1 is inferred from the pin sequence.
+  Please check the whole pinout against the M611 module print and add any missing gates.
+
+G718 (new deviceset and symbol G718-SECT, PROVISIONAL)
+  Jumper module. One gate per section, named by its common pin; pins N (normal), C (common),
+  A (alternate), all passive. Normal way round C is wired to N (solid line); turned over, to A (dashed).
+  Only the six sections used on EP12-0-CPTP (slot H08) are defined (normal-common-alternate):
+    H2-J2-K2, L2-M2-N2, P2-R2-S2, D2-E2-F2, T2-U2-V2, A1-B1-C1.
+  The H807 package is assumed. Please check against the G718 module print.
+
+G793 (new deviceset, symbol CABLE-PIN, PROVISIONAL)
+  Cable connector module. One passive gate per signal contact, named by its pad.
+  Only the contacts that carry signals on EP12-0-CSI are defined: D2-M2 and R2-V2.
+G916 (new deviceset, symbol CAP-GND, PROVISIONAL)
+  Capacitor module: each gate is a capacitor from its pad to ground (switch filtering on EP12-0-CSI).
+  Pads defined: A1 B1 C1 D1 E1 F1 H1 J1 K1 L1 M1 N1 P1 R1 S1 U1 V1 K2 L2 M2.
+  Please check both against the module prints (power/ground pins not modelled).

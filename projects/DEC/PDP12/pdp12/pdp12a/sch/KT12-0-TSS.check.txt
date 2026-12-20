@@ -1,0 +1,60 @@
+# check report for KT12-0-TSS rev C
+gates: 22   parts: 9   nets: 45
+
+ERRORS (0)
+
+WARNINGS (2)
+  H29 M216 gate S1: input N1 not listed
+  H29 M216 gate S1: input P1 not listed
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (6)
+  H29 flops are drawn with the reset (A1, K2) on top and the set (D1, F2, U2) below, so (1) is the upper output as printed (F1, J2, V1); TSS SUF (P2) is drawn the normal way up with both S (N2) and R (K2) tied to +3V.
+  H29 S1 (unlabelled on the print) has its set R1 grounded, so its 0 output U1 (pull-up M27 U1) is held low and enables both M623 M21 drivers; its D (P1) and C (N1) are open.
+  H27 M1 is printed RCA (OPR2*TSS) H. Its driver on EP12-0-RCA (K09 T2, from J31: SLA OPR2 H and CPT TS5 (1)H) is printed RCA (OPR2*TS5) H - OPR2 at time state 5 - so that name is used. The time-sharing qualification is downstream: H27 S1 (with MB 09, OSR) and H27 L1 (with HLT) feed M28 E1 together with TSS UF (1)H. H27 H1 is printed CPR 8 HLT L; the processor signal is CPR 8 HALT L.
+  H27 V2 inputs R2, S2, T2, U2 are drawn tied together. J27 (M160) section T2: the GND*27 inputs are grounded at J27; M2 is +3V J25V1 H, the V1 pull-up of the M113 in J25 (placed here, its first use).
+  H35 V1 and U1 are pull-ups on TSS UF (0)H and TSS SUF (0)H.
+  rev C: TSS U INT uses the H29 H1-M1 flop (J1 D, H1 C, K1 IOC IO PRESET L; printed M1 upper = (1), as for the other H29 flops); its reset A1, shared with UB and UF, is +3V H27U1 H (rev D adds RES UF L). SUF set and reset (N2, K2) are +3V H27U1 H; H27 V1 is not used. UF is clocked by MPG TP4 JMPS L (rev D: MPG LD IF 0-2 H). M21 N2 drives the interrupt request bus, printed INT INT REQ BUS L and taken as INT INT RQST BUS L as on CLIO and IPC (rev D: TSS INT REQ L).
+
+SIGNALS COMING FROM OTHER SHEETS (20)
+  CPR 8 HALT L
+  CPS INTER (1)H
+  CPT TS3 (1)H
+  CPTP TP5D H
+  INS 8 IOT L
+  IOC IO PRESET H
+  IOC IO PRESET L
+  MPG EN SAVE FIELD H
+  MPG EXT INST H
+  MPG LOAD SF H
+  MPG SAVE INST H
+  MPG TP4 JMPS L
+  MXF 0-IF-IB L
+  PRD MB 06 (0)H
+  PRD MB 07 (0)H
+  PRD MB 07 (1)H
+  PRE MB 08 (0)H
+  PRE MB 08 (1)H
+  PRE MB 09 (1)H
+  RCA (OPR2*TS5)H
+
+SIGNALS GENERATED HERE (17)
+  +3V H27U1 H
+  +3V J25V1 H
+  +3V M27U1 H
+  INT INT RQST BUS L
+  INT SKIP BUS L
+  TSS CUF H
+  TSS INT REQ L
+  TSS INT SKIP L
+  TSS OSR L
+  TSS SUF (0)H
+  TSS SUF (1)H
+  TSS U INT (0)H
+  TSS U INT (1)H
+  TSS UB (0)H
+  TSS UB (1)H
+  TSS UF (0)H
+  TSS UF (1)H
+

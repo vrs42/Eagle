@@ -1,0 +1,86 @@
+# check report for EP12-0-RCD rev B
+gates: 28   parts: 14   nets: 68
+
+ERRORS (0)
+
+WARNINGS (6)
+  J12 M216 gate P2: input L2 not listed
+  J12 M216 gate P2: input M2 not listed
+  J12 M216 gate P2: input N2 not listed
+  M39 M216 gate P2: input L2 not listed
+  M39 M216 gate P2: input M2 not listed
+  M39 M216 gate P2: input N2 not listed
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 38: 'PRE MB 09 (1)L' -> 'PRE MB 09 (0)H'
+  line 43: '-RCB GO MEM TS3 H' -> 'RCB GO MEM TS3 L'
+
+NOTES FROM TRANSCRIPTION (10)
+  M216 1/0 outputs: M39 ("RCD EN T TRAP") is drawn the dec-m way (U2 top, "1" on V2). J12 ("RCD SAVE PC") is drawn inverted (K2 top, U2 bottom, "1" on V1): the flop is used in inverted mode, so its implied names follow the print - (1) on V1, (0) on V2.
+  FF output names are implied by the flip-flop name (DEC convention); the print draws the outputs unlabelled. INS uses "RCD EN T TRAP (1)H" and RCB/INS use "RCD SAVE PC (1)H".
+  J12 D (T2) has a bubble and is drawn tied to ground.
+  rev B: J12 K2 is printed CST IO PRESET L (as in the 1969 set; rev D uses the KF12 restore signal RES CLEAR LK FL L).
+  J12 S2 printed "RCA ENABLE IR2-7 H" (no blank); transcribed as RCA ENABLE IR 2-7 H (made on EP12-0-RCA).
+  M39 U2 is "+3V L40U1 H" - a pull-up pin of slot L40. L40 is an M113 (from EP12-0-CSI), so its U1 pull-up is placed here.
+  K23 P2 output printed "RCD EN A D H" (with a blank between A and D).
+  J12 P2 and M39 P2 are placed only to carry the common reset K2 (dec-m puts K2 in gate P2).
+  ERC pass: printed "RES CLR LK-FL L" -> RES CLEAR LK FL L (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).
+  rev B: J23 N2 is tied with K2/L2/M2 to K26 H2 (rev D: PUSH VECTOR TO PC L).
+
+SIGNALS COMING FROM OTHER SHEETS (39)
+  CPS BREAK (1)H
+  CPS BREAK SET H
+  CPS EXECUTE B (1)H
+  CPS FETCH (0)H
+  CPS T BREAK (1)H
+  CPS TAPE SET H
+  CPT TS1 (1)H
+  CPT TS3 (1)H
+  CPT TS4 (1)H
+  CPT TS5 B (1)H
+  CSI FILLS H
+  CST EN MEM (0)H
+  CST IO PRESET L
+  CST MFTS0 H
+  CST STEP EXAM (0)H
+  INS LDH H
+  INS MSC H
+  INS N EQ 06 H
+  INS N EQ 15 L
+  INS N EQ 16 H
+  INS SAM H
+  INS SHD H
+  INS STH H
+  IOB DATA IN H
+  LIP CHK SUM TO AC L
+  LIP TAPE BUS TO AC L
+  LIP TAPE OUT H
+  PRB AC 03 (1)H
+  PRE MB 09 (0)H
+  RCA (OPR2*TS5)H
+  RCA EN AC 6-11 H
+  RCA ENABLE IR 2-7 H
+  RCB GO MEM TS3 L
+  RCC (EXTS4+EXTS5)H
+  RCL LOAD MSC 4 H
+  SKH H (0)H
+  SLA (LOPR*TS5)H
+  SLA (MSC*TS5)L
+  TSS UF (0)H
+
+SIGNALS GENERATED HERE (14)
+  +3V L40U1 H
+  RCD EN A D H
+  RCD EN AC N-6 L H
+  RCD EN AC N-6 R H
+  RCD EN DATA ADD H
+  RCD EN DATA BITS H
+  RCD EN RELAYS H
+  RCD EN RSW 0-5 H
+  RCD EN RSW 6-11 H
+  RCD EN T TRAP (0)H
+  RCD EN T TRAP (1)H
+  RCD EN TAPE BUS H
+  RCD SAVE PC (0)H
+  RCD SAVE PC (1)H
+

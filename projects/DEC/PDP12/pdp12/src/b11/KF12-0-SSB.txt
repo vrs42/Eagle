@@ -1,0 +1,32 @@
+# Transcription of D-BS-KF12-0-SSB  "SAVE STATUS BITS"  (KF12 automatic priority interrupt)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 177
+
+SHEET KF12-0-SSB - "SAVE STATUS BITS"
+SCALE 1.2
+
+PART P03 M133
+PART R09 M623
+PART R10 M623
+
+# ---- field word: UF, IF 00-04, DF 00-04 onto the external data lines ----
+GATE R09 D1 @1300,560   B1="TSS UF (1)L" C1="SSB ENABLE FIELDS L" D1="EXT DATA 00 L" E1="EXT DATA 01 L"
+GATE R09 K1 @1300,980   F1="MXR IF 00 (1)L" H1="MXR IF 01 (1)L" J1="SSB ENABLE FIELDS L" K1="EXT DATA 02 L" L1="EXT DATA 03 L"
+GATE R09 R1 @1300,1400  M1="MXR IF 02 (1)L" N1="MPG IF 03 (1)L" P1="SSB ENABLE FIELDS L" R1="EXT DATA 04 L" S1="EXT DATA 05 L"
+GATE R09 H2 @1300,1820  D2="MPG IF 04 (1)L" E2="MXR DF 00 (1)L" F2="SSB ENABLE FIELDS L" H2="EXT DATA 06 L" J2="EXT DATA 07 L"
+GATE R09 N2 @1300,2240  K2="MXR DF 01 (1)L" L2="MXR DF 02 (1)L" M2="SSB ENABLE FIELDS L" N2="EXT DATA 08 L" P2="EXT DATA 09 L"
+GATE R09 U2 @1300,2660  R2="MPG DF 03 (1)L" S2="MPG DF 04 (1)L" T2="SSB ENABLE FIELDS L" U2="EXT DATA 10 L" V2="EXT DATA 11 L"
+
+# ---- status word: 8 mode, flow, link, present level ----
+GATE R10 D1 @3000,560   A1="CPR 8 MODE H" B1="FLE FLOW (1)L" C1="SSB ENABLE STATUS L" D1="EXT DATA 00 L" E1="EXT DATA 01 L"
+GATE R10 K1 @3000,980   F1="FLK LINK (1)L" J1="SSB ENABLE STATUS L" K1="EXT DATA 02 L" L1="EXT DATA 03 L"
+GATE R10 R1 @3000,1500  M1="PA2 PRES LEV 3 L" N1="PA2 PRES LEV 2 L" P1="SSB ENABLE STATUS L" R1="EXT DATA 08 L" S1="EXT DATA 09 L"
+GATE R10 H2 @3000,1920  D2="PA2 PRES LEV 1 L" E2="PA2 PRES LEV 0 L" F2="SSB ENABLE STATUS L" H2="EXT DATA 10 L" J2="EXT DATA 11 L"
+
+# ---- enables ----
+GATE P03 K1 @3000,2450  H1="PUSH IF DF UF TO MB H" J1="MUX PRI API (1)H" K1="SSB ENABLE FIELDS L"
+GATE P03 K2 @3000,2700  H2="MUX PRI API (1)H" J2="PUSH LK MD FL LEV TO MB H" K2="SSB ENABLE STATUS L"
+
+NOTE Each M623 gate in dec-m holds two drivers sharing the enable; the print draws them as separate two-input gates.
+NOTE R09 D1: input A1 is drawn with no signal (bit 0 of the field word is always 0); its output is faint on the scan, read as EXT DATA 00 L. R10 K1 input H1 (bit 3) is also drawn with no signal.
+NOTE R10 A1 is printed "~SPR 8 MODE L" (~ = not): drawn as CPR 8 MODE H, the processor mode flag (SPR read as CPR).
+NOTE P03 J1/H2 are MUX PRI API (1)H as printed (KF12-0-MUX R07 B1). P03 J2 is printed PUSH LK MD FL LV TO MB H; the driver spelling is PUSH LK MD FL LEV TO MB H. P03 K1 output is printed SSB ENABLE FIELDS L (faint).

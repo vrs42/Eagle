@@ -1,0 +1,44 @@
+# check report for DP12-0-DTTO rev C
+gates: 3   parts: 3   nets: 26
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  The transmitter is the same circuit as EP12-0-TTO (one M707, here M10/N10), placed as dec-m's M707 with the TTO contact assignments and DTTO names. Differences from TTO: device code ME2 PRB MB 03 (1)H, ME1 PRC MB 04 (0)H, MF2 PRC MB 05 (0)H, MF1 PRD MB 06 (0)H, MH2 PRD MB 07 (0)H, MJ2 PRE MB 08 (1)H; the +3V inputs are +3V M08V1 H; NP2 (FREQ DIV clock) is DTTC C05 (0)H; MV2 drives N03 H2 (DTTO B MAGNET DRIVER H).
+  NJ1 is printed "+3V NJ1 H" as on TTO; named +3V N10 J1 H here so it is not joined to the TTO net of the same printed name. DTTO SKIP L (NJ2) is pulled up by M117 L13 V1 (printed "M113 L13").
+  N03 contacts as listed on the print: A2 +5V, B2 -15V, E2 DTTI DATA L, H2 DTTO B MAGNET DRIVER H (pencilled between H2 and J2), M2 DTTI B READER RUN H, V2 -30V.
+
+SIGNALS COMING FROM OTHER SHEETS (20)
+  +3V M08V1 H
+  DTTC C05 (0)H
+  IOC IO PRESET H
+  IOC IOP 1 H
+  IOC IOP 2 H
+  IOC IOP 4 H
+  PRB MB 03 (1)H
+  PRC AC 04 (1)H
+  PRC AC 05 (1)H
+  PRC MB 04 (0)H
+  PRC MB 05 (0)H
+  PRD AC 06 (1)H
+  PRD AC 07 (1)H
+  PRD MB 06 (0)H
+  PRD MB 07 (0)H
+  PRE AC 08 (1)H
+  PRE AC 09 (1)H
+  PRE MB 08 (1)H
+  PRF AC 10 (1)H
+  PRF AC 11 (1)H
+
+SIGNALS GENERATED HERE (6)
+  +3V N10 J1 H
+  DTTO B MAGNET DRIVER H
+  DTTO ENB (0)H
+  DTTO ENB (1)H
+  DTTO OUT STOP 2 (0)H
+  DTTO SKIP L
+

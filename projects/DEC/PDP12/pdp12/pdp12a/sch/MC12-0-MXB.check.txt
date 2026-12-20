@@ -1,0 +1,114 @@
+# check report for MC12-0-MXB rev D
+gates: 38   parts: 9   nets: 71
+
+ERRORS (0)
+
+WARNINGS (2)
+  net 'MCT STROBE L': wired-AND of 1 outputs (H11-E2)
+  net 'MCT MEM DONE L': wired-AND of 1 outputs (H11-D2)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (24)
+  line 18: 'PRA MA 00 (1)L' -> 'PRA MA 00 (0)H'
+  line 19: 'PRA MA 01 (1)L' -> 'PRA MA 01 (0)H'
+  line 20: 'PRB MA 02 (1)L' -> 'PRB MA 02 (0)H'
+  line 21: 'PRB MA 03 (1)L' -> 'PRB MA 03 (0)H'
+  line 22: 'PRC MA 04 (1)L' -> 'PRC MA 04 (0)H'
+  line 23: 'PRC MA 05 (1)L' -> 'PRC MA 05 (0)H'
+  line 27: 'PRD MA 06 (1)L' -> 'PRD MA 06 (0)H'
+  line 28: 'PRD MA 07 (1)L' -> 'PRD MA 07 (0)H'
+  line 29: 'PRE MA 08 (1)L' -> 'PRE MA 08 (0)H'
+  line 30: 'PRE MA 09 (1)L' -> 'PRE MA 09 (0)H'
+  line 31: 'PRF MA 10 (1)L' -> 'PRF MA 10 (0)H'
+  line 32: 'PRF MA 11 (1)L' -> 'PRF MA 11 (0)H'
+  line 36: 'PRA MB 00 (0)L' -> 'PRA MB 00 (1)H'
+  line 37: 'PRA MB 01 (0)L' -> 'PRA MB 01 (1)H'
+  line 38: 'PRB MB 02 (0)L' -> 'PRB MB 02 (1)H'
+  line 39: 'PRB MB 03 (0)L' -> 'PRB MB 03 (1)H'
+  line 40: 'PRC MB 04 (0)L' -> 'PRC MB 04 (1)H'
+  line 41: 'PRC MB 05 (0)L' -> 'PRC MB 05 (1)H'
+  line 45: 'PRD MB 06 (0)L' -> 'PRD MB 06 (1)H'
+  line 46: 'PRD MB 07 (0)L' -> 'PRD MB 07 (1)H'
+  line 47: 'PRE MB 08 (0)L' -> 'PRE MB 08 (1)H'
+  line 48: 'PRE MB 09 (0)L' -> 'PRE MB 09 (1)H'
+  line 49: 'PRF MB 10 (0)L' -> 'PRF MB 10 (1)H'
+  line 50: 'PRF MB 11 (0)L' -> 'PRF MB 11 (1)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  M720 H11 is the non-existent memory detector (5 us); its strobe output reads F2 on the print, but the M720 module schematic confirms E2 (the bottom stroke of the E is missing on the print).
+  MCT STROBE L and MCT MEM DONE L are also driven (open collector) on EM12-0-MCT.
+  M26 L1's spare inputs are tied to "+3V M27V1 H", the V1 pull-up of the M113 in M27 (see MXF); placed here, its first use.
+  MA lines enter as (1)L and MB lines as (0)L; the generator renames them to the (0)H / (1)H form of the PR sheets.
+
+SIGNALS COMING FROM OTHER SHEETS (32)
+  CPS FETCH (1)H
+  CPT CYCLE DONE (0)H
+  CPT TS2 (1)H
+  CPTP START MEMORY H
+  CPTP START MEMORY L
+  CPTP TP3 H
+  CST DO (1)H
+  CST EN MEM (1)H
+  PRA MA 00 (0)H
+  PRA MA 01 (0)H
+  PRA MB 00 (1)H
+  PRA MB 01 (1)H
+  PRB MA 02 (0)H
+  PRB MA 03 (0)H
+  PRB MB 02 (1)H
+  PRB MB 03 (1)H
+  PRC MA 04 (0)H
+  PRC MA 05 (0)H
+  PRC MB 04 (1)H
+  PRC MB 05 (1)H
+  PRD MA 06 (0)H
+  PRD MA 07 (0)H
+  PRD MB 06 (1)H
+  PRD MB 07 (1)H
+  PRE MA 08 (0)H
+  PRE MA 09 (0)H
+  PRE MB 08 (1)H
+  PRE MB 09 (1)H
+  PRF MA 10 (0)H
+  PRF MA 11 (0)H
+  PRF MB 10 (1)H
+  PRF MB 11 (1)H
+
+SIGNALS GENERATED HERE (37)
+  +3V L03U1 H
+  +3V M22U1 H
+  +3V M23U1 H
+  +3V M24U1 H
+  +3V M25U1 H
+  +3V M26U1 H
+  +3V M27V1 H
+  MCT MEM DONE L
+  MCT STROBE L
+  MXB BMA 00 (1)H
+  MXB BMA 01 (1)H
+  MXB BMA 02 (1)H
+  MXB BMA 03 (1)H
+  MXB BMA 04 (1)H
+  MXB BMA 05 (1)H
+  MXB BMA 06 (1)H
+  MXB BMA 07 (1)H
+  MXB BMA 08 (1)H
+  MXB BMA 09 (1)H
+  MXB BMA 10 (1)H
+  MXB BMA 11 (1)H
+  MXB DO FETCH L
+  MXB MCBMB 00 (0)H
+  MXB MCBMB 01 (0)H
+  MXB MCBMB 02 (0)H
+  MXB MCBMB 03 (0)H
+  MXB MCBMB 04 (0)H
+  MXB MCBMB 05 (0)H
+  MXB MCBMB 06 (0)H
+  MXB MCBMB 07 (0)H
+  MXB MCBMB 08 (0)H
+  MXB MCBMB 09 (0)H
+  MXB MCBMB 10 (0)H
+  MXB MCBMB 11 (0)H
+  MXB MEM TP3 H
+  MXB MEM TP3 L
+  MXB START MEMORY H
+

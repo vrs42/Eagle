@@ -1,0 +1,86 @@
+# check report for EP12-0-PRC rev C
+gates: 13   parts: 1   nets: 63
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 11: '-PRB ADDER 03 H' -> 'PRB ADDER 03 L'
+
+NOTES FROM TRANSCRIPTION (7)
+  The M221 (H17/J17) is drawn with its internals: the source-select, function-select, adder, shift-mux, flip-flop, carry-OK and AC=MB logic. Only lettered pins are module pins; unlettered gate inputs are internal.
+  Pins shared by both bits (JL2 HV1 HK1 HD2 HJ1, JD1 HT2 JH1 HS2 JE1, HE1 HJ2 HF1 HC1, flop clocks JF2 JA1 JC1 HU2) are drawn on both bits on the print; here they are on the bit-04 gates only.
+  HP2 and JH2 (function-select outputs) feed the adders internally and are left unconnected outside.
+  JU2 is printed "PR CARRY OK 4-5 L"; transcribed as "PRC CARRY OK 4-5 L".
+  Bit 04 uses RCB EN MA 0-4 / RCB EN MB 2-4; bit 05 uses RCB EN MA 5-11 / RCB EN MB 5-11.
+  ERC pass: printed "RCC EN-AC H" -> RCC EN -AC H (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).
+  Shift inputs HB1/HL2 take the neighbouring bit's adder output from the neighbouring PR board; a label printed with this board's prefix (-PRx ADDER nn H) is the driver PRy ADDER nn L of the board that has bit nn (owner).
+
+SIGNALS COMING FROM OTHER SHEETS (39)
+  CSI LSW 04 H
+  CSI LSW 05 H
+  CSI RSW 04 H
+  CSI RSW 05 H
+  IOA DATA ADD 04 H
+  IOA DATA ADD 05 H
+  MCS MEM 04 H
+  MCS MEM 05 H
+  MQR MQ 04 (1)H
+  MQR MQ 05 (1)H
+  PMA BMSC 04 H
+  PMA BMSC 05 H
+  PMA TMSC 04 H
+  PMA TMSC 05 H
+  PRB ADDER 03 L
+  PRD ADDER 06 L
+  PRD CARRY 06 L
+  RCA EN AC 0-5 H
+  RCA SET AC H
+  RCB EN MA 0-4 H
+  RCB EN MA 5-11 H
+  RCB EN MB 2-4 H
+  RCB EN MB 5-11 H
+  RCB EN MEM 0-5 H
+  RCC EN -AC H
+  RCC EN BCL H
+  RCC EN BSE H
+  RCC EN LSW H
+  RCC EN MQ H
+  RCC EN PC 2-11 H
+  RCD EN DATA ADD H
+  RCD EN RSW 0-5 H
+  RCL LOAD AC H
+  RCL LOAD MA H
+  RCL LOAD MB H
+  RCL LOAD PC H
+  RCS EN NO SHIFT H
+  RCS EN SHIFT LEFT H
+  RCS EN SHIFT RIGHT H
+
+SIGNALS GENERATED HERE (24)
+  PRC AC 04 (0)H
+  PRC AC 04 (1)H
+  PRC AC 05 (0)H
+  PRC AC 05 (1)H
+  PRC AC-EQ MB 4-5 L
+  PRC ADDER 04 L
+  PRC ADDER 05 L
+  PRC ADDRESS MATCH 4-5 H
+  PRC CARRY 04 L
+  PRC CARRY OK 4-5 L
+  PRC MA 04 (0)H
+  PRC MA 04 (1)H
+  PRC MA 05 (0)H
+  PRC MA 05 (1)H
+  PRC MB 04 (0)H
+  PRC MB 04 (1)H
+  PRC MB 05 (0)H
+  PRC MB 05 (1)H
+  PRC PARTIAL SUM 04 L
+  PRC PARTIAL SUM 05 L
+  PRC PC 04 (0)H
+  PRC PC 05 (0)H
+  PRC REG BUS 04 H
+  PRC REG BUS 05 H
+

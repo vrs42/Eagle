@@ -1,0 +1,426 @@
+RENAMED "-X H" -> "X L", "-X L" -> "X H", "X (1)L" -> "X (0)H", "X (0)L" -> "X (1)H" (425)
+  -CLC SYNC STROBE 2 H                     -> CLC SYNC STROBE 2 L                      on KW12-0-CLC
+  CLEA EVENT 1 (1)L                        -> CLEA EVENT 1 (0)H                        on KW12-0-CLIO
+  -CLEA EXT RATE H                         -> CLEA EXT RATE L                          on KW12-0-CLEA
+  CLEA PRE EVENT 1 (1)L                    -> CLEA PRE EVENT 1 (0)H                    on KW12-0-CLIO
+  CLEB EVENT 2 (1)L                        -> CLEB EVENT 2 (0)H                        on KW12-0-CLIO
+  CLEB PRE EVENT 2 (1)L                    -> CLEB PRE EVENT 2 (0)H                    on KW12-0-CLIO
+  CLEC EVENT 3 (1)L                        -> CLEC EVENT 3 (0)H                        on KW12-0-CLIO
+  CLEC PRE EVENT 3 (1)L                    -> CLEC PRE EVENT 3 (0)H                    on KW12-0-CLIO
+  CLR MODE 1 (1)L                          -> CLR MODE 1 (0)H                          on KW12-0-CLC
+  CLR MODE 2 (1)L                          -> CLR MODE 2 (0)H                          on KW12-0-CLR
+  CLR OVERFLOW (1)L                        -> CLR OVERFLOW (0)H                        on KW12-0-CLIO
+  CLR RATE 0 (0)L                          -> CLR RATE 0 (1)H                          on KW12-0-CLEA
+  CLR RATE 1 (0)L                          -> CLR RATE 1 (1)H                          on KW12-0-CLEA
+  CON BRK DONE (1)L                        -> CON BRK DONE (0)H                        on KF12-0-CON
+  CON INTERRUPT (1)L                       -> CON INTERRUPT (0)H                       on KF12-0-CON
+  CON RESTORE (1)L                         -> CON RESTORE (0)H                         on KF12-0-MUX1
+  -CPR IF SW 0 H                           -> CPR IF SW 0 L                            on EP12-0-CPR
+  -CPR IF SW 1 H                           -> CPR IF SW 1 L                            on EP12-0-CPR
+  -CPR IF SW 2 H                           -> CPR IF SW 2 L                            on EP12-0-CPR
+  -CPR IOT 6141 H                          -> CPR IOT 6141 L                           on EP12-0-CPS
+  -CPR L MODE L                            -> CPR L MODE H                             on EP12-0-FLE EP12-0-RCB
+  CPR RUN (1)L                             -> CPR RUN (0)H                             on EP12-0-CIN
+  CPR RUN (0)L                             -> CPR RUN (1)H                             on EP12-0-CST TC12-0-LMU
+  -CPS 8(OPR+IOT)H                         -> CPS 8(OPR+IOT)L                          on EP12-0-CPS
+  CPS BREAK (1)L                           -> CPS BREAK (0)H                           on EP12-0-CIN
+  -CPS BREAK SET H                         -> CPS BREAK SET L                          on EP12-0-CPS
+  CPS BSC (0)L                             -> CPS BSC (1)H                             on EP12-0-MEA
+  CPS CA (1)L                              -> CPS CA (0)H                              on EP12-0-CIN EP12-0-CPS EP12-0-MEA EP12-0-RCB
+  CPS DEFER (1)L                           -> CPS DEFER (0)H                           on EP12-0-CIN EP12-0-CPS
+  -CPS DEFER SET H                         -> CPS DEFER SET L                          on EP12-0-CPS EP12-0-MPG
+  CPS EN TRAP (1)L                         -> CPS EN TRAP (0)H                         on EP12-0-CIN
+  CPS EXC 2 (1)L                           -> CPS EXC 2 (0)H                           on EP12-0-CIN
+  -CPS EXC 2 SET H                         -> CPS EXC 2 SET L                          on EP12-0-CPS
+  CPS EXECUTE (1)L                         -> CPS EXECUTE (0)H                         on EP12-0-CIN EP12-0-CPS EP12-0-SLA
+  CPS FETCH (1)L                           -> CPS FETCH (0)H                           on EP12-0-CIN EP12-0-CPS EP12-0-CYI EP12-0-INR EP12-0-IOC EP12-0-PRG EP12-0-SKH
+  CPS FETCH B (0)L                         -> CPS FETCH B (1)H                         on EP12-0-CST
+  -CPS GNI H                               -> CPS GNI L                                on EP12-0-CPS
+  CPS INT SYNC (1)L                        -> CPS INT SYNC (0)H                        on EP12-0-CPS
+  CPS INTER (1)L                           -> CPS INTER (0)H                           on EP12-0-CIN EP12-0-CYI EP12-0-IOC EP12-0-PRG EP12-0-RCL EP12-0-SKH
+  -CPS INTERRUPT SET H                     -> CPS INTERRUPT SET L                      on EP12-0-CPS
+  -CPS SPECIAL CYCLE H                     -> CPS SPECIAL CYCLE L                      on EP12-0-CPS KF12-0-MUX
+  CPS T BREAK (1)L                         -> CPS T BREAK (0)H                         on EP12-0-CIN
+  -CPS TAPE SET H                          -> CPS TAPE SET L                           on EP12-0-CPS
+  CPS WC (1)L                              -> CPS WC (0)H                              on EP12-0-CIN EP12-0-CPS EP12-0-CYI EP12-0-IOC EP12-0-MEA
+  -CPT EN INT PAUSE H                      -> CPT EN INT PAUSE L                       on EP12-0-CPTP
+  CPT INT PAUSE (1)L                       -> CPT INT PAUSE (0)H                       on EP12-0-CIN
+  CPT IOT PAUSE (1)L                       -> CPT IOT PAUSE (0)H                       on EP12-0-CIN EP12-0-RCC
+  CPT IOT PAUSE (0)L                       -> CPT IOT PAUSE (1)H                       on EP12-0-IOC
+  CPT TS1 (1)L                             -> CPT TS1 (0)H                             on EP12-0-CPT EP12-0-IOC
+  CPT TS2 (1)L                             -> CPT TS2 (0)H                             on EP12-0-IOO
+  CPT TS3 (1)L                             -> CPT TS3 (0)H                             on EP12-0-INR EP12-0-SLA
+  CPT TS5 (1)L                             -> CPT TS5 (0)H                             on EP12-0-CPT EP12-0-IOO EP12-0-RCA
+  CPT TS5 (0)L                             -> CPT TS5 (1)H                             on KE12-0-EAET
+  -CPTP TP2 H                              -> CPTP TP2 L                               on EP12-0-RCB
+  -CSI (FILLS+EX) MFTS0 L                  -> CSI (FILLS+EX) MFTS0 H                   on MC12-0-MXF
+  -CSI (FILLS+EX) MFTS0 H                  -> CSI (FILLS+EX) MFTS0 L                   on EP12-0-RCB
+  -CSI KEY AUTO L                          -> CSI KEY AUTO H                           on EP12-0-CST
+  -CSI KEY CONT H                          -> CSI KEY CONT L                           on EP12-0-CPS EP12-0-SKH
+  -CSI KEY IO PRESET L                     -> CSI KEY IO PRESET H                      on EP12-0-CPR
+  -CSI KEY IO PRESET H                     -> CSI KEY IO PRESET L                      on EP12-0-RCL
+  -CSI KEY LINC H                          -> CSI KEY LINC L                           on EP12-0-CPR
+  CST AUTO (1)L                            -> CST AUTO (0)H                            on EP12-0-CIN
+  CST DO (0)L                              -> CST DO (1)H                              on EP12-0-CST
+  CST EN MEM (1)L                          -> CST EN MEM (0)H                          on EP12-0-CPTP
+  CST FILL STEP (1)L                       -> CST FILL STEP (0)H                       on EP12-0-CPR EP12-0-CSI
+  CST FILL STEP (0)L                       -> CST FILL STEP (1)H                       on EP12-0-CST
+  -CST IO PRESET H                         -> CST IO PRESET L                          on KP12-0-PWF
+  CST STEP EXAM (1)L                       -> CST STEP EXAM (0)H                       on EP12-0-CSI
+  -CYI CARRY OK L                          -> CYI CARRY OK H                           on EP12-0-SKL
+  -DSC BUSY L                              -> DSC BUSY H                               on VC12-0-DSC
+  DSC SIZE (1)L                            -> DSC SIZE (0)H                            on EP12-0-PMA EP12-0-PMB
+  DSX HA 9 (1)L                            -> DSX HA 9 (0)H                            on VC12-0-DSC
+  DTTI IN STOP 2 (1)L                      -> DTTI IN STOP 2 (0)H                      on DP12-0-DTTI
+  DTTI KEYBOARD FLAG (1)L                  -> DTTI KEYBOARD FLAG (0)H                  on DP12-0-DTTI KF12-0-PA1
+  DTTO TPR FLG (1)L                        -> DTTO TPR FLG (0)H                        on DP12-0-DTTI KF12-0-PA1
+  -EAEC DIV EXECUTE L                      -> EAEC DIV EXECUTE H                       on KE12-0-EAEC
+  -EAEC INST L                             -> EAEC INST H                              on EP12-0-RCB
+  -EAEC LINK LD EN L                       -> EAEC LINK LD EN H                        on KE12-0-EAEC
+  -EAEC LOW SH IN L                        -> EAEC LOW SH IN H                         on KE12-0-EAEC
+  -EAEC R SH EN H                          -> EAEC R SH EN L                           on EP12-0-RCS
+  -EAEC SH L EN H                          -> EAEC SH L EN L                           on EP12-0-RCS
+  EAES SC 01 (0)L                          -> EAES SC 01 (1)H                          on KE12-0-EAEC
+  EAES SC 02 (0)L                          -> EAES SC 02 (1)H                          on KE12-0-EAEC
+  -EAES SC EQ 0 H                          -> EAES SC EQ 0 L                           on KE12-0-EAEC
+  -EAES SC FULL H                          -> EAES SC FULL L                           on KE12-0-EAET
+  -EAES SC0-3 EQ 0 H                       -> EAES SC0-3 EQ 0 L                        on KE12-0-EAEC
+  -EAET DIV OVFLOW H                       -> EAET DIV OVFLOW L                        on KE12-0-EAES KE12-0-EAET
+  -EAET DIVIDE STOP H                      -> EAET DIVIDE STOP L                       on KE12-0-EAET
+  EAET MQ LOAD (1)L                        -> EAET MQ LOAD (0)H                        on EP12-0-PRG KE12-0-EAES
+  -EAET NMI GO L                           -> EAET NMI GO H                            on KE12-0-EAET
+  EAET ON (1)L                             -> EAET ON (0)H                             on KE12-0-EAEC KE12-0-EAET
+  EXT0 B BREAK (1)L                        -> EXT0 B BREAK (0)H                        on KF12-0-MUX2
+  EXT0 WC OVERFLOW (0)L                    -> EXT0 WC OVERFLOW (1)H                    on KF12-0-MUX2
+  EXT1 ADD ACC (1)L                        -> EXT1 ADD ACC (0)H                        on DM12-0-MUX3
+  EXT1 B BREAK (1)L                        -> EXT1 B BREAK (0)H                        on DM12-0-MUX3
+  EXT1 WC OVERFLOW (1)L                    -> EXT1 WC OVERFLOW (0)H                    on DM12-0-MUX3
+  EXT2 ADD ACC (1)L                        -> EXT2 ADD ACC (0)H                        on DM12-0-MUX4
+  EXT2 B BREAK (1)L                        -> EXT2 B BREAK (0)H                        on DM12-0-MUX4
+  EXT2 WC OVERFLOW (1)L                    -> EXT2 WC OVERFLOW (0)H                    on DM12-0-MUX4
+  FLE FLOW (1)L                            -> FLE FLOW (0)H                            on EP12-0-CIN KF12-0-SSB
+  -FLK ADDER LINK H                        -> FLK ADDER LINK L                         on EP12-0-FLE EP12-0-FLK KE12-0-EAEC
+  FLK LINK (1)L                            -> FLK LINK (0)H                            on EP12-0-CIN KF12-0-SSB
+  -FLK LINK EN L                           -> FLK LINK EN H                            on EP12-0-FLK
+  INR IR 00 (1)L                           -> INR IR 00 (0)H                           on EP12-0-CIN
+  INR IR 01 (1)L                           -> INR IR 01 (0)H                           on EP12-0-CIN
+  INR IR 02 (1)L                           -> INR IR 02 (0)H                           on EP12-0-CIN
+  INR IR 03 (1)L                           -> INR IR 03 (0)H                           on EP12-0-CIN
+  INR IR 03 (0)L                           -> INR IR 03 (1)H                           on EP12-0-SLA
+  INR IR 04 (1)L                           -> INR IR 04 (0)H                           on EP12-0-CIN
+  INR IR 05 (1)L                           -> INR IR 05 (0)H                           on EP12-0-CIN
+  INR IR 06 (1)L                           -> INR IR 06 (0)H                           on EP12-0-CIN KE12-0-EAEC
+  INR IR 07 (1)L                           -> INR IR 07 (0)H                           on EP12-0-CIN
+  INR IR 08 (1)L                           -> INR IR 08 (0)H                           on EP12-0-CIN
+  INR IR 09 (1)L                           -> INR IR 09 (0)H                           on EP12-0-CIN
+  INR IR 10 (1)L                           -> INR IR 10 (0)H                           on EP12-0-CIN
+  INR IR 11 (1)L                           -> INR IR 11 (0)H                           on EP12-0-CIN
+  -INS (LJMP*X EQ 0)H                      -> INS (LJMP*X EQ 0)L                       on EP12-0-MPG
+  -INS 8 JMP H                             -> INS 8 JMP L                              on EP12-0-CPS EP12-0-MEA EP12-0-RCB
+  -INS AND H                               -> INS AND L                                on EP12-0-FLK
+  -INS DIS H                               -> INS DIS L                                on VC12-0-DSC
+  -INS DSC H                               -> INS DSC L                                on VC12-0-DSC
+  -INS INDEX CLASS L H                     -> INS INDEX CLASS L L                      on EP12-0-SLA
+  -INS JMS H                               -> INS JMS L                                on EP12-0-MEA
+  -INS N EQ 00 H                           -> INS N EQ 00 L                            on EP12-0-CPS EP12-0-CYI EP12-0-INR EP12-0-RCL EP12-0-SLA
+  -INS N EQ 01 H                           -> INS N EQ 01 L                            on EP12-0-INR EP12-0-SLA KE12-0-EAEC
+  -INS N EQ 02 H                           -> INS N EQ 02 L                            on EP12-0-SLA
+  -INS N EQ 03 H                           -> INS N EQ 03 L                            on KE12-0-EAET
+  -INS N EQ 05 H                           -> INS N EQ 05 L                            on KE12-0-EAES
+  -INS N EQ 07 H                           -> INS N EQ 07 L                            on KE12-0-EAEC KE12-0-EAES
+  -INS N EQ 10 H                           -> INS N EQ 10 L                            on EP12-0-INR
+  -INS N EQ 11 H                           -> INS N EQ 11 L                            on KE12-0-EAEC
+  -INS N EQ 13 H                           -> INS N EQ 13 L                            on KE12-0-EAEC
+  -INS N EQ 16 H                           -> INS N EQ 16 L                            on EP12-0-CPS EP12-0-SLA
+  -INS N EQ 17 H                           -> INS N EQ 17 L                            on EP12-0-CPS EP12-0-SLA
+  -INS SAM H                               -> INS SAM L                                on EP12-0-INR
+  -INS SET H                               -> INS SET L                                on EP12-0-RCL
+  IO1 API ON (0)L                          -> IO1 API ON (1)H                          on KF12-0-IO1
+  IO1 PJUMP (1)L                           -> IO1 PJUMP (0)H                           on KF12-0-CON KF12-0-PUSH
+  -IO1 PJUMP (0)H                          -> IO1 PJUMP (0)L                           on KF12-0-PUSH
+  IO1 PJUMP (0)L                           -> IO1 PJUMP (1)H                           on KF12-0-PUSH
+  -IOB AC CLEAR H                          -> IOB AC CLEAR L                           on EP12-0-RCA
+  IOC ADD ACCEPTED (0)L                    -> IOC ADD ACCEPTED (1)H                    on EP12-0-IOO
+  IOC INT EN (1)L                          -> IOC INT EN (0)H                          on EP12-0-CIN EP12-0-IOC
+  IOC INT EN (0)L                          -> IOC INT EN (1)H                          on EP12-0-CPS EP12-0-IOC
+  -IOC IO PRESET H                         -> IOC IO PRESET L                          on EP12-0-CPS
+  IOC WC OVERFLOW (0)L                     -> IOC WC OVERFLOW (1)H                     on EP12-0-IOO
+  IOO ADD ACCEPTED (1)L                    -> IOO ADD ACCEPTED (0)H                    on DM12-0-MUX3 DM12-0-MUX4 KF12-0-MUX1 KF12-0-MUX2
+  IOO B BREAK (1)L                         -> IOO B BREAK (0)H                         on DM12-0-MUX3 DM12-0-MUX4 KF12-0-MUX2
+  IOO WC OVERFLOW (1)L                     -> IOO WC OVERFLOW (0)H                     on DM12-0-MUX3 DM12-0-MUX4
+  IOR R 00 (1)L                            -> IOR R 00 (0)H                            on EP12-0-CIN
+  IOR R 01 (1)L                            -> IOR R 01 (0)H                            on EP12-0-CIN
+  IOR R 02 (1)L                            -> IOR R 02 (0)H                            on EP12-0-CIN
+  IOR R 03 (1)L                            -> IOR R 03 (0)H                            on EP12-0-CIN
+  IOR R 04 (1)L                            -> IOR R 04 (0)H                            on EP12-0-CIN
+  IOR R 05 (1)L                            -> IOR R 05 (0)H                            on EP12-0-CIN
+  LCS BLOCK (1)L                           -> LCS BLOCK (0)H                           on EM12-0-IPCM EP12-0-CIN EP12-0-IPC TC12-0-LCS TC12-0-LIP
+  LCS CHK WRD (1)L                         -> LCS CHK WRD (0)H                         on EM12-0-IPCM EP12-0-CIN EP12-0-IPC TC12-0-LCS
+  -LCS CLR WRITE H                         -> LCS CLR WRITE L                          on TC12-0-LCS
+  LCS IDLE (1)L                            -> LCS IDLE (0)H                            on EM12-0-IPCM EP12-0-CIN EP12-0-IPC TC12-0-LCS
+  LCS SEARCH (1)L                          -> LCS SEARCH (0)H                          on EM12-0-IPCM EP12-0-CIN EP12-0-IPC TC12-0-LCS
+  -LCS TAPE OK L                           -> LCS TAPE OK H                            on TC12-0-LCS
+  -LCS TAPE OK H                           -> LCS TAPE OK L                            on TC12-0-LMU
+  LCS TURN ARND (1)L                       -> LCS TURN ARND (0)H                       on EP12-0-CIN TC12-0-LCS
+  LCS WRITE (1)L                           -> LCS WRITE (0)H                           on TC12-0-LRE
+  LCS WRITE CYCLE (0)L                     -> LCS WRITE CYCLE (1)H                     on TC12-0-LCS TC12-0-LIP
+  LCX EX ADD FORMAT (1)L                   -> LCX EX ADD FORMAT (0)H                   on EM12-0-IPCM EP12-0-CIN EP12-0-IPC TC12-0-LRE TC12-0-LTRD
+  LCX EX ADD FORMAT (0)L                   -> LCX EX ADD FORMAT (1)H                   on TC12-0-LRE
+  LCX MARK (1)L                            -> LCX MARK (0)H                            on EM12-0-IPCM EP12-0-CIN EP12-0-IPC TC12-0-LTS
+  LCX MARK (0)L                            -> LCX MARK (1)H                            on TC12-0-LCS
+  LCX NO PAUSE (1)L                        -> LCX NO PAUSE (0)H                        on EM12-0-IPCM EP12-0-CIN EP12-0-IPC TC12-0-LTRE
+  LCX TAPE INT EN (1)L                     -> LCX TAPE INT EN (0)H                     on TC12-0-LTRC
+  LGP GPCNT 1 (0)L                         -> LGP GPCNT 1 (1)H                         on TC12-0-LGP
+  LGP GPCNT 2 (0)L                         -> LGP GPCNT 2 (1)H                         on TC12-0-LGP
+  -LIN MTB H                               -> LIN MTB L                                on TC12-0-LCS
+  -LIN TAC EQ 7777 H                       -> LIN TAC EQ 7777 L                        on TC12-0-LMU
+  LIN TINR 09 (1)L                         -> LIN TINR 09 (0)H                         on EM12-0-IPCM EP12-0-CIN EP12-0-IPC
+  LIN TINR 09 (0)L                         -> LIN TINR 09 (1)H                         on TC12-0-LIP
+  LIN TINR 10 (1)L                         -> LIN TINR 10 (0)H                         on EM12-0-IPCM EP12-0-CIN EP12-0-IPC
+  LIN TINR 11 (1)L                         -> LIN TINR 11 (0)H                         on EM12-0-IPCM EP12-0-CIN EP12-0-IPC
+  LIN TINR 11 (0)L                         -> LIN TINR 11 (1)H                         on TC12-0-LGP
+  LIP PROGRESS (1)L                        -> LIP PROGRESS (0)H                        on EP12-0-CIN TC12-0-LIP
+  LIP TAPE BRK REQ (1)L                    -> LIP TAPE BRK REQ (0)H                    on TC12-0-LRE
+  LMU DIRECTION (1)L                       -> LMU DIRECTION (0)H                       on TC12-0-LTC TC12-0-LTD
+  LMU DIRECTION (0)L                       -> LMU DIRECTION (1)H                       on TC12-0-LTC TC12-0-LTD
+  LMU MOTION (1)L                          -> LMU MOTION (0)H                          on TC12-0-LTC TC12-0-LTD
+  LMU MOTION (0)L                          -> LMU MOTION (1)H                          on TC12-0-LTC
+  LMU PRE U0 (1)L                          -> LMU PRE U0 (0)H                          on TC12-0-LTRF
+  -LTC UNIT 1 H                            -> LTC UNIT 1 L                             on TC12-0-LTRA
+  -LTC UNIT 2 H                            -> LTC UNIT 2 L                             on TC12-0-LTRB
+  -LTC UNIT 3 H                            -> LTC UNIT 3 L                             on TC12-0-LTRB
+  -LTC UNIT 4 H                            -> LTC UNIT 4 L                             on TC12-0-LTRC
+  -LTC UNIT 5 H                            -> LTC UNIT 5 L                             on TC12-0-LTRC
+  -LTC UNIT 6 H                            -> LTC UNIT 6 L                             on TC12-0-LTRD
+  -LTC UNIT 7 H                            -> LTC UNIT 7 L                             on TC12-0-LTRD
+  -LTC UNIT 8 H                            -> LTC UNIT 8 L                             on TC12-0-LTRA
+  -LTC WRITE EN H                          -> LTC WRITE EN L                           on TC12-0-LCS
+  -LTD ACIP H                              -> LTD ACIP L                               on TC12-0-LIP TC12-0-LTS
+  -LTD XTLK H                              -> LTD XTLK L                               on TC12-0-LTT
+  -LTM EN AC H                             -> LTM EN AC L                              on TC12-0-LIP
+  LTMR MAINT IR 00 (1)L                    -> LTMR MAINT IR 00 (0)H                    on TC12-0-LTM
+  LTMR MAINT IR 00 (0)L                    -> LTMR MAINT IR 00 (1)H                    on TC12-0-LTM
+  LTMR MAINT IR 01 (1)L                    -> LTMR MAINT IR 01 (0)H                    on TC12-0-LTM
+  LTP8 TAPE (1)L                           -> LTP8 TAPE (0)H                           on TC12-0-LTT TC12-F-LTP8
+  -LTP8 TAPE SEL L                         -> LTP8 TAPE SEL H                          on TC12-0-LTT
+  -LTP8 WRITE SEL L                        -> LTP8 WRITE SEL H                         on TC12-0-LCS
+  -LTR T READ L                            -> LTR T READ H                             on TC12-0-LTT
+  LTRF TAC 10 (1)L                         -> LTRF TAC 10 (0)H                         on TC12-0-LMU
+  LTS LC 00 (1)L                           -> LTS LC 00 (0)H                           on TC12-0-LIP
+  -LTS PHASE H                             -> LTS PHASE L                              on TC12-0-LTRA TC12-0-LTRC TC12-0-LTRE TC12-0-LWN
+  -LTS TIMING OK L                         -> LTS TIMING OK H                          on TC12-0-LTT
+  -LWN BM H                                -> LWN BM L                                 on TC12-0-LRE
+  LWN WIND 00 (1)L                         -> LWN WIND 00 (0)H                         on TC12-0-LWN
+  LWN WIND 00 (0)L                         -> LWN WIND 00 (1)H                         on TC12-0-LWN
+  LWN WIND SHADE (1)L                      -> LWN WIND SHADE (0)H                      on TC12-0-LWN
+  -LWN WINDOW DATA IN L                    -> LWN WINDOW DATA IN H                     on TC12-F-LTP8
+  -MCT POWER CLEAR H                       -> MCT POWER CLEAR L                        on EM12-0-MCT
+  -MCT POWER OK H                          -> MCT POWER OK L                           on EM12-0-MCT
+  -MCT SHUTDOWN H                          -> MCT SHUTDOWN L                           on EM12-0-MCT KP12-0-PWF
+  -MEA BRK SYNC CLK B L                    -> MEA BRK SYNC CLK B H                     on EP12-0-MEA
+  -MEA EN IF L                             -> MEA EN IF H                              on EP12-0-MEA
+  MPG DF 03 (1)L                           -> MPG DF 03 (0)H                           on EP12-0-CIN EP12-0-MEA KF12-0-SSB
+  MPG DF 04 (1)L                           -> MPG DF 04 (0)H                           on EP12-0-CIN EP12-0-MEA KF12-0-SSB
+  -MPG EN SAVE FIELD H                     -> MPG EN SAVE FIELD L                      on MC12-0-MXR
+  MPG IF 03 (1)L                           -> MPG IF 03 (0)H                           on EP12-0-CIN EP12-0-MEA KF12-0-SSB
+  MPG IF 04 (1)L                           -> MPG IF 04 (0)H                           on EP12-0-CIN EP12-0-MEA KF12-0-SSB
+  MPG INT INHIBIT (0)L                     -> MPG INT INHIBIT (1)H                     on EP12-0-IOC KF12-0-CON
+  MPG SF 06 (1)L                           -> MPG SF 06 (0)H                           on EP12-0-MEA
+  MPG SF 07 (1)L                           -> MPG SF 07 (0)H                           on EP12-0-MEA
+  MPG SF 08 (1)L                           -> MPG SF 08 (0)H                           on EP12-0-MEA
+  MPG SF 09 (1)L                           -> MPG SF 09 (0)H                           on EP12-0-MEA
+  MQR MQ 00 (1)L                           -> MQR MQ 00 (0)H                           on EP12-0-CIN
+  MQR MQ 01 (1)L                           -> MQR MQ 01 (0)H                           on EP12-0-CIN
+  MQR MQ 02 (1)L                           -> MQR MQ 02 (0)H                           on EP12-0-CIN
+  MQR MQ 03 (1)L                           -> MQR MQ 03 (0)H                           on EP12-0-CIN
+  MQR MQ 04 (1)L                           -> MQR MQ 04 (0)H                           on EP12-0-CIN
+  MQR MQ 05 (1)L                           -> MQR MQ 05 (0)H                           on EP12-0-CIN
+  MQR MQ 06 (1)L                           -> MQR MQ 06 (0)H                           on EP12-0-CIN
+  MQR MQ 07 (1)L                           -> MQR MQ 07 (0)H                           on EP12-0-CIN
+  MQR MQ 08 (1)L                           -> MQR MQ 08 (0)H                           on EP12-0-CIN
+  MQR MQ 09 (1)L                           -> MQR MQ 09 (0)H                           on EP12-0-CIN
+  MQR MQ 10 (1)L                           -> MQR MQ 10 (0)H                           on EP12-0-CIN
+  MQR MQ 11 (1)L                           -> MQR MQ 11 (0)H                           on EP12-0-CIN KE12-0-EAEC
+  MUX EN BRK 0 (1)L                        -> MUX EN BRK 0 (0)H                        on KF12-0-MUX2
+  MUX EN BRK 1 (1)L                        -> MUX EN BRK 1 (0)H                        on DM12-0-MUX3
+  MUX EN BRK 2 (1)L                        -> MUX EN BRK 2 (0)H                        on DM12-0-MUX4
+  MUX PRI API (1)L                         -> MUX PRI API (0)H                         on KF12-0-MUX KF12-0-MUX1
+  MUX1 API ADD ACC (1)L                    -> MUX1 API ADD ACC (0)H                    on KF12-0-CON KF12-0-MUX1
+  MUX1 API BREAK (1)L                      -> MUX1 API BREAK (0)H                      on EP12-0-PRG KF12-0-MUX1
+  -MXF EA 0 H                              -> MXF EA 0 L                               on EM12-0-MCT EP12-0-CPR
+  -MXF EA 1 H                              -> MXF EA 1 L                               on EM12-0-MCT EP12-0-CPR
+  -MXF EA 2 H                              -> MXF EA 2 L                               on EP12-0-CPR
+  MXF IF EN (1)L                           -> MXF IF EN (0)H                           on MC12-0-MXF
+  MXR DF 00 (1)L                           -> MXR DF 00 (0)H                           on EP12-0-CIN EP12-0-MEA KF12-0-SSB
+  MXR DF 01 (1)L                           -> MXR DF 01 (0)H                           on EP12-0-CIN EP12-0-MEA KF12-0-SSB
+  MXR DF 02 (1)L                           -> MXR DF 02 (0)H                           on EP12-0-CIN KF12-0-SSB
+  -MXR EN MB 7-9 H                         -> MXR EN MB 7-9 L                          on MC12-0-MXR
+  MXR IF 00 (1)L                           -> MXR IF 00 (0)H                           on EP12-0-CIN EP12-0-MEA KF12-0-SSB
+  MXR IF 01 (1)L                           -> MXR IF 01 (0)H                           on EP12-0-CIN EP12-0-MEA KF12-0-SSB
+  MXR IF 02 (1)L                           -> MXR IF 02 (0)H                           on EP12-0-CIN KF12-0-SSB
+  MXR SF 00 (1)L                           -> MXR SF 00 (0)H                           on EP12-0-MEA MC12-0-MXR
+  MXR SF 01 (1)L                           -> MXR SF 01 (0)H                           on EP12-0-MEA MC12-0-MXR
+  MXR SF 02 (1)L                           -> MXR SF 02 (0)H                           on EP12-0-MEA MC12-0-MXR
+  MXR SF 03 (1)L                           -> MXR SF 03 (0)H                           on EP12-0-MEA
+  MXR SF 04 (1)L                           -> MXR SF 04 (0)H                           on EP12-0-MEA
+  MXR SF 05 (1)L                           -> MXR SF 05 (0)H                           on EP12-0-MEA
+  PA1 LEV 0 (1)L                           -> PA1 LEV 0 (0)H                           on KF12-0-PA1
+  PA1 LEV 1 (1)L                           -> PA1 LEV 1 (0)H                           on KF12-0-PA1
+  PA1 LEV 10 (1)L                          -> PA1 LEV 10 (0)H                          on KF12-0-PA1
+  PA1 LEV 11 (1)L                          -> PA1 LEV 11 (0)H                          on KF12-0-PA1
+  PA1 LEV 12 (1)L                          -> PA1 LEV 12 (0)H                          on KF12-0-PA1
+  PA1 LEV 13 (1)L                          -> PA1 LEV 13 (0)H                          on KF12-0-PA1
+  PA1 LEV 14 (1)L                          -> PA1 LEV 14 (0)H                          on KF12-0-PA1
+  PA1 LEV 2 (1)L                           -> PA1 LEV 2 (0)H                           on KF12-0-PA1
+  PA1 LEV 3 (1)L                           -> PA1 LEV 3 (0)H                           on KF12-0-PA1
+  PA1 LEV 4 (1)L                           -> PA1 LEV 4 (0)H                           on KF12-0-PA1
+  PA1 LEV 5 (1)L                           -> PA1 LEV 5 (0)H                           on KF12-0-PA1
+  PA1 LEV 6 (1)L                           -> PA1 LEV 6 (0)H                           on KF12-0-PA1
+  PA1 LEV 7 (1)L                           -> PA1 LEV 7 (0)H                           on KF12-0-PA1
+  PA1 LEV 8 (1)L                           -> PA1 LEV 8 (0)H                           on KF12-0-PA1
+  PA1 LEV 9 (1)L                           -> PA1 LEV 9 (0)H                           on KF12-0-PA1
+  -PMA HALF WORD L                         -> PMA HALF WORD H                          on EP12-0-CYI
+  PRA AC 00 (1)L                           -> PRA AC 00 (0)H                           on EP12-0-CIN KF12-0-PTRS
+  PRA AC 01 (1)L                           -> PRA AC 01 (0)H                           on EP12-0-CIN KF12-0-PTRS
+  -PRA CARRY 00 H                          -> PRA CARRY 00 L                           on EP12-0-FLK KE12-0-EAET
+  -PRA CARRY 02 L                          -> PRA CARRY 02 H                           on EP12-0-PRA
+  -PRA CARRY IN 01 H                       -> PRA CARRY IN 01 L                        on EP12-0-PRA
+  PRA MA 00 (1)L                           -> PRA MA 00 (0)H                           on EP12-0-CIN MC12-0-MXB
+  PRA MA 01 (1)L                           -> PRA MA 01 (0)H                           on EP12-0-CIN MC12-0-MXB
+  PRA MB 00 (1)L                           -> PRA MB 00 (0)H                           on EP12-0-CIN
+  PRA MB 00 (0)L                           -> PRA MB 00 (1)H                           on MC12-0-MXB
+  PRA MB 01 (1)L                           -> PRA MB 01 (0)H                           on EP12-0-CIN
+  PRA MB 01 (0)L                           -> PRA MB 01 (1)H                           on MC12-0-MXB
+  -PRA PARTIAL SUM 00 H                    -> PRA PARTIAL SUM 00 L                     on EP12-0-FLE
+  PRA PC 00 (1)L                           -> PRA PC 00 (0)H                           on EP12-0-CIN EP12-0-MPG
+  PRA PC 01 (1)L                           -> PRA PC 01 (0)H                           on EP12-0-CIN EP12-0-MPG
+  PRB AC 02 (1)L                           -> PRB AC 02 (0)H                           on EP12-0-CIN EP12-0-CPS KF12-0-PTRS
+  PRB AC 03 (1)L                           -> PRB AC 03 (0)H                           on EP12-0-CIN KF12-0-PTRS
+  PRB AC 03 (0)L                           -> PRB AC 03 (1)H                           on KE12-0-EAET
+  -PRB ADDER 03 H                          -> PRB ADDER 03 L                           on EP12-0-PRC
+  -PRB CARRY 02 H                          -> PRB CARRY 02 L                           on EP12-0-PRA
+  PRB MA 02 (1)L                           -> PRB MA 02 (0)H                           on EP12-0-CIN MC12-0-MXB
+  PRB MA 03 (1)L                           -> PRB MA 03 (0)H                           on EP12-0-CIN MC12-0-MXB
+  PRB MB 02 (1)L                           -> PRB MB 02 (0)H                           on EP12-0-CIN
+  PRB MB 02 (0)L                           -> PRB MB 02 (1)H                           on MC12-0-MXB
+  PRB MB 03 (1)L                           -> PRB MB 03 (0)H                           on EP12-0-CIN
+  PRB MB 03 (0)L                           -> PRB MB 03 (1)H                           on MC12-0-MXB
+  PRB PC 02 (1)L                           -> PRB PC 02 (0)H                           on EP12-0-CIN
+  PRB PC 03 (1)L                           -> PRB PC 03 (0)H                           on EP12-0-CIN
+  PRC AC 04 (1)L                           -> PRC AC 04 (0)H                           on EP12-0-CIN KF12-0-PTRS TC12-0-LCX
+  PRC AC 05 (1)L                           -> PRC AC 05 (0)H                           on EP12-0-CIN KF12-0-PTRS
+  -PRC ADDER 05 H                          -> PRC ADDER 05 L                           on EP12-0-PRD
+  PRC MA 04 (1)L                           -> PRC MA 04 (0)H                           on EP12-0-CIN MC12-0-MXB
+  PRC MA 05 (1)L                           -> PRC MA 05 (0)H                           on EP12-0-CIN MC12-0-MXB
+  PRC MB 04 (1)L                           -> PRC MB 04 (0)H                           on EP12-0-CIN
+  PRC MB 04 (0)L                           -> PRC MB 04 (1)H                           on EP12-0-RCA MC12-0-MXB
+  PRC MB 05 (1)L                           -> PRC MB 05 (0)H                           on EP12-0-CIN
+  PRC MB 05 (0)L                           -> PRC MB 05 (1)H                           on MC12-0-MXB
+  PRC PC 04 (1)L                           -> PRC PC 04 (0)H                           on EP12-0-CIN
+  PRC PC 05 (1)L                           -> PRC PC 05 (0)H                           on EP12-0-CIN
+  PRD AC 06 (1)L                           -> PRD AC 06 (0)H                           on EP12-0-CIN EP12-0-IOR EP12-0-RCA KF12-0-PTRS
+  PRD AC 07 (1)L                           -> PRD AC 07 (0)H                           on EP12-0-CIN EP12-0-IOR EP12-0-PMB KF12-0-PTRS VC12-0-DSY
+  -PRD ADDER 07 H                          -> PRD ADDER 07 L                           on EP12-0-PRE
+  PRD MA 06 (1)L                           -> PRD MA 06 (0)H                           on EP12-0-CIN MC12-0-MXB
+  PRD MA 07 (1)L                           -> PRD MA 07 (0)H                           on EP12-0-CIN MC12-0-MXB
+  PRD MB 06 (1)L                           -> PRD MB 06 (0)H                           on EP12-0-CIN
+  PRD MB 06 (0)L                           -> PRD MB 06 (1)H                           on MC12-0-MXB
+  PRD MB 07 (1)L                           -> PRD MB 07 (0)H                           on EP12-0-CIN VC12-0-DSX
+  PRD MB 07 (0)L                           -> PRD MB 07 (1)H                           on MC12-0-MXB
+  PRD PC 06 (1)L                           -> PRD PC 06 (0)H                           on EP12-0-CIN
+  PRD PC 07 (1)L                           -> PRD PC 07 (0)H                           on EP12-0-CIN
+  PRE AC 08 (1)L                           -> PRE AC 08 (0)H                           on EP12-0-CIN EP12-0-IOR KF12-0-PTRS VC12-0-DSY
+  PRE AC 09 (1)L                           -> PRE AC 09 (0)H                           on EP12-0-CIN EP12-0-IOR KF12-0-PTRS VC12-0-DSY
+  -PRE ADDER 08 H                          -> PRE ADDER 08 L                           on EP12-0-PRD
+  -PRE ADDER 09 H                          -> PRE ADDER 09 L                           on EP12-0-PRF
+  PRE MA 08 (1)L                           -> PRE MA 08 (0)H                           on EP12-0-CIN MC12-0-MXB
+  PRE MA 09 (1)L                           -> PRE MA 09 (0)H                           on EP12-0-CIN MC12-0-MXB
+  PRE MB 08 (1)L                           -> PRE MB 08 (0)H                           on EP12-0-CIN VC12-0-DSX
+  PRE MB 08 (0)L                           -> PRE MB 08 (1)H                           on MC12-0-MXB
+  PRE MB 09 (1)L                           -> PRE MB 09 (0)H                           on EP12-0-CIN EP12-0-MPG EP12-0-RCD VC12-0-DSX
+  PRE MB 09 (0)L                           -> PRE MB 09 (1)H                           on MC12-0-MXB
+  PRE PC 08 (1)L                           -> PRE PC 08 (0)H                           on EP12-0-CIN
+  PRE PC 09 (1)L                           -> PRE PC 09 (0)H                           on EP12-0-CIN
+  PRF AC 10 (1)L                           -> PRF AC 10 (0)H                           on EP12-0-CIN EP12-0-IOR KF12-0-PTRS VC12-0-DSY
+  PRF AC 11 (1)L                           -> PRF AC 11 (0)H                           on EP12-0-CIN EP12-0-IOR KF12-0-PTRS TC12-F-LTP8 VC12-0-DSY
+  -PRF ADDER 10 H                          -> PRF ADDER 10 L                           on EP12-0-PRE
+  -PRF ADDER 11 H                          -> PRF ADDER 11 L                           on EP12-0-FLE EP12-0-FLK
+  PRF MA 10 (1)L                           -> PRF MA 10 (0)H                           on EP12-0-CIN MC12-0-MXB
+  PRF MA 11 (1)L                           -> PRF MA 11 (0)H                           on EP12-0-CIN MC12-0-MXB
+  PRF MB 10 (1)L                           -> PRF MB 10 (0)H                           on EP12-0-CIN VC12-0-DSX
+  PRF MB 10 (0)L                           -> PRF MB 10 (1)H                           on MC12-0-MXB
+  PRF MB 11 (1)L                           -> PRF MB 11 (0)H                           on EP12-0-CIN EP12-0-IOC KF12-0-IO1 VC12-0-DSX
+  PRF MB 11 (0)L                           -> PRF MB 11 (1)H                           on MC12-0-MXB
+  PRF PC 10 (1)L                           -> PRF PC 10 (0)H                           on EP12-0-CIN
+  PRF PC 11 (1)L                           -> PRF PC 11 (0)H                           on EP12-0-CIN
+  -PRG L SH RIGHT H                        -> PRG L SH RIGHT L                         on EP12-0-RCS
+  PTRS STACK 00 (1)L                       -> PTRS STACK 00 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 01 (1)L                       -> PTRS STACK 01 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 02 (1)L                       -> PTRS STACK 02 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 03 (1)L                       -> PTRS STACK 03 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 04 (1)L                       -> PTRS STACK 04 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 05 (1)L                       -> PTRS STACK 05 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 06 (1)L                       -> PTRS STACK 06 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 07 (1)L                       -> PTRS STACK 07 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 08 (1)L                       -> PTRS STACK 08 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 09 (1)L                       -> PTRS STACK 09 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 10 (1)L                       -> PTRS STACK 10 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 11 (1)L                       -> PTRS STACK 11 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 12 (1)L                       -> PTRS STACK 12 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 13 (1)L                       -> PTRS STACK 13 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS STACK 14 (1)L                       -> PTRS STACK 14 (0)H                       on KF12-0-MUX1 KF12-0-PTRS
+  PTRS VECTOR 00 (1)L                      -> PTRS VECTOR 00 (0)H                      on KF12-0-PTRS
+  PTRS VECTOR 01 (1)L                      -> PTRS VECTOR 01 (0)H                      on KF12-0-PTRS
+  PTRS VECTOR 02 (1)L                      -> PTRS VECTOR 02 (0)H                      on KF12-0-PTRS
+  PTRS VECTOR 03 (1)L                      -> PTRS VECTOR 03 (0)H                      on KF12-0-PTRS KF12-0-PUSH
+  PTRS VECTOR 04 (1)L                      -> PTRS VECTOR 04 (0)H                      on KF12-0-PTRS KF12-0-PUSH
+  PTRS VECTOR 05 (1)L                      -> PTRS VECTOR 05 (0)H                      on KF12-0-PTRS KF12-0-PUSH
+  PTRS VECTOR 06 (1)L                      -> PTRS VECTOR 06 (0)H                      on KF12-0-PTRS KF12-0-PUSH
+  PTRS VECTOR 07 (1)L                      -> PTRS VECTOR 07 (0)H                      on KF12-0-PTRS KF12-0-PUSH
+  PTRS VECTOR 08 (1)L                      -> PTRS VECTOR 08 (0)H                      on KF12-0-PTRS KF12-0-PUSH
+  PTRS VECTOR 09 (1)L                      -> PTRS VECTOR 09 (0)H                      on KF12-0-PTRS KF12-0-PUSH
+  PWF PWR LOW (1)L                         -> PWF PWR LOW (0)H                         on EP12-0-IOB KF12-0-PA1
+  -RCB EN MB H                             -> RCB EN MB L                              on EP12-0-RCB
+  -RCB GO MEM TS3 H                        -> RCB GO MEM TS3 L                         on EP12-0-RCD
+  -RCC EN LSW H                            -> RCC EN LSW L                             on EP12-0-RCS
+  -RCC T5 COMP AC H                        -> RCC T5 COMP AC L                         on EP12-0-RCA
+  RCD SAVE PC (1)L                         -> RCD SAVE PC (0)H                         on KF12-0-CON
+  -RCS (OPR+ROL) SH L H                    -> RCS (OPR+ROL) SH L L                     on EP12-0-RCS
+  -RCS MUL AC TO MQ H                      -> RCS MUL AC TO MQ L                       on EP12-0-FLK
+  -RCS MUL COM AC TO MQ H                  -> RCS MUL COM AC TO MQ L                   on EP12-0-FLK
+  -RCS SET SH R H                          -> RCS SET SH R L                           on EP12-0-RCS
+  SKH SKIP (1)L                            -> SKH SKIP (0)H                            on EP12-0-CIN KF12-0-PUSH
+  -SKL ACL EQ MBL H                        -> SKL ACL EQ MBL L                         on EP12-0-SKL
+  -SKL ACR EQ MBR H                        -> SKL ACR EQ MBR L                         on EP12-0-SKL
+  -SLA (DIS+XSK)H                          -> SLA (DIS+XSK)L                           on EP12-0-SLA
+  -SLA 2 WORD FORMAT L                     -> SLA 2 WORD FORMAT H                      on EP12-0-CST
+  -SLA 2 WORD FORMAT H                     -> SLA 2 WORD FORMAT L                      on EP12-0-SLA
+  -SLA FULL ADD 2 CYCLE H                  -> SLA FULL ADD 2 CYCLE L                   on EP12-0-SLA
+  -SLA INDIRECT 2 WORD H                   -> SLA INDIRECT 2 WORD L                    on EP12-0-CYI
+  -SLA L 1 WORD FORMAT H                   -> SLA L 1 WORD FORMAT L                    on EP12-0-CPS
+  -SLA OPR1 H                              -> SLA OPR1 L                               on EP12-0-FLK
+  TSS SUF (1)L                             -> TSS SUF (0)H                             on EP12-0-MEA
+  TSS UF (1)L                              -> TSS UF (0)H                              on KF12-0-SSB
+  TTI IN STOP 2 (1)L                       -> TTI IN STOP 2 (0)H                       on EP12-0-TTI
+  TTI KEYBOARD FLAG (1)L                   -> TTI KEYBOARD FLAG (0)H                   on EP12-0-TTI EP12-0-TTO KF12-0-PA1
+  -TTO CLOCK H                             -> TTO CLOCK L                              on EP12-0-TTO
+  TTO TPR FLG (1)L                         -> TTO TPR FLG (0)H                         on EP12-0-TTO KF12-0-PA1
+  YADC A-D BUSY (0)L                       -> YADC A-D BUSY (1)H                       on AD12-0-YADC
+  YADC AC 05 (1)L                          -> YADC AC 05 (0)H                          on AD12-0-YADC
+  YADC AD 03 (1)L                          -> YADC AD 03 (0)H                          on AD12-0-YADC
+  YADC AD 04 (1)L                          -> YADC AD 04 (0)H                          on AD12-0-YADC
+  YADC AD 05 (1)L                          -> YADC AD 05 (0)H                          on AD12-0-YADC
+  YADC AD 06 (1)L                          -> YADC AD 06 (0)H                          on AD12-0-YADC
+  YADC AD 07 (1)L                          -> YADC AD 07 (0)H                          on AD12-0-YADC
+  YADC AD 08 (1)L                          -> YADC AD 08 (0)H                          on AD12-0-YADC
+  YADC AD 09 (1)L                          -> YADC AD 09 (0)H                          on AD12-0-YADC
+  YADC AD 10 (1)L                          -> YADC AD 10 (0)H                          on AD12-0-YADC
+  YADC AD 11 (1)L                          -> YADC AD 11 (0)H                          on AD12-0-YADC
+  YADC FAST SAM (1)L                       -> YADC FAST SAM (0)H                       on AD12-0-YADC
+  YADC HOLD (1)L                           -> YADC HOLD (0)H                           on AD12-0-YAD
+  YADC IR 09 (1)L                          -> YADC IR 09 (0)H                          on AD12-0-YADC
+  YADC IR 09 (0)L                          -> YADC IR 09 (1)H                          on AD12-0-YADC
+  YADC IR 10 (1)L                          -> YADC IR 10 (0)H                          on AD12-0-YADC
+  YADC IR 10 (0)L                          -> YADC IR 10 (1)H                          on AD12-0-YADC
+  YADC IR 11 (1)L                          -> YADC IR 11 (0)H                          on AD12-0-YADC
+  YADC IR 11 (0)L                          -> YADC IR 11 (1)H                          on AD12-0-YADC

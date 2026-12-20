@@ -1,0 +1,109 @@
+# check report for EP12-0-CPR rev H
+gates: 31   parts: 14   nets: 80
+
+ERRORS (0)
+
+WARNINGS (6)
+  L07 M216 gate P2: input L2 not listed
+  L07 M216 gate P2: input M2 not listed
+  L07 M216 gate P2: input N2 not listed
+  K12 M617 gate L1: input J1 unconnected (NC on print)
+  K12 M617 gate S1: input P1 unconnected (NC on print)
+  net '$IF_MATCH': wired-AND of 4 outputs (K39-K1, K38-T2, K39-T2, K40-T2)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (9)
+  line 33: '-CSI KEY IO PRESET L' -> 'CSI KEY IO PRESET H'
+  line 35: 'CST FILL STEP (1)L' -> 'CST FILL STEP (0)H'
+  line 49: '-CSI KEY LINC H' -> 'CSI KEY LINC L'
+  line 56: '-MXF EA 0 H' -> 'MXF EA 0 L'
+  line 56: '-MXF EA 1 H' -> 'MXF EA 1 L'
+  line 56: '-MXF EA 2 H' -> 'MXF EA 2 L'
+  line 57: '-CPR IF SW 0 H' -> 'CPR IF SW 0 L'
+  line 58: '-CPR IF SW 1 H' -> 'CPR IF SW 1 L'
+  line 59: '-CPR IF SW 2 H' -> 'CPR IF SW 2 L'
+
+NOTES FROM TRANSCRIPTION (7)
+  K38/K39/K40 T2 (M141 NAND) and K39 K1 (M141 AND-NOR) outputs are wired together onto K10 N2, each drawn with a pull-up resistor (open-collector wired-AND). The pull-up source is not shown on the print. dec-m's M141 gates use the shared symbols with ordinary 'out' pins; transcribed with WIREDAND.
+  K12 J1 and K12 P1 (M617) are drawn as bare stubs - unconnected inputs.
+  K12 L1/S1 form a set/reset latch: L1 ("CPR L MODE H") feeds S1's M1, S1 ("CPR 8 MODE H") feeds L1's K1.
+  L07 (M216 "CPR RUN") is drawn the dec-m way (U2 top, "1" on V2); outputs run off unnamed, so the implied names CPR RUN (1)H / (0)H are used.
+  L07 P2 is placed only to carry the common reset K2 (dec-m puts K2 in gate P2).
+  "-CPR IF SW n H" (K38-K40 U2) and "-MXF EA n H" (K39 M1/M2/V1) are printed with leading minus signs - complement signals made elsewhere.
+  K08 D1 is printed "CPT T5 RECYCLE (0)H"; EP12-0-RCL uses CPT T5 RECYCLE (1)H.
+
+SIGNALS COMING FROM OTHER SHEETS (52)
+  CPS FETCH (0)H
+  CPS FETCH B (1)H
+  CPS GNI H
+  CPT T5 RECYCLE (0)H
+  CPTP TP1 H
+  CPTP TP5 H
+  CSI (FILLS+EXAMS)H
+  CSI IF SW 0 H
+  CSI IF SW 1 H
+  CSI IF SW 2 H
+  CSI KEY E STOP H
+  CSI KEY F STOP H
+  CSI KEY IO PRESET H
+  CSI KEY LINC H
+  CSI KEY LINC L
+  CSI KEY SS L
+  CSI KEY STOP H
+  CST AUTO (0)H
+  CST AUTO RESTART H
+  CST DO (1)H
+  CST FILL STEP (0)H
+  CST IO PRESET L
+  CST MFTP2 L
+  CST MFTS0 H
+  INS IOT H
+  INS MSC H
+  INS N EQ 00 H
+  INS N EQ 01 H
+  INS N EQ 02 H
+  LIP PROGRESS (0)H
+  MCT PWR STOP L
+  MPG MEM EXTN PRESET L
+  MXF EA 0 H
+  MXF EA 0 L
+  MXF EA 1 H
+  MXF EA 1 L
+  MXF EA 2 H
+  MXF EA 2 L
+  PRA ADDRESS MATCH 0-1 H
+  PRB ADDRESS MATCH 2-3 H
+  PRB MB 03 (0)H
+  PRC ADDRESS MATCH 4-5 H
+  PRC MB 04 (0)H
+  PRC MB 05 (1)H
+  PRD ADDRESS MATCH 6-7 H
+  PRD MB 06 (1)H
+  PRD MB 07 (0)H
+  PRE ADDRESS MATCH 8-9 H
+  PRF ADDR MATCH 10-11 H
+  PRF MB 10 (1)H
+  SLA OPR2 H
+  TSS UF (0)H
+
+SIGNALS GENERATED HERE (20)
+  +3V K10U1 H
+  CPR 8 HALT L
+  CPR 8 MODE H
+  CPR ENABLE RUN H
+  CPR HALT H
+  CPR HALT L
+  CPR IF SW 0 L
+  CPR IF SW 1 L
+  CPR IF SW 2 L
+  CPR IOT 6141 H
+  CPR IOT 6141 L
+  CPR L HALT L
+  CPR L MODE H
+  CPR MATCH L
+  CPR RUN (0)H
+  CPR RUN (1)H
+  CPR SET MODE H
+  CPR SET RUN L
+  RES SET 8 MODE L
+  RES SET L MODE L
+

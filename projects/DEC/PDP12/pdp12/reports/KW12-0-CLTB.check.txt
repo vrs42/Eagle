@@ -1,0 +1,33 @@
+# check report for KW12-0-CLTB rev A
+gates: 9   parts: 6   nets: 16
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  M405 (F18) and the M719 decade counters (F20/F21/F22 CNT: TB x0-x3, decade count sequence 0110..1111,0000) are provisional parts. Each decade counts on H1; its A1 output (TB x3 (1)) fires a M304 one-shot whose L output returns to B1 and whose H output clocks the next decade.
+  F19 S1/V2 divide 400 kHz by 4. Their resets are the shared contact K2 (+3V D22U1 H), placed with F19 P2 on KW12-0-CLR. The print draws the resets as the right-side bubbles and the sets (R1, U2) as left-side bubbles.
+  The M304 timing contacts K2/L2/V1 are drawn unconnected. The print shows a spare +3V D22U1 H pull-up symbol; the D22 pull-ups are placed on KW12-0-CLR.
+
+SIGNALS COMING FROM OTHER SHEETS (1)
+  +3V D22U1 H
+
+SIGNALS GENERATED HERE (14)
+  CLTB 00 (0)H
+  CLTB 100 HERTZ H
+  CLTB 100 HERTZ L
+  CLTB 100K HERTZ (0)H
+  CLTB 100K HERTZ (1)H
+  CLTB 10K HERTZ H
+  CLTB 10K HERTZ L
+  CLTB 1K HERTZ H
+  CLTB 1K HERTZ L
+  CLTB 400K HERTZ H
+  CLTB 400K HERTZ L
+  CLTB TB 13 (1)H
+  CLTB TB 23 (1)H
+  CLTB TB 33 (1)H
+

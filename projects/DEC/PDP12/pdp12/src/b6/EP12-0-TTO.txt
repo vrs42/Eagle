@@ -1,0 +1,31 @@
+# Transcription of D-BS-EP12-0-TTO  "TTO TELETYPE TRANSMITTER"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 86
+# The M707 (M07/N07) is drawn with its internals; dec-m's M707 is one symbol whose pins are named by pad
+# (print M.. = pads A.., N.. = pads B..). The M452 clock (N08) is drawn with its internals in a dashed box.
+
+SHEET EP12-0-TTO - "TTO TELETYPE TRANSMITTER"
+SCALE 1.2
+
+PART M07 M707
+PART M08 M113
+PART N02 W076
+PART N08 M452
+
+GATE M07 G$1 @2500,1300 AE2="PRB MB 03 (0)H" AE1="PRC MB 04 (0)H" AF2="PRC MB 05 (0)H" AF1="PRD MB 06 (1)H" AH2="PRD MB 07 (0)H" AJ2="PRE MB 08 (0)H" BJ1="+3V NJ1 H" AN1="+3V M08U1 H" AS1="IOC IOP 4 H" AR1=NC AN2="+3V M08U1 H" AP2="PRC AC 04 (1)H" AR2="PRC AC 05 (1)H" AL2="PRD AC 06 (1)H" AM2="PRD AC 07 (1)H" AU2="PRE AC 08 (1)H" AS2="PRE AC 09 (1)H" AT2="PRF AC 10 (1)H" AU1="PRF AC 11 (1)H" AK2="TTO ENB (1)H" AK1="TTO ENB (1)H" AL1="TTO ENB (0)H" AH1="TTO ENB (0)H" AJ1=NC AD2=NC AV2="TTO MAGNET DRIVER H" BS2="+3V M08U1 H" BP2="-TTO CLOCK H" BR2=NC BP1=NC BN1="TTO OUT STOP 2 (0)H" BN2="TTO OUT STOP 2 (0)H" AD1=NC BH2="IOC IOP 1 H" BJ2="TTO SKIP L" BK2=NC BE2="IOC IO PRESET H" BF2="+3V M08U1 H" BD2="IOC IOP 2 H"
+GATE N08 G$1 @800,2300 K2="TTO CLOCK L" R2="TTO TTI CLOCK H" J2=$N08_J2 P2=$N08_J2 M2=NC N2=NC L2=NC
+GATE M08 F2 @2900,2300 D2="TTI SKIP L" E2="TTO SKIP L" F2=$M08_F2
+GATE M08 C1 @3400,2300 A1=$M08_F2 B1=$M08_F2 C1="TTO TT SKIP L"
+GATE M08 K1 @2900,2600 H1="TTI KEYBOARD FLAG (1)L" J1="TTO TPR FLG (1)L" K1=$M08_K1
+GATE M08 F1 @3400,2600 D1="RCA EN TT INT (0)H" E1=$M08_K1 F1="TTO TT INT L"
+GATE N02 H @4400,1300 H2="TTO MAGNET DRIVER H"
+
+WIRED "$M08_F2" : M08.A1 M08.B1
+
+NOTE The transmitter is one M707 drawn gate by gate; only lettered pins are module pins. All 39 signal pins of dec-m's M707 appear on this print.
+NOTE Backplane loops shown by labels: MK2 (TTO ENB 1 output) into MK1 (TTO ENB (1)H input of the stop logic); NN1 (OUT STOP 2 0 output) into NN2; ML1 (TTO ENB 0 output) taken as the MH1 input of the TTO = 0 gate (line drawn, label not printed).
+NOTE NP2 (FREQ DIV clock) is printed "-TTO CLOCK H" (renamed TTO CLOCK L, which the M452 drives on K2).
+NOTE The seventh input of the select gate is NJ1, printed "+3V NJ1 H". MR1 (the select-gate OR input pair) and the 1/0 test outputs MJ1, MD2, MD1, NR2, NP1, NK2 have no outside connection.
+NOTE W076 N02: "TTO MAGNET DRIVER H" is drawn between H2 and J2 (pencilled 6 and 7); dec-m's W076 has H but no J, so H2 is used. Pencilled notes mark the M707 MV2 output as a PNP open-collector driver.
+NOTE M08 F1 output is "TTO TT INT L"; another sheet uses "TTO TT INT L". M452 J2 and P2 are joined (880 Hz clock).
+NOTE No revision letter is printed in the title block.
+NOTE ERC pass: printed "TTO TT INT REQ L" -> TTO TT INT L (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).

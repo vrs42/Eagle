@@ -1,0 +1,92 @@
+# check report for TC12-0-LCS rev E
+gates: 37   parts: 17   nets: 77
+
+ERRORS (0)
+
+WARNINGS (1)
+  B29 M160 gate T2: input R2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (12)
+  line 26: '-LTC WRITE EN H' -> 'LTC WRITE EN L'
+  line 30: '-LCS CLR WRITE H' -> 'LCS CLR WRITE L'
+  line 35: '-LTP8 WRITE SEL L' -> 'LTP8 WRITE SEL H'
+  line 35: 'LCX MARK (0)L' -> 'LCX MARK (1)H'
+  line 36: 'LCS IDLE (1)L' -> 'LCS IDLE (0)H'
+  line 36: 'LCS SEARCH (1)L' -> 'LCS SEARCH (0)H'
+  line 38: '-LCS TAPE OK L' -> 'LCS TAPE OK H'
+  line 38: 'LCS WRITE CYCLE (0)L' -> 'LCS WRITE CYCLE (1)H'
+  line 54: '-LIN MTB H' -> 'LIN MTB L'
+  line 58: 'LCS BLOCK (1)L' -> 'LCS BLOCK (0)H'
+  line 65: 'LCS TURN ARND (1)L' -> 'LCS TURN ARND (0)H'
+  line 67: 'LCS CHK WRD (1)L' -> 'LCS CHK WRD (0)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  State changes on the trailing edge of the change state pulse (B30 F2).
+  The print draws the TURN ARND, CHK WRD, BLOCK, SEARCH, WRITE SYNC and WRITE flops upside down (outputs on the far pins); the 1/0 names follow the print.
+  A28 K2 (shared clear of A28 P2/S1/V2) is +3V A34V1 H on this print; it is placed with the A28 P2 gate.
+  B29 R2 (4th AND, 3rd input) is drawn with no signal. B30 E2 and D2 are strapped together as drawn.
+  LCS WRITE (1)H / (0)H are named after the flop (the print leaves V1/V2 unlabeled).
+
+SIGNALS COMING FROM OTHER SHEETS (30)
+  LCX MARK (1)H
+  LGP GP EQ GPC (1)H
+  LIN I (0)H
+  LIN I (1)H
+  LIN MTB H
+  LIN MTB L
+  LIN TAC EQ (7777*FWD)L
+  LIN TAC EQ 7777 H
+  LIN WRC L
+  LIN WRG L
+  LIN WRI L
+  LIP IN PROGRESS (0)H
+  LIP IN PROGRESS (1)H
+  LIP MTP SETUP L
+  LIP TAPE PRESET L
+  LRL (BM*SEARCH)H
+  LTC B UNIT SEL H
+  LTC WRITE EN L
+  LTMR IOT 6152 H
+  LTP8 WRITE SEL H
+  LTS TTS 01 (1)H
+  LTT CLOSE WINDOW L
+  LTT TP1 H
+  LTT TP2 H
+  LTT TP3 H
+  LWN BM H
+  LWN CM H
+  LWN CM L
+  LWN FM H
+  PRE AC 08 (1)H
+
+SIGNALS GENERATED HERE (29)
+  +3V A34V1 H
+  LCS (CM*BLOCK)H
+  LCS (CM*CHK WRD)H
+  LCS (MTB*BM*SEARCH)L
+  LCS BLOCK (0)H
+  LCS BLOCK (1)H
+  LCS CHK WRD (0)H
+  LCS CHK WRD (1)H
+  LCS CLR WRITE L
+  LCS IDLE (0)H
+  LCS IDLE (1)H
+  LCS MTP END H
+  LCS SEARCH (0)H
+  LCS SEARCH (1)H
+  LCS SET TURN ARND L
+  LCS TA CHANGE STATE L
+  LCS TAPE GO H
+  LCS TAPE GO L
+  LCS TAPE OK H
+  LCS TAPE OK L
+  LCS TURN ARND (0)H
+  LCS TURN ARND (1)H
+  LCS WRI TAPE H
+  LCS WRITE (0)H
+  LCS WRITE (1)H
+  LCS WRITE CYCLE (0)H
+  LCS WRITE CYCLE (1)H
+  LCS WRITE SYNC (0)H
+  LCS WRITE SYNC (1)H
+

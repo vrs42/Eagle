@@ -1,0 +1,187 @@
+# check report for EP12-0-INS rev H
+gates: 35   parts: 16   nets: 167
+
+ERRORS (0)
+
+WARNINGS (0)
+
+NOTES FROM TRANSCRIPTION (11)
+  "+3V J33U1 H" is the M113 J33 pin U1 pull-up, used as a logic-1 source; J33 U1 is placed so the net has its source.
+  M161 U1 (the 2^3 input) is drawn grounded on all seven decoders; transcribed as GND.
+  J36 output 6 printed "INS 8IOT L/H"; H14 T2 input printed "INS 8 IOT H". Transcribed as INS 8 IOT for both.
+  J33 E1 printed "-INS N EQ 00 H" with a leading dash; taken as INS N EQ 00 H (it is the B EQ 0 term this gate needs).
+  J32 D2 printed "INR IR 05 (0)" with no H; transcribed as INR IR 05 (0)H.
+  J32 H2 printed faintly "RCD SAVE PC (1)H" - probably a later addition (rev H); the polarity digit is hard to read.
+  J33 F2 output printed "INS (LJMP*-XEQ 0) L"; transcribed as INS (LJMP*-X EQ 0) L.
+  J33 S1 output is printed without parentheses ("INS I EQ 0 * B EQ 0 L") while H34 B1 is "INS (I EQ 0*B EQ 0) H"; both kept as printed.
+  L15 S1 output really reads "INS B MSC H" (B, not 8 - compare INS 8 OPR).
+  K29 U1 output printed "INS TAPE TRAP L" running into the J33 pin label P2.
+  dec-m M161 symbol lists outputs 0 at top to 9 at bottom; DEC draws 9 at top. Inputs match DEC order.
+
+SIGNALS COMING FROM OTHER SHEETS (28)
+  CPR 8 MODE H
+  CPR L MODE H
+  CPS EN TRAP (1)H
+  CPS EXECUTE (1)H
+  INR IR 00 (0)H
+  INR IR 00 (1)H
+  INR IR 01 (0)H
+  INR IR 01 (1)H
+  INR IR 02 (0)H
+  INR IR 02 (1)H
+  INR IR 03 (0)H
+  INR IR 03 (1)H
+  INR IR 04 (0)H
+  INR IR 04 (1)H
+  INR IR 05 (0)H
+  INR IR 05 (1)H
+  INR IR 06 (0)H
+  INR IR 06 (1)H
+  INR IR 07 (0)H
+  INR IR 07 B (1)H
+  INR IR 08 (0)H
+  INR IR 08 (1)H
+  INR IR 09 (1)H
+  INR IR 10 (1)H
+  INR IR 11 (1)H
+  RCD EN T TRAP (1)H
+  RCD SAVE PC (1)H
+  TSS UF (0)H
+
+SIGNALS GENERATED HERE (135)
+  +3V J33U1 H
+  INS (I EQ 0*B EQ 0)H
+  INS (I EQ 1*B EQ 0)L
+  INS (L INDEX*B EQ 0)L
+  INS (LJMP*-X EQ 0)L
+  INS (LJMP*X EQ 0)L
+  INS 8 IOT H
+  INS 8 IOT L
+  INS 8 JMP H
+  INS 8 JMP L
+  INS 8 OPR H
+  INS 8 OPR L
+  INS ADA H
+  INS ADA L
+  INS ADD L
+  INS ADM H
+  INS ADM L
+  INS AND H
+  INS AND L
+  INS B MSC H
+  INS BCL H
+  INS BCL L
+  INS BCO H
+  INS BCO L
+  INS BSE H
+  INS BSE L
+  INS DCA H
+  INS DCA L
+  INS DIS H
+  INS DIS L
+  INS DSC H
+  INS DSC L
+  INS EXC H
+  INS EXC L
+  INS I EQ 0*B EQ 0 L
+  INS INDEX CLASS L H
+  INS INDEX CLASS L L
+  INS IOT H
+  INS ISZ H
+  INS ISZ L
+  INS JMS H
+  INS JMS L
+  INS LAM H
+  INS LAM L
+  INS LDA H
+  INS LDA L
+  INS LDF H
+  INS LDF L
+  INS LDH H
+  INS LDH L
+  INS LIF H
+  INS LIF L
+  INS LINC INDIR H
+  INS LJMP H
+  INS LJMP L
+  INS LOPR H
+  INS LOPR L
+  INS MSC H
+  INS MSC L
+  INS MTP H
+  INS MTP L
+  INS MUL H
+  INS MUL L
+  INS N EQ 00 H
+  INS N EQ 00 L
+  INS N EQ 01 H
+  INS N EQ 01 L
+  INS N EQ 02 H
+  INS N EQ 02 L
+  INS N EQ 03 H
+  INS N EQ 03 L
+  INS N EQ 04 H
+  INS N EQ 04 L
+  INS N EQ 05 H
+  INS N EQ 05 L
+  INS N EQ 06 H
+  INS N EQ 06 L
+  INS N EQ 07 H
+  INS N EQ 07 L
+  INS N EQ 10 H
+  INS N EQ 10 L
+  INS N EQ 11 H
+  INS N EQ 11 L
+  INS N EQ 12 H
+  INS N EQ 12 L
+  INS N EQ 13 H
+  INS N EQ 13 L
+  INS N EQ 14 H
+  INS N EQ 14 L
+  INS N EQ 15 H
+  INS N EQ 15 L
+  INS N EQ 16 H
+  INS N EQ 16 L
+  INS N EQ 17 H
+  INS N EQ 17 L
+  INS NO INST 1 H
+  INS NO INST 1 L
+  INS NO INST 2 H
+  INS NO INST 2 L
+  INS NO INST H
+  INS NO INST L
+  INS PRE MTP H
+  INS PRE MTP L
+  INS ROL H
+  INS ROL L
+  INS ROR H
+  INS ROR L
+  INS SAE H
+  INS SAE L
+  INS SAM H
+  INS SAM L
+  INS SCR H
+  INS SCR L
+  INS SET H
+  INS SET L
+  INS SGRP H
+  INS SGRP L
+  INS SHD H
+  INS SHD L
+  INS SKP H
+  INS SKP L
+  INS SRO H
+  INS SRO L
+  INS STA H
+  INS STA L
+  INS STC L
+  INS STH H
+  INS STH L
+  INS SXL H
+  INS SXL L
+  INS TAD H
+  INS TAD L
+  INS TAPE TRAP L
+  INS XSK H
+  INS XSK L
+

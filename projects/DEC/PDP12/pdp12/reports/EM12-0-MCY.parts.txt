@@ -1,0 +1,8 @@
+# parts list for EM12-0-MCY
+# slot module  gates used  |  spare gates
+C02  G221   G$1                            | 
+C03  G221   G$1                            | 
+D07  G221   G$1                            | 
+D08  G221   G$1                            | 
+CD06 G610   G$2                            | 
+CD04 G610   G$1                            | 

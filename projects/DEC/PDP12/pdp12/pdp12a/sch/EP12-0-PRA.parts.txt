@@ -1,0 +1,5 @@
+# parts list for EP12-0-PRA
+# slot module  gates used  |  spare gates
+H15  M221   HD1 HV2 HA1 HS1 JB1 JF1 HB2 JN2 JE2 JR2 JJ2 JU2 JS2 | HP2 JH2
+H13  M160   V2                             | R1 T2
+J14  M627   V2 U1 J2 P2 L1 S1              | E1

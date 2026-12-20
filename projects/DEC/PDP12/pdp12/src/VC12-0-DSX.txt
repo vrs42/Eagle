@@ -1,0 +1,40 @@
+# Transcription of D-BS-VC12-0-DSX rev F  "DSX HORIZONTAL D-A"  (VC12 scope display)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 153
+
+SHEET VC12-0-DSX F "DSX HORIZONTAL D-A"
+SCALE 1.2
+
+PART EF37 A615
+PART F38 W028
+PART F39 W028
+
+# ---- A615 horizontal D/A (E/F37) ----
+GATE EF37 DA @1900,600  BS2="PRA MB 00 (1)H" BT2="DSC LD HORZ H" AN2="PRB MB 03 (1)H" AP1="PRC MB 04 (1)H" AU1="PRC MB 05 (1)H" AV1="PRD MB 06 (1)H" AU2="PRD MB 07 (1)L" BE1="PRE MB 08 (1)L" BJ1="PRE MB 09 (1)L" BL1="PRF MB 10 (1)L" BE2="PRF MB 11 (1)L" BD2="DSC LD HORZ H" AV2="+3V B35U1 H" BK1="+3V B35U1 H" AP2=$DSX_H7 AT2=$DSX_H7 AR2=$DSX_H8 BF1=$DSX_H8 BM2="DSC SHFT H" BL2="DSC INITIALIZE L" BP2="+3V B35U1 H" BJ2="DSC HA 10 H" BK2="+3V B35U1 H" BH2="DSC INITIALIZE L" AD2="+15V HQ" AE2="-15V HQ" AF2="HQ GND 37" AJ2="DSX X OUT L" AH2="DSX X DEF L" BU2="DSX CHAN (1)H" BV2="DSX CHAN (0)H" BR2="DSX HA 9 (1)H" BN2="DSX HA 9 (0)H" BF2="DSX HA 10 (0)H"
+
+# ---- scope cable (W028 F38/F39) ----
+GATE F38 D @3300,1900  D2="DSX CHAN (0)H"
+GATE F38 E @3300,1960  E2="DSX X OUT L"
+GATE F38 H @3300,2020  H2="HQ GND 37"
+GATE F38 K @3300,2080  K2="DSC Z DRIVER H"
+GATE F38 M @3300,2140  M2="DSY Y OUT L"
+GATE F38 P @3300,2200  P2="HQ GND 36"
+GATE F38 S @3300,2260  S2="COL RED L"
+GATE F38 T @3300,2320  T2=GND
+GATE F38 V @3300,2380  V2="DSC 503 INTEN L"
+GATE F39 D @4000,1900  D2="DSX CHAN (0)H"
+GATE F39 E @4000,1960  E2="DSX X OUT L"
+GATE F39 H @4000,2020  H2="HQ GND 37"
+GATE F39 K @4000,2080  K2="DSC Z DRIVER H"
+GATE F39 M @4000,2140  M2="DSY Y OUT L"
+GATE F39 P @4000,2200  P2="HQ GND 36"
+GATE F39 S @4000,2260  S2="COL RED L"
+GATE F39 T @4000,2320  T2=GND
+GATE F39 V @4000,2380  V2="DSC 503 INTEN L"
+
+NOTE A615 (E/F37) has no module print; it is placed as one provisional block. Contacts on the E row are the A side (AX), on the F row the B side (BX). H3-H11 are the input register, CHAN the channel flop, HA9/HA10 toggle flops; all ladder outputs sum into OUTPUT (EJ2) and, through a resistor, EH2.
+NOTE Bits 7 and 8 reach the ladder through EP2/ER2, jumpered here to their 0 outputs ET2/FF1. The clears EV2 and FK1 are tied to +3V; the print shows +3V with no source, so +3V B35U1 H (VC12-0-DSI) is used.
+NOTE HQ power for this module and E/F36 comes from the HQ supply on AD12-0-YAD.
+NOTE Scope cable: W028 F38 and F39 are drawn wired in parallel, both carried here. The print offers a G783 cable assembly as an alternative (A1-V1: DSX CHAN (0)H, DSC Z DRIVER L, HQ GND 37, DSX X DEF L, HQ GND 36, DSY Y DEF L, COL RED L, DSC 503 INTEN L); it is not placed.
+NOTE S2 carries COL RED L (VC12-C) or S611 INT H; V2 carries DSC 503 INTEN L or ERASE DONE.
+NOTE HA9 C is printed DSC SHIFT H; the driver (VC12-0-DSC, D37 N1) spelling DSC SHFT H is used.
+NOTE On the owner's machine the cable D2 is wired to F37 U2 (DSX CHAN (1)H), as on rev C, not (0)H as printed here (hardware check 2026-12-14 (owner)).

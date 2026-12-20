@@ -1,0 +1,10 @@
+# parts list for EP12-0-SKL
+# slot module  gates used  |  spare gates
+H32  M112   K1                             | C1 F1 F2 K2 N1 N2 S1 S2 V2
+K31  M160   R1                             | V2 T2
+K33  M113   K1                             | C1 F1 F2 K2 N1 N2 S1 S2 V2
+K34  M111   N2                             | B1 D2 E1 H1 F2 K1 J2 M1 L2 P1 S1 R2 U1 T2 V2
+K35  M115   N1 U1                          | D1 J1 H2 M2 S2 V1
+K38  M141   K1 A1 B1                       | 
+K39  M141   B1 A1                          | 
+K40  M141   K1 B1 A1                       | 

@@ -1,0 +1,98 @@
+# check report for EP12-0-IOC rev H
+gates: 41   parts: 19   nets: 85
+
+ERRORS (0)
+
+WARNINGS (4)
+  J10 M112 gate K1: input J1 unconnected (NC on print)
+  net 'IOC H03 V2': name does not end in H or L
+  net 'IOC H04 M2': name does not end in H or L
+  net 'IOC H04 V2': name does not end in H or L
+
+NOTES FROM TRANSCRIPTION (8)
+  M216 modes: K11 P2/S1/V2/E1/L1/H2 and J12 L1 are drawn inverted (D input bubbled, "1" on dec-m's 0 pin, top set bubble = dec-m's R); J03 E1 ("IOC IOP 2") is drawn the dec-m way. Implied names follow the print. The flip-flops labelled "IOC IOP FF 1", "IOC IOP 2", "IOC IOP 3" take the names IOC IOP 1/2/3, which is how the sheet's own inputs (J05 T2-V2, K04 E2/K2/P2) refer to them.
+  The OR gate making IOC IO PRESET H is labelled "M113 K14" (last digit faint, reads like "K1+").
+  K12 B1-D1 are tied to "+3V K21U1 H" as printed. K21 is an M160 on EP12-0-RCD, which has no pull-up, so this name is suspect (no part placed).
+  J10 K1 input J1 is drawn as a bare lead with no connection (transcribed as unconnected) - worth checking against the module wiring.
+  J12 L1's shared top pin A1 ("+3V J06U1 H") belongs to dec-m gate J12 E1, which EP12-0-CPT places; not repeated here.
+  J03 E1 is the real "IOC IOP 2" flip-flop; EP12-0-CPT places a J03 E1 stub for its shared A1 = IOC IO PRESET L, which matches this sheet.
+  M310 delay taps are drawn as jumper points; only H04 M2 (to H04 H1, IOC OFF IOP) and the line ends V2 are connected. Tap nets are named "IOC <slot> <tap>" and joined by labels.
+  K11 H2 (IOP SAMPLE) D input E2 is tied to ground.
+
+SIGNALS COMING FROM OTHER SHEETS (34)
+  +3V K21U1 H
+  CPS BREAK (1)H
+  CPS BREAK SET L
+  CPS FETCH (1)L
+  CPS INTER (1)L
+  CPS WC (1)L
+  CPT IOT PAUSE (0)L
+  CPT IOT PAUSE (1)H
+  CPT TS1 (1)L
+  CPTP TP1 H
+  CPTP TP2 L
+  CPTP TP3 H
+  CPTP TP4 H
+  CPTP TP5 H
+  CST IO PRESET H
+  CST IO PRESET L
+  INS IOT H
+  IOB INCREMENT MB H
+  IOC INT EN (0)L
+  IOC INT EN (1)L
+  MPG INT INHIBIT (0)L
+  PRA CARRY 00 H
+  PRB MB 03 (0)H
+  PRC MB 04 (0)H
+  PRC MB 05 (0)H
+  PRD AC 07 (1)H
+  PRD MB 06 (0)H
+  PRD MB 07 (0)H
+  PRE MB 08 (0)H
+  PRE MB 09 (1)H
+  PRF MB 10 (1)H
+  PRF MB 11 (1)H
+  PRF MB 11 (1)L
+  RCL LOAD MSC 4 H
+
+SIGNALS GENERATED HERE (39)
+  +3V K05V1 H
+  IOC ADD ACCEPTED (0)H
+  IOC ADD ACCEPTED (1)H
+  IOC H03 V2
+  IOC H04 M2
+  IOC H04 V2
+  IOC INT DELAY (0)H
+  IOC INT DELAY (1)H
+  IOC INT EN (0)H
+  IOC INT EN (1)H
+  IOC IO CLOCK H
+  IOC IO PRESET H
+  IOC IO PRESET L
+  IOC IO STROBE H
+  IOC IO STROBE L
+  IOC IOP 1 (0)H
+  IOC IOP 1 (1)H
+  IOC IOP 1 H
+  IOC IOP 1 L
+  IOC IOP 2 (0)H
+  IOC IOP 2 (1)H
+  IOC IOP 2 H
+  IOC IOP 2 L
+  IOC IOP 3 (0)H
+  IOC IOP 3 (1)H
+  IOC IOP 4 H
+  IOC IOP 4 L
+  IOC IOP SAMPLE (0)H
+  IOC IOP SAMPLE (1)H
+  IOC IOP SHIFT H
+  IOC IOP SHIFT L
+  IOC MSC PRESET L
+  IOC OFF IOP H
+  IOC OFF SAMPLE L
+  IOC PROC IOT L
+  IOC START IO TIME H
+  IOC START IO TIME L
+  IOC WC OVERFLOW (0)H
+  IOC WC OVERFLOW (1)H
+

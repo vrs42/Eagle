@@ -1,0 +1,37 @@
+# check report for MC12-0-MXI rev A
+gates: 54   parts: 7   nets: 65
+
+ERRORS (0)
+
+WARNINGS (2)
+  net '-30V': name does not end in H or L
+  net '-6V': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  W025 cables A12 (drivers 0-5) and B12 (drivers 6-11) are one two-slot part, AB12, as on MCS: A12 contacts are the A-prefixed pads, B12 the B-prefixed.
+  The supply lines are printed MEMORY SUPPLY +4..+6 and -4..-6: G805 taps bussed together at the source, so -6V (+n) and -30V (-n) as on MCS.
+  Each G624 holds four current resistors and a capacitor from SUPPLY +n (H2) to ground (E2); the print draws the capacitor on H2/E2 (MCS: V2/C2).
+  The title block names the sheet MXI INHIBIT DRIVERS.
+
+SIGNALS COMING FROM OTHER SHEETS (15)
+  -30V
+  MCT B FIELD (1)H
+  MCT B INHIBIT H
+  PRA MB 00 (0)H
+  PRA MB 01 (0)H
+  PRB MB 02 (0)H
+  PRB MB 03 (0)H
+  PRC MB 04 (0)H
+  PRC MB 05 (0)H
+  PRD MB 06 (0)H
+  PRD MB 07 (0)H
+  PRE MB 08 (0)H
+  PRE MB 09 (0)H
+  PRF MB 10 (0)H
+  PRF MB 11 (0)H
+
+SIGNALS GENERATED HERE (1)
+  -6V
+

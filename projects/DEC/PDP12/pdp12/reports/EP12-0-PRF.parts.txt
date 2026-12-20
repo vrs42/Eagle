@@ -1,0 +1,4 @@
+# parts list for EP12-0-PRF
+# slot module  gates used  |  spare gates
+H20  M221   JT2 HP2 HH2 HD1 HA1 HS1 JB1 JF1 HB2 JV2 JH2 HK2 HV2 JN2 JE2 JR2 JJ2 JU2 JS2 | 
+K28  M113   F1                             | C1 F2 K1 K2 N1 N2 S1 S2 V2

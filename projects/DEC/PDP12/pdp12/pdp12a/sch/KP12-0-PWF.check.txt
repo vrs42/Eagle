@@ -1,0 +1,34 @@
+# check report for KP12-0-PWF rev -
+gates: 3   parts: 3   nets: 16
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 12: '-MCT SHUTDOWN H' -> 'MCT SHUTDOWN L'
+  line 12: '-CST IO PRESET H' -> 'CST IO PRESET L'
+
+NOTES FROM TRANSCRIPTION (2)
+  The M703 (F03) is drawn as its internal logic: PWR LOW flip-flop (set by -MCT SHUTDOWN H on U2, cleared by -CST IO PRESET H on S2), 1 ms delays, a 200 ms delay with an enable/disable switch on the module, and the device-code skip gate (MB 03-08, IOP 2 through M111 A35 L2, and PWR LOW (1)). It is placed as dec-m's M703 by contact.
+  The PWR LOW (0)H output is drawn with a pull-up "M113 B16 U1"; B16 U1 is used on TC12-0-LTRA/LTRB as the +3V B16U1 H source, so that pull-up is not placed (the two prints disagree on that contact). PWF PWR SKIP L is pulled up by M113 J25 U1. No revision letter is printed.
+
+SIGNALS COMING FROM OTHER SHEETS (9)
+  CST IO PRESET L
+  IOC IOP 2 L
+  MCT SHUTDOWN L
+  PRB MB 03 (0)H
+  PRC MB 04 (0)H
+  PRC MB 05 (1)H
+  PRD MB 06 (0)H
+  PRD MB 07 (0)H
+  PRE MB 08 (0)H
+
+SIGNALS GENERATED HERE (6)
+  PWF PWR LOW (0)H
+  PWF PWR LOW (1)H
+  PWF PWR SKIP L
+  PWF RESTART H
+  PWF RESTART L
+  PWF STOP OK H
+

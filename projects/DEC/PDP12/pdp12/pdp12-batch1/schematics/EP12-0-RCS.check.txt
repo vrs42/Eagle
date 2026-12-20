@@ -1,0 +1,63 @@
+# check report for EP12-0-RCS rev B
+gates: 14   parts: 6   nets: 44
+
+ERRORS (0)
+
+WARNINGS (0)
+
+NOTES FROM TRANSCRIPTION (7)
+  Faint print; several lines are broken or dotted on the scan.
+  J23 R1 has its own short vertical down to "EAEC R SHIFT EN L", separate from the long vertical "EAEC R SH EN L" that feeds F1 J1 K1 M1. Kept as two names as printed; they may be the same signal.
+  J23 P1: the line from J24 P2 ("RCS (SRO+OPR) SHIFT R L") fades out just short of P1; taken as connected (the shift-right OR needs it).
+  J24 S1 output printed "RCS (OPR+RDL) SH L L"; transcribed as (OPR+ROL) - the gate decodes INS ROL H, and H28 T2 reads "-RCS (OPR+ROL) SH L H".
+  K23 L1 output printed "RCS EN MQ SH LEFT" with no polarity; transcribed as H (like the other enables on this sheet).
+  K23 F1/H1/J1 tied to "EAES EA MQ L 1 L"; K1 is "EAES EA MQ SH L 2 L" - the first is probably "EAES EA MQ SH L 1 L" misprinted.
+  J23 N1 label printed faintly "?RG L SH RIGHT L"; read as PRG L SH RIGHT L (cf. H28 P1 "-PRG L SH RIGHT H").
+
+SIGNALS COMING FROM OTHER SHEETS (30)
+  -EAEC R SH EN H
+  -EAEC SH L EN H
+  -PRG L SH RIGHT H
+  -RCC EN LSW H
+  -RCS (OPR+ROL) SH L H
+  -RCS (SRO+OPR) SH R H
+  -RCS SET SH R H
+  CPR L MODE H
+  CPT TS5 B (1)H
+  EAEC R SH EN L
+  EAEC R SHIFT EN L
+  EAEC SH L EN L
+  EAES AC TO MQ EN L
+  EAES EA MQ L 1 L
+  EAES EA MQ SH L 2 L
+  INS MUL H
+  INS ROL H
+  INS SRO H
+  PRA AC 00 (0)H
+  PRA AC 00 (1)H
+  PRE MB 05 (1)H
+  PRE MB 08 (1)H
+  PRG EN AC TO MQ L
+  PRG L SH RIGHT L
+  RCC EN MQ H
+  SLA (ROR+SCR)H
+  SLA EX TS3 H
+  SLA EX TS4 H
+  SLA MUL ADD H
+  SLA OPR SHIFT EN H
+
+SIGNALS GENERATED HERE (13)
+  RCS (OPR+ROL) SH L L
+  RCS (SRO+OPR) SHIFT R L
+  RCS EN -AC TO MQ H
+  RCS EN AC TO MQ H
+  RCS EN MQ SH LEFT H
+  RCS EN MQ SH RIGHT H
+  RCS EN NO SHIFT H
+  RCS EN SHIFT LEFT H
+  RCS EN SHIFT RIGHT H
+  RCS L SH RIGHT L
+  RCS MUL AC TO MQ L
+  RCS MUL COM AC TO MQ L
+  RCS SET SH R L
+

@@ -1,0 +1,55 @@
+# check report for KW12-0-CLEA rev D
+gates: 11   parts: 5   nets: 29
+
+ERRORS (0)
+
+WARNINGS (6)
+  net 'CLEA EXT IN HI': name does not end in H or L
+  net 'CLEA EXT IN LO': name does not end in H or L
+  net 'CLEA EXT THR': name does not end in H or L
+  net '+15V HQ': name does not end in H or L
+  net '-15V HQ': name does not end in H or L
+  net 'HQ GND': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (3)
+  line 23: '-CLEA EXT RATE H' -> 'CLEA EXT RATE L'
+  line 26: 'CLR RATE 0 (0)L' -> 'CLR RATE 0 (1)H'
+  line 26: 'CLR RATE 1 (0)L' -> 'CLR RATE 1 (1)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  M719 (F20) has no module print; the channel logic drawn on the print (input, pre-event, event, enable-input and enable-event-interrupt flops and their gating) is placed as the provisional M719 CH section, contacts labelled by function. Outputs without a contact on the print (e.g. the (1) sides of the flops) are internal.
+  M503 (F23) is placed as provisional Schmitt-trigger (ST1) and pulse-amplifier (PA1) sections. The ST output is jumpered to the PA input on the backplane; the PA low output drives the channel input F1. The cable contacts are named CLEA EXT IN HI/IN -/THR here.
+  Here L2 is CLEA STROBE EVENT 1 L; the count-to-buffer gating is completed outside the M719 (M111 D21, M103 D25 N1) with the external-rate select. The event flop is labelled "CLEA EVENT 3" on the print; it is the channel 1 event flop (CLEA EVENT 1, as used on KW12-0-CLIO). Supplies printed E2 +15 HQ, D2 -15 HQ here; CLEB/CLEC print D2 +15V HQ, E2 -15V HQ, which is used.
+  rev D: M503 F23 inputs swapped relative to rev E: H1 takes G783 B1 and H2 takes A1.
+
+SIGNALS COMING FROM OTHER SHEETS (13)
+  CLC CLOCK PRESET H
+  CLC CLR STATUS L
+  CLC LD CTRL 1 H
+  CLC LD CTRL 2 H
+  CLC STROBE EVENTS H
+  CLC SYNC STROBE 1 H
+  CLEA EXT IN HI
+  CLEA EXT IN LO
+  CLEA EXT THR
+  CLR RATE 0 (1)H
+  CLR RATE 1 (1)H
+  PRD AC 06 (1)H
+  PRD AC 07 (1)H
+
+SIGNALS GENERATED HERE (14)
+  +15V HQ
+  -15V HQ
+  CLEA CNT TO BUF L
+  CLEA EN EV 1 INT (1)H
+  CLEA EN INPUT 1 (0)H
+  CLEA EVENT 1 (0)H
+  CLEA EXT RATE L
+  CLEA INPUT 1 (0)H
+  CLEA INT REQ L
+  CLEA PA OUT L
+  CLEA PRE EVENT 1 (0)H
+  CLEA ST OUT H
+  CLEA STROBE EVENT 1 L
+  HQ GND
+

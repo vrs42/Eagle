@@ -1,0 +1,28 @@
+# Transcription of D-BS-MC12-0-MXX rev B  "MXX X AXIS SELECTION"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 114
+# MC12 field 1: the same circuit as EM12 MCX, enabled by MCT B FIELD (1)H.
+# G221 memory selectors driving the X lines of the core stack through its two connectors: G611 (C13/D13, part CD13)
+# and G610 (C11/D11, part CD11). The 8x8 diode/winding matrix belongs to the stack and is not drawn (as on the PDP-8/I set).
+
+SHEET MC12-0-MXX B "X AXIS SELECTION"
+SCALE 1.2
+
+PART C15 G221
+PART C14 G221
+PART D09 G221
+PART D10 G221
+PART CD13 G610 G611
+PART CD11 G610
+
+# ---- X source switches (MA 00-02) ----
+GATE C14 G$1 @900,600  D2="MCT B FIELD (1)H" E2="PRA MA 00 (1)H" F2="PRB MA 02 (1)H" H2="PRA MA 01 (1)H" T2="MCT X R/W SOURCE" V2="MCT NEG CLAMP H" R2=$C14_R2 S2=$C14_S2 N2=$C14_N2 P2=$C14_P2 L2=$C14_L2 M2=$C14_M2 J2=$C14_J2 K2=$C14_K2
+GATE C15 G$1 @900,1350  D2="MCT B FIELD (1)H" E2="PRA MA 00 (0)H" F2="PRB MA 02 (1)H" H2="PRA MA 01 (1)H" T2="MCT X R/W SOURCE" V2="MCT NEG CLAMP H" R2=$C15_R2 S2=$C15_S2 N2=$C15_N2 P2=$C15_P2 L2=$C15_L2 M2=$C15_M2 J2=$C15_J2 K2=$C15_K2
+GATE CD13 G$1 @1750,1030  AV2=$C14_R2 AU2=$C14_S2 AT2=$C14_N2 AS2=$C14_P2 AR2=$C14_L2 AP2=$C14_M2 AN2=$C14_J2 AM2=$C14_K2 AL2=$C15_R2 AK2=$C15_S2 AJ2=$C15_N2 AH2=$C15_P2 AF2=$C15_L2 AE2=$C15_M2 AD2=$C15_J2 AC2=$C15_K2
+
+# ---- X return switches (MA 03-05) ----
+GATE D09 G$1 @1880,2450 MR90  D2="MCT B FIELD (1)H" E2="PRB MA 03 (0)H" F2="PRC MA 05 (1)H" H2="PRC MA 04 (1)H" T2="MCT X R/W RETURN" V2="MCT NEG CLAMP H" K2=$D09_K2 J2=$D09_J2 M2=$D09_M2 L2=$D09_L2 P2=$D09_P2 N2=$D09_N2 S2=$D09_S2 R2=$D09_R2
+GATE D10 G$1 @2560,2450 MR90  D2="MCT B FIELD (1)H" E2="PRB MA 03 (1)H" F2="PRC MA 05 (1)H" H2="PRC MA 04 (1)H" T2="MCT X R/W RETURN" V2="MCT NEG CLAMP H" K2=$D10_K2 J2=$D10_J2 M2=$D10_M2 L2=$D10_L2 P2=$D10_P2 N2=$D10_N2 S2=$D10_S2 R2=$D10_R2
+GATE CD11 G$2 @2220,1880  BC2=$D09_K2 BD2=$D09_J2 BE2=$D09_M2 BF2=$D09_L2 BH2=$D09_P2 BJ2=$D09_N2 BK2=$D09_S2 BL2=$D09_R2 BM2=$D10_K2 BN2=$D10_J2 BP2=$D10_M2 BR2=$D10_L2 BS2=$D10_P2 BT2=$D10_N2 BU2=$D10_S2 BV2=$D10_R2
+
+NOTE Core memory stack: the 64 X crosspoints (diode pairs and windings 00-77) between CD13 and CD11 are in the stack and are not transcribed.
+NOTE Two-slot parts are named after both rows (CD13, CD11). Print contacts CC2..CV2 are the A-prefixed pads, DC2..DV2 the B-prefixed ones.

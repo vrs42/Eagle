@@ -1,0 +1,7 @@
+# parts list for KW12-0-CLEA
+# slot module  gates used  |  spare gates
+F25  G783   B1 A1 L1 C2                    | 
+F23  M503   ST1 PA1 HQ                     | ST2 PA2 REF
+F20  M719   CH                             | CNT E1 D2 T2 M2
+D21  M111   F2                             | B1 D2 E1 H1 K1 J2 M1 L2 P1 N2 S1 R2 U1 T2 V2
+D25  M103   K1 N1                          | V2

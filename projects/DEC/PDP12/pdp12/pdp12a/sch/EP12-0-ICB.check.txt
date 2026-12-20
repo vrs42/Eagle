@@ -1,0 +1,166 @@
+# check report for EP12-0-ICB rev E
+gates: 145   parts: 11   nets: 145
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (6)
+  Print note: if an FPP12 is not used, add a ground wire N16 V2 to N19 T1; if the FPP12 is added to the bus, the ground must be removed.
+  Print note (N24): place an M906 cable terminator at the end of this bus when using an MM8I, and add +5V to that module slot (A32A2 or D32A2).
+  N13 carries IOB XL 00-07 and 10-13 (octal numbering, as printed).
+  N23 D2 and N24 T2 are drawn with a line but no signal name; left unconnected.
+  Pencilled notes beside N23 ("PRA -> PRB 470 ohm") and N24 P2/S2 ("CPTP", "CPT") are not transcribed.
+  rev E: same connections as rev H (rev H adds the M906 terminator note for MM8I). A pencilled INS IOT H beside N13 S2 is not transcribed.
+
+SIGNALS COMING FROM OTHER SHEETS (145)
+  EXT 3 CYCLE L
+  EXT AC CLEAR BUS L
+  EXT BREAK RQST L
+  EXT DATA 00 L
+  EXT DATA 01 L
+  EXT DATA 02 L
+  EXT DATA 03 L
+  EXT DATA 04 L
+  EXT DATA 05 L
+  EXT DATA 06 L
+  EXT DATA 07 L
+  EXT DATA 08 L
+  EXT DATA 09 L
+  EXT DATA 10 L
+  EXT DATA 11 L
+  EXT DATA ADD 00 L
+  EXT DATA ADD 01 L
+  EXT DATA ADD 02 L
+  EXT DATA ADD 03 L
+  EXT DATA ADD 04 L
+  EXT DATA ADD 05 L
+  EXT DATA ADD 06 L
+  EXT DATA ADD 07 L
+  EXT DATA ADD 08 L
+  EXT DATA ADD 09 L
+  EXT DATA ADD 10 L
+  EXT DATA ADD 11 L
+  EXT ENAB INT PAUSE H
+  EXT EXT DATA ADD 00 L
+  EXT EXT DATA ADD 01 L
+  EXT EXT DATA ADD 02 L
+  EXT INCREMENT MB L
+  EXT INT RQST BUS L
+  EXT IO BUS 00 L
+  EXT IO BUS 01 L
+  EXT IO BUS 02 L
+  EXT IO BUS 03 L
+  EXT IO BUS 04 L
+  EXT IO BUS 05 L
+  EXT IO BUS 06 L
+  EXT IO BUS 07 L
+  EXT IO BUS 08 L
+  EXT IO BUS 09 L
+  EXT IO BUS 10 L
+  EXT IO BUS 11 L
+  EXT SKIP BUS L
+  IOB CA INCREMENT H
+  IOB DATA IN H
+  IOB XL 00 H
+  IOB XL 01 H
+  IOB XL 02 H
+  IOB XL 03 H
+  IOB XL 04 H
+  IOB XL 05 H
+  IOB XL 06 H
+  IOB XL 07 H
+  IOB XL 10 H
+  IOB XL 11 H
+  IOB XL 12 H
+  IOB XL 13 H
+  IOO ADD ACCEPTED (0)H
+  IOO B BREAK (0)H
+  IOO B RUN (0)H
+  IOO BA INITIALIZE H
+  IOO BAC 00 (1)H
+  IOO BAC 01 (1)H
+  IOO BAC 02 (1)H
+  IOO BAC 03 (1)H
+  IOO BAC 04 (1)H
+  IOO BAC 05 (1)H
+  IOO BAC 06 (1)H
+  IOO BAC 07 (1)H
+  IOO BAC 08 (1)H
+  IOO BAC 09 (1)H
+  IOO BAC 10 (1)H
+  IOO BAC 11 (1)H
+  IOO BB INITIALIZE H
+  IOO BIOP 1 H
+  IOO BIOP 2 H
+  IOO BIOP 4 H
+  IOO BMB 00 (1)H
+  IOO BMB 01 (1)H
+  IOO BMB 02 (1)H
+  IOO BMB 03 (0)H
+  IOO BMB 03 (1)H
+  IOO BMB 04 (0)H
+  IOO BMB 04 (1)H
+  IOO BMB 05 (0)H
+  IOO BMB 05 (1)H
+  IOO BMB 06 (0)H
+  IOO BMB 06 (1)H
+  IOO BMB 07 (0)H
+  IOO BMB 07 (1)H
+  IOO BMB 08 (0)H
+  IOO BMB 08 (1)H
+  IOO BMB 09 (1)H
+  IOO BMB 10 (1)H
+  IOO BMB 11 (1)H
+  IOO BTS 2 (1)H
+  IOO BTS 5 (1)H
+  IOO WC OVERFLOW (0)H
+  MCS MEM 00 H
+  MCS MEM 01 H
+  MCS MEM 02 H
+  MCS MEM 03 H
+  MCS MEM 04 H
+  MCS MEM 05 H
+  MCS MEM 06 H
+  MCS MEM 07 H
+  MCS MEM 08 H
+  MCS MEM 09 H
+  MCS MEM 10 H
+  MCS MEM 11 H
+  MCT MEM DONE L
+  MCT STROBE L
+  MEA BRK SYNC CLK B H
+  MXB BMA 00 (1)H
+  MXB BMA 01 (1)H
+  MXB BMA 02 (1)H
+  MXB BMA 03 (1)H
+  MXB BMA 04 (1)H
+  MXB BMA 05 (1)H
+  MXB BMA 06 (1)H
+  MXB BMA 07 (1)H
+  MXB BMA 08 (1)H
+  MXB BMA 09 (1)H
+  MXB BMA 10 (1)H
+  MXB BMA 11 (1)H
+  MXB MCBMB 00 (0)H
+  MXB MCBMB 01 (0)H
+  MXB MCBMB 02 (0)H
+  MXB MCBMB 03 (0)H
+  MXB MCBMB 04 (0)H
+  MXB MCBMB 05 (0)H
+  MXB MCBMB 06 (0)H
+  MXB MCBMB 07 (0)H
+  MXB MCBMB 08 (0)H
+  MXB MCBMB 09 (0)H
+  MXB MCBMB 10 (0)H
+  MXB MCBMB 11 (0)H
+  MXB MEM TP3 H
+  MXB START MEMORY H
+  MXF EA 0 H
+  MXF EA 1 H
+  MXF EA 2 H
+
+SIGNALS GENERATED HERE (0)
+

@@ -1,0 +1,97 @@
+# check report for EP12-0-CYI rev A
+gates: 27   parts: 11   nets: 88
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (6)
+  line 27: 'CPS WC (1)L' -> 'CPS WC (0)H'
+  line 35: 'CPS INTER (1)L' -> 'CPS INTER (0)H'
+  line 37: '-SLA INDIRECT 2 WORD H' -> 'SLA INDIRECT 2 WORD L'
+  line 38: 'CPS FETCH (1)L' -> 'CPS FETCH (0)H'
+  line 44: '-INS N EQ 00 H' -> 'INS N EQ 00 L'
+  line 49: '-PMA HALF WORD L' -> 'PMA HALF WORD H'
+
+NOTES FROM TRANSCRIPTION (5)
+  L11 V2 input U2 is printed "INC ADM H"; transcribed as INS's "INS ADM H".
+  L06 R1 input N1 is printed "-IOB DATA IN H" (rev A; rev B takes PRG EN BK INCR H from PRG, which the older machine lacks).
+  K05 P2 output is printed "CYI ADD NDX" without a polarity; PRA uses "CYI ADD NDX H".
+  L03 P2 spare inputs M2 and N2 are bracketed onto L2 (PRF CARRY OK 10-11 L). L11 A1 is bracketed onto B1 (PRA CARRY 00 H).
+  L08 L2 is pulled up by "+3V L09U1 H" (L09 is an M113, as on CST).
+
+SIGNALS COMING FROM OTHER SHEETS (61)
+  CPR 8 MODE H
+  CPS BREAK (1)H
+  CPS CA (1)H
+  CPS DEFER (1)H
+  CPS DEFER B (1)H
+  CPS EXECUTE (1)H
+  CPS EXECUTE B (1)H
+  CPS FETCH (0)H
+  CPS FETCH SET H
+  CPS INTER (0)H
+  CPS INTER (1)H
+  CPS WC (0)H
+  CPT TS1 (1)H
+  CPT TS2 (1)H
+  CPT TS3 (1)H
+  CPT TS4 (1)H
+  CPT TS5 (1)H
+  CPT TS5 B (1)H
+  CSI (KEY STEP EX*MFTS0)L
+  CST EN MEM (1)H
+  FLK LINK (1)H
+  INR IR 07 (1)H
+  INS ADM H
+  INS DSC H
+  INS INDEX CLASS L H
+  INS ISZ H
+  INS JMS H
+  INS LAM H
+  INS N EQ 00 L
+  INS SKP H
+  INS XSK H
+  IOB CA INCREMENT H
+  IOB DATA IN L
+  IOB INCREMENT MB H
+  PMA HALF WORD H
+  PRA CARRY 00 H
+  PRA CARRY 00 L
+  PRA CARRY OK 0-1 L
+  PRA MA 00 (0)H
+  PRA MA 01 (0)H
+  PRB CARRY OK 2-3 L
+  PRB MA 02 (0)H
+  PRB MA 03 (0)H
+  PRC CARRY OK 4-5 L
+  PRC MA 04 (0)H
+  PRC MA 05 (0)H
+  PRD CARRY OK 6-7 L
+  PRD MA 06 (0)H
+  PRD MA 07 (0)H
+  PRE CARRY OK 8-9 L
+  PRE MA 08 (1)H
+  PRF CARRY OK 10-11 L
+  PRF MB 11 (1)H
+  SKH SKIP (1)H
+  SLA (ADA+ADD)H
+  SLA (DIS+XSK)H
+  SLA 2 WORD FORMAT H
+  SLA EX TS3 H
+  SLA EX TS4 H
+  SLA INDIRECT 2 WORD L
+  SLA OPR1 H
+
+SIGNALS GENERATED HERE (10)
+  +3V L09U1 H
+  CYI ADD NDX H
+  CYI CARRY INSERT L
+  CYI CARRY OK H
+  CYI LINC INDEXING H
+  CYI MA 00-07 EQ 0 H
+  CYI MA 00-07 EQ 0 L
+  CYI PC INCREMENT H
+  CYI T3 INDEX H
+  CYI XSK TEST L
+

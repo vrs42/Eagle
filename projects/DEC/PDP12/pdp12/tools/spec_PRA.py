@@ -1,0 +1,17 @@
+SPEC=dict(reg='PRA',rev='D',title='PROCESSOR REG. BITS 0 & 1',page=68,bits=('00','01'),pair='0-1',pair2='0,1',
+  m221='H15',m221slots='H15/J15',
+  en_pc='RCC EN PC 0-1 H',en_ma=('RCB EN MA 0-4 H','RCB EN MA 0-4 H'),en_mb=('RCB EN MB 0-1 H','RCB EN MB 0-1 H'),carry_in='PRA CARRY IN 01 L',
+  shift_in_right='FLE HIGH END SHIFT IN H',shift_in_left='-PRA ADDER 02 H',
+  parts=[('H13','M160'),('J14','M627')],
+  extra=[
+   'GATE J14 V2 @2350,430 R2="PRA CARRY 00 L" S2="+3V J14U1 H" T2="+3V J14U1 H" U2="+3V J14U1 H" V2="PRA CARRY 00 H"',
+   'GATE J14 U1 @2050,520 U1="+3V J14U1 H"',
+   'GATE J14 J2 @3950,2050 D2="CYI ADD NDX H" E2="CPT TS1 (1)H" F2="CPR L MODE H" H2="+3V J14U1 H" J2=$J14_J2',
+   'GATE J14 P2 @3950,2300 K2="+3V J14U1 H" L2="CPR L MODE H" M2="CYI PC INCREMENT H" N2="CPT TS2 (1)H" P2=$J14_P2',
+   'GATE J14 L1 @4400,2120 F1="PRA LINC COUNT L" H1=$J14_J2 J1=$J14_P2 K1="-PRA CARRY 02 L" L1="-PRA CARRY IN 01 H"',
+   'GATE J14 S1 @2000,2560 M1="-PRB CARRY 02 H" N1="+3V J14U1 H" P1="+3V J14U1 H" R1="+3V J14U1 H" S1="-PRA CARRY 02 L"',
+   'GATE H13 V2 @2950,2400 S1="SLA (DSC*EXECUTE 2) H" U1="CPT TS3 (1)H" V1="CPT TS3 (1)H" U2="CYI LINC INDEXING H" V2="PRA LINC COUNT L"',
+   'WIRED "+3V J14U1 H" : J14.S2 J14.T2 J14.U2',
+  ],
+  notes=['NOTE J14 L1 drives "-PRA CARRY IN 01 H"; the bit-01 adder carry input HM1 is labelled "PRA CARRY IN 01 L". No wire is drawn between them; names kept as printed.',
+         'NOTE Bit 01 shift-left input HL2 is "-PRA ADDER 02 H" (from PRB); bit 00 shift-right input HB1 is "FLE HIGH END SHIFT IN H".'])

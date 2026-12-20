@@ -1,0 +1,102 @@
+# check report for KE12-0-EAEC rev B
+gates: 42   parts: 11   nets: 81
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (15)
+  line 20: '-INS N EQ 01 H' -> 'INS N EQ 01 L'
+  line 20: '-INS N EQ 11 H' -> 'INS N EQ 11 L'
+  line 35: '-EAEC LINK LD EN L' -> 'EAEC LINK LD EN H'
+  line 40: '-FLK ADDER LINK H' -> 'FLK ADDER LINK L'
+  line 42: '-EAES SC EQ 0 H' -> 'EAES SC EQ 0 L'
+  line 46: 'EAES SC 01 (0)L' -> 'EAES SC 01 (1)H'
+  line 46: 'EAES SC 02 (0)L' -> 'EAES SC 02 (1)H'
+  line 46: '-EAEC DIV EXECUTE L' -> 'EAEC DIV EXECUTE H'
+  line 48: '-INS N EQ 13 H' -> 'INS N EQ 13 L'
+  line 48: '-INS N EQ 07 H' -> 'INS N EQ 07 L'
+  line 54: 'INR IR 06 (1)L' -> 'INR IR 06 (0)H'
+  line 65: '-EAES SC0-3 EQ 0 H' -> 'EAES SC0-3 EQ 0 L'
+  line 66: 'EAET ON (1)L' -> 'EAET ON (0)H'
+  line 72: 'MQR MQ 11 (1)L' -> 'MQR MQ 11 (0)H'
+  line 75: '-EAEC LOW SH IN L' -> 'EAEC LOW SH IN H'
+
+NOTES FROM TRANSCRIPTION (3)
+  Inputs drawn boxed are tied to the gate's driven input (L35 N1 M1, K2 J2, F1 E1, K1 J1; L29 V1 U2 with T2; L31 J2 E2 with D2 and H2 with F2; L37 R1 B1 with A1; L39 E1 B1/C1 with A1; L38 S1 R1 with P1). L37 K1/L1 are grounded.
+  "FAEC INST H" and "FAET ON (0)H" (L30 J2) are EAEC INST H and EAET ON (0)H. L29 E2 is printed "CPT TS RECYCLE (1)H"; the driver spelling CPT T5 RECYCLE (1)H is used. L29 J1 is printed "M11? L2?" (smudged); its contacts E1/F1/H1/J1 are the M115 L29 J1 section.
+  Slots L38, L39 and M38 are shared with processor sheets (L38 S1, L39 E1 and M38 H1 are the free sections used here).
+
+SIGNALS COMING FROM OTHER SHEETS (38)
+  CPS EXECUTE (1)H
+  CPS FETCH B (1)H
+  CPT RECYCLE SYNC (0)H
+  CPT RECYCLE SYNC (1)H
+  CPT T5 RECYCLE (1)H
+  CPT TS5 (1)H
+  EAES SC 01 (1)H
+  EAES SC 02 (1)H
+  EAES SC EQ 0 L
+  EAES SC0-3 EQ 0 L
+  EAET ON (0)H
+  EAET ON (1)H
+  FLK ADDER LINK L
+  INR IR 03 (1)H
+  INR IR 04 (0)H
+  INR IR 05 (1)H
+  INR IR 06 (0)H
+  INR IR 07 B (0)H
+  INR IR 09 (1)H
+  INR IR 11 (1)H
+  INS 8 OPR H
+  INS N EQ 01 L
+  INS N EQ 05 H
+  INS N EQ 07 H
+  INS N EQ 07 L
+  INS N EQ 11 H
+  INS N EQ 11 L
+  INS N EQ 13 L
+  INS N EQ 17 H
+  MQR MQ 00 (0)H
+  MQR MQ 00 (1)H
+  MQR MQ 10 (0)H
+  MQR MQ 10 (1)H
+  MQR MQ 11 (0)H
+  MQR MQ 11 (1)H
+  PRC MB 04 (0)H
+  PRD MB 07 (1)H
+  RCS EN MQ SH LEFT H
+
+SIGNALS GENERATED HERE (31)
+  EAEC AC TO MQ EN H
+  EAEC AC TO MQ EN L
+  EAEC DIV EXECUTE H
+  EAEC DIV EXECUTE L
+  EAEC EN LD MQ L
+  EAEC EN MB H
+  EAEC ENABLE -AC L
+  EAEC ENABLE AC L
+  EAEC ENABLE MQ L
+  EAEC ENABLE SC H
+  EAEC EXECUTE H
+  EAEC EXECUTE L
+  EAEC INST H
+  EAEC INST L
+  EAEC LAST DIV H
+  EAEC LAST DIV L
+  EAEC LINK DISABLE H
+  EAEC LINK DISABLE L
+  EAEC LINK LD EN H
+  EAEC LONG INST H
+  EAEC LONG INST L
+  EAEC LOW SH IN H
+  EAEC MQ 11 INSERT H
+  EAEC MQ 11 INSERT L
+  EAEC MUL ADD L
+  EAEC NMI H
+  EAEC NMI L
+  EAEC R SH EN L
+  EAEC SETUP H
+  EAEC SETUP L
+  EAEC SH L EN L
+

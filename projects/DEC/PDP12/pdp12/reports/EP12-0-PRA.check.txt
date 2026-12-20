@@ -1,0 +1,98 @@
+# check report for EP12-0-PRA rev D
+gates: 26   parts: 3   nets: 76
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (4)
+  line 26: '-PRA ADDER 02 H' -> 'PRA ADDER 02 L'
+  line 39: '-PRA CARRY 02 L' -> 'PRA CARRY 02 H'
+  line 39: '-PRA CARRY IN 01 H' -> 'PRA CARRY IN 01 L'
+  line 40: '-PRB CARRY 02 H' -> 'PRB CARRY 02 L'
+
+NOTES FROM TRANSCRIPTION (5)
+  The M221 (H15/J15) is drawn with its internals: the source-select, function-select, adder, shift-mux, flip-flop, carry-OK and AC=MB logic. Only lettered pins are module pins; unlettered gate inputs are internal.
+  Pins shared by both bits (JL2 HV1 HK1 HD2 HJ1, JD1 HT2 JH1 HS2 JE1, HE1 HJ2 HF1 HC1, flop clocks JF2 JA1 JC1 HU2) are drawn on both bits on the print; here they are on the bit-00 gates only.
+  HP2 and JH2 (function-select outputs) feed the adders internally and are left unconnected outside.
+  J14 L1 drives "-PRA CARRY IN 01 H"; the bit-01 adder carry input HM1 is labelled "PRA CARRY IN 01 L". No wire is drawn between them; names kept as printed.
+  Bit 01 shift-left input HL2 is "-PRA ADDER 02 H" (from PRB); bit 00 shift-right input HB1 is "FLE HIGH END SHIFT IN H".
+
+SIGNALS COMING FROM OTHER SHEETS (45)
+  CPR L MODE H
+  CPT TS1 (1)H
+  CPT TS2 (1)H
+  CPT TS3 (1)H
+  CSI LSW 00 H
+  CSI LSW 01 H
+  CSI RSW 00 H
+  CSI RSW 01 H
+  CYI ADD NDX H
+  CYI LINC INDEXING H
+  CYI PC INCREMENT H
+  FLE HIGH END SHIFT IN H
+  IOA DATA ADD 00 H
+  IOA DATA ADD 01 H
+  MCS MEM 00 H
+  MCS MEM 01 H
+  MQR MQ 00 (1)H
+  MQR MQ 01 (1)H
+  PMA BMSC 00 H
+  PMA BMSC 01 H
+  PMA TMSC 00 H
+  PMA TMSC 01 H
+  PRA ADDER 02 L
+  PRB CARRY 02 L
+  RCA EN AC 0-5 H
+  RCA SET AC H
+  RCB EN MA 0-4 H
+  RCB EN MB 0-1 H
+  RCB EN MEM 0-5 H
+  RCC EN BCL H
+  RCC EN BSE H
+  RCC EN LSW H
+  RCC EN MQ H
+  RCC EN PC 0-1 H
+  RCC EN-AC H
+  RCD EN DATA ADD H
+  RCD EN RSW 0-5 H
+  RCL LOAD AC H
+  RCL LOAD MA H
+  RCL LOAD MB H
+  RCL LOAD PC H
+  RCS EN NO SHIFT H
+  RCS EN SHIFT LEFT H
+  RCS EN SHIFT RIGHT H
+  SLA (DSC*EXECUTE 2)H
+
+SIGNALS GENERATED HERE (29)
+  +3V J14U1 H
+  PRA AC 00 (0)H
+  PRA AC 00 (1)H
+  PRA AC 01 (0)H
+  PRA AC 01 (1)H
+  PRA AC-EQ MB 0,1 L
+  PRA ADDER 00 L
+  PRA ADDER 01 L
+  PRA ADDRESS MATCH 0-1 H
+  PRA CARRY 00 H
+  PRA CARRY 00 L
+  PRA CARRY 02 H
+  PRA CARRY IN 01 L
+  PRA CARRY OK 0-1 L
+  PRA LINC COUNT L
+  PRA MA 00 (0)H
+  PRA MA 00 (1)H
+  PRA MA 01 (0)H
+  PRA MA 01 (1)H
+  PRA MB 00 (0)H
+  PRA MB 00 (1)H
+  PRA MB 01 (0)H
+  PRA MB 01 (1)H
+  PRA PARTIAL SUM 00 L
+  PRA PARTIAL SUM 01 L
+  PRA PC 00 (0)H
+  PRA PC 01 (0)H
+  PRA REG BUS 00 H
+  PRA REG BUS 01 H
+

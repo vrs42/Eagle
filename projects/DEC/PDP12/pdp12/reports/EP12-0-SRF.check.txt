@@ -1,0 +1,77 @@
+# check report for EP12-0-SRF rev A
+gates: 28   parts: 14   nets: 62
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (8)
+  KF12 option: the three M127 (P05) sections are marked * (KF12 option); the M906 terminator pins in P28 (E1, H1, J1, L1) are marked ** - installed in P28 only when the KF12 is not installed.
+  PLACEHOLDER: the three M121 gates (SRF CLR DF 00/01/02 L) are printed "M121 P07", but P07 is an M133: the "SRF X EN H" gate here is printed "M133 P07" and IOB also uses P07 as an M133 (S1). The M121 gates are transcribed on a made-up slot P07X; the real slot needs finding.
+  The P09 gate with inputs D2 E2 F2 H2 has its output printed "U2" (U2 is an input of P09's V2 gate); transcribed as the M121's J2.
+  P07X pairs F1-H1 and M1-N1 are bracketed onto "SRF 0-DF 0-2 H" like A1-B1.
+  P09 E2 is printed "MGP EN SAVE FIELD H"; transcribed MPG EN SAVE FIELD H. P09 T2 is "IOO BMB 06 (1)H" (the C/O is unclear on the print).
+  P05 J2 section D1 is printed "RES MB TO IF DF UF H" where the V2 and P2 sections have "RES MB TO IB DF UF H"; kept as printed. "PTRS PJMP ADD n H" as read (faint).
+  R31 B1 is printed "PUSH IB->IF L"; transcribed "PUSH IB-IF L".
+  P04 A1 is printed MXF 0-IF-IB-DF 02 L; spelled as MXF drives it (M40 M1), MXF 0-IF-IB-DF0-2 L.
+
+SIGNALS COMING FROM OTHER SHEETS (36)
+  CON CLOCK PULSE H
+  CPTP TP5D H
+  INS LDF L
+  IOO BMB 00 (1)H
+  IOO BMB 01 (1)H
+  IOO BMB 02 (1)H
+  IOO BMB 03 (1)H
+  IOO BMB 04 (1)H
+  IOO BMB 05 (1)H
+  IOO BMB 06 (1)H
+  IOO BMB 07 (0)H
+  IOO BMB 08 (0)H
+  IOO BMB 09 (0)H
+  MPG EN SAVE FIELD H
+  MPG LOAD IB 00-02 H
+  MPG SAVE FIELD LOAD L
+  MPG SF 06 (1)H
+  MPG SF 07 (1)H
+  MPG SLM GO L
+  MXF 0-IF-IB-DF0-2 L
+  PTRS PJMP ADD 0 H
+  PTRS PJMP ADD 1 H
+  PTRS PJMP ADD 2 H
+  PTRS VECTOR 00 (1)H
+  PTRS VECTOR 01 (1)H
+  PTRS VECTOR 02 (1)H
+  PUSH EN VECTOR H
+  PUSH EN VECTOR L
+  PUSH GET JUMP ADD H
+  PUSH GET JUMP ADD L
+  PUSH IB-IF L
+  RES DEC PT 0 H
+  RES MB TO AC MD FL LK L
+  RES MB TO IB DF UF H
+  RES MB TO IB DF UF L
+  RES MB TO IF DF UF H
+
+SIGNALS GENERATED HERE (18)
+  +3V P05V1 H
+  MUX API (0)H
+  SRF 0-DF 0-2 H
+  SRF CLR DF 00 L
+  SRF CLR DF 01 L
+  SRF CLR DF 02 L
+  SRF IB 00 L
+  SRF IB 01 L
+  SRF IB 02 L
+  SRF IF 03 H
+  SRF IF 04 H
+  SRF LD DF 3-4 L
+  SRF LD IB 0-4 L
+  SRF LD IF 0-4 L
+  SRF SET DF 0-2 L
+  SRF SET FIELD H
+  SRF SET INT INH H
+  SRF X EN H
+

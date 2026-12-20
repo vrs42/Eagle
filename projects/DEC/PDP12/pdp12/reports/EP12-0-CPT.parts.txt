@@ -1,0 +1,15 @@
+# parts list for EP12-0-CPT
+# slot module  gates used  |  spare gates
+H10  M113   C1                             | F1 F2 K1 K2 N1 N2 S1 S2 V2
+J03  M216   P2 S1 V2 H2 L1 E1              | 
+J04  M113   V2 N1 N2 S1 S2 K2 V1 U1        | C1 F1 F2 K1
+J05  M115   N1 U1 H2 M2                    | D1 J1 S2 V1
+J06  M617   E1 L1 S1 J2 V2 U1 V1           | P2
+J08  M627   V2                             | E1 L1 S1 J2 P2
+J10  M112   S2                             | C1 F1 F2 K1 K2 N1 N2 S1 V2
+J11  M160   T2                             | V2 R1
+J12  M216   E1                             | P2 S1 V2 H2 L1
+L07  M216   S1 P2                          | E1 V2 H2 L1
+L11  M160   T2                             | V2 R1
+L20  M906   E1                             | 
+L22  M117   P2                             | E1 L1 S1 J2 V2

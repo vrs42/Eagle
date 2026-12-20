@@ -1,0 +1,112 @@
+# check report for EP12-0-MEA rev H
+gates: 30   parts: 13   nets: 69
+
+ERRORS (0)
+
+WARNINGS (6)
+  net 'INT IO BUS 05 L': wired-AND of 2 outputs (M21-S1, M20-K1)
+  net 'INT IO BUS 07 L': wired-AND of 4 outputs (M21-H2, M20-P2, M20-E1, M20-J2)
+  net 'INT IO BUS 08 L': wired-AND of 3 outputs (M21-J2, M21-D1, M20-U2)
+  net 'INT IO BUS 06 L': wired-AND of 4 outputs (M21-E1, M20-N2, M20-D1, M20-H2)
+  net 'INT IO BUS 09 L': wired-AND of 3 outputs (M16-N2, M16-U2, M20-L1)
+  net 'INT IO BUS 10 L': wired-AND of 3 outputs (M16-P2, M16-V2, M20-R1)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (26)
+  line 36: 'MPG SF 08 (1)L' -> 'MPG SF 08 (0)H'
+  line 36: 'MPG SF 09 (1)L' -> 'MPG SF 09 (0)H'
+  line 37: 'MXR SF 00 (1)L' -> 'MXR SF 00 (0)H'
+  line 37: 'MXR SF 01 (1)L' -> 'MXR SF 01 (0)H'
+  line 38: 'MPG SF 06 (1)L' -> 'MPG SF 06 (0)H'
+  line 38: 'MPG SF 07 (1)L' -> 'MPG SF 07 (0)H'
+  line 39: 'MXR SF 02 (1)L' -> 'MXR SF 02 (0)H'
+  line 41: 'MPG IF 03 (1)L' -> 'MPG IF 03 (0)H'
+  line 41: 'MPG IF 04 (1)L' -> 'MPG IF 04 (0)H'
+  line 42: 'MPG DF 03 (1)L' -> 'MPG DF 03 (0)H'
+  line 42: 'MPG DF 04 (1)L' -> 'MPG DF 04 (0)H'
+  line 44: 'MXR DF 00 (1)L' -> 'MXR DF 00 (0)H'
+  line 44: 'MXR DF 01 (1)L' -> 'MXR DF 01 (0)H'
+  line 45: 'CPS BSC (0)L' -> 'CPS BSC (1)H'
+  line 45: '-MEA BRK SYNC CLK B L' -> 'MEA BRK SYNC CLK B H'
+  line 48: 'TSS SUF (1)L' -> 'TSS SUF (0)H'
+  line 48: 'MXR SF 03 (1)L' -> 'MXR SF 03 (0)H'
+  line 49: 'MXR SF 04 (1)L' -> 'MXR SF 04 (0)H'
+  line 49: 'MXR SF 05 (1)L' -> 'MXR SF 05 (0)H'
+  line 50: 'MXR IF 00 (1)L' -> 'MXR IF 00 (0)H'
+  line 50: 'MXR IF 01 (1)L' -> 'MXR IF 01 (0)H'
+  line 54: '-INS JMS H' -> 'INS JMS L'
+  line 54: '-INS 8 JMP H' -> 'INS 8 JMP L'
+  line 56: 'CPS WC (1)L' -> 'CPS WC (0)H'
+  line 56: 'CPS CA (1)L' -> 'CPS CA (0)H'
+  line 57: '-MEA EN IF L' -> 'MEA EN IF H'
+
+NOTES FROM TRANSCRIPTION (3)
+  Every INT IO BUS nn L line here is open-collector M623 outputs wired together (and with the drivers on other sheets); several are driven from two to four gates on this sheet.
+  M623 pairs share their middle input (C): on M21 D1 and M20 D1 the shared input is the data bit (MXR SF 02 / MEA 8 READ SF) and the outer inputs the selects, as printed.
+  M20 U2 pair: shared input T2 is grounded; V2 output "-MEA BRK SYNC CLK B L" carries an M906 terminator in L20 D2.
+
+SIGNALS COMING FROM OTHER SHEETS (40)
+  CPR 8 MODE H
+  CPR L MODE H
+  CPS BREAK SET L
+  CPS BSC (1)H
+  CPS CA (0)H
+  CPS DEFER (1)H
+  CPS INTERRUPT SET H
+  CPS TAPE SET L
+  CPS WC (0)H
+  CPT TS1 (1)H
+  INS 8 JMP L
+  INS JMS L
+  MPG DF 03 (0)H
+  MPG DF 04 (0)H
+  MPG EXT INST H
+  MPG IF 03 (0)H
+  MPG IF 04 (0)H
+  MPG SF 06 (0)H
+  MPG SF 07 (0)H
+  MPG SF 08 (0)H
+  MPG SF 09 (0)H
+  MXR DF 00 (0)H
+  MXR DF 01 (0)H
+  MXR DF 02 (1)H
+  MXR IF 00 (0)H
+  MXR IF 01 (0)H
+  MXR IF 02 (1)H
+  MXR SF 00 (0)H
+  MXR SF 01 (0)H
+  MXR SF 02 (0)H
+  MXR SF 03 (0)H
+  MXR SF 04 (0)H
+  MXR SF 05 (0)H
+  PRA MB 01 (0)H
+  PRD MB 06 (0)H
+  PRD MB 07 (0)H
+  PRD MB 07 (1)H
+  PRE MB 08 (0)H
+  PRE MB 08 (1)H
+  TSS SUF (0)H
+
+SIGNALS GENERATED HERE (22)
+  INT IO BUS 00 L
+  INT IO BUS 01 L
+  INT IO BUS 04 L
+  INT IO BUS 05 L
+  INT IO BUS 06 L
+  INT IO BUS 07 L
+  INT IO BUS 08 L
+  INT IO BUS 09 L
+  INT IO BUS 10 L
+  INT IO BUS 11 L
+  MEA 8 READ SF L
+  MEA BRK SYNC CLK B H
+  MEA EN DF H
+  MEA EN IF H
+  MEA LINC READ SF L
+  MEA LOAD SF L
+  MEA READ DF H
+  MEA READ DF L
+  MEA READ IF H
+  MEA READ IF L
+  MEA READ SF H
+  MEA READ SF L
+

@@ -1,0 +1,438 @@
+dec-m.lbr changes from the PDP-12 Vol III transcription work
+=============================================================
+
+2026-12-04
+
+1. M161 symbol made compact (outputs still 0 at top)
+   - Decoder box 10.16 mm wide (was 15.24); enable gate butts onto the box.
+   - EN1/EN2/EN3 pins: x -33.02 -> -25.40, length middle -> short.
+   - IN*/IN2/IN1/IN0 pins: x -22.86 -> -15.24, length middle -> short.
+   - Output pins unchanged (x 2.54, same y, same names/bubbles).
+   - >Part/>Value now appear only in the enable gate (module type above slot, as on DEC
+     prints); the duplicate pair inside the decoder box was removed.
+   Effect on existing schematics: after Eagle's library UPDATE, M161 inputs move 7.62 mm
+   (enables) or 7.62 mm (weights) to the right relative to the part origin. Nets attached
+   to those pins will need their wire ends re-joined (Eagle keeps them as unconnected
+   stubs, ERC will flag them). Outputs are unaffected.
+
+2. M617: gate "U2" renamed "V2"
+   - The sixth NAND (inputs R2 S2 T2 U2, output V2) is now named after its output pin,
+     like every other M617 gate (E1 L1 S1 J2 P2 V2).
+   Effect on existing schematics: an instance of gate U2 of an M617 will not match after
+   UPDATE. Easiest fix: in those schematics run UPDATE, then re-add/replace that gate.
+   Schematics to check: any using an M617's sixth gate.
+
+Noted, not changed
+------------------
+3. M051 has a gate named "E`" (stray backtick; output pad E1). Probably meant "E1".
+4. 105 other gates are not named after their output pad, but follow a consistent
+   convention of their own (letter-only names on M5xx/R/W modules, G$n defaults), so
+   they were left alone.
+
+M611 (new deviceset, PROVISIONAL)
+  High Speed Power Inverter, H807 package, INVERTER-P gates named by output pin.
+  Only the ten inverters used on EP12-0-PRG are defined:
+    A1->B1, D1->E1, F1->H1, J1->K1, L1->M1, R1->S1, E2->F2, H2->J2, K2->L2, S2->T2.
+  The input pin for S1 is unlabelled on the print; R1 is inferred from the pin sequence.
+  Please check the whole pinout against the M611 module print and add any missing gates.
+
+G718 (new deviceset and symbol G718-SECT, PROVISIONAL)
+  Jumper module. One gate per section, named by its common pin; pins N (normal), C (common),
+  A (alternate), all passive. Normal way round C is wired to N (solid line); turned over, to A (dashed).
+  Only the six sections used on EP12-0-CPTP (slot H08) are defined (normal-common-alternate):
+    H2-J2-K2, L2-M2-N2, P2-R2-S2, D2-E2-F2, T2-U2-V2, A1-B1-C1.
+  The H807 package is assumed. Please check against the G718 module print.
+
+G793 (new deviceset, symbol CABLE-PIN, PROVISIONAL)
+  Cable connector module. One passive gate per signal contact, named by its pad.
+  Only the contacts that carry signals on EP12-0-CSI are defined: D2-M2 and R2-V2.
+G916 (new deviceset, symbol CAP-GND, PROVISIONAL)
+  Capacitor module: each gate is a capacitor from its pad to ground (switch filtering on EP12-0-CSI).
+  Pads defined: A1 B1 C1 D1 E1 F1 H1 J1 K1 L1 M1 N1 P1 R1 S1 U1 V1 K2 L2 M2.
+  Please check both against the module prints (power/ground pins not modelled).
+
+2026-12-06: library updated by the user (replaces the provisional versions above)
+  M611  full pinout: inverters A1-B1 D1-E1 F1-H1 J1-K1 L1-M1 N1-P1 R1-S1 V1-U1 E2-F2 H2-J2 K2-L2 P2-R2
+        S2-T2 U2-V2; pull-up on D2; C1, M2, N2 grounded. (Confirms R1->S1.)
+  G718  all ten sections: D1-E1-F1, H1-J1-K1, L1-M1-N1, P1-R1-S1 added (normal-common-alternate).
+  G793  contacts B2 and C2 added.
+  G916  unchanged apart from order; the power detector part of the module is left undrawn, to be drawn
+        to match the schematics when needed (EP12-0-CST "POWER PROTECT", D2).
+  M051  gate "E`" renamed E1.
+
+M905 (new deviceset, symbol CABLE-PIN, PROVISIONAL, 2026-12-06)
+  Cable connector. One passive gate per side-1 contact A1-V1, as drawn on EP12-0-SKH (slot P02);
+  only R1 carries a signal there. Side 2 and power pins not modelled.
+
+2026-12-06 (CST, all PROVISIONAL - drawn from EP12-0-CST only; please replace with your versions)
+M304 (new deviceset, symbol M304-SECT)
+  Two sections as drawn on CST slot N25. Gate L1: IN1=S1 IN2=S2 (low-true, ORed), OUT=L1, OUTN=M1, AUX=L2.
+  Gate F1 ("PA"): IN1=D1 IN2=D2, OUT=F1, OUTN=H1, AUX=B1 (labelled "CST +5V" on the print).
+  Pin functions guessed from the drawing; power and any other sections not modelled.
+R303 (new deviceset, symbol R303)
+  Gate D2: P=T2, L=U2, X=V2 (third input, unconnected on CST), 1=D2, 0=E2,
+  timing pins T0-T7 = P2 R2 S2 J2 K2 L2 M2 N2 (passive, drawn unconnected). Power not modelled.
+W603 (new deviceset, symbol W603)
+  Gate D2: IN=E2, OUT=D2 (low-true), AUX=V2. Other sections and power not modelled.
+G916: added gate D2, symbol PWR-PROTECT (box "POWER PROTECT", low-true output on D2), addlevel request.
+  No existing gate was moved.
+Also noticed: W512's connect list repeats every connect three times, like M660's.
+
+2026-12-06 (batch 4) M221 (new deviceset, PROVISIONAL, package H807-2)
+  Two register bits as drawn on PDP-12 EP12-0-PRA..PRF. Print pins H.. = pads A.., J.. = pads B..
+  Gates are box symbols named after their output pin; pins shared by both bits are on the bit-0 gates
+  (the M216 shared-A1 convention). Internal-only connections are not pins. Power pins not modelled.
+  Gate  symbol          pins (function=print pin)
+  JT2   M221-SUM0       EN_DA=JL2 DA=HN1 EN_MEM=HV1 MEM=HL1 EN_PC=HK1 EN_RSW=HD2 RSW=HE2 EN_MA=HR1 EN_MB=HP1 BMSC=HF2 SET_AC=HJ1 OUT=JT2
+  JV2   M221-SUM1       DA=JP1 MEM=JL1 RSW=JM1 EN_MA=JM2 EN_MB=JP2 BMSC=JN1 OUT=JV2
+  HP2   M221-AOX0       EN_BCL=JD1 EN_AC=HT2 EN_NAC=JH1 EN_MQ=HS2 MQ=HR2 TMSC=HU1 EN_BSE=JE1 OUT=HP2
+  JH2   M221-AOX1       MQ=JJ1 TMSC=JK1 OUT=JH2
+  HH2   M221-ADD0       OUT=HH2 CO=HH1 (carry out of the pair)
+  HK2   M221-ADD1       CI=HM1 (carry in of the pair) OUT=HK2
+  HD1   M221-BUS0       SR=HE1 SR_IN=HB1 NS=HJ2 SL=HF1 EN_LSW=HC1 OUT=HD1
+  HV2   M221-BUS1       SL_IN=HL2 OUT=HV2
+  HA1   M221-MATCH      LSW0=HN2 LSW1=HM2 OUT=HA1 (address match)
+  HS1   M221-FF-C10     C=JF2 1=HS1 0=JV1   (MA bit 0)      JN2  M221-FF-10  1=JN2 0=JK2  (MA bit 1)
+  JB1   M221-FF-C0      C=JA1 0=JB1         (PC bit 0)      JE2  M221-FF-0   0=JE2        (PC bit 1)
+  JF1   M221-FF-C10     C=JC1 1=JF1 0=JS1   (MB bit 0)      JR2  M221-FF-10  1=JR2 0=JR1  (MB bit 1)
+  HB2   M221-FF-C10     C=HU2 1=HB2 0=JU1   (AC bit 0)      JJ2  M221-FF-10  1=JJ2 0=JD2  (AC bit 1)
+  JU2   M221-OUT        OUT=JU2 (carry OK)  JS2  M221-OUT  OUT=JS2 (AC = MB)
+  65 signal pins. Not on any pin: the PC flops' 1 outputs, and the adders' A/B inputs.
+
+2026-12-06 (batch 5) M212 (new deviceset, PROVISIONAL, package H807)
+  Six-bit shift register as drawn on PDP-12 EP12-0-MQR (K24, K25). Per bit: (EN_NAC*AC0) + (SR*right nbr) + (EN_AC*AC1) + (SL*left nbr) -> D flop.
+  Gates named after each bit's 1 output. Shared pins on bit 0 (gate D1). Shift chain between bits is internal.
+  Gate  symbol      pins
+  D1    M212-BIT0   EN_NAC=U2 AC0=P2 SR=L1 SR_IN=M1 EN_AC=N1 AC1=L2 SL=P1 C=C1 CLR=B1 1=D1 0=D2
+  F1    M212-BIT    AC0=R1 AC1=M2 1=F1 0=E1
+  H2    M212-BIT    AC0=S1 AC1=N2 1=H2 0=E2
+  H1    M212-BIT    AC0=U1 AC1=R2 1=H1 0=F2
+  K2    M212-BIT    AC0=A1 AC1=V1 1=K2 0=J2
+  K1    M212-BIT5   AC0=T2 AC1=V2 SL_IN=S2 1=K1 0=J1
+  32 signal pins. Bit-0 AC0 is printed F2 on MQR for K24 (that is bit 3's 0 output); K25 shows P2, used here.
+
+2026-12-06 (batch 5) M169 (new deviceset, PROVISIONAL, package H807)
+  Four AND-OR sections as drawn on PDP-12 EP12-0-PMA/PMB. Each: four 2-input ANDs into a NOR, then an OR with
+  low-true inputs taking that and the low-true X pin: OUT = (sum EN*D) + not X.
+  A1  M169-SECT-EN  EN1=C1 D1=D1 EN2=D2 D2=E1 EN3=E2 D3=F1 EN4=F2 D4=H1 X=B1 OUT=A1
+  K1  M169-SECT     D1=H2 D2=J2 D3=K2 D4=L2 X=J1 OUT=K1             (enables shared with A1)
+  M1  M169-SECT-EN  EN1=R2 D1=S1 EN2=P2 D2=R1 EN3=N2 D3=P1 EN4=M2 D4=N1 X=L1 OUT=M1
+  V2  M169-SECT     D1=V1 D2=U1 D3=T2 D4=S2 X=U2 OUT=V2             (enables shared with M1)
+  32 signal pins.
+
+2026-12-06 (batch 6) M127 (new deviceset, PROVISIONAL, package H807)
+  As drawn on PDP-12 EP12-0-SRF (P05, KF12 option): three AND-NOR sections, (A1*B1)+(A2*B2)+(A3*B3)+(A4*B4*C4) inverted.
+  J2: A1=A1 B1=B1 A2=C1 B2=D1 A3=D2 B3=E2 A4=F2 B4=H2 C4=E1
+  V2: A1=M1 B1=N1 A2=P1 B2=R1 A3=R2 B3=S2 A4=T2 B4=U2 C4=S1
+  P2: A1=F1 B1=H1 A2=J1 B2=K1 A3=K2 B3=L2 A4=M2 B4=N2 C4=L1
+  U1, V1: pull-ups (symbol PULL-UP), as on M113.
+Found while transcribing (not changed):
+  M706: the TTI print uses pins MP1 (= AP1, "+3V M08U1 H" input of the keyboard-select gate) and NL2 (= BL2, READER RUN 1 output),
+        which dec-m's M706 does not have; dec-m's AD1 is not used on TTI.
+  M707: all 39 signal pins match the TTO print.
+  W076: has pins E, H, K, M, U only; TTO draws TTO MAGNET DRIVER H between H2 and J2 (H2 used).
+  M452, W076: each connect is listed three times (as M660, W512).
+
+2026-12-06 Power on the provisional parts
+  Added your POWER (VCC, GND) and T1GND gates, addlevel request, as on M113/M706:
+  M212 M169 M127 M304 R303 W603: G$P1 POWER VCC=A2 GND=C2, G$T1 T1GND GND=T1
+  M221 (H807-2): G$P1 POWER VCC=AA2 GND=AC2, G$P2 POWER VCC=BA2 GND=BC2, G$T1 T1GND AT1, G$T2 T1GND BT1
+  M905 (cable) left without power.
+
+2026-12-06 -30V supply symbol (PROVISIONAL)
+  New symbol SUPPLY-30V and deviceset -30V (prefix SUPPLY, gate G$1): a copy of supply2's -15V with the name and pin changed
+  to -30V. supply2 has no -30V; this sources the W076's -30V power pin (TTI, TTO). Named SUPPLY-30V because dec-m already
+  has a symbol called -30V (W076's power gate).
+
+2026-12-06 M141 outputs are open collector
+  Symbols AND-NOR-2-2-2-2 and AND-NOR-2-2-2 (used only by M141): OUT direction out -> oc.
+  New symbols NAND2-OC and INVERTER-P-OC: copies of NAND2 / INVERTER-P with OUT direction oc; M141's gates now use them.
+  NAND2 and INVERTER-P are unchanged (shared with M101 M103 M111 M113 M133 M611 M7102 M7103 M720). No gates moved and pin
+  geometry is identical, so UPDATE should not shift M141 gates on existing schematics.
+
+2026-12-06 (evening) Your library update adopted as the working copy.
+  Changed by you: G916 (G$1 A2/C2, G$2 B2 added), M304 (gates J1, P1 added), R303 (F2, H2 added), W603 (sections F2 J2 L2 N2 R2 T2
+  and G$7 B2 added; my T1 gate removed; symbols W603A/W603B replace W603), and redrawn symbols for M127 M169 M212 M221 M304 R303.
+  Gate names and pads used by the transcriptions are unchanged, so all 39 sheets rebuild with no source edits.
+
+2026-12-06 (night) >Value labels added to the provisional symbols that only had >Part:
+  CABLE-PIN (G793, M905), CAP-GND (G916), PWR-PROTECT (G916 D2). Text only; no pin or origin moved, so UPDATE moves nothing.
+  Every other symbol I added already carries both >Part and >Value (the library's convention; supply symbols carry >VALUE only, as in supply2).
+  Correction (same night): the >Value I put under CABLE-PIN and CAP-GND collided with the next gate's >Part when gates are
+  stacked (CSI N33-N37). Both now sit on the >Part line, to its left: CABLE-PIN >Value at (-13.97,-0.635), CAP-GND at (-15.24,1.27).
+
+2026-12-06 (night) M901 (new deviceset, PROVISIONAL): copy of M903 (package H807, a PIN gate per contact, gate = pad name),
+  with the 14 grounded contacts (A1 C1 F1 K1 N1 R1 T1 C2 F2 J2 L2 N2 R2 U2) turned into ordinary PIN gates, since IPC draws
+  GND and +5V on M901 contacts as signals (H01 A2 +5V, C2/T1/V1 GND; M02 C2/T1 GND; L02 T1 GND). No new symbols.
+
+2026-12-06 (late) G611 (new deviceset, PROVISIONAL): copy of the G610 Core Connector (same H807-2 package, G610A/G610B symbols,
+  pads AC2..AV2 and BC2..BV2). Used on EM12-0-MCX/MCY as the X/Y selection-side connector of the core stack (part CD06).
+  On the prints the first row (C) is the A-prefixed pads and the second row (D) the B-prefixed ones, as on the PDP-8/I set.
+
+2026-12-06 (night) G611 REMOVED again: it has the G610's pinout and symbols, so the PDP-12 sheets place a G610 with
+  value G611 instead (the generator now takes PART slot MODULE VALUE). Delete G611 if you loaded the earlier copy.
+  -6V (new supply deviceset, PROVISIONAL) with symbol SUPPLY-6V, copied from -30V, for the EM12 memory supply buses.
+  The G625 on EM12-0-MCT is a G624 with value G625 (same pinout); no new deviceset.
+
+2026-12-07 W520 and G853 (new devicesets, PROVISIONAL): copies of the provisional M901 (H807 package, a PIN gate per contact,
+  gate = pad name), for TC12-0-LTC: W520 F11 comparators (D2+/E2- -> H2, K2+/L2- -> N2) and G853 F10 (K2 in, D2/L2 out).
+  Pins are passive, so nets through them are not checked for drivers. Replace with real symbols when you have the module prints.
+
+2026-12-07 G916: gates F2 and H2 added (symbol PWR-PROTECT, pin OUT, pads F2/H2), placed below D2. TC12-0-LTR draws the N37
+  power protect on H2 (LTR MARK ON L) and F2 (LTR WRITE ON L). Existing gates are untouched.
+  G882 (new deviceset, PROVISIONAL): copy of M901 (PIN gate per contact) for the TC12 read amplifier / write driver boards.
+  M222 (new deviceset, PROVISIONAL): H807-2 package (two slots, 72 contacts), a PIN gate per contact named after its pad,
+  for the TC12 tape register bit boards (LTRA..LTRF, slots A17/B17 etc.). The PDP-12 prints draw its internal flops and gates,
+  but only the contacts are modelled; nets through it are passive, so ERC does not check their drivers.
+
+2026-12-07 (evening) M222 REPLACED: the provisional pin-per-contact M222 is deleted and rebuilt from the M222 module schematic
+  (so-much-stuff.com .../Eagle/projects/DEC/Mxxx/M222/M222B.sch), drawn the way TC12-0-LTRA..LTRF draw it. Same package (H807-2),
+  all 72 contacts used. Generated by tools/gen_m222_lib.py. Delete the old M222 parts from any board/sheet before UPDATE: every gate
+  name changed (old gates were one per contact).
+  New symbols: M222-AOX0, M222-AOX1 (A-group AND-OR-INVERT), M222-BOX0, M222-BOX1 (B-group AND-OR-INVERT), M222-ADD0, M222-ADD1
+  (2-bit adder onto the register tape bus), M222-FF-C1, M222-FF-C10, M222-FF-1, M222-FF-10 (D flops, D = tape bus internal),
+  M222-RWB0, M222-RWB1 (RWB shift flops), M222-RWBOUT. Reused: PULL-UP, POWER, T1GND.
+  Gates (named after the output contact; even bit = upper on the prints):
+    AN2  M222-AOX0  MB=AS1 EN_MB=AR2 ST=AM2 EN_ST=AE2 EN_RWB=AD2 TBN=AM1 EN_TBN=AL1 EN_TMA=AS2 EN_TMASU=AP1 MSC=AP2 EN_TAC=AL2 OUT=AN2
+    BB2  M222-AOX1  MB=AB2 EN_MB=AC1 ST=AE1 TBN=AF2 MSC=AF1 OUT=BB2
+    BN1  M222-BOX0  EN_INSTR=BN2 INSTR=BM2 AC=BP2 EN_AC=BU1 MW=BK2 EN_MW=BL2 ST=BJ2 EN_ST=BS1 UN=BR1 EN_UN=BF1 GP=BM1 EN_GP=BL1 EN_TB=BK1 OUT=BN1
+    BB1  M222-BOX1  AC=BH2 MW=BJ1 ST=BC1 UN=BH1 GP=BE1 OUT=BB1
+    BV2  M222-ADD0  BUS=BV2 CO=AV2        BR2  M222-ADD1  CI=BA1 BUS=BR2
+    AR1 AT2 AU1 BP1  M222-FF-C1   (TMA SET UP, TMA, TBN, TB, even bit; C = AK1, AU2, AJ1, BT2)
+    AN1  M222-FF-C10  (TAC even; C=AA1 1=AN1 0=AJ2)
+    AH1 AD1 AK2 BD1  M222-FF-1    (odd bit)       AH2  M222-FF-10  (TAC odd; 1=AH2 0=AB1)
+    RWB0 M222-RWB0  SHIFT=BE2 LOAD=BF2 (even RWB; no output contact)   BD2  M222-RWB1  D=AV1 1=BD2
+    BV1  M222-RWBOUT PHASE=BS2 OUT=BV1       BU2  PULL-UP (+3V)
+    G$P1 POWER GND=AC2 VCC=AA2   G$P2 POWER GND=BC2 VCC=BA2   G$T1 T1GND AT1   G$T2 T1GND BT1
+  Contacts shared by both bits (enables, clocks, SHIFT, LOAD) are pins of the even-bit gates only; the odd-bit gating symbols show
+  them as contact-name text on a stub. Internal connections (flop outputs into the gating, gating outputs into the adder, TB->RWB
+  load) are labelled stubs. AN2, BN1, BB2, BB1 are outputs that also reach contacts (test points).
+
+2026-12-07 (night) Provisional parts checked against the module schematics on so-much-stuff.com
+  (pdp8/trunk/Eagle/projects/DEC/<Mxxx|Gxxx|Wxxx|Rxxx>/<part>/<part><rev>.sch; G916 from G916A.pdf). Tool: tools/modcheck.py.
+  Applied by tools/fix_provisional.py (and one edit for W512). No gate of an existing part was moved.
+  Verified, description text only ("PROVISIONAL" dropped, source named):
+    M212 (M212B.sch), M221 (M221D.sch), M169 (M169B.sch): every contact, pin direction, bit and select group matches.
+    M901 (M901B.sch): every contact goes straight to a flex-cable conductor; passive pins are right.
+    G853 (G853A.sch): resistor network (W520 reference divider taps D2, L2; K2 line termination); passive pins are right.
+    Symbols M212-*, M221-*, M169-*, M127-SECT, PWR-PROTECT: leading "PROVISIONAL" removed from the description.
+  M127 (M127A.sch): sections match; gate U1 (PULL-UP, pad U1) REMOVED - the module has one +3V source (V1, 750/330 ohm) and
+    nothing on U1. No sheet used U1.
+  G882 (G882B.sch): gates U2 and V2 now use new symbol PIN-OUT (copy of PIN, direction out): they are transistor collector
+    outputs (U2 = read output). Same geometry as PIN, so UPDATE moves nothing.
+  G916 (G916A.pdf): gates E2 (PWR-PROTECT, at -20.32,-30.48), J2 (PWR-PROTECT-OC, at -20.32,-40.64) and N2 (CAP-GND, at
+    15.24,-5.08) added; F2 and H2 switched to new symbol PWR-PROTECT-OC (copy of PWR-PROTECT, OUT direction oc: the -15V
+    detector drives F2/H2/J2 through diodes D9-D11, wired-OR). Same geometry, so existing F2/H2 do not move. Your sentence
+    "PROVISIONAL: Not all functions are available yet." removed from the G916 description; the rest kept, a source note added.
+  W520 (W520B.sch) REPLACED: three comparators instead of a PIN gate per contact. New symbol COMPARATOR (INP, INM, OUT oc).
+    Gates H2 (INP=D2 INM=E2 OUT=H2), N2 (K2, L2, N2), U2 (R2, S2, U2); A2 (+10V), B2 (-15V), C2 (GND), V2 (-3V clamp) as PIN.
+    Polarity as drawn on TC12-0-LTC (D2 and K2 are +); the module agrees (output to -3V when + is more positive).
+    Delete any old W520 from a sheet before UPDATE (gate names changed). TC12-0-LTC updated.
+  W512 (W512A.sch): symbol W512 pin OUT direction out -> oc. Each output is a -15V pull-down clamped at -3V that the
+    transistor pulls to ground through a diode (wired-OR), which TC12-0-LTR uses with the G916 power protect. Only the
+    W512 deviceset uses the symbol; geometry unchanged.
+  -6V: description said "-30 V" (copy slip); now "-6 V".
+  Also checked, no change needed: M304 (M304B.sch), W603 (W603B.sch), R303 (R303D.sch; dec-m's T1 GND pad is not
+  connected in the module, harmless).
+  Still provisional: M905 (no module schematic on the site), -30V and -6V supply symbols.
+
+2026-12-07 (late) M706: three contacts from the module schematic (Mxxx/M706/M706D.sch) added as REQUESTED gates
+  (addlevel request), so existing M706 placements are unchanged and UPDATE moves nothing:
+    AP1  PIN-IN   at (127, 10.16)   keyboard-select gate input (E9) - the TTI print's "MP1" (+3V M08U1 H)
+    BP1  PIN-IN   at (127, 5.08)    preset of flop E17 (not used on the PDP-12 prints)
+    BL2  PIN-OUT  at (127, 0)       flop E14 output - the TTI print's "NL2" (READER RUN 1 side)
+  New symbol PIN-IN (copy of PIN, pin direction in). Gate G$3 (M706X) is untouched; its pin directions still differ from
+  the module on AJ2, AK1 and AD1 (see LIBRARY-TODO). EP12-0-TTI now places AP1 and BL2.
+
+2026-12-07 (late) M222 symbols redrawn (tools/gen_m222_lib.py rerun): internal inputs and the odd-bit ends of shared
+  contacts no longer have leads (they looked like open inputs in Eagle). They are now text at the gate body:
+  "TMA(1)", "RWB(1)", "TB(1)"... for flop outputs used inside the module, "AE2 (shared)", "BL1 (shared)"... where the pin
+  is on the even-bit gate, and "TAPE BUS" / "CLK (shared)" / "SHIFT (shared)" on the flops. Pins, pads and gate names
+  are unchanged; the deviceset is regenerated in place.
+
+2026-12-07 (late) M222 restructured per bit (tools/gen_m222_lib.py): the AND-OR outputs looked like open outputs in Eagle,
+  although inside the module they feed the adder. Symbols M222-AOX0/AOX1/BOX0/BOX1/ADD0/ADD1 are REPLACED by
+  M222-BIT0 and M222-BIT1: each draws the bit's B-group stack (pins B_*) and A-group stack (pins A_*) wired into its half
+  of the 2-bit adder, as on TC12-0-LTRA..F (the internal wires are labelled BN1/AN2 or BB1/BB2).
+    BV2  M222-BIT0  B_EN_INSTR=BN2 B_INSTR=BM2 B_AC=BP2 B_EN_AC=BU1 B_MW=BK2 B_EN_MW=BL2 B_ST=BJ2 B_EN_ST=BS1 B_UN=BR1
+                    B_EN_UN=BF1 B_GP=BM1 B_EN_GP=BL1 B_EN_TB=BK1 A_MB=AS1 A_EN_MB=AR2 A_ST=AM2 A_EN_ST=AE2 A_EN_RWB=AD2
+                    A_TBN=AM1 A_EN_TBN=AL1 A_EN_TMA=AS2 A_EN_TMASU=AP1 A_MSC=AP2 A_EN_TAC=AL2 BUS=BV2 CO=AV2
+    BR2  M222-BIT1  B_AC=BH2 B_MW=BJ1 B_ST=BC1 B_UN=BH1 B_GP=BE1 A_MB=AB2 A_EN_MB=AC1 A_ST=AE1 A_TBN=AF2 A_MSC=AF1 CI=BA1 BUS=BR2
+    AN2 BN1 BB2 BB1  PIN-OUT, addlevel request: the gating outputs reach these contacts (test points); add them only if a
+                    drawing uses them.
+  Gates AN2/BN1/BB2/BB1 (old AND-OR) and the old BV2/BR2 (adder) are gone - delete any old M222 from a sheet before UPDATE.
+  Flop, RWB, pull-up and power gates are unchanged.
+
+2026-12-07 (late) G882 REPLACED (tools/fix_g882.py): the pin-per-contact G882 read as nine loose pins per channel. It is now
+  drawn as on TC12-0-LTR, from the module schematic (Gxxx/G882/G882B.sch, 13 contacts used):
+    U2  G882-READ   read amplifier: D2, F2 (centre tap, GND inside), E2 at the top (passive); U2, V2 outputs from the sides.
+    J2  G882-WRITE  write driver: K2 (left) and J2 (right) to the head (passive); R2 write enable, N2/P2 write data (in).
+                    K2 is drawn on the left, next to the read amplifier's E2 (the same head wire); DEC draws J2 left, K2 right.
+    A2 (+10V), B2 (-15V), C2 (GND): PIN gates, addlevel request. The other 23 contacts are not used by the module and are gone.
+  New symbols G882-READ, G882-WRITE. Delete any old G882 from a sheet before UPDATE (gate names changed; the PIN-OUT
+  U2/V2 gates of earlier tonight are superseded). TC12-0-LTR updated.
+
+2026-12-08 M127, M169, M212, M221 REDRAWN DEC-style (they were generic boxes). Shared drawing code: tools/decsym.py.
+  Generators: tools/redraw_m127_m169.py, tools/redraw_m212.py, tools/redraw_m221.py. All checked against the module schematics.
+  M127: symbol M127-SECT redrawn as four ANDs (the last 3-input) into a NOR. Gates, pins, pads unchanged.
+  M169: M169-SECT-EN redrawn (four EN*D ANDs into a NOR, then an OR with low-true inputs, X from above). Gates K1 and V2
+    now use new symbols M169-SECT-K / M169-SECT-V (same pins), which name their shared enables (C1 D2 E2 F2 / R2 P2 N2 M2).
+    Old symbol M169-SECT removed. Gate and pin names unchanged.
+  M212: each bit drawn as on EP12-0-MQR: four ANDs into an OR into a D flop; clock and clear enter from below on bit 0.
+    Gates D1 F1 H2 H1 K2 K1 now use M212-BIT0..M212-BIT5 (one per bit, so the neighbour contacts feeding the shift inputs
+    can be named, as DEC does). Pins unchanged. Old symbol M212-BIT removed (M212-BIT0/BIT5 kept their names, redrawn).
+  M221: REPLACED structure. Per bit one gate draws the partial-sum select, shift-left select, adder half and register-bus
+    select wired together (with the LSW inverter), as on EP12-0-PRA..PRF:
+      HD1 M221-BIT0 (even bit; pins = contact names; holds the shared contacts)   HV2 M221-BIT1 (odd bit)
+      HA1 M221-MATCH, JS2 M221-ACEQMB, JU2 M221-CYOK: AND stacks with internal inputs named; output pins as before.
+      Flops HS1 JB1 JF1 HB2 JN2 JE2 JR2 JJ2: same gates/pins, redrawn (D from REG BUS inside the module).
+      HP2, JH2: PIN-OUT, addlevel request - the shift-left select outputs (contacts AP2, BH2; test points).
+    Gates JT2, JV2, HH2, HK2 and the old box symbols (M221-SUM*, -AOX*, -ADD*, -BUS*, -OUT) are gone; the LSW contacts
+    moved from HA1 to the bit gates. Delete old M221s from a sheet before UPDATE. EP12-0-PRA..PRF converted
+    (tools/m221_regate.py); same 71 contacts, same nets.
+  These four were left provisional because the boxes hid the logic; with the DEC-style drawings they are no longer provisional.
+
+2026-12-08  Device gate spacing (library view only; tools/respace_gates.py)
+  M212, M169, M127, M221: gate x/y offsets in the deviceset respaced so the
+  device editor view no longer overlaps (M212 bits on a 38.1 mm pitch; M221
+  flops moved to two rows below bit 1). Symbols and pins unchanged. These
+  gates were renamed in today's redraws, so existing instances must be
+  deleted and re-placed anyway; no other devices touched.
+
+2026-12-08  New parts for KF12 (tools/gen_kf12_lib.py)
+  M205  five D flip-flops (7474), D-FLOP gates named by 1 output (E1 J2 M1 R2 U2),
+        U1/V1 +3V pull-ups (requested), from M205A.sch. modcheck: 35/35 contacts match.
+  M238  two 74193 up/down counters, new symbol M238-CNT, gates F2 and P2 (QD contact),
+        from M238D.sch. modcheck: 31/31 contacts match.
+  M734  I/O bus input multiplexer (quad, H807-2): gates AA1 (device selector, M734-SEL),
+        WA/WB/WC (input words, M734-WORDA/B/C), BA1 (12 open-collector bus outputs,
+        M734-BUS), AL2 +3V pull-up (requested). From the M734 data sheet (no .sch).
+  M107  PROVISIONAL device selector (quad, H807-2), built from KF12-0-IO1: AD1 (8-input
+        device code AND, M107-DEV), BH2 (IOT decoder, M107-DEC, 12 low-true outputs),
+        BP1 (2-input gate BF2/AV2, M107-CLR). No module schematic or data sheet found;
+        power pins assumed standard. Has >Part/>Value on every symbol.
+  M192  PROVISIONAL dual 8-to-3 priority encoder (74148 type), new symbol M192-ENC,
+        gates H1 and R1 (GS contact), built from KF12-0-PA1 (P39); no schematic found.
+  M905  side-2 contacts D2-V2 added as requested CABLE-PIN gates (KF12-0-PA1 R16
+        jumpers A1-B1 ... U2-V2). Existing side-1 gates untouched.
+  M207X six J-K flip-flops (7473), one gate per flop (E1 H2 L1 P2 S1 V2, named by the
+        1 output), like M206X; new symbols JK-FLOP, JK-FLOP-A1, JK-FLOP-K2. A1 clears
+        E1/H2/L1 (pin on E1), K2 clears P2/S1/V2 (pin on P2). From M207.sch; modcheck
+        35/35. The single-gate M207 is unchanged. KF12 R34 now uses M207X.
+
+2026-12-08  New parts for VC12 (tools/gen_vc12_lib.py)
+  M711  PROVISIONAL VC12 display control (quad, H807-2), one block gate DSC (symbol M711-DSC),
+        contacts labelled by function, built from VC12-0-DSC (C/D37). No module print found;
+        power pins assumed standard (AA2/BA2 +5V, AC2/BC2/AT1/BT1 ground).
+  A615  PROVISIONAL D/A converter with input register (quad, H807-2), one block gate DA
+        (symbol A615-DA), built from VC12-0-DSX (E/F37) and VC12-0-DSY (E/F36). HQ supply
+        contacts AD2/AE2/AF2 are on the block (named nets); -15V AB2 as a -15V gate.
+  M7601 PROVISIONAL colour scope control (VC12-C, single), one block gate COL (symbol
+        M7601-COL), from VC12-C-COL (D36). J1 (SKL I SENSE L) is open collector.
+  W681  PARTIAL driver (single): gate N2 (symbol W681-DRV), low-true J2/K2/L2 -> N2, from
+        W681A.sch; other sections not drawn. A2 VCC (+10V on VC12), B2 -15V, C2 ground.
+  All four have >Part/>Value. No existing device touched.
+
+2026-12-08  New parts for AD12 (tools/gen_ad12_lib.py)
+  A131  PROVISIONAL 8-channel FET multiplexer (single), block gate MUX (symbol A131-MUX), from AD12-0-YAD/
+        YADA/YADB (D30-D33): CH 0-7, 3-bit address (B1/F1, D1/E1, C1/A1), GROUP L (H1), RTN (U1); NODE V2 passive.
+  A214  PROVISIONAL dual differential preamp (single), block gate AMP (symbol A214-AMP), from YADA/YADB.
+  A215  PROVISIONAL analog buffer (single), block gate BUF (symbol A215-BUF), from YAD (D34); channel capacitor
+        contacts passive.
+  A404  PROVISIONAL sample and hold (quad, H807-2), block gate SH (symbol A404-SH), from YAD (E/F34).
+  A811  PROVISIONAL 10-bit A-D converter (quad, H807-2), block gate ADC (symbol A811-ADC), from YAD (C/D35).
+  M7600 PROVISIONAL A-D control (single), block gate CTL (symbol M7600-ADC), from YADC (C36); A1 open collector.
+  G783  two-sided cable connector, one PIN gate per contact A1-V1, A2-V2 (like W023's PIN gates).
+  Provisional parts carry >Part/>Value. Power pins assumed standard. No existing device touched.
+
+2026-12-08  New parts for KW12 (tools/gen_kw12_lib.py)
+  M719  PROVISIONAL KW12 clock module (single). Request gates, one per section the prints use:
+        CH (clock channel, CLEA/CLEB/CLEC), CNT (decade counter H1/B1 -> A1/C1, CLTB), E1 (D1->E1),
+        D2 (E2->D2), T2 (S2,V1->T2), M2 (P2,N2->M2), U1 (resistor, passive), B2 (capacitor, passive).
+  M217  PROVISIONAL 4-bit clock counter/buffer (single). Sections A-D (CNT/BUF flops, AC in, bus out
+        open collector; D clocked by V1) and CTL (V2 L2 N2 S2 E1 M1).
+  M503  PROVISIONAL Schmitt trigger / pulse amp (single). Sections ST1, PA1, ST2, PA2, REF (E1/D1), HQ (D2/E2/F2).
+  M405  PROVISIONAL crystal clock (single). Section CLK: D2/E2 outputs, J2 ground.
+  All carry >Part/>Value. No existing device touched.
+
+2026-12-08  ERC pass: pin directions (no pads, gates or symbols moved)
+  M706X (M706 G$3): AL2 (KEYBOARD SELECT H) and BR2 (IN STOP 2 (1)L) in -> out (gate outputs on TTI/DTTI).
+  Analog supply contacts in -> pas: A131-MUX D2 E2 F2; A214-AMP D2 V2 E2 F2 U2; A215-BUF D2 E2 F2;
+    A404-SH AD2 BL2 AE2 BM2 AF2 BK2 BH2; A811-ADC BJ2 AV2 BN2; A615-DA AD2 AE2 AF2; M503-HQ D2 E2 F2.
+  M711-DSC AD2/AE2 (CLK OPT, clamped on the module) in -> pas.
+  Generators (gen_ad12/vc12/kw12_lib.py) updated to match.
+
+2026-12-12  Adopted the user's edited dec-m.lbr (from the PDP12-vrs.sch session):
+  M706X (M706 G$3): AL2 and BR2 back to direction in (AL2 is IOC IOP 4 H on TTI/DTTI).
+  G882-READ: D2/E2 pin length long -> middle.
+  M107-DEC: added "BD1" / "ENA" texts.
+  M734-WORDA/B/C: frame wire split at x=5.08 with a tick; WORD label moved to x=5.89.
+  (Everything else is Eagle re-ordering connects on save.) Previous library: /tmp/dec-m.pre-vrs.lbr.
+
+2026-12-12  M706X / M706: removed output pin BK2 (and its "TTI_SHIFT_" label, and the G$3 BK2 connect).
+  Only the prototype M706 drives BK2; production boards don't (user). Pad BK2 stays in the package, unconnected.
+
+2026-12-13  Marked PROVISIONAL with the open issue named in the description (user request: review with the other provisional parts):
+  M222 (hidden internal use of the TMA/TMA SETUP/TB/RWB outputs), M734 (WORD A/B/C enables), M107 (AD1 -> decoder enable, BD1 not a pin),
+  M706 (BL2 / BP2 / BU1 labels), G805 (supply pins, bussed A[EFHJKLMN]2, -6V label overlap).
+
+2026-12-13  M222 redone (user design review, PROVISIONAL item resolved):
+  - Deviceset M222 renamed M222X (the separate-gate form; unchanged apart from a description prefix).
+  - New symbol M222 and deviceset M222: the whole module in one symbol, from the module schematic M222B.sch,
+    laid out as on TC12-0-LTRA: per bit a 7/6-wide and an 8-wide AND-NOR (narrow 2-input ANDs, small OR on the
+    middle pair), the adder, bus inverter, TMA SU/TMA/TBN/TAC/TB flops, RWB with TB jam load and shift, RWB OUT
+    phase gating. Internal connections on layer 94 at 0.15875 mm (0.00625 in). Inputs enter from the left,
+    outputs leave to the right; shared inputs run on verticals from pins above/below each gate pair.
+    Gate M carries all 65 signal contacts; BU2 pull-up and power gates as in M222X; same H807-2 package.
+  - Generated by tools/gen_m222.py (symbol code: tools/m222_symbol.py). Previous library: /tmp/dec-m.pre-m222.lbr.
+
+2026-12-13  M107 (PROVISIONAL item resolved: device output into the decoder):
+  - Deviceset M107 renamed M107X (three-gate form, unchanged apart from a description prefix).
+  - New symbol/deviceset M107: gate M = the 8-input device AND (AD1 out to the right) whose line also gates
+    IOP 1/2/4 and BMB 09-11 into the IOT decoder (12 low-true outputs), as drawn on KF12-0-IO1 (that line has no
+    contact on the print, so it is internal: layer 94, 0.15875 mm). The BF2/AV2 -> BP1 gate stays separate (BP1,
+    M107-CLR) with no internal connection (none on the print).
+  - tools/gen_m107.py; previous library /tmp/dec-m.pre-m107.lbr.
+
+2026-12-13  M734 (PROVISIONAL item resolved: WORD A/B/C enables):
+  - Deviceset M734 renamed M734X (five-gate form, unchanged apart from a description prefix).
+  - New symbol/deviceset M734: gate M, per the M734 data sheet and KF12-0-IO1: code-select AND (AD2-AK2) gating
+    IOP 1/2/4 (AM2/AN2/AP2) into the strobes AA1/AB1/AC1; each strobe line runs on into the top of its word block
+    (A/B/C, 12 inputs each), as the print draws PA1/PB1/PC1; the word blocks share one line into the 12 open-collector,
+    low-true bus drivers BA1-BN1. AL2 (+3 V source) and power gates kept as separate gates.
+  - tools/gen_m734.py; previous library /tmp/dec-m.pre-m734.lbr.
+  - Note on the 2026-12-13 M107 entry: the user's earlier "BD1" (ENA) label on M107-DEC was a typo for AD1.
+
+2026-12-13  M706 (PROVISIONAL item resolved: CLOCK_SCALE text on two pins):
+  - Symbol M706X: BP2's text CLOCK_SCALE -> STOP_TIME. From the M706 print (M706-0-1 rev L, so-much-stuff M706K.pdf):
+    BP2 is the stop-time select input (E16 pin 12, with STOP 1), jumpered on the backplane to BT2 (2^2 1 output, A)
+    or BS1 (2^2 0 output, B); with C (BR2-BV2) / D (BR2-BU2): AD = 1 unit, BD = 1.5, AC = 2.0. BU1 keeps CLOCK_SCALE
+    (gated with ACTIVE into the spike/start-bit detector clock). No pin or connectivity change.
+
+2026-12-13  A131, A214, A215, A404, A615, A811 checked against module prints (so-much-stuff Axxx: A131B, A214B,
+            A215A, A404A, A615B, A811E); PROVISIONAL removed. tools/fix_axxx.py; previous library /tmp/dec-m.pre-axxx.lbr.
+  - A131: U1 text RTN -> CLAMP, direction in -> pas (common of clamp diodes D10-D17); E2 text -> "-15V (NC)"
+    (no E2 contact on the module; PDP-12 backplanes carry -15V REG there). Decode and channel order confirmed.
+  - A214: V2/U2 texts -> OFS REF V / OFS REF U (ends of the offset trim pots R18/R38). Amps and supplies confirmed.
+  - A215: description only (channel filter capacitors return to J2 -7V, not ground).
+  - A404: texts AU2 OFS IN, BJ2 OFFSET, BL2 OFS +V, BM2 OFS -V, BK2 OFS RTN, BH2 GND (NC) (offset network; BH2 not
+    on the module). AT2, BD2 (track control negative) and BN2 not placed (unused on PDP-12).
+  - A615: no change (every contact confirmed); description rewritten from the print.
+  - A811: pin BJ2 -> BU2 (+15V is BU on the A811-0-1 print; the PDP-12 YAD contact is DU2, misread as DJ2).
+    AF2 (ladder reference rail) not placed (not wired on PDP-12).
+
+2026-12-13  M719, M217, M405 checked against module prints / the user's Eagle schematics (so-much-stuff Mxxx).
+  - M719 (M719-0-1 print): pinout and directions confirmed; CH texts F1 INPUT -> EXT PULSE EV, K2 STROBE EVTS -> SYNC STB 2,
+    L2 STROBE EV L -> CNT TO BUF L (the print's names). CNT confirmed (H1 count, B1 preset 0110, C1 stage-2 tap, A1 out).
+    Description rewritten. Previous library /tmp/dec-m.pre-m719.lbr.
+  - M217 (M217A.sch): every contact confirmed; description rewritten.
+  - M405 (M405A.sch): J2 text GND -> GND (NC) (not on the module); description rewritten.
+  - M503: pending. The M503-0-1 print has D1 = +6.2V (R37 from +15V) and E1 = -6.2V; the KW12 CLEC print (and the
+    library) have E1 +6.2V, D1 -6.2V.
+
+2026-12-13  M503, M711 (from module prints; user chose to follow the module print for M503).
+  - M503: REF texts swapped: D1 +6.2V, E1 -6.2V, as on the M503-0-1 print (R37/D7 from +15V on D1, R40/D10 from -15V on E1).
+    The KW12 CLEC print has them reversed; sheet net names follow that print, with a NOTE on KW12-0-CLEC. Description rewritten.
+  - M711: every contact confirmed against the M711-0-1 rev C print; added gate G$M1 (-15V on AB2, request level), which the
+    intensify/Z driver needs; description rewritten. Previous library /tmp/dec-m.pre-m711.lbr.
+2026-12-13  -30V, -6V supply symbols: PROVISIONAL dropped from the descriptions (accepted by the user).

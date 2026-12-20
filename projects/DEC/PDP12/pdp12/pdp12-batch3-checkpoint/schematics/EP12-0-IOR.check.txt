@@ -1,0 +1,45 @@
+# check report for EP12-0-IOR rev B
+gates: 17   parts: 5   nets: 27
+
+ERRORS (0)
+
+WARNINGS (0)
+
+NOTES FROM TRANSCRIPTION (5)
+  L04 flip-flops are drawn inverted (D input bubbled, "1" on dec-m's 0 pin, top set bubble = dec-m's R); implied (1)/(0) names follow the print.
+  L05 L1's K1 line is drawn running off without a name; F1/H1/J1 are tied to +3V L05U1, so K1 must carry the load signal - transcribed as IOR LOAD RELAYS L (made by L08 N1 just below).
+  M900 N28/N29 are the relay cable connectors; only the contacts with signals are placed (dec-m names M900 gates TOPn/BOTn).
+  N28 L1 carries "PRA AC 00 (0)H" as printed.
+  Pencilled slot notes beside the flip-flops (e.g. "K13", "PMB") are not transcribed.
+
+SIGNALS COMING FROM OTHER SHEETS (11)
+  CPTP TP5 H
+  CST IO PRESET H
+  INS MSC H
+  INS N EQ 14 H
+  PRA AC 00 (0)H
+  PRD AC 06 (1)L
+  PRD AC 07 (1)L
+  PRE AC 08 (1)L
+  PRE AC 09 (1)L
+  PRF AC 10 (1)L
+  PRF AC 11 (1)L
+
+SIGNALS GENERATED HERE (16)
+  +3V L05U1 H
+  IOR IO PRESET L
+  IOR LOAD RELAYS H
+  IOR LOAD RELAYS L
+  IOR R 00 (0)H
+  IOR R 00 (1)H
+  IOR R 01 (0)H
+  IOR R 01 (1)H
+  IOR R 02 (0)H
+  IOR R 02 (1)H
+  IOR R 03 (0)H
+  IOR R 03 (1)H
+  IOR R 04 (0)H
+  IOR R 04 (1)H
+  IOR R 05 (0)H
+  IOR R 05 (1)H
+

@@ -1,0 +1,6 @@
+# parts list for DM12-0-MUX4
+# slot module  gates used  |  spare gates
+R26  M623   D1 H2 K1 N2 R1 U2              | 
+R27  M623   D1 H2 K1 N2 R1                 | 
+R28  M906   B1 D1 E1 H1 M1 P1 S1 D2 K2 M2 P2 S2 J1 L1 E2 H2 T2 V2 | 
+R22  M906   S1 D2 E2 H2                    | 

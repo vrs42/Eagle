@@ -1,0 +1,16 @@
+# parts list for MC12-0-MXR
+# slot module  gates used  |  spare gates
+M30  M216   E1 H2 L1 P2 S1 V2              | 
+M31  M216   E1 H2 L1 P2 S1 V2              | 
+M29  M216   E1 H2 L1 P2 S1 V2              | 
+M32  M169   A1 K1 M1 V2                    | 
+M28  M121   J2 P2 V2                       | E1 L1 S1
+M27  M113   C1                             | F1 F2 K1 K2 N1 N2 S1 S2 V2
+N40  M113   V2 F1                          | C1 F2 K1 K2 N1 N2 S1 S2
+K09  M111   V2                             | B1 D2 E1 H1 F2 K1 J2 M1 L2 P1 N2 S1 R2 U1 T2
+M22  M617   V1                             | J2 E1 L1 S1 P2 V2
+M23  M617   V1                             | J2 E1 L1 S1 P2 V2
+M25  M617   V1                             | J2 E1 L1 S1 P2 V2
+L23  M121   U1 V1                          | E1 L1 S1 J2 P2 V2
+L24  M117   U1                             | E1 L1 S1 J2 P2 V2
+L25  M121   U1                             | E1 L1 S1 J2 P2 V2

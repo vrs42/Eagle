@@ -1,0 +1,23 @@
+# Transcription of D-BS-KW12-0-CLUB rev A  "SIMPLE CLOCK"
+# Source: PDP-12 Maint. Manual Vol III (Mar 69), PDF page 201 (rev A). KW12B/KW12C clock: an alternative to the KW12A.
+
+SHEET KW12-0-CLUB A "SIMPLE CLOCK"
+
+PART F18 M401
+PART F25 M870
+PART D29 M113
+PART D25 M103
+
+GATE F18 E2 @700,1250   K2=NC J2=GND N2=$F18_N2 T2=$F18_N2 R2=NC S2=NC P2=NC D2="CLT B 400 KHZ H" E2=NC
+GATE F25 CLK @2200,1400 N2="CLC IOP 4 L" D2="CLC IOP 2 L" K2="IOC IO PRESET L" E2="CLT B 400 KHZ H" M2="CLC IOP 4 H" L2="PRF MB 11 (1)H" J2="CLC IOP 1 H" H2="INT SKIP BUS L" F2="INT INT RQST BUS L"
+GATE D29 S2 @2900,1000  P2="IOC IOP 1 L" R2="+3V D29U1 H" S2="CLC IOC IOP 1 H"
+GATE D29 V2 @2900,1300  T2="IOC IOP 2 L" U2="+3V D29U1 H" V2="CLC IOC IOP 2 H"
+GATE D29 K2 @2900,1600  H2="IOC IOP 4 L" J2="+3V D29U1 H" K2="CLC IOC IOP 4 H"
+GATE D25 V2 @4300,1500  P2="CLC IOC IOP 1 H" R2="CLC IOC IOP 2 H" S2="CLC IOC IOP 4 H" B1="CLC IOP 1 L" A1="CLC IOP 1 H" D1="CLC IOP 2 L" C1="CLC IOP 2 H" F1="CLC IOP 4 L" E1="CLC IOP 4 H" D2="PRB MB 03 (0)H" E2="PRC MB 04 (0)H" F2="PRC MB 05 (1)H" H2="PRD MB 06 (0)H" J2="PRD MB 07 (1)H" K2="PRE MB 08 (1)H" L2="+3V D29V1 H" N2="+3V D29V1 H" U2=NC V2=NC
+GATE D29 U1 @3500,2300  U1="+3V D29U1 H"
+GATE D29 V1 @4300,2300  V1="+3V D29V1 H"
+
+NOTE KW12B/KW12C simple clock (slots D25, D29, F18, F25). It is an alternative to the KW12A real-time clock (KW12-0-CLC and the rest), which uses the same D25/D29/F18 and a G783 cable at F25, so this sheet is built but not merged into the PDP12A master (old/variants.txt).
+NOTE F18 holds an M401 for the KW12B and an M405 for the KW12C (print note 1); the M401 is placed. Print note 2: the KW12B M401 is nominally set to 1.75-17.5 kHz by jumpering N2-T2 as drawn ("CLUB 1.25 KHZ"); N2-R2 gives 175 kHz-1.75 MHz, N2-S2 17.5-175 kHz, N2-P2 175 Hz-1.75 kHz, none 1.5-10 MHz (not recommended). F18 J2 is grounded; K2 and E2 are drawn open.
+NOTE F25 is printed "M870 F-25" with its logic drawn inside a dashed box (enable flop, clock flag flop, interrupt-enable latch, skip and interrupt gates). Placed as the provisional dec-m M870 block (tools/gen_m870.py); contacts N2 D2 K2 E2 M2 L2 J2 H2 F2 as printed. H2 and F2 are open collector onto INT SKIP BUS L and INT INT RQST BUS L.
+NOTE The D29/D25 device selector is drawn as on KW12-0-CLC; its internal nets (D29 S2/V2/K2 to D25 P2/R2/S2) take CLC's names. D25 U2 and V2 are drawn open here.

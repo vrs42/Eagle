@@ -1,0 +1,86 @@
+# check report for TC12-0-LWN rev D
+gates: 38   parts: 9   nets: 62
+
+ERRORS (0)
+
+WARNINGS (4)
+  A38 M212 gate D1: input P2 unconnected (NC on print)
+  A38 M212 gate D1: input L2 unconnected (NC on print)
+  A38 M212 gate D1: input M1 unconnected (NC on print)
+  A38 M212 gate K1: input S2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (4)
+  line 30: 'LWN WIND SHADE (1)L' -> 'LWN WIND SHADE (0)H'
+  line 30: 'LWN WIND 00 (0)L' -> 'LWN WIND 00 (1)H'
+  line 42: '-LTS PHASE H' -> 'LTS PHASE L'
+  line 48: 'LWN WIND 00 (1)L' -> 'LWN WIND 00 (0)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  A38 is one M212 with its shift selects SR (L1) and SL (P1) grounded, so it only loads: MARK WORD selects the AC (word mark) data, otherwise each bit takes its neighbour (the shift in) via the -LWN MARK WORD H select (U2). The select, clock and clear contacts are on the unused bit-0 gate (D1).
+  WIND00-02 are drawn with an inverted D input, so the output printed at the flop's 1 side is the module's 0 contact (E2, F2, J2). Outputs are named as printed.
+  U2 is printed -LWN MARK WORD H; the driver (A32 D1) is printed LWN WORD MARK L, used here.
+  The decoder pairs CM (A37 L1, A33 C1 enable) and DM (A37 J2, A33 F1 enable) decode the same 01/02/03 pattern and differ only in the enable (WIND 00 / SHADE).
+  B28 A1-D1 are strapped on one bus carrying the LWN LOAD WINDOW L label, so it is the A34 S1 output (M617 used as a 4-input power buffer).
+
+SIGNALS COMING FROM OTHER SHEETS (19)
+  LCX MARK (0)H
+  LCX MARK (1)H
+  LMU DIRECTION (0)H
+  LMU DIRECTION (1)H
+  LTMR MAINT (0)H
+  LTMR MAINT (1)H
+  LTP8 TAPE (0)H
+  LTR M READ H
+  LTS LC 00 (1)H
+  LTS LC 01 (1)H
+  LTS PHASE H
+  LTS PHASE L
+  LTT CLOSE WINDOW L
+  LTT TP0 H
+  LTT TP3 H
+  PRE AC 08 (1)H
+  PRE AC 09 (1)H
+  PRF AC 10 (1)H
+  PRF AC 11 (0)H
+
+SIGNALS GENERATED HERE (39)
+  +3V A34U1 H
+  LWN (FM+CM)H
+  LWN (FM+DM)H
+  LWN (GM+DM)H
+  LWN (GM+DM)L
+  LWN BM H
+  LWN BM L
+  LWN CM H
+  LWN CM L
+  LWN DM H
+  LWN DM L
+  LWN EM H
+  LWN EM L
+  LWN EN WIND DECODE L
+  LWN FM H
+  LWN FM L
+  LWN GM H
+  LWN GM L
+  LWN IM H
+  LWN IM L
+  LWN LOAD WINDOW H
+  LWN LOAD WINDOW L
+  LWN MARK WORD H
+  LWN MARK WRITE L
+  LWN SHADE SHIFT IN H
+  LWN WIND 00 (0)H
+  LWN WIND 00 (1)H
+  LWN WIND 01 (0)H
+  LWN WIND 01 (1)H
+  LWN WIND 02 (0)H
+  LWN WIND 02 (1)H
+  LWN WIND 03 (0)H
+  LWN WIND 03 (1)H
+  LWN WIND DATA IN L
+  LWN WIND SHADE (0)H
+  LWN WIND SHADE (1)H
+  LWN WIND SHIFT IN H
+  LWN WINDOW DATA IN H
+  LWN WORD MARK L
+

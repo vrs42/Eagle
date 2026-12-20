@@ -1,0 +1,76 @@
+# check report for VC12-0-DSC rev F
+gates: 5   parts: 5   nets: 52
+
+ERRORS (0)
+
+WARNINGS (2)
+  CD37 M711 gate DSC: input AD2 unconnected (NC on print)
+  CD37 M711 gate DSC: input AE2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (4)
+  line 14: 'DSX HA 9 (1)L' -> 'DSX HA 9 (0)H'
+  line 14: '-INS DIS H' -> 'INS DIS L'
+  line 14: '-INS DSC H' -> 'INS DSC L'
+  line 20: '-DSC BUSY L' -> 'DSC BUSY H'
+
+NOTES FROM TRANSCRIPTION (4)
+  M711 (C/D37) has no module print; the print draws its logic. It is placed as one provisional block, contacts labelled by function. Contacts on the C row are the A side (AX), on the D row the B side (BX). CD2/CE2 are optional CLK 2 inputs, clamped at +3V on the module.
+  DT2 (DSC INTEN L) and DU1 (DSC INTEN H) are drawn as test terminals. The Z-axis switch selects which one feeds the DV1 driver (DSC Z DRIVER H); the switch is not drawn.
+  The start gate is printed "M127 E22". E22 is the M121 used on other sheets, and its V2 section (R2*S2 + T2*U2, inverted) is the function drawn, so it is placed as M121 E22 V2.
+  W681 M03 (VC12-N option) inputs J2/K2/L2 are tied together; its A2 supply is +10V (VCC on the part), B2 -15V.
+
+SIGNALS COMING FROM OTHER SHEETS (29)
+  CPS EXECUTE B (1)H
+  CPT (DSC+DIS)H
+  CPT TS5 B (1)H
+  CST IO PRESET L
+  DSI IN 00 (0)H
+  DSI IN 01 (0)H
+  DSI IN 02 (0)H
+  DSI IN 03 (0)H
+  DSI IN 04 (0)H
+  DSI IN 05 (0)H
+  DSI IN 06 (0)H
+  DSI IN 07 (0)H
+  DSI IN 08 (0)H
+  DSI IN 09 (0)H
+  DSI IN 10 (0)H
+  DSI IN 11 (0)H
+  DSI IN 11 (1)H
+  DSX HA 9 (0)H
+  DSX HA 9 (1)H
+  DSY V7 (1)H
+  DSY V8 (1)H
+  DSY VA 10 (0)H
+  DSY VA 9 (0)H
+  INS DIS L
+  INS DSC L
+  PRC AC 04 (1)H
+  PRC MB 05 (1)H
+  RCL LOAD MSC 4 H
+  SLA (DSC*EXECUTE 2)L
+
+SIGNALS GENERATED HERE (22)
+  DSC 503 INTEN L
+  DSC 7 L
+  DSC 8 L
+  DSC BUSY H
+  DSC BUSY L
+  DSC CLR V7 L
+  DSC CLR V8-11 L
+  DSC HA 10 H
+  DSC INITIALIZE L
+  DSC INTEN H
+  DSC INTEN L
+  DSC LD HORZ H
+  DSC LD IN H
+  DSC LD MB5 L
+  DSC LD VERT H
+  DSC SET IN 11 L
+  DSC SHFT H
+  DSC SIZE (0)H
+  DSC START DSC H
+  DSC VA 10 H
+  DSC VA 9 H
+  DSC Z DRIVER H
+

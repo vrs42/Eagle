@@ -1,0 +1,37 @@
+# Transcription of D-BS-EP12-0-PRD rev C  "PROCESSOR REG. BITS 6 & 7"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 71
+# Uses dec-m M221 (checked against the module schematic) (pads: print H.. = A.., J.. = B..).
+
+SHEET EP12-0-PRD C "PROCESSOR REG. BITS 6 & 7"
+SCALE 1.2
+
+PART H18 M221
+
+# ---- bit 06 ----
+GATE H18 JT2 @900,820 BL2="RCD EN DATA ADD H" AN1="IOA DATA ADD 06 H" AV1="RCB EN MEM 6-11 H" AL1="MCS MEM 06 H" AK1="RCC EN PC 2-11 H" AD2="RCD EN RSW 6-11 H" AE2="CSI RSW 06 H" AR1="RCB EN MA 5-11 H" AP1="RCB EN MB 5-11 H" AF2="PMB BMSC 06 H" AJ1="RCA SET AC H" BT2="PRD PARTIAL SUM 06 L"
+GATE H18 HP2 @1500,1080 BD1="RCC EN BCL H" AT2="RCA EN AC 6-11 H" BH1="RCC EN-AC H" AS2="RCC EN MQ H" AR2="MQR MQ 06 (1)H" AU1="PMB TMSC 06 H" BE1="RCC EN BSE H" AP2=NC
+GATE H18 HH2 @1850,700 AH2="PRD ADDER 06 L" AH1="PRD CARRY 06 L"
+GATE H18 HD1 @2750,800 AE1="RCS EN SHIFT RIGHT H" AB1="-PRC ADDER 05 H" AJ2="RCS EN NO SHIFT H" AF1="RCS EN SHIFT LEFT H" AC1="RCC EN LSW H" AD1="PRD REG BUS 06 H"
+GATE H18 HA1 @2650,1350 AN2="CSI LSW 06 H" AM2="CSI LSW 07 H" AA1="PRD ADDRESS MATCH 6-7 H"
+GATE H18 HS1 @3350,330 BF2="RCL LOAD MA H" AS1="PRD MA 06 (1)H" BV1="PRD MA 06 (0)H"
+GATE H18 JB1 @3350,600 BA1="RCL LOAD PC H" BB1="PRD PC 06 (0)H"
+GATE H18 JF1 @3350,870 BC1="RCL LOAD MB H" BF1="PRD MB 06 (1)H" BS1="PRD MB 06 (0)H"
+GATE H18 HB2 @3350,1140 AU2="RCL LOAD AC H" AB2="PRD AC 06 (1)H" BU1="PRD AC 06 (0)H"
+# ---- bit 07 ----
+GATE H18 JV2 @900,2080 BP1="IOA DATA ADD 07 H" BL1="MCS MEM 07 H" BM1="CSI RSW 07 H" BM2="RCB EN MA 5-11 H" BP2="RCB EN MB 5-11 H" BN1="PMB BMSC 07 H" BV2="PRD PARTIAL SUM 07 L"
+GATE H18 JH2 @1500,1820 BJ1="MQR MQ 07 (1)H" BK1="PMB TMSC 07 H" BH2=NC
+GATE H18 HK2 @2050,1950 AM1="PRE CARRY 08 L" AK2="PRD ADDER 07 L"
+GATE H18 HV2 @2650,2000 AL2="-PRE ADDER 08 H" AV2="PRD REG BUS 07 H"
+GATE H18 JN2 @3350,1420 BN2="PRD MA 07 (1)H" BK2="PRD MA 07 (0)H"
+GATE H18 JE2 @3350,1660 BE2="PRD PC 07 (0)H"
+GATE H18 JR2 @3350,1900 BR2="PRD MB 07 (1)H" BR1="PRD MB 07 (0)H"
+GATE H18 JJ2 @3350,2140 BJ2="PRD AC 07 (1)H" BD2="PRD AC 07 (0)H"
+# ---- pair outputs ----
+GATE H18 JU2 @4250,1000 BU2="PRD CARRY OK 6-7 L"
+GATE H18 JS2 @4250,1650 BS2="PRD AC-EQ MB 6-7 L"
+# ---- other modules ----
+
+NOTE The M221 (H18/J18) is drawn with its internals: the source-select, function-select, adder, shift-mux, flip-flop, carry-OK and AC=MB logic. Only lettered pins are module pins; unlettered gate inputs are internal.
+NOTE Pins shared by both bits (JL2 HV1 HK1 HD2 HJ1, JD1 HT2 JH1 HS2 JE1, HE1 HJ2 HF1 HC1, flop clocks JF2 JA1 JC1 HU2) are drawn on both bits on the print; here they are on the bit-06 gates only.
+NOTE HP2 and JH2 (function-select outputs) feed the adders internally and are left unconnected outside.
+NOTE Bit 06 MA-enable gate has its internal input printed "PRD MA 05(1)H" (should be PRD MA 06); internal, not a pin.

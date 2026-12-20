@@ -1,0 +1,31 @@
+# Transcription of D-BS-TC12-0-LTMR rev A  "TAPE MAINT REG"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 137
+
+SHEET TC12-0-LTMR A "TAPE MAINT REG"
+SCALE 1.2
+
+PART A31 M119
+PART A33 M112
+PART A35 M111
+PART B28 M617
+PART B37 M216
+
+# ---- maintenance instruction register MAINT IR 00-03 (B37), loaded by IOT 6151 ----
+GATE B37 E1 @1180,1340 D1="+3V A31U1 H" C1="PRA AC 00 (1)H" B1="LTMR IOT 6151 H" A1="LTMR TAPE PRESET L" E1="LTMR MAINT IR 00 (1)H" F1="LTMR MAINT IR 00 (0)H"
+GATE B37 H2 @2020,1340 F2="+3V A31U1 H" E2="PRA AC 01 (1)H" D2="LTMR IOT 6151 H" H2="LTMR MAINT IR 01 (1)H" J2="LTMR MAINT IR 01 (0)H"
+GATE B37 L1 @2840,1340 K1="+3V A31U1 H" J1="PRB AC 02 (1)H" H1="LTMR IOT 6151 H" L1="LTMR MAINT IR 02 (1)H" M1="LTMR MAINT IR 02 (0)H"
+GATE B37 P2 @3640,1340 N2="+3V A31U1 H" M2="PRB AC 03 (1)H" L2="LTMR IOT 6151 H" K2="LTMR TAPE PRESET L" P2="LTMR MAINT IR 03 (1)H" R2="LTMR MAINT IR 03 (0)H"
+
+# ---- maintenance mode flop and tape preset ----
+GATE B37 S1 @3640,2060 R1="+3V A31V1 H" P1="PRD AC 06 (1)H" N1="LCX LOAD EXT OP REG H" S1="LTMR MAINT (1)H" U1="LTMR MAINT (0)H"
+GATE B28 L1 @3140,2440 F1="+3V A31V1 H" H1="+3V A31V1 H" J1="+3V A31V1 H" K1="LIP TAPE PRESET H" L1="LTMR TAPE PRESET L"
+
+# ---- IOT 615x decode ----
+GATE A31 J2 @860,2300  A1="PRB MB 03 (0)H" B1="PRC MB 04 (0)H" C1="PRC MB 05 (1)H" D1="PRD MB 06 (1)H" D2="PRD MB 07 (0)H" E2="PRE MB 08 (1)H" F2="+3V A31V1 H" H2="+3V A31V1 H" J2=$A31_J2
+GATE A33 K1 @1340,2080 H1="IOC IOP 4 L" J1=$A31_J2 K1="LTMR IOT 6154 H"
+GATE A33 K2 @1340,2220 H2="IOC IOP 2 L" J2=$A31_J2 K2="LTMR IOT 6152 H"
+GATE A33 N1 @1340,2360 L1=$A31_J2 M1="IOC IOP 1 L" N1="LTMR IOT 6151 H"
+GATE A35 T2 @1940,2080 S2="LTMR IOT 6154 H" T2="LTMR IOT 6154 L"
+
+NOTE The print tabulates the maintenance IOTs. 6151: AC 0-3 to MAINT IR, 4 clear tape done, 5 skip on tape done, 6/7 generate TT0/TT3, 8 simulate mark input, 9-11 simulate data 1-3 input. 6152: AC 0 tape preset, 1 shift RWB, 2 TB to RWB, 3 TB + TAC to TAC, 4 0 to tape word FF, 5 set B tape, 6 set unit 1, 7 set BKWD, 8 set write sync, 9 set B tape MOTN, 10 set B write. 6154 (by MAINT IR 01-03 and REV): AC to TB/TBN/TAC/TMA, TMA setup/TBN/TB/RWB/mark window/states/units+MTN/TINST/misc status 1-2/TMA to AC.
+NOTE B37 K2 (shared clear of P2/S1/V2) is LTMR TAPE PRESET L (B28 L1). LGP draws the same pin as LIP TAPE PRESET L (B28 P2); both buffer LIP TAPE PRESET H, so the two are equivalent.

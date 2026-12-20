@@ -1,0 +1,78 @@
+# check report for EP12-0-PRG rev B
+gates: 34   parts: 13   nets: 66
+
+ERRORS (0)
+
+WARNINGS (1)
+  net 'M906 P28 D1': name does not end in H or L
+
+NOTES FROM TRANSCRIPTION (11)
+  Hand-drawn sheet, originally D-BS-KF12-0-RPG (revision block). Lettering is faint in places; readings below are best guesses.
+  M611 is new to dec-m and PROVISIONAL (see dec-m-CHANGES.txt). P34 S1's input pin is unlabelled on the print; R1 is inferred.
+  M906 in P28 is installed only when KF12 is not installed (print note). Its B1 is tied to MUX1 API BREAK (1) L (R30 M1); its D1 ties R02 D1 (net named "M906 P28 D1" here, since the print gives it no name).
+  R02 L1 (M627) inputs are F1 H1 J1 K1; the top input is hand-lettered like "E1" on the print and is read as F1. P34 S1 drives it with no signal name. Names printed: H1 "RES MB TO AC MD LK L", J1 "RES MB TO PC L", K1 "RES MB TO AC1 L".
+  P06 U2 printed "RES MB TO AC ML FL L"; read as RES MB TO AC MD FL L. P06 T2 printed faintly; read as RES MB TO AC L.
+  P33 K1 output printed "PRS EN PC H"; transcribed as PRG EN PC H (it drives P34 K2 -> PRG EN PC L).
+  P33 K2 output printed faintly ("PRG EN?? MQ L"); read as PRG EN MQ L.
+  P30 T2 printed "PUSH CARRY INSERT" with no polarity; transcribed as L (bubbled input). P30 U2 printed with a leading "~" mark before IOB DATA IN L; transcribed as IOB DATA IN L.
+  P30 V2 output printed "PRG EN BK INCREMENT H" ("BK" could also read "3K").
+  P34 H1 drives "PUSH AC TO MB H" on this sheet (from PUSH AC TO MB L). If the PUSH sheet also drives it, one of the two names is wrong.
+  Both "MUX API BREAK (1) H" (P32 T2) and "MUX1 API BREAK (1) H/L" (P33 H2, R30 M1) appear as printed.
+
+SIGNALS COMING FROM OTHER SHEETS (32)
+  CON ADV (0)H
+  CON ADV (1)H
+  CON CLOCK PULSE H
+  CON CLOCK PULSE L
+  CON ENAB 5 L
+  CPS FETCH (1)L
+  CPS INTER (1)L
+  EAEC EN MB H
+  EAEC ENABLE AC L
+  EAET MQ LOAD (1)L
+  EAET TP L
+  IOB DATA IN L
+  MUX API ADD ACC (1)H
+  MUX API BREAK (1)H
+  MUX PRI API (1)H
+  MUX1 API BREAK (1)H
+  PUSH AC TO MB L
+  PUSH CARRY INSERT L
+  PUSH GET JUMP ADD H
+  PUSH GET JUMP ADD L
+  PUSH MQ TO MB H
+  PUSH PC TO MB L
+  PUSH VECTOR TO PC L
+  RCC J24 E1 L
+  RCL START PC L
+  RCS L SH RIGHT L
+  RES MB TO AC L
+  RES MB TO AC MD FL L
+  RES MB TO AC MD FL LK L
+  RES MB TO AC MD LK L
+  RES MB TO AC1 L
+  RES MB TO PC L
+
+SIGNALS GENERATED HERE (21)
+  M906 P28 D1
+  MUX1 API BREAK (1)L
+  PRG CLEAR SKIPS H
+  PRG CLK MD FL LK MQ H
+  PRG CLK MD FL LK MQ L
+  PRG EN AC H
+  PRG EN AC L
+  PRG EN BK INCREMENT H
+  PRG EN MB H
+  PRG EN MB L
+  PRG EN MQ L
+  PRG EN PC H
+  PRG EN PC L
+  PRG FETCH PJUMP L
+  PRG L SH RIGHT L
+  PRG LOAD AC H
+  PRG LOAD AC L
+  PRG LOAD PC L
+  PRG MQ LOAD H
+  PRG MQ LOAD L
+  PUSH AC TO MB H
+

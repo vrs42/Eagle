@@ -1,0 +1,247 @@
+# check report for EP12-0-IPC rev J
+gates: 214   parts: 9   nets: 209
+
+ERRORS (0)
+
+WARNINGS (1)
+  net 'VCC': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (10)
+  line 170: 'LCS IDLE (1)L' -> 'LCS IDLE (0)H'
+  line 171: 'LCS SEARCH (1)L' -> 'LCS SEARCH (0)H'
+  line 172: 'LCS BLOCK (1)L' -> 'LCS BLOCK (0)H'
+  line 173: 'LCX NO PAUSE (1)L' -> 'LCX NO PAUSE (0)H'
+  line 174: 'LCX EX ADD FORMAT (1)L' -> 'LCX EX ADD FORMAT (0)H'
+  line 175: 'LCS CHK WRD (1)L' -> 'LCS CHK WRD (0)H'
+  line 177: 'LIN TINR 11 (1)L' -> 'LIN TINR 11 (0)H'
+  line 178: 'LIN TINR 10 (1)L' -> 'LIN TINR 10 (0)H'
+  line 179: 'LIN TINR 09 (1)L' -> 'LIN TINR 09 (0)H'
+  line 180: 'LCX MARK (1)L' -> 'LCX MARK (0)H'
+
+NOTES FROM TRANSCRIPTION (13)
+  Print note (H01, J02): use an M906 if the system does not have tapes.
+  Print note (L02 U1, boxed): add GND disable wire for PDP-12C systems only, which do not have VC12 scope control.
+  H01 A2 is printed +5V (transcribed as VCC); H01 T1 is printed "GD", taken as GND.
+  L02 A1 is printed "YAD AD 02 (1)H"; transcribed as YADC AD 02 (1)H like its neighbours.
+  L02 H2 is printed "MPGDF 03 (1)H"; transcribed as MPG DF 03 (1)H.
+  K01 M1 is faint ("PRC MB 06 (0)H"?); bit 06 is PRD everywhere else, so PRD MB 06 (0)H is used.
+  L02 C2 has a line but no name; left unconnected.
+  M02 F1 is printed "CPT TS RECYCLE (0)H" (S for 5) and M02 S1 "CST D0 (1)H" (zero for O); transcribed as CPT's T5 RECYCLE and CST's DO.
+  L02 T2/U2/V2 are printed LCX TF 00-02 (1)H; spelled as LCXF drives them, LCXF TF 00-02 (1)H.
+  L02 A1 is printed "YADC AD 02 (1)H"; AD12-0-YADC has no inverter for bit 2, so the driver spelling YAD AD 02 (1)H (A811 CE2, AD12-0-YAD) is used.
+  Printed "PWF POWER LOW (0)H"; the driver spelling PWF PWR LOW (0)H (KP12-0-PWF, M703 F03 R2) is used.
+  ERC pass: printed "MCT PWR CLR L" -> MCT POWER CLEAR L (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).
+  rev J: M02 A2 carries INT INT RQST BUS L (rev K: CLIO INT RQST L).
+
+SIGNALS COMING FROM OTHER SHEETS (208)
+  CPR RUN (1)H
+  CPS EXECUTE B (1)H
+  CPS FETCH B (1)H
+  CPS T BREAK (1)H
+  CPT (DSC+DIS)H
+  CPT T5 RECYCLE (0)H
+  CPT TS2 (1)H
+  CPT TS3 (1)H
+  CPT TS4 (1)H
+  CPT TS5 B (1)H
+  CPTP START MEMORY H
+  CPTP TP2 H
+  CPTP TP4 H
+  CPTP TP5 H
+  CPTP TP5D H
+  CSI KEY MARK L
+  CST AUTO DEL L
+  CST DO (1)H
+  CST IO PRESET L
+  CST SET AUTO L
+  DSC 503 INTEN L
+  DSC BUSY H
+  DSC SIZE (0)H
+  DSC Z DRIVER H
+  INR IR 07 (0)H
+  INR IR 07 B (1)H
+  INR IR 08 (1)H
+  INR IR 09 (1)H
+  INR IR 10 (1)H
+  INR IR 11 (1)H
+  INS B MSC H
+  INS DIS L
+  INS DSC L
+  INS MTP H
+  INS N EQ 01 H
+  INS N EQ 03 H
+  INS SAM H
+  INT AC CLEAR BUS L
+  INT INT RQST BUS L
+  INT IO BUS 00 L
+  INT IO BUS 01 L
+  INT IO BUS 02 L
+  INT IO BUS 03 L
+  INT IO BUS 04 L
+  INT IO BUS 05 L
+  INT IO BUS 06 L
+  INT IO BUS 07 L
+  INT IO BUS 08 L
+  INT IO BUS 09 L
+  INT IO BUS 10 L
+  INT IO BUS 11 L
+  INT SKIP BUS L
+  IOC IO PRESET L
+  IOC IO STROBE H
+  IOC IOP 1 L
+  IOC IOP 2 L
+  IOC IOP 4 L
+  LCS BLOCK (0)H
+  LCS CHK WRD (0)H
+  LCS IDLE (0)H
+  LCS SEARCH (0)H
+  LCS TURN ARND (1)H
+  LCX EX ADD FORMAT (0)H
+  LCX MARK (0)H
+  LCX NO PAUSE (0)H
+  LCXF TF 00 (1)H
+  LCXF TF 01 (1)H
+  LCXF TF 02 (1)H
+  LIN TINR 09 (0)H
+  LIN TINR 10 (0)H
+  LIN TINR 11 (0)H
+  LIP CHK SUM LD AC L
+  LIP CHK SUM TO AC L
+  LIP MSC TAC TO AC H
+  LIP PROGRESS (0)H
+  LIP PROGRESS (1)H
+  LIP TAPE BRK REQ (0)H
+  LIP TAPE BRK REQ (1)H
+  LIP TAPE BUS TO AC L
+  LIP TAPE INTERRUPT L
+  LIP TAPE OUT H
+  LIP TAPE PAUSE H
+  LIP TAPE SKIP L
+  LIP TAPE WORD (1)H
+  LTP8 BLOCK (1)H
+  LTP8 TAPE WORD H
+  LTR MARK ON L
+  LTR WRITE ON L
+  LTRA TAPE BUS 00 H
+  LTRA TAPE BUS 01 H
+  LTRB TAPE BUS 02 H
+  LTRB TAPE BUS 03 H
+  LTRC TAPE BUS 04 H
+  LTRC TAPE BUS 05 H
+  LTRD TAPE BUS 06 H
+  LTRD TAPE BUS 07 H
+  LTRE TAPE BUS 08 H
+  LTRE TAPE BUS 09 H
+  LTRF TAPE BUS 10 H
+  LTRF TAPE BUS 11 H
+  LWN IM H
+  MCS MEM 00 H
+  MCS MEM 01 H
+  MCS MEM 02 H
+  MCS MEM 03 H
+  MCS MEM 04 H
+  MCS MEM 05 H
+  MCS MEM 06 H
+  MCS MEM 07 H
+  MCS MEM 08 H
+  MCS MEM 09 H
+  MCS MEM 10 H
+  MCS MEM 11 H
+  MCT MEM DONE L
+  MCT POWER CLEAR L
+  MCT PWR STOP L
+  MCT STROBE L
+  MPG DF 03 (1)H
+  MPG DF 04 (1)H
+  MPG IF 03 (1)H
+  MPG IF 04 (1)H
+  MXF EA 0 L
+  MXF EA 1 L
+  MXF EA 2 H
+  MXR DF 00 (1)H
+  MXR DF 01 (1)H
+  MXR DF 02 (1)H
+  MXR IF 00 (1)H
+  MXR IF 01 (1)H
+  MXR IF 02 (1)H
+  PRA AC 00 (1)H
+  PRA AC 01 (1)H
+  PRA MA 00 (0)H
+  PRA MA 00 (1)H
+  PRA MA 01 (1)H
+  PRA MB 00 (0)H
+  PRA MB 00 (1)H
+  PRA MB 01 (0)H
+  PRA MB 01 (1)H
+  PRB AC 02 (1)H
+  PRB AC 03 (0)H
+  PRB AC 03 (1)H
+  PRB MA 02 (1)H
+  PRB MA 03 (0)H
+  PRB MA 03 (1)H
+  PRB MB 02 (0)H
+  PRB MB 02 (1)H
+  PRB MB 03 (0)H
+  PRB MB 03 (1)H
+  PRC AC 04 (0)H
+  PRC AC 04 (1)H
+  PRC AC 05 (1)H
+  PRC MA 04 (1)H
+  PRC MA 05 (1)H
+  PRC MB 04 (0)H
+  PRC MB 04 (1)H
+  PRC MB 05 (0)H
+  PRC MB 05 (1)H
+  PRD AC 06 (1)H
+  PRD AC 07 (0)H
+  PRD AC 07 (1)H
+  PRD MA 06 (0)H
+  PRD MA 06 (1)H
+  PRD MA 07 (1)H
+  PRD MB 06 (0)H
+  PRD MB 06 (1)H
+  PRD MB 07 (0)H
+  PRD MB 07 (1)H
+  PRE AC 08 (0)H
+  PRE AC 08 (1)H
+  PRE AC 09 (0)H
+  PRE AC 09 (1)H
+  PRE MA 08 (1)H
+  PRE MA 09 (0)H
+  PRE MA 09 (1)H
+  PRE MB 08 (0)H
+  PRE MB 08 (1)H
+  PRE MB 09 (0)H
+  PRE MB 09 (1)H
+  PRF AC 10 (0)H
+  PRF AC 10 (1)H
+  PRF AC 11 (0)H
+  PRF AC 11 (1)H
+  PRF MA 10 (1)H
+  PRF MA 11 (1)H
+  PRF MB 10 (0)H
+  PRF MB 10 (1)H
+  PRF MB 11 (0)H
+  PRF MB 11 (1)H
+  PWF PWR LOW (0)H
+  PWF PWR SKIP L
+  PWF RESTART L
+  RCL LOAD MSC 4 H
+  SLA (DSC*EXECUTE 2)L
+  SLA EX TS4 H
+  VCC
+  YAD AD 02 (1)H
+  YADC A-D RECYCLE L
+  YADC AD 03 (0)H
+  YADC AD 04 (0)H
+  YADC AD 05 (0)H
+  YADC AD 06 (0)H
+  YADC AD 07 (0)H
+  YADC AD 08 (0)H
+  YADC AD 09 (0)H
+  YADC AD 10 (0)H
+  YADC AD 11 (0)H
+  YADC FAST SAM (1)H
+
+SIGNALS GENERATED HERE (0)
+

@@ -1,0 +1,3 @@
+# parts list for EP12-0-PRC
+# slot module  gates used  |  spare gates
+H17  M221   JT2 HP2 HH2 HD1 HA1 HS1 JB1 JF1 HB2 JV2 JH2 HK2 HV2 JN2 JE2 JR2 JJ2 JU2 JS2 | 

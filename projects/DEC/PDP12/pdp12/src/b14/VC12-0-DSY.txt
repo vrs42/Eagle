@@ -1,0 +1,14 @@
+# Transcription of D-BS-VC12-0-DSY rev B  "DSY VERTICAL D-A"  (VC12 scope display)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 154
+
+SHEET VC12-0-DSY B "DSY VERTICAL D-A"
+SCALE 1.2
+
+PART EF36 A615
+
+# ---- A615 vertical D/A (E/F36) ----
+GATE EF36 DA @1900,600  AN2="PRB AC 03 (0)H" AP1="PRC AC 04 (1)H" AU1="PRC AC 05 (1)H" AV1="PRD AC 06 (1)H" AU2="PRD AC 07 (1)L" BE1="PRE AC 08 (1)L" BJ1="PRE AC 09 (1)L" BL1="PRF AC 10 (1)L" BE2="PRF AC 11 (1)L" BD2="DSC LD VERT H" AV2="DSC CLR V7 L" BK1="DSC CLR V8-11 L" AP2="DSC 7 L" AR2="DSC 8 L" BM2="DSC VA 9 H" BL2="+3V B35U1 H" BP2="DSC INITIALIZE L" BJ2="DSC VA 10 H" BK2="+3V B35U1 H" BH2="DSC INITIALIZE L" AD2="+15V HQ" AE2="-15V HQ" AF2="HQ GND 36" AJ2="DSY Y OUT L" AH2="DSY Y DEF L" AS2="DSY V7 (1)H" BH1="DSY V8 (1)H" BR2="DSY VA 9 (1)H" BN2="DSY VA 9 (0)H" BF2="DSY VA 10 (0)H" BS2="COL RED (0)H" BT2="COL BUSY+TP5 H" BV2="DSY CHAN (0)H"
+
+NOTE A615 (E/F36) is placed as one provisional block (see VC12-0-DSX). Here bits 7 and 8 are driven into the ladder by the DSC (DSC 7 L, DSC 8 L on EP2/ER2); their own 0 outputs ET2/FF1 are unused.
+NOTE The CHAN flop (FS2/FT2/FV2) is not used on this print; the VC12-C colour option (VC12-C-COL) drives it (D = COL RED (0)H, C = COL BUSY+TP5 H) and takes its 0 output, named DSY CHAN (0)H here. Those three contacts are placed on this sheet so the A615 gate appears once.
+NOTE +3V is drawn without a source; +3V B35U1 H (VC12-0-DSI) is used. V3 D is PRB AC 03 (0)H, as printed (the other bits use (1)).

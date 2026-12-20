@@ -1,0 +1,4 @@
+# parts list for XY12-0-PCL
+# slot module  gates used  |  spare gates
+MN05 M704   G$1                            | 
+N04  W025   AC AP AR AS AT AU AV           | 

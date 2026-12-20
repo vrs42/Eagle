@@ -1,0 +1,29 @@
+# Transcription of D-BS-KW12-0-CLTB rev A  "CLTB CLOCK TIME BASE"  (KW12 real-time clock)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 221
+
+SHEET KW12-0-CLTB A "CLTB CLOCK TIME BASE"
+SCALE 1.2
+
+PART F18 M405
+PART F19 M216
+PART F20 M719
+PART F21 M719
+PART F22 M719
+PART D28 M304
+
+# ---- 400 kHz crystal clock and divide-by-4 ----
+GATE F18 CLK @500,2400  J2=GND D2="CLTB 400K HERTZ H" E2="CLTB 400K HERTZ L"
+GATE F19 S1 @1400,2400  N1="CLTB 400K HERTZ H" P1="CLTB 00 (0)H" R1="+3V D22U1 H" S1=NC U1="CLTB 00 (0)H"
+GATE F19 V2 @2300,2400  S2="CLTB 00 (0)H" T2="CLTB 100K HERTZ (0)H" U2="+3V D22U1 H" V2="CLTB 100K HERTZ (1)H" V1="CLTB 100K HERTZ (0)H"
+
+# ---- three decades (M719 counter sections) and their one-shots (M304 D28) ----
+GATE F20 CNT @1400,1300 H1="CLTB 100K HERTZ (1)H" B1="CLTB 10K HERTZ L" A1="CLTB TB 13 (1)H" C1=NC
+GATE D28 J1 @1400,400   E1="CLTB TB 13 (1)H" E2="CLTB TB 13 (1)H" K2=NC J1="CLTB 10K HERTZ H" K1="CLTB 10K HERTZ L"
+GATE F21 CNT @2600,1300 H1="CLTB 10K HERTZ H" B1="CLTB 1K HERTZ L" A1="CLTB TB 23 (1)H" C1=NC
+GATE D28 L1 @2600,400   S1="CLTB TB 23 (1)H" S2="CLTB TB 23 (1)H" L2=NC L1="CLTB 1K HERTZ H" M1="CLTB 1K HERTZ L"
+GATE F22 CNT @3800,1300 H1="CLTB 1K HERTZ H" B1="CLTB 100 HERTZ L" A1="CLTB TB 33 (1)H" C1=NC
+GATE D28 P1 @3800,400   R1="CLTB TB 33 (1)H" R2="CLTB TB 33 (1)H" V1=NC P1="CLTB 100 HERTZ H" N1="CLTB 100 HERTZ L"
+
+NOTE M405 (F18) and the M719 decade counters (F20/F21/F22 CNT: TB x0-x3, decade count sequence 0110..1111,0000) are provisional parts. Each decade counts on H1; its A1 output (TB x3 (1)) fires a M304 one-shot whose L output returns to B1 and whose H output clocks the next decade.
+NOTE F19 S1/V2 divide 400 kHz by 4. Their resets are the shared contact K2 (+3V D22U1 H), placed with F19 P2 on KW12-0-CLR. The print draws the resets as the right-side bubbles and the sets (R1, U2) as left-side bubbles.
+NOTE The M304 timing contacts K2/L2/V1 are drawn unconnected. The print shows a spare +3V D22U1 H pull-up symbol; the D22 pull-ups are placed on KW12-0-CLR.

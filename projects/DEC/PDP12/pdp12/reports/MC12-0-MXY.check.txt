@@ -1,0 +1,31 @@
+# check report for MC12-0-MXY rev B
+gates: 6   parts: 6   nets: 44
+
+ERRORS (0)
+
+WARNINGS (2)
+  net 'MCT Y R/W SOURCE': name does not end in H or L
+  net 'MCT Y R/W RETURN': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  Core memory stack: the 64 Y crosspoints (diode pairs and windings 00-77) between CD11 and CD13 are in the stack and are not transcribed.
+  Two-slot parts are named after both rows (CD11, CD13), as on MXX; here the G610 takes the source side and the G611 the return side. Print contacts CC2..CV2 are the A-prefixed pads, DC2..DV2 the B-prefixed ones.
+
+SIGNALS COMING FROM OTHER SHEETS (12)
+  MCT B FIELD (1)H
+  MCT NEG CLAMP H
+  MCT Y R/W RETURN
+  MCT Y R/W SOURCE
+  PRD MA 06 (0)H
+  PRD MA 06 (1)H
+  PRD MA 07 (1)H
+  PRE MA 08 (1)H
+  PRE MA 09 (0)H
+  PRE MA 09 (1)H
+  PRF MA 10 (1)H
+  PRF MA 11 (1)H
+
+SIGNALS GENERATED HERE (0)
+

@@ -1,0 +1,20 @@
+# Transcription of D-BS-DP12-0-DTTO rev C  "DTTO TELETYPE TRANSMITTER"  (DP12 TTY/Dataphone)
+# Source: PDP-12 Maint. Manual Vol III (Mar 69), PDF page 173 (rev C); edited from the Jun 72 rev C transcription
+
+SHEET DP12-0-DTTO C "DTTO TELETYPE TRANSMITTER"
+SCALE 1.2
+
+PART MN10 M707
+PART L13 M117
+PART N03 W076
+
+# ---- transmitter (M707 M10/N10), drawn gate by gate; one gate by contact ----
+GATE MN10 G$1 @2400,1300 AE2="PRB MB 03 (1)H" AE1="PRC MB 04 (0)H" AF2="PRC MB 05 (0)H" AF1="PRD MB 06 (0)H" AH2="PRD MB 07 (0)H" AJ2="PRE MB 08 (1)H" BJ1="+3V N10 J1 H" AN1="+3V M08V1 H" AS1="IOC IOP 4 H" AR1=NC AN2="+3V M08V1 H" AP2="PRC AC 04 (1)H" AR2="PRC AC 05 (1)H" AL2="PRD AC 06 (1)H" AM2="PRD AC 07 (1)H" AU2="PRE AC 08 (1)H" AS2="PRE AC 09 (1)H" AT2="PRF AC 10 (1)H" AU1="PRF AC 11 (1)H" AK2="DTTO ENB (1)H" AK1="DTTO ENB (1)H" AL1="DTTO ENB (0)H" AH1="DTTO ENB (0)H" AJ1=NC AD2=NC AV2="DTTO B MAGNET DRIVER H" BS2="+3V M08V1 H" BP2="DTTC C05 (0)H" BR2=NC BP1=NC BN1="DTTO OUT STOP 2 (0)H" BN2="DTTO OUT STOP 2 (0)H" AD1=NC BH2="IOC IOP 1 H" BJ2="DTTO SKIP L" BK2=NC BE2="IOC IO PRESET H" BF2="+3V M08V1 H" BD2="IOC IOP 2 H"
+
+GATE L13 V1 @4400,1900 V1="DTTO SKIP L"
+GATE N03 H @4400,2500 H2="DTTO B MAGNET DRIVER H"
+
+NOTE The transmitter is the same circuit as EP12-0-TTO (one M707, here M10/N10), placed as dec-m's M707 with the TTO contact assignments and DTTO names. Differences from TTO: device code ME2 PRB MB 03 (1)H, ME1 PRC MB 04 (0)H, MF2 PRC MB 05 (0)H, MF1 PRD MB 06 (0)H, MH2 PRD MB 07 (0)H, MJ2 PRE MB 08 (1)H; the +3V inputs are +3V M08V1 H; NP2 (FREQ DIV clock) is DTTC C05 (0)H; MV2 drives N03 H2 (DTTO B MAGNET DRIVER H).
+NOTE NJ1 is printed "+3V NJ1 H" as on TTO; named +3V N10 J1 H here so it is not joined to the TTO net of the same printed name. DTTO SKIP L (NJ2) is pulled up by M117 L13 V1 (printed "M113 L13").
+NOTE N03 contacts as listed on the print: A2 +5V, B2 -15V, E2 DTTI DATA L, H2 DTTO B MAGNET DRIVER H (pencilled between H2 and J2), M2 DTTI B READER RUN H, V2 -30V.
+NOTE Mar69 copy is also rev C: same drawing. A pen note on the scan describes a stop-bit selector switch (1 stop bit: NN2 to NR2; 2 stop bits: NN2 to NN1); not transcribed.

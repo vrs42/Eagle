@@ -1,0 +1,38 @@
+# Transcription of D-BS-EP12-0-PRB rev C  "PROCESSOR REG. BITS 2 & 3"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 69
+# Uses dec-m M221 (checked against the module schematic) (pads: print H.. = A.., J.. = B..).
+
+SHEET EP12-0-PRB C "PROCESSOR REG. BITS 2 & 3"
+SCALE 1.2
+
+PART H16 M221
+
+# ---- bit 02 ----
+GATE H16 JT2 @900,820 BL2="RCD EN DATA ADD H" AN1="IOA DATA ADD 02 H" AV1="RCB EN MEM 0-5 H" AL1="MCS MEM 02 H" AK1="RCC EN PC 2-11 H" AD2="RCD EN RSW 0-5 H" AE2="CSI RSW 02 H" AR1="RCB EN MA 0-4 H" AP1="RCB EN MB 2-4 H" AF2="PMA BMSC 02 H" AJ1="RCA SET AC H" BT2="PRB PARTIAL SUM 02 L"
+GATE H16 HP2 @1500,1080 BD1="RCC EN BCL H" AT2="RCA EN AC 0-5 H" BH1="RCC EN-AC H" AS2="RCC EN MQ H" AR2="MQR MQ 02 (1)H" AU1="PMA TMSC 02 H" BE1="RCC EN BSE H" AP2=NC
+GATE H16 HH2 @1850,700 AH2="PRB ADDER 02 L" AH1="PRB CARRY 02 L"
+GATE H16 HD1 @2750,800 AE1="RCS EN SHIFT RIGHT H" AB1="-PRB ADDER 01 H" AJ2="RCS EN NO SHIFT H" AF1="RCS EN SHIFT LEFT H" AC1="RCC EN LSW H" AD1="PRB REG BUS 02 H"
+GATE H16 HA1 @2650,1350 AN2="CSI LSW 02 H" AM2="CSI LSW 03 H" AA1="PRB ADDRESS MATCH 2-3 H"
+GATE H16 HS1 @3350,330 BF2="RCL LOAD MA H" AS1="PRB MA 02 (1)H" BV1="PRB MA 02 (0)H"
+GATE H16 JB1 @3350,600 BA1="RCL LOAD PC H" BB1="PRB PC 02 (0)H"
+GATE H16 JF1 @3350,870 BC1="RCL LOAD MB H" BF1="PRB MB 02 (1)H" BS1="PRB MB 02 (0)H"
+GATE H16 HB2 @3350,1140 AU2="RCL LOAD AC H" AB2="PRB AC 02 (1)H" BU1="PRB AC 02 (0)H"
+# ---- bit 03 ----
+GATE H16 JV2 @900,2080 BP1="IOA DATA ADD 03 H" BL1="MCS MEM 03 H" BM1="CSI RSW 03 H" BM2="RCB EN MA 0-4 H" BP2="RCB EN MB 2-4 H" BN1="PMA BMSC 03 H" BV2="PRB PARTIAL SUM 03 L"
+GATE H16 JH2 @1500,1820 BJ1="MQR MQ 03 (1)H" BK1="PMA TMSC 03 H" BH2=NC
+GATE H16 HK2 @2050,1950 AM1="PRC CARRY 04 L" AK2="PRB ADDER 03 L"
+GATE H16 HV2 @2650,2000 AL2="-PRB ADDER 04 H" AV2="PRB REG BUS 03 H"
+GATE H16 JN2 @3350,1420 BN2="PRB MA 03 (1)H" BK2="PRB MA 03 (0)H"
+GATE H16 JE2 @3350,1660 BE2="PRB PC 03 (0)H"
+GATE H16 JR2 @3350,1900 BR2="PRB MB 03 (1)H" BR1="PRB MB 03 (0)H"
+GATE H16 JJ2 @3350,2140 BJ2="PRB AC 03 (1)H" BD2="PRB AC 03 (0)H"
+# ---- pair outputs ----
+GATE H16 JU2 @4250,1000 BU2="PRB CARRY OK 2-3 L"
+GATE H16 JS2 @4250,1650 BS2="PRB AC-EQ MB 2-3 L"
+# ---- other modules ----
+
+NOTE The M221 (H16/J16) is drawn with its internals: the source-select, function-select, adder, shift-mux, flip-flop, carry-OK and AC=MB logic. Only lettered pins are module pins; unlettered gate inputs are internal.
+NOTE Pins shared by both bits (JL2 HV1 HK1 HD2 HJ1, JD1 HT2 JH1 HS2 JE1, HE1 HJ2 HF1 HC1, flop clocks JF2 JA1 JC1 HU2) are drawn on both bits on the print; here they are on the bit-02 gates only.
+NOTE HP2 and JH2 (function-select outputs) feed the adders internally and are left unconnected outside.
+NOTE Bit 02 shift-right input HB1 is "-PRB ADDER 01 H" and bit 03 shift-left input HL2 is "-PRB ADDER 04 H" (names as printed; PRA and PRC make "PRA ADDER 01 L" and "PRC ADDER 04 L").
+NOTE Bit 03 adder carry input HM1 is "PRC CARRY 04 L".

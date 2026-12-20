@@ -1,0 +1,14 @@
+# Transcription of D-CS-VC12-C-COL rev A  "COLOR SCOPE CONTROL"  (VC12-C option)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 156
+
+SHEET VC12-C-COL A "COLOR SCOPE CONTROL"
+SCALE 1.2
+
+PART D36 M7601
+
+GATE D36 COL @1900,800  A1=NC D1="+3V A34U1 H" R1="PRE AC 09 (1)H" P2="PRE AC 08 (1)H" N1="RCL LOAD MSC 4 H" P1="IOC IO PRESET L" D2=NC R2="INS N EQ 06 H" K1="INS N EQ 07 H" M1="DSC BUSY L" F1="CPTP TP5 H" S1=GND U2="DSY CHAN (0)H" V2="DSY CHAN (0)H" U1="DSY CHAN (0)H" E1="COL RED (0)H" C1=NC J1="SKL I SENSE L" L1="COL DSC BUSY H" H1="COL BUSY+TP5 H" H2=NC V1="COL RED DELAY" B1="COL RED L"
+
+NOTE M7601 (D36) is a chip-level card (7400-series E1-E6, one-shots E2/E6 with trim pots R12/R3 and switches S1/S2, discrete driver Q1-Q3); it is placed as one provisional block by contact.
+NOTE E5 (colour flop) is loaded from PRE AC 08/09 (1)H through E3 by RCL LD MSC 4 H and cleared by IOC I/O PRESET L; its 0 output (E1, COL RED (0)H) and COL BUSY+TP5 (H1) drive the CHAN flop of the DSY A615 (F36 S2/T2), whose 0 output (F36 V2) returns on U1/U2/V2.
+NOTE D1 (input: E2 pin 3, one-shot trigger enable) is printed tied to "+3V A34 N1". A34 is the TC12 M121, whose N1 is a gate input (LCX MARK (0)H on LWN), so this is taken as the A34 U1 pull-up, +3V A34U1 H (2026-12-13 user decision; VCC would serve equally). A1 and D2 are drawn without a source and left open: the outputs they feed are unused (user confirmed).
+NOTE The print's wire list re-routes backplane wiring when the option is installed (deletes DSC 503 INTEN L M02B2-M03N2, GND A40U2-A40C2, DSC BUSY H D39U1-D37N2, +5V H01A2-H03A2; adds INS N EQ 07 H L29P1-M02B2, INS N EQ 06 H L39H1-H01U2 and D36R2-A40U2, SKL I SENSE L K40K1-H01R2, DSC BUSY H D39U1-D36L1). Those changes are not applied; the base VC12 wiring is kept and the option's outputs carry COL names.

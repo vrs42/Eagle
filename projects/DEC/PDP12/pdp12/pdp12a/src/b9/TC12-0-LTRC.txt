@@ -1,0 +1,23 @@
+# Transcription of D-BS-TC12-0-LTRC rev C  "LTRC BITS 4 & 5"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 141
+# M222 drawn as one symbol (dec-m M222, from the module schematic); M222X is the separate-gate form.
+
+SHEET TC12-0-LTRC C "LTRC BITS 4 & 5"
+SCALE 2.0
+
+PART AB19 M222
+PART C24 M112
+
+# ---- M222 AB19 (functional gates; layout as printed) ----
+GATE AB19 M @300,170 BN2="LRE EN EX OP BUF H" BM2="LCX MARK (1)H" BP2="PRC AC 04 (1)H" BU1="LRE EN AC H" BK2="LWN WIND 03 (1)H" BL2="LTM EN MARK WIND H" BJ2="LCS CHK WRD (1)H" BS1="LTM EN STATES H" BR1="-LTC UNIT 4 H" BF1="LTM EN UNITS H" BM1="LIN WRC H" BL1="LTM EN INSTR H" BK1="LRE EN TB H" AS1="PRC MB 04 (1)H" AR2="LRE EN MB 3-11 H" AM2="LWN MARK WRITE L" AE2="LTM EN STATUS 1 H" AD2="LRE EN RWB H" AM1="LTRC TBN 04 (1)H" AL1="LRE EN TBN H" AS2="LRE EN TMA H" AP1="LRE EN TMA SETUP H" AP2=GND AL2="LRE EN TAC H" BV2="LTRC TAPE BUS 04 H" AV2="LTRC CARRY OUT 04 L" BS2="-LTS PHASE H" BV1="LTRC RWB 04 OUT H" AK1="LRL LOAD TMA SET UP H" AR1="LTRC TMA SETUP 04 (1)H" AU2="LRL LOAD TMA H" AT2="LTRC TMA 04 (1)H" AJ1="LRL LOAD TBN H" AU1="LTRC TBN 04 (1)H" AA1="LRL LOAD TAC H" AN1="LTRC TAC 04 (1)H" AJ2="LTRC TAC 04 (0)H" BT2="LRL LOAD TB H" BP1="LTRC TB 04 (1)H" BE2="LRL SHIFT RWB H" BF2="LRL TB TO RWB H" BH2="PRC AC 05 (1)H" BJ1="LWN EM H" BC1="LCS TURN ARND (1)H" BH1="-LTC UNIT 5 H" BE1="LIN WRG H" AB2="PRC MB 05 (1)H" AC1="LRE EN MB 3-11 H" AE1="LTRA RWB 00 OUT H" AF2="LTRC TBN 05 (1)H" AF1="LTRC MSC IN 05 H" BA1="LTRD CARRY OUT 06 L" BR2="LTRC TAPE BUS 05 H" AH1="LTRC TMA SETUP 05 (1)H" AD1="LTRC TMA 05 (1)H" AK2="LTRC TBN 05 (1)H" AH2="LTRC TAC 05 (1)H" AB1="LTRC TAC 05 (0)H" BD1="LTRC TB 05 (1)H" AV1="LTRD RWB 06 OUT H" BD2="LTRC RWB 05 (1)H"
+
+# ---- MSC in 05 (M112 C24) ----
+GATE C24 S2 @4100,2450 P2="LRE EN EX OP BUF L" R2="LCX TAPE INT EN (1)L" S2="LTRC MSC IN 05 H"
+
+NOTE M222 AB19 (printed A19, B19) holds bits 04 and 05. The gating outputs AN2, BN1, BB2 and BB1 (contacts used as test points) feed the adder inside the module and are left NC.
+NOTE Bit 04 MSC input (AP2) is grounded; LTRC MSC IN 04 does not exist.
+NOTE BJ2 is printed LCS CHECK WORD (1)H; spelled as LCS drives it, LCS CHK WRD (1)H.
+NOTE The RWB 05 serial input is drawn from LTRD RWB 06 OUT H without a contact name; placed on AV1 as on LTRB.
+NOTE The print draws the TBN 04 and TBN 05 flops twice.
+NOTE AB19 AM2 is LWN MARK WRITE L, driven by LWN A34 L1 and shared with LTR F13 K2 (observed on a real PDP-12) (2026-12-12 user reading).
+NOTE 2026-12-13: M222 AB19 redrawn as the one-symbol dec-m M222 (was 15 separate gates, now dec-m M222X); SCALE 2.0 (D size) to fit it.

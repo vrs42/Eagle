@@ -1,0 +1,62 @@
+# check report for KW12-0-CLR rev D
+gates: 31   parts: 11   nets: 58
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 58: 'CLR MODE 2 (1)L' -> 'CLR MODE 2 (0)H'
+
+NOTES FROM TRANSCRIPTION (6)
+  M719 F21/F22 sections are provisional (see the library). F22 B2 is the one-shot capacitor on the F22 E1 output; the count loop (F19 L1 -> F22 D1 -> D24 E1, gated by CLC SYNC STROBE 1 H on D24 D1 -> F19 K1) is as drawn.
+  The M216 E09 resets A1/K2 and F19 P2's K2 are shared contacts. F19 P2's K2 (+3V D22U1 H) is drawn at the top of the overflow flop and N2 at the bottom.
+  The rate-select NAND inputs printed "-CLTB 400K HERTZ H", "-CLTB 10K HERTZ H", "-CLTB 1K HERTZ H", "-CLTB 100 HERTZ H" are the L outputs of KW12-0-CLTB; "-CLTB 100K HERTZ (0)H" is CLTB 100K HERTZ (1)H. "FRA AC 00" is PRA AC 00; "CLR CLOCK PRESET L" (D24 U2) is CLC CLOCK PRESET L.
+  The CLR LOAD CNT H driver (M623 D26 L2 -> P2, enable M2 grounded) is placed on KW12-0-CLIO with the rest of that section; its pull-up is M617 D17 U1 (printed "M117 D17 U1").
+  CLR MODE flops are named CLR MODE 0/1/2; AD12-0-YADC's "CLR MODE 00 (1)H" is CLR MODE 0 (1)H.
+  rev D (before ECO EM12-00055): no A10 (CLR COUNT SYNC and CLR A-D STROBE flops), no F21 D2 and no D24 V2; F19 L1 drives F22 D1 directly, D24 D1 is CLC SYNC STROBE 1 H, F19 M2 (overflow flop set input) is grounded, and CLKA CNT 00 (0)H drives F24 U2 directly. D27 N1 (CLR EXT A-D START L) has no load on this sheet.
+
+SIGNALS COMING FROM OTHER SHEETS (19)
+  CLC CLOCK PRESET H
+  CLC CLOCK PRESET L
+  CLC CLR STATUS L
+  CLC LD CTRL 1 H
+  CLC LD CTRL 2 H
+  CLC SYNC STROBE 1 H
+  CLEA PRE EVENT 1 (0)H
+  CLKA CNT 00 (0)H
+  CLTB 100 HERTZ L
+  CLTB 100K HERTZ (1)H
+  CLTB 10K HERTZ L
+  CLTB 1K HERTZ L
+  CLTB 400K HERTZ L
+  PRA AC 00 (1)H
+  PRA AC 01 (1)H
+  PRB AC 02 (1)H
+  PRB AC 03 (1)H
+  PRC AC 04 (1)H
+  PRC AC 05 (1)H
+
+SIGNALS GENERATED HERE (21)
+  +3V D22U1 H
+  +3V D22V1 H
+  CLR COUNT (0)H
+  CLR EXT A-D START H
+  CLR EXT A-D START L
+  CLR LOAD CNT EN H
+  CLR LOAD CNT H
+  CLR MODE 0 (0)H
+  CLR MODE 0 (1)H
+  CLR MODE 1 (0)H
+  CLR MODE 1 (1)H
+  CLR MODE 2 (0)H
+  CLR MODE 2 (1)H
+  CLR OVERFLOW (0)H
+  CLR OVERFLOW (1)H
+  CLR RATE 0 (0)H
+  CLR RATE 0 (1)H
+  CLR RATE 1 (0)H
+  CLR RATE 1 (1)H
+  CLR RATE 2 (0)H
+  CLR RATE 2 (1)H
+

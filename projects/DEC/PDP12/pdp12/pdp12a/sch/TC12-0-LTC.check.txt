@@ -1,0 +1,61 @@
+# check report for TC12-0-LTC rev C
+gates: 46   parts: 9   nets: 42
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (4)
+  line 19: 'LMU MOTION (1)L' -> 'LMU MOTION (0)H'
+  line 20: 'LMU MOTION (0)L' -> 'LMU MOTION (1)H'
+  line 21: 'LMU DIRECTION (0)L' -> 'LMU DIRECTION (1)H'
+  line 22: 'LMU DIRECTION (1)L' -> 'LMU DIRECTION (0)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  W023 E05 contacts M2-V2 are printed LTC UNIT 1 ... LTC UNIT 8 (no polarity); taken as the W512 outputs LTC UNIT 1-8 H.
+  The W512 V2 contacts are drawn as stubs on every driver; placed once per module as GND, as on CST.
+  W520 F11 is two comparators (D2+/E2- to H2, K2+/L2- to N2) whose outputs are wired together into W603 U2 (wired-OR); G853 F10 supplies their reference levels (D2, L2) and terminates LTC SINGLE UNIT H (K2).
+  W603 F16 V2 (+3V B22U2 H) belongs to the D2 section, which LTR uses; it is placed there. B22 is not otherwise identified yet.
+
+SIGNALS COMING FROM OTHER SHEETS (14)
+  LIP TAPE PRESET H
+  LMU DIRECTION (0)H
+  LMU DIRECTION (1)H
+  LMU MOTION (0)H
+  LMU MOTION (1)H
+  LMU U0 (0)H
+  LMU U0 (1)H
+  LMU U1 (0)H
+  LMU U1 (1)H
+  LMU U2 (0)H
+  LMU U2 (1)H
+  LMU UNIT EN (1)H
+  LTC SINGLE UNIT H
+  LTC WRITE ON H
+
+SIGNALS GENERATED HERE (24)
+  LTC ALL HALT L
+  LTC B UNIT SEL H
+  LTC FWD H
+  LTC GO H
+  LTC REV H
+  LTC STOP H
+  LTC UNIT 1 H
+  LTC UNIT 1 L
+  LTC UNIT 2 H
+  LTC UNIT 2 L
+  LTC UNIT 3 H
+  LTC UNIT 3 L
+  LTC UNIT 4 H
+  LTC UNIT 4 L
+  LTC UNIT 5 H
+  LTC UNIT 5 L
+  LTC UNIT 6 H
+  LTC UNIT 6 L
+  LTC UNIT 7 H
+  LTC UNIT 7 L
+  LTC UNIT 8 H
+  LTC UNIT 8 L
+  LTC WRITE EN H
+  LTC WRITE EN L
+

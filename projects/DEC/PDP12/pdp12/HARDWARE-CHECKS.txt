@@ -1,0 +1,60 @@
+PDP-12 hardware checks (continuity at the backplane; slot+contact, e.g. F24D1 = slot F24, contact D1)
+================================================================================================
+Answer each with the option that rings through (or "neither").
+
+1. KW12A M503 threshold references (review item 7; CLEC, KW12A installed)
+   Is F24 D1 connected to F25 C1 or to F25 D1?
+     F25 C1 -> rev C / M503 module print (D1 = +6.2V, E1 = -6.2V)
+     F25 D1 -> rev D print, ECO EM12-00055 (D1 = -6.2V, E1 = +6.2V)
+   (Cross-check with power on: F24 D1 measures about +6.2V or -6.2V.)
+
+2. MC12 MXR M32 U2 (review item 13)
+   Is M32 U2 connected to L25 U1, or open?
+     L25 U1 -> rev F (CON AFI REQ OK L, pulled up at L25 U1)
+     open   -> rev D (Mar69) as drawn
+
+3. VC12 scope cable channel bit (review item 14; VC12 installed)
+   Is F38 D2 (and F39 D2) connected to F37 U2 or to F37 V2?
+     F37 U2 -> DSX CHAN (1)H, rev C (Mar69)
+     F37 V2 -> DSX CHAN (0)H, rev F (Jun72)
+
+4. Inter-processor cables, IPC (processor end) vs IPCM (memory end) (review item 17)
+   Each wire runs H02T2-A39T2, J02T2-B39T2, K02V2-C39V2, M02J1-E39J1; measure from either end.
+   a. Is H02 T2 / A39 T2 connected to J09 K1 or to H10 N1?
+        J09 K1 -> IOC IO STROBE H (IPC print)       H10 N1 (= J09 J1) -> IOC IO STROBE L (IPCM print)
+   b. Is J02 T2 / B39 T2 connected to H38 V2 or to H38 S1?
+        H38 V2 -> CST IO PRESET L (IPC print)       H38 S1 -> CST IO PRESET H (IPCM print)
+   c. Is K02 V2 / C39 V2 connected to K07 J2 or to C25 H2?
+        K07 J2 -> CPS T BREAK (1)H (IPC print)      C25 H2 -> LIP TAPE BRK REQ (0)H (IPCM print; also on H01 D1 / A40 D1)
+   d. Is M02 J1 / E39 J1 connected to H40 J2 or to H38 E1?
+        H40 J2 -> INR IR 07 (0)H (IPC print)        H38 E1 -> INR IR 07 B (0)H (IPCM print)
+
+Driver contacts are taken from the current-tree transcriptions (CST, IOC, CPS, LIP, INR sheets). For the older
+machine, checks 1-3 are the ones that matter; check 4 applies to both revisions (IPCM rev H and rev J agree).
+
+5. Inputs with no driver in the transcription (review item 16)
+   a. Older VC12 (rev C) without the colour option: are F36 S2, F36 T2 and F36 V2 empty (no backplane wire)?
+        S2 = CHAN flop D (rev F: COL RED (0)H), T2 = CHAN flop clock (rev F: COL BUSY+TP5 H), V2 = CHAN (0) output.
+        Empty -> rev C as drawn (option absent); wired -> note where to.
+   b. Is M08 J1 connected to N07 K2?
+        M08 J1 is printed "TTO TPR FLG (1)L" (TTO/TTI interrupt gate). N07 K2 is the TTO M707's flag output (library:
+        TTO FLAG, active low), which the TTO print draws unconnected. Yes -> name the M707 flag output TTO TPR FLG (1)L.
+   c. Same for the DP12 Dataphone TTY: is M08 P1 connected to N10 K2 (DTTO M707 flag output)?
+   (5b/5c apply to both machines; they are the only input-only nets left in the current-tree ERC besides IO1.)
+
+RESULTS (owner, 2026-12-14 17:32)
+1. F24 D1 -> F25 C1 (rev C / M503 print polarity).
+2. Neither: M32 U2 is wired, but not to L25 U1. Destination to be traced.
+3. F37 U2 (DSX CHAN (1)H, as rev C).
+4. a J09 K1, b H38 V2, c K07 J2, d H40 J2: the IPC print is right on all four; IPCM corrected in both trees.
+5. a F36 S2/T2/V2 empty; b M08 J1 - N07 K2 yes; c M08 P1 - N10 K2 yes. TTO/DTTO M707 BK2 now named TPR FLG.
+
+2 follow-up (owner traced M32 U2 toward F26 or F27 D2). F26/F27 are AD12 A214 amplifiers whose D2 is +15V REG,
+   which would be unusual for an M169 TTL input. Quicker to settle with:
+   2a. Power on: voltage at M32 U2? (~+15V -> really the A214 D2 net; ~+3 to +5V -> a pull-up; toggling -> a signal)
+   2b. Does M32 U2 ring through to F27 V2 (+15V REG, same net as F26/F27 D2)?
+   2c. If not: does it ring through to M26 D2, M27 D2, N26 D2 or N27 D2 (same column numbers, nearby rows)?
+
+2026-12-14 result for check 2 follow-up: owner found M32 U2 continuous with M32 B1 and M32 J1.
+  Applied: old MXR M32 U2 = +3V M26V1 H (same pull-up as the other M32 gates). The approval for the
+  unconnected M32 U2 input was dropped as resolved; older-tree ERC still 0 unapproved.

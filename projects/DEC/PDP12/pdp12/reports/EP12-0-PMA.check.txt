@@ -1,0 +1,94 @@
+# check report for EP12-0-PMA rev B
+gates: 17   parts: 7   nets: 77
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 33: 'DSC SIZE (1)L' -> 'DSC SIZE (0)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  Each PMA TMSC / BMSC bit is one M169 section: four AND gates into a NOR, then an OR with low-true inputs that also takes the section's X pin (B1, J1, L1, U2). All X pins are pulled up by "+3V K14U1 H" except K15 B1, which is driven by K13 U1 (PMA HALF WORD * CYI T3 INDEX * CPT TS3).
+  The four enables of each M169 pair are drawn on both sections; here they are on the A1 and M1 gates (C1 D2 E2 F2 and R2 P2 N2 M2).
+  K16 and K17 A1 sections: D1 is grounded. K17 C1 is drawn unlabelled on the A1 section and joined to H2 on the K1 section, both driven by H32 N1 (CPS TRAP L + PMB SET INT ADD L).
+  K15 M1 and K15 V2 both show "YAD AD 02 (1)H" (on S1 and V1). K16 V2 S2 is printed "RCD EN 1 TRAP (1)H". Both as printed.
+
+SIGNALS COMING FROM OTHER SHEETS (59)
+  CPS EN TRAP (1)H
+  CPS TRAP L
+  CPT TS3 (1)H
+  CSI KEY ST 400 H
+  CST MFTS1 (1)H
+  CYI T3 INDEX H
+  DSC SIZE (0)H
+  INR IR 02 (1)H
+  INR IR 03 (1)H
+  INR IR 04 (1)H
+  INR IR 05 (1)H
+  INS LDH L
+  INS SHD L
+  INS STH L
+  IOA DATA 00 H
+  IOA DATA 01 H
+  IOA DATA 02 H
+  IOA DATA 03 H
+  IOA DATA 04 H
+  IOA DATA 05 H
+  IOA IO BUS 00 H
+  IOA IO BUS 01 H
+  IOA IO BUS 02 H
+  IOA IO BUS 03 H
+  IOA IO BUS 04 H
+  IOA IO BUS 05 H
+  LTRA TAPE BUS 00 H
+  LTRA TAPE BUS 01 H
+  LTRB TAPE BUS 02 H
+  LTRB TAPE BUS 03 H
+  LTRC TAPE BUS 04 H
+  LTRC TAPE BUS 05 H
+  MPG DF 03 (1)H
+  MPG DF 04 (1)H
+  MPG IF 03 (1)H
+  MPG IF 04 (1)H
+  PMB SET INT ADD L
+  PRD AC 06 (1)H
+  PRD AC 07 (1)H
+  PRE AC 08 (1)H
+  PRE AC 09 (1)H
+  PRF AC 10 (1)H
+  PRF AC 11 (1)H
+  RCA EN MSC 4 H
+  RCA ENABLE IR 2-7 H
+  RCB EN DF ADDRESS H
+  RCB EN IF ADDRESS H
+  RCC EN IO BUS H
+  RCC SET PC 0-1 H
+  RCD EN 1 TRAP (1)H
+  RCD EN A D H
+  RCD EN AC N-6 L H
+  RCD EN DATA BITS H
+  RCD EN TAPE BUS H
+  YAD AD 02 (1)H
+  YADC AD 03 (0)H
+  YADC AD 04 (0)H
+  YADC AD 05 (0)H
+  YADC FAST SAM (1)H
+
+SIGNALS GENERATED HERE (15)
+  +3V K14U1 H
+  PMA BMSC 00 H
+  PMA BMSC 01 H
+  PMA BMSC 02 H
+  PMA BMSC 03 H
+  PMA BMSC 04 H
+  PMA BMSC 05 H
+  PMA HALF WORD H
+  PMA SIZE (1)H
+  PMA TMSC 00 H
+  PMA TMSC 01 H
+  PMA TMSC 02 H
+  PMA TMSC 03 H
+  PMA TMSC 04 H
+  PMA TMSC 05 H
+

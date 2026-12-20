@@ -1,0 +1,29 @@
+# Transcription of D-BS-KW12-0-CLEC rev D  "CLEC INPUT CHAN 3"  (KW12 real-time clock)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 216
+
+SHEET KW12-0-CLEC D "CLEC INPUT CHAN 3"
+SCALE 1.2
+
+PART F25 G783
+PART F24 M503
+PART F22 M719
+
+# ---- external input 3: cable G783 F25, Schmitt trigger and pulse amplifier M503 F24 ----
+GATE F25 K1 @400,350  K1="CLEC EXT IN HI"
+GATE F25 J1 @400,570  J1="CLEC EXT IN LO"
+GATE F25 N1 @400,790  N1="CLEC EXT THR"
+GATE F25 C1 @400,1050  C1="CLEC +6.2V"
+GATE F25 D1 @400,1270  D1="CLEC -6.2V"
+GATE F24 REF @900,800  E1="CLEC +6.2V" D1="CLEC -6.2V"
+GATE F24 ST1 @900,420  H2="CLEC EXT IN HI" H1="CLEC EXT IN LO" J2="CLEC EXT THR" P2="CLEC ST OUT H"
+GATE F24 PA1 @1400,420  S2="CLEC ST OUT H" S1=NC T2="CLEC PA OUT L"
+GATE F24 HQ @1900,300  D2="+15V HQ" E2="-15V HQ" F2="HQ GND"
+
+# ---- clock channel 3 (M719 F22), drawn as its internal logic on the print ----
+GATE F22 CH @2300,1600  F2="CLC LD CTRL 1 H" J1="CLC LD CTRL 2 H" K2="CLC STROBE EVENTS H" J2="CLC SYNC STROBE 1 H" H2="PRF AC 11 (1)H" K1="PRF AC 10 (1)H" S1="CLC CLR STATUS L" P1="CLC CLOCK PRESET H" F1="CLEC PA OUT L" N1="+3V D24V1 H" R1="CLEC INPUT 3 (0)H" R2="CLEC PRE EVENT 3 (0)H" M1="CLEC EVENT 3 (0)H" L1="CLEC EN INPUT 3 (0)H" V2="CLEC EN EV 3 INT (1)H" L2="CLEC CNT TO BUF L" U2="CLEC INT REQ L"
+
+NOTE M719 (F22) has no module print; the channel logic drawn on the print (input, pre-event, event, enable-input and enable-event-interrupt flops and their gating) is placed as the provisional M719 CH section, contacts labelled by function. Outputs without a contact on the print (e.g. the (1) sides of the flops) are internal.
+NOTE M503 (F24) is placed as provisional Schmitt-trigger (ST1) and pulse-amplifier (PA1) sections. The ST output is jumpered to the PA input on the backplane; the PA low output drives the channel input F1. The cable contacts are named CLEC EXT IN HI/IN -/THR here.
+NOTE One label is printed "CLEA EN INPUT 2 (1)H" (CLEC in pencil); it is internal. F24 E1/D1 are the +6.2V/-6.2V threshold references brought out on the cable (F25 C1/D1).
+NOTE The M503 module print (M503-0-1) has D1 = +6.2V and E1 = -6.2V, the reverse of this print; the net names follow this print, the M503 symbol follows the module (2026-12-13).
+NOTE On the owner's machine F24 D1 rings through to F25 C1 (the +6.2V cable contact), matching rev C and the M503 print, not this rev D print (hardware check 2026-12-14 (owner)). Net names here still follow the rev D print.

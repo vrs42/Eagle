@@ -1,0 +1,32 @@
+# Transcription of D-BS-KW12-0-CLEA rev E  "CLEA INPUT CHAN 1"  (KW12 real-time clock)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 214
+
+SHEET KW12-0-CLEA E "CLEA INPUT CHAN 1"
+SCALE 1.2
+
+PART F25 G783
+PART F23 M503
+PART F20 M719
+PART D21 M111
+PART D25 M103
+
+# ---- external input 1: cable G783 F25, Schmitt trigger and pulse amplifier M503 F23 ----
+GATE F25 B1 @400,350  B1="CLEA EXT IN HI"
+GATE F25 A1 @400,570  A1="CLEA EXT IN LO"
+GATE F25 L1 @400,790  L1="CLEA EXT THR"
+GATE F25 C2 @400,1050  C2=GND
+GATE F23 ST1 @900,420  H2="CLEA EXT IN HI" H1="CLEA EXT IN LO" J2="CLEA EXT THR" P2="CLEA ST OUT H"
+GATE F23 PA1 @1400,420  S2="CLEA ST OUT H" S1=NC T2="CLEA PA OUT L"
+GATE F23 HQ @1900,300  D2="+15V HQ" E2="-15V HQ" F2="HQ GND"
+
+# ---- clock channel 1 (M719 F20), drawn as its internal logic on the print ----
+GATE F20 CH @2300,1600  F2="CLC LD CTRL 1 H" J1="CLC LD CTRL 2 H" K2="CLC STROBE EVENTS H" J2="CLC SYNC STROBE 1 H" H2="PRD AC 07 (1)H" K1="PRD AC 06 (1)H" S1="CLC CLR STATUS L" P1="CLC CLOCK PRESET H" F1="CLEA PA OUT L" N1="-CLEA EXT RATE H" R1="CLEA INPUT 1 (0)H" R2="CLEA PRE EVENT 1 (0)H" M1="CLEA EVENT 1 (0)H" L1="CLEA EN INPUT 1 (0)H" V2="CLEA EN EV 1 INT (1)H" L2="CLEA STROBE EVENT 1 L" U2="CLEA INT REQ L"
+
+# ---- external rate and count-to-buffer ----
+GATE D25 K1 @3300,700  H1="CLR RATE 0 (0)L" J1="CLR RATE 1 (0)L" K1="-CLEA EXT RATE H"
+GATE D21 F2 @3300,300  E2="CLEA STROBE EVENT 1 L" F2=$D21_F2
+GATE D25 N1 @3900,300  L1=$D21_F2 M1="-CLEA EXT RATE H" N1="CLEA CNT TO BUF L"
+
+NOTE M719 (F20) has no module print; the channel logic drawn on the print (input, pre-event, event, enable-input and enable-event-interrupt flops and their gating) is placed as the provisional M719 CH section, contacts labelled by function. Outputs without a contact on the print (e.g. the (1) sides of the flops) are internal.
+NOTE M503 (F23) is placed as provisional Schmitt-trigger (ST1) and pulse-amplifier (PA1) sections. The ST output is jumpered to the PA input on the backplane; the PA low output drives the channel input F1. The cable contacts are named CLEA EXT IN HI/IN -/THR here.
+NOTE Here L2 is CLEA STROBE EVENT 1 L; the count-to-buffer gating is completed outside the M719 (M111 D21, M103 D25 N1) with the external-rate select. The event flop is labelled "CLEA EVENT 3" on the print; it is the channel 1 event flop (CLEA EVENT 1, as used on KW12-0-CLIO). Supplies printed E2 +15 HQ, D2 -15 HQ here; CLEB/CLEC print D2 +15V HQ, E2 -15V HQ, which is used.

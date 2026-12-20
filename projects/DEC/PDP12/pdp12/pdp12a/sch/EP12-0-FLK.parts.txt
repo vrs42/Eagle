@@ -1,0 +1,12 @@
+# parts list for EP12-0-FLK
+# slot module  gates used  |  spare gates
+H10  M113   S2 V2                          | C1 F1 F2 K1 K2 N1 N2 S1
+H12  M160   R1 V2 T2                       | 
+H14  M113   N2 N1                          | C1 F1 F2 K1 K2 S1 S2 V2
+J12  M216   P2                             | E1 S1 V2 H2 L1
+J13  M160   V2 R1                          | T2
+J25  M113   V2                             | C1 F1 F2 K1 K2 N1 N2 S1 S2
+K09  M111   S1                             | B1 D2 E1 H1 F2 K1 J2 M1 L2 P1 N2 R2 U1 T2 V2
+K21  M160   V2                             | R1 T2
+K28  M113   S2 V2 N2 S1                    | C1 F1 F2 K1 K2 N1
+L12  M113   N2 U1                          | C1 F1 F2 K1 K2 N1 S1 S2 V2

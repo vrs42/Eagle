@@ -1,0 +1,44 @@
+# Transcription of D-BS-EP12-0-PRA rev D  "PROCESSOR REG. BITS 0 & 1"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 68
+# Uses dec-m M221 (checked against the module schematic) (pads: print H.. = A.., J.. = B..).
+
+SHEET EP12-0-PRA D "PROCESSOR REG. BITS 0 & 1"
+SCALE 1.2
+
+PART H15 M221
+PART H13 M160
+PART J14 M627
+
+# ---- bit 00 ----
+GATE H15 HD1 @600,470 BL2="RCD EN DATA ADD H" AN1="IOA DATA ADD 00 H" AV1="RCB EN MEM 0-5 H" AL1="MCS MEM 00 H" AK1="RCC EN PC 0-1 H" AD2="RCD EN RSW 0-5 H" AE2="CSI RSW 00 H" AR1="RCB EN MA 0-4 H" AP1="RCB EN MB 0-1 H" AF2="PMA BMSC 00 H" AJ1="RCA SET AC H" BT2="PRA PARTIAL SUM 00 L" BD1="RCC EN BCL H" AT2="RCA EN AC 0-5 H" BH1="RCC EN -AC H" AS2="RCC EN MQ H" AR2="MQR MQ 00 (1)H" AU1="PMA TMSC 00 H" BE1="RCC EN BSE H" AH2="PRA ADDER 00 L" AH1="PRA CARRY 00 L" AE1="RCS EN SHIFT RIGHT H" AB1="FLE HIGH END SHIFT IN H" AJ2="RCS EN NO SHIFT H" AF1="RCS EN SHIFT LEFT H" AC1="RCC EN LSW H" AN2="CSI LSW 00 H" AD1="PRA REG BUS 00 H"
+GATE H15 HV2 @600,1680 BP1="IOA DATA ADD 01 H" BL1="MCS MEM 01 H" BM1="CSI RSW 01 H" BM2="RCB EN MA 0-4 H" BP2="RCB EN MB 0-1 H" BN1="PMA BMSC 01 H" BV2="PRA PARTIAL SUM 01 L" BJ1="MQR MQ 01 (1)H" BK1="PMA TMSC 01 H" AK2="PRA ADDER 01 L" AM1="PRA CARRY IN 01 L" AM2="CSI LSW 01 H" AL2="PRB ADDER 02 L" AV2="PRA REG BUS 01 H"
+GATE H15 HA1 @2420,1230 AA1="PRA ADDRESS MATCH 0-1 H"
+GATE H15 HS1 @3350,330 BF2="RCL LOAD MA H" AS1="PRA MA 00 (1)H" BV1="PRA MA 00 (0)H"
+GATE H15 JB1 @3350,600 BA1="RCL LOAD PC H" BB1="PRA PC 00 (0)H"
+GATE H15 JF1 @3350,870 BC1="RCL LOAD MB H" BF1="PRA MB 00 (1)H" BS1="PRA MB 00 (0)H"
+GATE H15 HB2 @3350,1140 AU2="RCL LOAD AC H" AB2="PRA AC 00 (1)H" BU1="PRA AC 00 (0)H"
+GATE H15 JN2 @3350,1420 BN2="PRA MA 01 (1)H" BK2="PRA MA 01 (0)H"
+GATE H15 JE2 @3350,1660 BE2="PRA PC 01 (0)H"
+GATE H15 JR2 @3350,1900 BR2="PRA MB 01 (1)H" BR1="PRA MB 01 (0)H"
+GATE H15 JJ2 @3350,2140 BJ2="PRA AC 01 (1)H" BD2="PRA AC 01 (0)H"
+GATE H15 JU2 @4250,1000 BU2="PRA CARRY OK 0-1 L"
+GATE H15 JS2 @4250,1650 BS2="PRA AC-EQ MB 0,1 L"
+# ---- bit 01 ----
+# ---- pair outputs ----
+# ---- other modules ----
+GATE J14 V2 @2450,230 R2="PRA CARRY 00 L" S2="+3V J14U1 H" T2="+3V J14U1 H" U2="+3V J14U1 H" V2="PRA CARRY 00 H"
+GATE J14 U1 @2000,170 U1="+3V J14U1 H"
+GATE J14 J2 @4050,2350 D2="CYI ADD NDX H" E2="CPT TS1 (1)H" F2="CPR L MODE H" H2="+3V J14U1 H" J2=$J14_J2
+GATE J14 P2 @4050,2620 K2="+3V J14U1 H" L2="CPR L MODE H" M2="CYI PC INCREMENT H" N2="CPT TS2 (1)H" P2=$J14_P2
+GATE J14 L1 @4500,2470 F1="PRA LINC COUNT L" H1=$J14_J2 J1=$J14_P2 K1="-PRA CARRY 02 L" L1="-PRA CARRY IN 01 H"
+GATE J14 S1 @2000,2560 M1="-PRB CARRY 02 H" N1="+3V J14U1 H" P1="+3V J14U1 H" R1="+3V J14U1 H" S1="-PRA CARRY 02 L"
+GATE H13 V2 @2950,2400 S1="SLA (DSC*EXECUTE 2) H" U1="CPT TS3 (1)H" V1="CPT TS3 (1)H" U2="CYI LINC INDEXING H" V2="PRA LINC COUNT L"
+WIRED "+3V J14U1 H" : J14.S2 J14.T2 J14.U2
+
+NOTE The M221 (H15/J15) is drawn with its internals: the source-select, function-select, adder, shift-mux, flip-flop, carry-OK and AC=MB logic. Only lettered pins are module pins; unlettered gate inputs are internal.
+NOTE Pins shared by both bits (JL2 HV1 HK1 HD2 HJ1, JD1 HT2 JH1 HS2 JE1, HE1 HJ2 HF1 HC1, flop clocks JF2 JA1 JC1 HU2) are drawn on both bits on the print; here they are on the bit-00 gates only.
+NOTE HP2 and JH2 (function-select outputs) feed the adders internally and are left unconnected outside.
+NOTE J14 L1 drives "-PRA CARRY IN 01 H"; the bit-01 adder carry input HM1 is labelled "PRA CARRY IN 01 L". No wire is drawn between them; names kept as printed.
+NOTE Bit 01 shift-left input HL2 is "-PRA ADDER 02 H" (from PRB); bit 00 shift-right input HB1 is "FLE HIGH END SHIFT IN H".
+NOTE ERC pass: printed "RCC EN-AC H" -> RCC EN -AC H (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).
+NOTE Shift inputs HB1/HL2 take the neighbouring bit's adder output from the neighbouring PR board; a label printed with this board's prefix (-PRx ADDER nn H) is the driver PRy ADDER nn L of the board that has bit nn (owner).

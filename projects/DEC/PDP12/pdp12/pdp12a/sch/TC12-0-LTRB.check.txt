@@ -1,0 +1,97 @@
+# check report for TC12-0-LTRB rev D
+gates: 5   parts: 3   nets: 72
+
+ERRORS (0)
+
+WARNINGS (1)
+  AB18 M222 gate M: input BN2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 13: '-LTC UNIT 2 H' -> 'LTC UNIT 2 L'
+  line 13: '-LTC UNIT 3 H' -> 'LTC UNIT 3 L'
+
+NOTES FROM TRANSCRIPTION (8)
+  M222 AB18 (printed A18, B18) holds bits 02 and 03. Test-point contacts BN1, AN2, BB1, BB2 and the unlabelled BN2 are not placed. BE1 is drawn with a capacitor stub and is not placed.
+  Bit 03 gate is printed LRE EN EX OP BUS H on BL1; BL1 is the shared LRE EN EX OP BUF H contact.
+  A16 E2 (shared enable) is printed LTRF EN INSTR H on the K1 section with a pencilled "LTM ?", and LTM EN INSTR H on the A1 section; taken as LTM EN INSTR H.
+  AV1 (RWB 03 serial input) comes from C26 E1: MAINT * AC 09 or not MAINT * LTR D1 READ.
+  The print draws the TBN 02 flop twice.
+  BE1 is drawn with a GND symbol turned on its side; tied to GND.
+  2026-12-13: M222 AB18 redrawn as the one-symbol dec-m M222 (was 15 separate gates, now dec-m M222X); SCALE 2.0 (D size) to fit it.
+  2026-12-13: the C26 -> AV1 RWB serial-input wire is unnamed on the print; named "LTRB RWB 03 SERIAL IN H" here, since on the D-size sheet AV1 sits inside the one-symbol M222 and is reached by label.
+
+SIGNALS COMING FROM OTHER SHEETS (50)
+  +3V B16U1 H
+  LCS BLOCK (1)H
+  LCS SEARCH (1)H
+  LCXF TF 02 (1)H
+  LGP GP 01 (1)H
+  LGP GP 02 (1)H
+  LIN MTB H
+  LIN RDE H
+  LRE EN AC H
+  LRE EN EX OP BUF H
+  LRE EN GP 1-2 H
+  LRE EN MB 0-2 H
+  LRE EN MB 3-11 H
+  LRE EN RWB H
+  LRE EN TAC 10-11 H
+  LRE EN TAC H
+  LRE EN TB H
+  LRE EN TBN H
+  LRE EN TMA H
+  LRE EN TMA SETUP H
+  LRL LOAD TAC H
+  LRL LOAD TB H
+  LRL LOAD TBN H
+  LRL LOAD TMA H
+  LRL LOAD TMA SET UP H
+  LRL SHIFT RWB H
+  LRL TB TO RWB H
+  LTC UNIT 2 L
+  LTC UNIT 3 L
+  LTM EN INSTR H
+  LTM EN MARK WIND H
+  LTM EN STATES H
+  LTM EN STATUS 1 H
+  LTM EN STATUS 2 H
+  LTM EN UNITS H
+  LTMR MAINT (0)H
+  LTMR MAINT (1)H
+  LTR D1 READ H
+  LTRC CARRY OUT 04 L
+  LTRF TAC 10 (1)H
+  LTRF TAC 11 (1)H
+  LTS LC 00 (1)H
+  LTS LC 01 (1)H
+  LWN WIND 01 (1)H
+  LWN WIND 02 (1)H
+  PRB AC 02 (1)H
+  PRB AC 03 (1)H
+  PRB MB 02 (1)H
+  PRB MB 03 (1)H
+  PRE AC 09 (1)H
+
+SIGNALS GENERATED HERE (21)
+  +3V C26U1 H
+  LTRB CARRY OUT 02 L
+  LTRB MSC IN 02 H
+  LTRB MSC IN 03 H
+  LTRB RWB 02 OUT H
+  LTRB RWB 03 (1)H
+  LTRB RWB 03 SERIAL IN H
+  LTRB TAC 02 (0)H
+  LTRB TAC 02 (1)H
+  LTRB TAC 03 (0)H
+  LTRB TAC 03 (1)H
+  LTRB TAPE BUS 02 H
+  LTRB TAPE BUS 03 H
+  LTRB TB 02 (1)H
+  LTRB TB 03 (1)H
+  LTRB TBN 02 (1)H
+  LTRB TBN 03 (1)H
+  LTRB TMA 02 (1)H
+  LTRB TMA 03 (1)H
+  LTRB TMA SETUP 02 (1)H
+  LTRB TMA SETUP 03 (1)H
+

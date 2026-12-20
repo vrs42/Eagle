@@ -1,0 +1,38 @@
+# check report for VC12-C-COL rev A
+gates: 1   parts: 1   nets: 16
+
+ERRORS (0)
+
+WARNINGS (4)
+  D36 M7601 gate COL: input A1 unconnected (NC on print)
+  D36 M7601 gate COL: input D1 unconnected (NC on print)
+  D36 M7601 gate COL: input D2 unconnected (NC on print)
+  net 'COL RED DELAY': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  M7601 (D36) is a chip-level card (7400-series E1-E6, one-shots E2/E6 with trim pots R12/R3 and switches S1/S2, discrete driver Q1-Q3); it is placed as one provisional block by contact.
+  E5 (colour flop) is loaded from PRE AC 08/09 (1)H through E3 by RCL LD MSC 4 H and cleared by IOC I/O PRESET L; its 0 output (E1, COL RED (0)H) and COL BUSY+TP5 (H1) drive the CHAN flop of the DSY A615 (F36 S2/T2), whose 0 output (F36 V2) returns on U1/U2/V2.
+  D1 is tied to +3V (labelled A34 N1 on the print) and A1 and D2 are drawn without a source; they are left unconnected here.
+  The print's wire list re-routes backplane wiring when the option is installed (deletes DSC 503 INTEN L M02B2-M03N2, GND A40U2-A40C2, DSC BUSY H D39U1-D37N2, +5V H01A2-H03A2; adds INS N EQ 07 H L29P1-M02B2, INS N EQ 06 H L39H1-H01U2 and D36R2-A40U2, SKL I SENSE L K40K1-H01R2, DSC BUSY H D39U1-D36L1). Those changes are not applied; the base VC12 wiring is kept and the option's outputs carry COL names.
+
+SIGNALS COMING FROM OTHER SHEETS (9)
+  CPTP TP5 H
+  DSC BUSY L
+  DSY CHAN (0)H
+  INS N EQ 06 H
+  INS N EQ 07 H
+  IOC IO PRESET L
+  PRE AC 08 (1)H
+  PRE AC 09 (1)H
+  RCL LOAD MSC 4 H
+
+SIGNALS GENERATED HERE (6)
+  COL BUSY+TP5 H
+  COL DSC BUSY H
+  COL RED (0)H
+  COL RED DELAY
+  COL RED L
+  SKL I SENSE L
+

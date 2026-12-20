@@ -1,0 +1,25 @@
+No news about LWN_MARK_WRITE_H or PRG_EN_AC_TO_MQ_L.
+
+On C23L1, the F1 and H1 pins connect to C16F2, and the J1 and K1 pins go to
+LTS_TTS_01_(1)H and LCX_NO_PAUSE_(0)H.
+
+J13H2 should be connected to net +3V_L12V1_H.
+J13B1 should be connected to net +3V_L12V1_H.
+
+On L24V2, the R2 and S2 pins connect to M27F2, and the T2 and U2 pins go to
+MPG_SAVE_FIELD_LOAD_L and MPG_LINC_SET_DF_L.
+
+K22V2 pin V2 and L21S1 pin P2 are the same net, drawn too close together for
+connect-by-name.
+
+The D28F1 pin B1 should be VCC.
+The N25J1 pin K1 should be VCC.
+The N25F1 pin B1 should be VCC.
+
+On a real PDP-12, it is observed that F13K2 is on the same net as AB19AM2.
+The driver, A34L1 is also on this net.
+
+On a couple of real PDP-12, it has been observed that K23D2 is connected to
+R40N1.
+
+Additional changes fron pdp12-vrs.sch.

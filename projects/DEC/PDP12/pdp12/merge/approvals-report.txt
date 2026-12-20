@@ -1,0 +1,14 @@
+# approvals applied to merge/PDP12-master.sch: 471 kept (4 re-anchored), 0 dropped as resolved, 3 dropped (sheet/part/gate gone)
+
+RESOLVED (no longer an ERC item) (0)
+
+RE-ANCHORED (moved) (4)
+  106 EP12-0-CPT L07.S1.1 CPT_MEM_IDLE_(0)H
+  106 EP12-0-MPG L27.V2.1 MPG_INH_SYNC_(0)H
+  106 MC12-0-MXF L27.E1.0 MXF_DF_EN_(0)H
+  106 TC12-0-LCX E20.P2.1 LCX_NO_PAUSE_(1)H
+
+GONE (3)
+  106 KF12-0-IO1 PR13.AA1.AC1 IO1_EN_WORD_C_H
+  106 KF12-0-IO1 PR13.AA1.AB1 IO1_EN_WORD_B_H
+  106 KF12-0-IO1 PR13.AA1.AA1 IO1_EN_WORD_A_H

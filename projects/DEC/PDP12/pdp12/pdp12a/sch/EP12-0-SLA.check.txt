@@ -1,0 +1,123 @@
+# check report for EP12-0-SLA rev A
+gates: 49   parts: 17   nets: 92
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (12)
+  line 32: '-INS INDEX CLASS L H' -> 'INS INDEX CLASS L L'
+  line 32: '-SLA 2 WORD FORMAT H' -> 'SLA 2 WORD FORMAT L'
+  line 32: '-SLA (DIS+XSK)H' -> 'SLA (DIS+XSK)L'
+  line 32: '-SLA FULL ADD 2 CYCLE H' -> 'SLA FULL ADD 2 CYCLE L'
+  line 36: '-INS N EQ 00 H' -> 'INS N EQ 00 L'
+  line 38: '-INS N EQ 17 H' -> 'INS N EQ 17 L'
+  line 38: '-INS N EQ 16 H' -> 'INS N EQ 16 L'
+  line 38: '-INS N EQ 02 H' -> 'INS N EQ 02 L'
+  line 38: '-INS N EQ 01 H' -> 'INS N EQ 01 L'
+  line 45: 'CPT TS3 (1)L' -> 'CPT TS3 (0)H'
+  line 56: 'CPS EXECUTE (1)L' -> 'CPS EXECUTE (0)H'
+  line 68: 'INR IR 03 (0)L' -> 'INR IR 03 (1)H'
+
+NOTES FROM TRANSCRIPTION (7)
+  J08 P2 makes "SLA EX TS5 L": EP12-0-RCC's "SLA EC TS5 L" (H10 R1) is a misprint of this signal.
+  H32 F2 output printed "SLA OPR 1 H" (with a blank); transcribed as SLA OPR1 H, the spelling used everywhere else.
+  K37 V2 output printed "SLA INDIRECT 2 WORD" with no polarity; transcribed as L (NOR output, true when low).
+  K35 C1 input printed "INS (LJMP*-XEQ 0) L" - the signal made on EP12-0-INS (J33 F2).
+  The J08 +3V ties are drawn as one bus on the print; here each gate's tie is drawn separately and joined by name (same net).
+  "+3V J08U1" is printed without H at both ends of the J08 bus; transcribed as "+3V J08U1 H" like the other pull-up names.
+  "+3V J08U1 H", "+3V J08V1 H", "+3V J32U1 H" are pull-up pins; all placed.
+
+SIGNALS COMING FROM OTHER SHEETS (43)
+  CPS EXC 2 (1)H
+  CPS EXECUTE (0)H
+  CPS EXECUTE B (1)H
+  CPT TS3 (0)H
+  CPT TS3 (1)H
+  CPT TS4 (1)H
+  CPT TS5 (1)H
+  CPT TS5 B (1)H
+  EAEC LONG INST H
+  EAEC MUL ADD L
+  INR IR 03 (1)H
+  INR IR 07 B (0)H
+  INR IR 11 (0)H
+  INS (LJMP*-X EQ 0)L
+  INS 8 OPR H
+  INS 8 OPR L
+  INS ADA L
+  INS ADD L
+  INS ADM L
+  INS DIS L
+  INS DSC H
+  INS DSC L
+  INS INDEX CLASS L L
+  INS LAM L
+  INS LOPR H
+  INS MSC H
+  INS MTP H
+  INS MUL H
+  INS MUL L
+  INS N EQ 00 H
+  INS N EQ 00 L
+  INS N EQ 01 L
+  INS N EQ 02 L
+  INS N EQ 16 L
+  INS N EQ 17 L
+  INS ROL L
+  INS ROR L
+  INS SCR L
+  INS SET H
+  INS SET L
+  INS STC L
+  INS XSK L
+  PRF MB 10 (1)H
+
+SIGNALS GENERATED HERE (46)
+  +3V J08U1 H
+  +3V J08V1 H
+  +3V J32U1 H
+  SLA (ADA+ADD)H
+  SLA (ADD+STC)H
+  SLA (ADM+LAM)H
+  SLA (DIS+XSK)H
+  SLA (DIS+XSK)L
+  SLA (DSC*EXECUTE 2)H
+  SLA (DSC*EXECUTE 2)L
+  SLA (DSC+SET)H
+  SLA (LOPR*TS5)H
+  SLA (LOPR*TS5)L
+  SLA (MSC*TS5)H
+  SLA (MSC*TS5)L
+  SLA (MUL*EX TS4)L
+  SLA (MUL*EXECUTE)H
+  SLA (OPR1*TS4)H
+  SLA (OPR1*TS4)L
+  SLA (ROR+SCR)H
+  SLA 2 WORD FORMAT H
+  SLA 2 WORD FORMAT L
+  SLA DSC CNT MB H
+  SLA EX TS3 H
+  SLA EX TS3 L
+  SLA EX TS4 H
+  SLA EX TS4 L
+  SLA EX TS5 H
+  SLA EX TS5 L
+  SLA FULL ADD 2 CYCLE H
+  SLA FULL ADD 2 CYCLE L
+  SLA INDEX CLASS IZ H
+  SLA INDEX CLASS IZ L
+  SLA INDIRECT 2 WORD L
+  SLA L 1 WORD FORMAT L
+  SLA L ROTATES H
+  SLA L ROTATES L
+  SLA MUL ADD H
+  SLA MUL ADD L
+  SLA MUL GO H
+  SLA MUL GO L
+  SLA OPR SHIFT EN H
+  SLA OPR1 H
+  SLA OPR1 L
+  SLA OPR2 H
+  SLA OPR2 L
+

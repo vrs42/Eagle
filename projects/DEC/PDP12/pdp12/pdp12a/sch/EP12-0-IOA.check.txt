@@ -1,0 +1,119 @@
+# check report for EP12-0-IOA rev A
+gates: 61   parts: 7   nets: 101
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  Every EXT DATA / EXT DATA ADD line carries an M906 terminator pin (L16, L17) where it enters, then an M111 receiver (L14, L15).
+  M516 bus receivers 00-03 (M17 E1/L1/S1/J2): the third and fourth inputs are boxed together onto "+3V L24V1 H" (unused). Receivers 04-11 take TTI TTn L and DTTI TTn L there.
+  Print note: all signals starting with EXT come from the external IO bus; cables on drawing ICB; see IOB for the M516 input description. Pencil note under the title block: "Rev B shows pull-ups from L20 on DTTI inputs".
+
+SIGNALS COMING FROM OTHER SHEETS (40)
+  DTTI TT0 L
+  DTTI TT1 L
+  DTTI TT2 L
+  DTTI TT3 L
+  DTTI TT4 L
+  DTTI TT5 L
+  DTTI TT6 L
+  DTTI TT7 L
+  EXT IO BUS 00 L
+  EXT IO BUS 01 L
+  EXT IO BUS 02 L
+  EXT IO BUS 03 L
+  EXT IO BUS 04 L
+  EXT IO BUS 05 L
+  EXT IO BUS 06 L
+  EXT IO BUS 07 L
+  EXT IO BUS 08 L
+  EXT IO BUS 09 L
+  EXT IO BUS 10 L
+  EXT IO BUS 11 L
+  INT IO BUS 00 L
+  INT IO BUS 01 L
+  INT IO BUS 02 L
+  INT IO BUS 03 L
+  INT IO BUS 04 L
+  INT IO BUS 05 L
+  INT IO BUS 06 L
+  INT IO BUS 07 L
+  INT IO BUS 08 L
+  INT IO BUS 09 L
+  INT IO BUS 10 L
+  INT IO BUS 11 L
+  TTI TT0 L
+  TTI TT1 L
+  TTI TT2 L
+  TTI TT3 L
+  TTI TT4 L
+  TTI TT5 L
+  TTI TT6 L
+  TTI TT7 L
+
+SIGNALS GENERATED HERE (61)
+  +3V L24V1 H
+  EXT DATA 00 L
+  EXT DATA 01 L
+  EXT DATA 02 L
+  EXT DATA 03 L
+  EXT DATA 04 L
+  EXT DATA 05 L
+  EXT DATA 06 L
+  EXT DATA 07 L
+  EXT DATA 08 L
+  EXT DATA 09 L
+  EXT DATA 10 L
+  EXT DATA 11 L
+  EXT DATA ADD 00 L
+  EXT DATA ADD 01 L
+  EXT DATA ADD 02 L
+  EXT DATA ADD 03 L
+  EXT DATA ADD 04 L
+  EXT DATA ADD 05 L
+  EXT DATA ADD 06 L
+  EXT DATA ADD 07 L
+  EXT DATA ADD 08 L
+  EXT DATA ADD 09 L
+  EXT DATA ADD 10 L
+  EXT DATA ADD 11 L
+  IOA DATA 00 H
+  IOA DATA 01 H
+  IOA DATA 02 H
+  IOA DATA 03 H
+  IOA DATA 04 H
+  IOA DATA 05 H
+  IOA DATA 06 H
+  IOA DATA 07 H
+  IOA DATA 08 H
+  IOA DATA 09 H
+  IOA DATA 10 H
+  IOA DATA 11 H
+  IOA DATA ADD 00 H
+  IOA DATA ADD 01 H
+  IOA DATA ADD 02 H
+  IOA DATA ADD 03 H
+  IOA DATA ADD 04 H
+  IOA DATA ADD 05 H
+  IOA DATA ADD 06 H
+  IOA DATA ADD 07 H
+  IOA DATA ADD 08 H
+  IOA DATA ADD 09 H
+  IOA DATA ADD 10 H
+  IOA DATA ADD 11 H
+  IOA IO BUS 00 H
+  IOA IO BUS 01 H
+  IOA IO BUS 02 H
+  IOA IO BUS 03 H
+  IOA IO BUS 04 H
+  IOA IO BUS 05 H
+  IOA IO BUS 06 H
+  IOA IO BUS 07 H
+  IOA IO BUS 08 H
+  IOA IO BUS 09 H
+  IOA IO BUS 10 H
+  IOA IO BUS 11 H
+

@@ -1,0 +1,7 @@
+# parts list for VC12-0-DSC
+# slot module  gates used  |  spare gates
+CD37 M711   DSC                            | 
+C29  M115   D1                             | J1 N1 U1 H2 M2 S2 V1
+E22  M121   V2                             | E1 L1 S1 J2 P2
+N27  W512   F                              | 
+M03  W681   N2                             | 

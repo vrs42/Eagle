@@ -1,0 +1,59 @@
+# check report for TC12-0-LCX rev B
+gates: 14   parts: 7   nets: 39
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 24: 'PRC AC 04 (1)L' -> 'PRC AC 04 (0)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  E19 (M121, see LMU) supplies +3V E19U1 H, first used here.
+  E08 is the M216 MCT also uses (E1, H2). TIF 04 is its V2 flop; E08 K2 (the shared clear of P2/S1/V2) is CST IO PRESET L on this print and is placed with the E08 P2 gate.
+  E25 K2 (shared clear) is +3V B28V1 H, set through the TDF 03 (P2) gate.
+  The print has a free-standing label LIP TAPE PRESET L at the top of the sheet with no line attached.
+  The TIF/TDF outputs are unlabeled on the print; they are named after the flops.
+
+SIGNALS COMING FROM OTHER SHEETS (16)
+  CPTP TP5 H
+  CSI KEY MARK L
+  INR IR 07 B (0)H
+  INS B MSC H
+  INS N EQ 01 H
+  LIP MTP SETUP 2 H
+  LTMR TAPE PRESET L
+  MPG DF 03 (1)H
+  MPG DF 04 (1)H
+  MPG IF 03 (1)H
+  MPG IF 04 (1)H
+  PRC AC 04 (0)H
+  PRC AC 05 (1)H
+  PRD AC 07 (1)H
+  PRE AC 08 (1)H
+  PRE AC 09 (1)H
+
+SIGNALS GENERATED HERE (22)
+  +3V B28V1 H
+  +3V E19U1 H
+  LCX EX ADD FORMAT (0)H
+  LCX EX ADD FORMAT (1)H
+  LCX HOLD MOTION (0)H
+  LCX HOLD MOTION (1)H
+  LCX LOAD EXT OP REG H
+  LCX LOAD EXT OP REG L
+  LCX MARK (0)H
+  LCX MARK (1)H
+  LCX NO PAUSE (0)H
+  LCX NO PAUSE (1)H
+  LCX TAPE INT EN (0)H
+  LCX TAPE INT EN (1)H
+  LCX TDF 03 (0)H
+  LCX TDF 03 (1)H
+  LCX TDF 04 (0)H
+  LCX TDF 04 (1)H
+  LCX TIF 03 (0)H
+  LCX TIF 03 (1)H
+  LCX TIF 04 (0)H
+  LCX TIF 04 (1)H
+

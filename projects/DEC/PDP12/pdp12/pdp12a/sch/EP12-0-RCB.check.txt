@@ -1,0 +1,125 @@
+# check report for EP12-0-RCB rev C
+gates: 43   parts: 20   nets: 110
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (7)
+  line 30: '-RCB EN MB H' -> 'RCB EN MB L'
+  line 32: '-CPTP TP2 H' -> 'CPTP TP2 L'
+  line 36: '-CSI (FILLS+EX) MFTS0 H' -> 'CSI (FILLS+EX) MFTS0 L'
+  line 45: '-INS 8 JMP H' -> 'INS 8 JMP L'
+  line 46: 'CPS CA (1)L' -> 'CPS CA (0)H'
+  line 54: '-CPR L MODE L' -> 'CPR L MODE H'
+  line 54: '-EAEC INST L' -> 'EAEC INST H'
+
+NOTES FROM TRANSCRIPTION (10)
+  J27 inputs: B1 has no signal and no tie drawn (left open); D1's line turns up to C1's line in a "[" bracket although D1 carries its own name "CST STEP EXAM (0)H". Transcribed as A1=CSI FILLS H, B1 open, C1=CST MFTS0 H, D1=CST STEP EXAM (0)H. If the bracket is real, C1 and D1 are tied.
+  K33 A1 printed "INS L JMP H"; transcribed as INS LJMP H (the signal made on EP12-0-INS).
+  H22 P1 printed "RCD EN AC N-6 L H" (sic).
+  J26 F2 "-CPTP TP2 H": the time-pulse prefix is CPTP (cf. sheet "CENTRAL PROCESSOR TIME PULSES", page 48).
+  L13 S1 output is labelled "RCB 8 ADDRESS" with no polarity; J25 D1 uses "RCB 8 ADDRESS L". Transcribed as L.
+  "+3V H24V1 H" and "+3V L22V1 H" are pull-up pins (H24 V1, L22 V1) used as logic 1; both pull-ups are placed.
+  The J25 K1 -> A1 wire is drawn faintly (dotted) on the print; logic (MB 0-1 enabled by MUL LOAD AC like MB 2-4 and 5-11) confirms it.
+  ERC pass: CSI (FILLS+EX) MFTS0 and CSI (KEY STEP EX*MFTS0) spellings normalized to the CSI driver form.
+  J27 R1: B1 CST MFTS0 H; C1 and D1 CST STEP EXAM (0)H (2026-12-12 user reading).
+  rev C: J26 K1/L1 = EAEC EN MB H and N1 = CPS EXECUTE B (1)H (rev D uses PRG EN MB H on K1, L1 and N1; PRG is absent).
+
+SIGNALS COMING FROM OTHER SHEETS (67)
+  CPR 8 MODE H
+  CPR L MODE H
+  CPS BREAK (1)H
+  CPS CA (0)H
+  CPS DEFER (0)H
+  CPS DEFER (1)H
+  CPS DEFER B (1)H
+  CPS DEFER SET L
+  CPS EXC SET L
+  CPS EXECUTE B (1)H
+  CPS FETCH B (1)H
+  CPS INTER (0)H
+  CPS INTER (1)H
+  CPS T BREAK (1)H
+  CPS WC (1)H
+  CPT TS1 (1)H
+  CPT TS2 (1)H
+  CPT TS3 (1)H
+  CPT TS4 (1)H
+  CPTP TP2 L
+  CSI (FILL+EX STEP)L
+  CSI (FILLS+EX) MFTS0 L
+  CSI (KEY FS+SE)H
+  CSI FILLS H
+  CST AUTO (1)H
+  CST EN MEM (1)H
+  CST MFTS0 H
+  CST STEP EXAM (0)H
+  CYI PC INCREMENT H
+  CYI XSK TEST L
+  EAEC EN MB H
+  EAEC INST H
+  INR IR 00 (1)H
+  INR IR 01 (0)H
+  INR IR 02 (1)H
+  INR IR 03 (0)H
+  INR IR 04 (1)H
+  INS 8 JMP H
+  INS 8 JMP L
+  INS ADA L
+  INS ADD L
+  INS DCA L
+  INS DSC L
+  INS INDEX CLASS L H
+  INS JMS H
+  INS JMS L
+  INS LDA L
+  INS LJMP H
+  INS N EQ 00 H
+  INS SET H
+  INS STA L
+  INS STC L
+  INS STH H
+  INS STH L
+  INS TAD L
+  IOB DATA IN H
+  LIP TAPE OUT H
+  MEA EN IF H
+  MQR MQ 11 (1)H
+  PRA MB 01 (1)H
+  RCA EN AC 6-11 H
+  RCA ENABLE IR 2-7 L
+  RCD EN AC N-6 L H
+  RCD SAVE PC (1)H
+  SLA (ADD+STC)H
+  SLA MUL ADD H
+  SLA MUL GO H
+
+SIGNALS GENERATED HERE (26)
+  +3V H24V1 H
+  +3V L22V1 H
+  RCB (JMP*SAVE PC)L
+  RCB (JMP+JMS)H
+  RCB (LJMP+JMS)H
+  RCB (ST+FS EN MA)H
+  RCB (STC+DCA+STA)H
+  RCB 8 ADDRESS L
+  RCB 8 JMP ADDRESS L
+  RCB AC ADDS H
+  RCB AC ADDS L
+  RCB EN DF ADDRESS H
+  RCB EN DF ADDRESS L
+  RCB EN IF ADDRESS H
+  RCB EN IF ADDRESS L
+  RCB EN MA 0-4 H
+  RCB EN MA 5-11 H
+  RCB EN MB 0-1 H
+  RCB EN MB 2-4 H
+  RCB EN MB 5-11 H
+  RCB EN MB L
+  RCB EN MEM 0-5 H
+  RCB EN MEM 6-11 H
+  RCB GO MEM TS3 L
+  RCB MUL LOAD AC L
+  RCB TS1 EN MB L
+

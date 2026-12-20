@@ -1,0 +1,5 @@
+# parts list for TC12-0-LTRA
+# slot module  gates used  |  spare gates
+AB17 M222   M                              | 
+A16  M169   M1 V2                          | A1 K1
+B16  M113   U1                             | C1 F1 F2 K1 K2 N1 N2 S1 S2 V2

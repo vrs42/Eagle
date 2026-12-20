@@ -1,0 +1,99 @@
+# check report for MC12-0-MXR rev F
+gates: 36   parts: 14   nets: 80
+
+ERRORS (0)
+
+WARNINGS (1)
+  M32 M169 gate M1: input R2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (5)
+  line 29: 'MXR SF 00 (1)L' -> 'MXR SF 00 (0)H'
+  line 30: 'MXR SF 01 (1)L' -> 'MXR SF 01 (0)H'
+  line 31: 'MXR SF 02 (1)L' -> 'MXR SF 02 (0)H'
+  line 50: '-MXR EN MB 7-9 H' -> 'MXR EN MB 7-9 L'
+  line 55: '-MPG EN SAVE FIELD H' -> 'MPG EN SAVE FIELD L'
+
+NOTES FROM TRANSCRIPTION (5)
+  IB 00 select: the print labels M32 H1 MXR SF 01 (1)H; taken as MXR SF 00 (1)H (SF 00-02 restore IB 00-02).
+  DF flops are drawn inverted: SRF SET DF 0-2 L on A1, D on C1/E2/J1 through a bubble, 1 side read from F1/J2/M1.
+  Pull-ups L23 U1, L23 V1, L24 U1 hang on MXR SF 00-02 (1)L, renamed (0)H.
+  The IB/IF clears are printed MXF 0-IF-IB-0-2 L; spelled as MXF drives it (M26 S1), MXF 0-IF-IB L.
+  M32 C1 is printed MXF EN IF SW H, which MXF does not draw; taken as MXF EN IF ADD H (L10 S2), the IF-switch enable at (FILLS+EX) MFTS0.
+
+SIGNALS COMING FROM OTHER SHEETS (28)
+  CSI IF SW 0 H
+  CSI IF SW 1 H
+  CSI IF SW 2 H
+  IOB EXT DA 00 H
+  IOB EXT DA 01 H
+  IOB EXT DA 02 H
+  MPG EN SAVE FIELD H
+  MPG EN SAVE FIELD L
+  MPG LOAD IB 00-02 H
+  MPG LOAD IF 00-02 H
+  MPG LOAD SF H
+  MXF 0-IF-IB L
+  MXF EN IF ADD H
+  MXF EN MB 6-8 H
+  MXF LOAD BF H
+  MXF LOAD DF0-2 H
+  PRD MB 06 (1)H
+  PRD MB 07 (1)H
+  PRE MB 08 (1)H
+  PRE MB 09 (1)H
+  RCC ST LSW EN H
+  SRF CLR DF 00 L
+  SRF CLR DF 01 L
+  SRF CLR DF 02 L
+  SRF IB 00 L
+  SRF IB 01 L
+  SRF IB 02 L
+  SRF SET DF 0-2 L
+
+SIGNALS GENERATED HERE (45)
+  +3V M22V1 H
+  +3V M23V1 H
+  +3V M25V1 H
+  CON AFI REQ OK L
+  MXR BF 00 (0)H
+  MXR BF 00 (1)H
+  MXR BF 01 (0)H
+  MXR BF 01 (1)H
+  MXR BF 02 (0)H
+  MXR BF 02 (1)H
+  MXR DF 00 (0)H
+  MXR DF 00 (1)H
+  MXR DF 01 (0)H
+  MXR DF 01 (1)H
+  MXR DF 02 (0)H
+  MXR DF 02 (1)H
+  MXR EN MB 7-9 H
+  MXR EN MB 7-9 L
+  MXR IB 00 (0)H
+  MXR IB 00 (1)H
+  MXR IB 01 (0)H
+  MXR IB 01 (1)H
+  MXR IB 02 (0)H
+  MXR IB 02 (1)H
+  MXR IF 00 (0)H
+  MXR IF 00 (1)H
+  MXR IF 01 (0)H
+  MXR IF 01 (1)H
+  MXR IF 02 (0)H
+  MXR IF 02 (1)H
+  MXR SET IB 00 H
+  MXR SET IB 01 H
+  MXR SET IB 02 H
+  MXR SF 00 (0)H
+  MXR SF 00 (1)H
+  MXR SF 01 (0)H
+  MXR SF 01 (1)H
+  MXR SF 02 (0)H
+  MXR SF 02 (1)H
+  MXR SF 03 (0)H
+  MXR SF 03 (1)H
+  MXR SF 04 (0)H
+  MXR SF 04 (1)H
+  MXR SF 05 (0)H
+  MXR SF 05 (1)H
+

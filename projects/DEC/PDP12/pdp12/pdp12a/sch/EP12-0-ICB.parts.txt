@@ -1,0 +1,13 @@
+# parts list for EP12-0-ICB
+# slot module  gates used  |  spare gates
+N14  M903   B1 D1 E1 H1 J1 L1 M1 P1 S1 D2 E2 H2 K2 M2 P2 S2 T2 V2 | 
+N15  M903   B1 D1 E1 H1 J1 L1 M1 P1 S1 D2 E2 H2 K2 M2 P2 S2 T2 V2 | 
+N16  M903   B1 D1 E1 H1 J1 L1 M1 P1 S1 D2 E2 H2 K2 M2 P2 S2 T2 V2 | 
+N17  M903   B1 D1 E1 H1 J1 L1 M1 P1 S1 D2 E2 H2 K2 M2 P2 S2 T2 V2 | 
+N18  M903   B1 D1 E1 H1 J1 L1 M1 P1 S1 D2 E2 H2 K2 M2 P2 S2 T2 V2 | 
+N13  M903   B1 D1 E1 H1 J1 L1 M1 P1 S1 D2 E2 H2 | 
+N20  W021   D E H K M P S T V              | 
+N21  W021   D E H K M P S T V              | 
+N22  W021   D E H K M P S T V              | 
+N23  W021   E H K M P S T V                | 
+N24  W021   D E H K M P S V                | 

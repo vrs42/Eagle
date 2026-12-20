@@ -1,0 +1,85 @@
+# check report for TC12-0-LTRC rev C
+gates: 2   parts: 2   nets: 60
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (4)
+  line 12: '-LTC UNIT 4 H' -> 'LTC UNIT 4 L'
+  line 12: '-LTS PHASE H' -> 'LTS PHASE L'
+  line 12: '-LTC UNIT 5 H' -> 'LTC UNIT 5 L'
+  line 15: 'LCX TAPE INT EN (1)L' -> 'LCX TAPE INT EN (0)H'
+
+NOTES FROM TRANSCRIPTION (7)
+  M222 AB19 (printed A19, B19) holds bits 04 and 05. The gating outputs AN2, BN1, BB2 and BB1 (contacts used as test points) feed the adder inside the module and are left NC.
+  Bit 04 MSC input (AP2) is grounded; LTRC MSC IN 04 does not exist.
+  BJ2 is printed LCS CHECK WORD (1)H; spelled as LCS drives it, LCS CHK WRD (1)H.
+  The RWB 05 serial input is drawn from LTRD RWB 06 OUT H without a contact name; placed on AV1 as on LTRB.
+  The print draws the TBN 04 and TBN 05 flops twice.
+  AB19 AM2 is LWN MARK WRITE L, driven by LWN A34 L1 and shared with LTR F13 K2 (observed on a real PDP-12) (2026-12-12 user reading).
+  2026-12-13: M222 AB19 redrawn as the one-symbol dec-m M222 (was 15 separate gates, now dec-m M222X); SCALE 2.0 (D size) to fit it.
+
+SIGNALS COMING FROM OTHER SHEETS (41)
+  LCS CHK WRD (1)H
+  LCS TURN ARND (1)H
+  LCX MARK (1)H
+  LCX TAPE INT EN (0)H
+  LIN WRC H
+  LIN WRG H
+  LRE EN AC H
+  LRE EN EX OP BUF H
+  LRE EN EX OP BUF L
+  LRE EN MB 3-11 H
+  LRE EN RWB H
+  LRE EN TAC H
+  LRE EN TB H
+  LRE EN TBN H
+  LRE EN TMA H
+  LRE EN TMA SETUP H
+  LRL LOAD TAC H
+  LRL LOAD TB H
+  LRL LOAD TBN H
+  LRL LOAD TMA H
+  LRL LOAD TMA SET UP H
+  LRL SHIFT RWB H
+  LRL TB TO RWB H
+  LTC UNIT 4 L
+  LTC UNIT 5 L
+  LTM EN INSTR H
+  LTM EN MARK WIND H
+  LTM EN STATES H
+  LTM EN STATUS 1 H
+  LTM EN UNITS H
+  LTRA RWB 00 OUT H
+  LTRD CARRY OUT 06 L
+  LTRD RWB 06 OUT H
+  LTS PHASE L
+  LWN EM H
+  LWN MARK WRITE L
+  LWN WIND 03 (1)H
+  PRC AC 04 (1)H
+  PRC AC 05 (1)H
+  PRC MB 04 (1)H
+  PRC MB 05 (1)H
+
+SIGNALS GENERATED HERE (18)
+  LTRC CARRY OUT 04 L
+  LTRC MSC IN 05 H
+  LTRC RWB 04 OUT H
+  LTRC RWB 05 (1)H
+  LTRC TAC 04 (0)H
+  LTRC TAC 04 (1)H
+  LTRC TAC 05 (0)H
+  LTRC TAC 05 (1)H
+  LTRC TAPE BUS 04 H
+  LTRC TAPE BUS 05 H
+  LTRC TB 04 (1)H
+  LTRC TB 05 (1)H
+  LTRC TBN 04 (1)H
+  LTRC TBN 05 (1)H
+  LTRC TMA 04 (1)H
+  LTRC TMA 05 (1)H
+  LTRC TMA SETUP 04 (1)H
+  LTRC TMA SETUP 05 (1)H
+

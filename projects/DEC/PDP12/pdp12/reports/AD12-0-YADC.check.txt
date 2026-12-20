@@ -1,0 +1,106 @@
+# check report for AD12-0-YADC rev E
+gates: 29   parts: 5   nets: 68
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (18)
+  line 24: 'YADC A-D BUSY (0)L' -> 'YADC A-D BUSY (1)H'
+  line 24: 'YADC FAST SAM (1)L' -> 'YADC FAST SAM (0)H'
+  line 34: 'YADC AC 05 (1)L' -> 'YADC AC 05 (0)H'
+  line 35: 'YADC AD 03 (1)L' -> 'YADC AD 03 (0)H'
+  line 36: 'YADC AD 04 (1)L' -> 'YADC AD 04 (0)H'
+  line 37: 'YADC AD 05 (1)L' -> 'YADC AD 05 (0)H'
+  line 38: 'YADC AD 06 (1)L' -> 'YADC AD 06 (0)H'
+  line 39: 'YADC AD 07 (1)L' -> 'YADC AD 07 (0)H'
+  line 40: 'YADC AD 08 (1)L' -> 'YADC AD 08 (0)H'
+  line 41: 'YADC AD 09 (1)L' -> 'YADC AD 09 (0)H'
+  line 42: 'YADC AD 10 (1)L' -> 'YADC AD 10 (0)H'
+  line 43: 'YADC AD 11 (1)L' -> 'YADC AD 11 (0)H'
+  line 44: 'YADC IR 11 (0)L' -> 'YADC IR 11 (1)H'
+  line 45: 'YADC IR 11 (1)L' -> 'YADC IR 11 (0)H'
+  line 46: 'YADC IR 10 (0)L' -> 'YADC IR 10 (1)H'
+  line 47: 'YADC IR 10 (1)L' -> 'YADC IR 10 (0)H'
+  line 48: 'YADC IR 09 (0)L' -> 'YADC IR 09 (1)H'
+  line 49: 'YADC IR 09 (1)L' -> 'YADC IR 09 (0)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  M7600 (C36) has no module print; the print draws its logic (5 us delay, 1 us pulser, A-D BUSY, HOLD, A-D PAUSE and FAST SAM flops). It is placed as one provisional block, contacts labelled by function. AD12s pre-wired to EM12 rev U or lower use an M760 (3 us delay, 0.4 us pulser) instead.
+  YADC A-D RECYCLE L (C36 A1) is pulled up by M119 L03 V1.
+  Spellings: "RCL LOAD MSC 04 H" -> RCL LOAD MSC 4 H (driver); "YAD AL 05 (1)H" -> YAD AD 05 (1)H (drafting slip).
+  The M216 C31 V2 flop is used on TC12-0-LIP; D29 S1 and N2 on TC12-F-LTP8.
+  C36 T2 is printed "CLR MODE 00 (1)H"; the driver is the KW12 CLR MODE 0 flop (KW12-0-CLR, E09 P2), named CLR MODE 0 (1)H.
+
+SIGNALS COMING FROM OTHER SHEETS (26)
+  CLC CLOCK PRESET H
+  CLR EXT A-D START H
+  CLR MODE 0 (1)H
+  CPT T5 RECYCLE (0)H
+  CPTP TP4 H
+  CPTP TP5 H
+  CPTP TP5D H
+  INR IR 07 B (1)H
+  INR IR 08 (1)H
+  INR IR 09 (1)H
+  INR IR 10 (1)H
+  INR IR 11 (1)H
+  INS SAM H
+  IOC IO PRESET L
+  PRC AC 05 (1)H
+  RCL LOAD MSC 4 H
+  YAD AD 03 (1)H
+  YAD AD 04 (1)H
+  YAD AD 05 (1)H
+  YAD AD 06 (1)H
+  YAD AD 07 (1)H
+  YAD AD 08 (1)H
+  YAD AD 09 (1)H
+  YAD AD 10 (1)H
+  YAD AD 11 (1)H
+  YAD DONE H
+
+SIGNALS GENERATED HERE (42)
+  +3V D29U1 H
+  +3V D29V1 H
+  YADC A-D BUSY (0)H
+  YADC A-D BUSY (1)H
+  YADC A-D PAUSE (1)H
+  YADC A-D RECYCLE L
+  YADC AC 05 (0)H
+  YADC AD 03 (0)H
+  YADC AD 04 (0)H
+  YADC AD 05 (0)H
+  YADC AD 06 (0)H
+  YADC AD 07 (0)H
+  YADC AD 08 (0)H
+  YADC AD 09 (0)H
+  YADC AD 10 (0)H
+  YADC AD 11 (0)H
+  YADC FAST SAM (0)H
+  YADC FAST SAM (1)H
+  YADC HOLD (0)H
+  YADC HOLD (1)H
+  YADC IR 07 (0)H
+  YADC IR 07 (1)H
+  YADC IR 08 (0)H
+  YADC IR 08 (1)H
+  YADC IR 09 (0)H
+  YADC IR 09 (1)H
+  YADC IR 10 (0)H
+  YADC IR 10 (1)H
+  YADC IR 11 (0)H
+  YADC IR 11 (1)H
+  YADC IR B 09 (0)H
+  YADC IR B 09 (1)H
+  YADC IR B 10 (0)H
+  YADC IR B 10 (1)H
+  YADC IR B 11 (0)H
+  YADC IR B 11 (1)H
+  YADC LOAD A-D IR H
+  YADC N EQ 00 L
+  YADC N EQ 10 L
+  YADC N EQ 20 L
+  YADC N EQ 30 L
+  YADC START H
+

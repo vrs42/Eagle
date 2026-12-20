@@ -1,0 +1,5 @@
+# parts list for EP12-0-TTI
+# slot module  gates used  |  spare gates
+M06  M706   G$3 AP1 BL2                    | 
+M08  M113   K2 U1                          | C1 F1 F2 K1 N1 N2 S1 S2 V2
+N02  W076   E M                            | 

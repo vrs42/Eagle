@@ -1,0 +1,66 @@
+# Transcription of D-BS-EP12-0-SRF rev A  "SET & RESTORE FIELDS"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 84
+# Uses dec-m M127 (checked against the module schematic). Originally drawing D-BS-KF12-0-SRF.
+
+SHEET EP12-0-SRF A "SET & RESTORE FIELDS"
+SCALE 1.2
+
+PART P03 M133
+PART P04 M611
+PART P05 M127
+PART P06 M135
+PART P07 M133
+PART P09 M121
+PART P37 M611
+PART P38 M133
+PART R07 M611
+PART R30 M133
+PART R31 M627
+PART R32 M611
+
+# ---- IF 03, IF 04 ----
+GATE P09 P2 @900,620   K2="MPG SF 06 (1)H" L2="MPG EN SAVE FIELD H" M2="IOO BMB 05 (1)H" N2="RES MB TO IB DF UF H" P2=$P09_P2
+GATE P03 N2 @900,850   L2="IOO BMB 00 (1)H" M2="PUSH GET JUMP ADD H" N2=$P03_N2
+GATE P03 S2 @1350,620  P2=$P09_P2 R2=$P03_N2 S2="SRF IF 03 H"
+GATE P09 V2 @900,1300  R2="MPG SF 07 (1)H" S2="MPG EN SAVE FIELD H" T2="IOO BMB 06 (1)H" U2="RES MB TO IB DF UF H" V2=$P09_V2
+GATE P03 S1 @900,1530  P1="IOO BMB 01 (1)H" R1="PUSH GET JUMP ADD H" S1=$P03_S1
+GATE P03 V2 @1350,1300 T2=$P09_V2 U2=$P03_S1 V2="SRF IF 04 H"
+
+# ---- IB 00-02 (KF12 option) ----
+GATE P05 J2 @2150,520  A1=GND B1=GND C1="IOO BMB 02 (1)H" D1="RES MB TO IB DF UF H" D2="PTRS VECTOR 00 (1)H" E2="PUSH EN VECTOR H" F2="PTRS PJMP ADD 0 H" H2="PUSH GET JUMP ADD H" E1="+3V P05V1 H" J2="SRF IB 00 L"
+GATE P05 V2 @2150,1050 M1=GND N1=GND P1="IOO BMB 03 (1)H" R1="RES MB TO IB DF UF H" R2="PTRS VECTOR 01 (1)H" S2="PUSH EN VECTOR H" T2="PTRS PJMP ADD 1 H" U2="PUSH GET JUMP ADD H" S1="+3V P05V1 H" V2="SRF IB 01 L"
+GATE P05 P2 @2150,1580 F1=GND H1=GND J1="IOO BMB 04 (1)H" K1="RES MB TO IB DF UF H" K2="PTRS VECTOR 02 (1)H" L2="PUSH EN VECTOR H" M2="PTRS PJMP ADD 2 H" N2="PUSH GET JUMP ADD H" L1="+3V P05V1 H" P2="SRF IB 02 L"
+GATE P05 V1 @1800,300  V1="+3V P05V1 H"
+
+# ---- clear DF ----
+GATE P04 B1 @4000,850  A1="MXF 0-IF-IB-DF0-2 L" B1="SRF 0-DF 0-2 H"
+GATE P09 E1 @3250,450  A1="SRF 0-DF 0-2 H" B1="SRF 0-DF 0-2 H" C1="IOO BMB 07 (0)H" D1="RES MB TO IB DF UF H" E1="SRF CLR DF 00 L"
+GATE P09 L1 @3250,700  F1="SRF 0-DF 0-2 H" H1="SRF 0-DF 0-2 H" J1="IOO BMB 08 (0)H" K1="RES MB TO IB DF UF H" L1="SRF CLR DF 01 L"
+GATE P09 S1 @3250,950  M1="SRF 0-DF 0-2 H" N1="SRF 0-DF 0-2 H" P1="PRE MB 09 (0)H" R1="RES MB TO IB DF UF H" S1="SRF CLR DF 02 L"
+GATE P38 C1 @4100,450  A1="CON CLOCK PULSE H" B1="RES DEC PT 0 H" C1="SRF SET DF 0-2 L"
+GATE P06 H2 @3000,1300 D2="RES MB TO IB DF UF L" E2="PUSH EN VECTOR L" F2="PUSH GET JUMP ADD L" H2="SRF SET FIELD H"
+GATE P09 J2 @3700,1400 D2="CPTP TP5D H" E2="MPG EN SAVE FIELD H" F2="CON CLOCK PULSE H" H2="SRF SET FIELD H" J2="SRF LD IB 0-4 L"
+GATE R30 F2 @3150,1750 D2="MUX API (0)H" E2="MPG LOAD IB 00-02 H" F2=$R30_F2
+GATE R32 B1 @3650,1750 A1=$R30_F2 B1="SRF SET INT INH H"
+
+# ---- loads ----
+GATE R31 E1 @900,2200  A1="MPG SLM GO L" B1="PUSH IB TO IF L" C1="RES MB TO AC MD FL LK L" D1="RES MB TO AC MD FL LK L" E1=$R31_E1
+GATE P37 B1 @1400,2200 A1=$R31_E1 B1="SRF LD IF 0-4 L"
+GATE P07 N2 @2400,2200 L2="INS LDF L" M2="RES MB TO IB DF UF L" N2="SRF X EN H"
+GATE P03 N1 @3300,2200 L1="MPG SAVE FIELD LOAD L" M1="RES MB TO IB DF UF L" N1=$P03_N1
+GATE R07 S1 @3850,2200 R1=$P03_N1 S1="SRF LD DF 3-4 L"
+
+WIRED "SRF 0-DF 0-2 H" : P09.A1 P09.B1
+WIRED "RES MB TO AC MD FL LK L" : R31.C1 R31.D1
+
+NOTE KF12 option: the three M127 (P05) sections are marked * (KF12 option); the M906 terminator pins in P28 (E1, H1, J1, L1) are marked ** - installed in P28 only when the KF12 is not installed.
+NOTE The three M121 gates (SRF CLR DF 00/01/02 L) are printed "M121 P07", but P07 is an M133 (the "SRF X EN H" gate here and IOB S1). They are the free E1/L1/S1 sections of M121 P09 (reading confirmed by the owner).
+NOTE The P09 gate with inputs D2 E2 F2 H2 has its output printed "U2" (U2 is an input of P09's V2 gate); transcribed as the M121's J2.
+NOTE P09 pairs F1-H1 and M1-N1 are bracketed onto "SRF 0-DF 0-2 H" like A1-B1.
+NOTE P09 E2 is printed "MGP EN SAVE FIELD H"; transcribed MPG EN SAVE FIELD H. P09 T2 is "IOO BMB 06 (1)H" (the C/O is unclear on the print).
+NOTE P05 J2 section D1 is printed "RES MB TO IB DF UF H" where the V2 and P2 sections have "RES MB TO IB DF UF H"; kept as printed. "PTRS PJMP ADD n H" as read (faint).
+NOTE R31 B1 is printed "PUSH IB->IF L"; transcribed "PUSH IB TO IF L".
+NOTE P04 A1 is printed MXF 0-IF-IB-DF 02 L; spelled as MXF drives it (M40 M1), MXF 0-IF-IB-DF0-2 L.
+NOTE P28 holds the KF12 M401 clock (KF12-0-CON) when KF12 is installed, as in this set; the M906 terminator pins drawn here in P28 (E1 SRF IB 00 L, H1 SRF IB 01 L, J1 SRF IB 02 L, L1 MUX API (0)H) are the not-installed alternative and are not placed.
+NOTE ERC pass: printed "PUSH IB-IF L" -> PUSH IB TO IF L (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).
+NOTE P09 P1 is faded, read "IOO BMB 09 (0)H" at first; the owner reads PRE ...09 (0)H. IOO buffers bit 09 only as (1), so the PRE board output PRE MB 09 (0)H is used.

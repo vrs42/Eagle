@@ -1,0 +1,121 @@
+# check report for EP12-0-MPG rev J
+gates: 58   parts: 28   nets: 109
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (5)
+  line 41: '-INS (LJMP*X EQ 0)H' -> 'INS (LJMP*X EQ 0)L'
+  line 42: '-CPS DEFER SET H' -> 'CPS DEFER SET L'
+  line 47: 'PRA PC 00 (1)L' -> 'PRA PC 00 (0)H'
+  line 51: 'PRA PC 01 (1)L' -> 'PRA PC 01 (0)H'
+  line 79: 'PRE MB 09 (1)L' -> 'PRE MB 09 (0)H'
+
+NOTES FROM TRANSCRIPTION (9)
+  IF03, DF03, DF04, SF06 and INH SYNC are drawn inverted (bubbled D); pads carry the print's 1/0 labels.
+  L22 T2 is printed "-INS (LJMP*XX EQ 0) H"; taken as INS's "(LJMP*X EQ 0)" and renamed INS (LJMP*X EQ 0) L.
+  L13 M2/N2 are bracketed on the print; RCB (JMP+JMS) H is J33 K2 on RCB (not the LJMP+JMS signal).
+  K36 K2 (unlabelled) sets IB 04 and IF 04, as K31 V2 "MPG SET IB-IF 03 L" sets IB 03 and IF 03.
+  L27's clear K2 (MPG IO PRESET L) is shared by both flops; it is carried by the L27 P2 flop (MXF IF EN) on MC12-0-MXF.
+  L07 K2 (SF 09 clear) is printed CPT IO PRESET L here, as on CPT; CPR prints CST IO PRESET L. Resolved 2026-12-06 in favour of CPR: CST IO PRESET L is used.
+  The clear of INT INHIBIT is pencilled "L" on the print; the inked "MPG 0 -INT INHIBIT H" is used.
+  The K12 U1 pull-up (+3V K12U1 H) is placed on EP12-0-IOC, where it is first used.
+  rev J (no KF12 SRF signals): L26 J2 and K35 T2 take MPG SLM GO L; L23 P1/T2 = MPG EN SAVE FIELD H, R1 = MPG SF 06 (1)H, U2 = MPG SF 07 (1)H, F2/M2 = INS LDF H; K26 V2, L22 A1 and L09 P2 take MPG SAVE FIELD LOAD L (L12 V2); L38 U2 = MPG LOAD IB 00-02 H. The L22 U1 pull-up is not used.
+
+SIGNALS COMING FROM OTHER SHEETS (38)
+  +3V K12U1 H
+  CPR IOT 6141 H
+  CPS DEFER SET L
+  CPS FETCH (1)H
+  CPS TRAP H
+  CPTP TP4 H
+  CPTP TP5 H
+  CPTP TP5D H
+  CSI KEY IO PRESET H
+  CSI KEYS CLEAR H
+  CSI LSW 00 H
+  CSI LSW 01 H
+  CST IO PRESET H
+  CST IO PRESET L
+  CST MFTP0 H
+  CST MFTP2 H
+  INS (LJMP*X EQ 0)L
+  INS IOT H
+  INS LDF H
+  INS LIF H
+  INS LJMP H
+  IOC IOP 2 H
+  IOC OFF IOP H
+  MEA LOAD SF L
+  PRA PC 00 (0)H
+  PRA PC 01 (0)H
+  PRB MB 03 (0)H
+  PRC MB 04 (1)H
+  PRC MB 05 (0)H
+  PRD MB 06 (1)H
+  PRD MB 07 (0)H
+  PRE MB 08 (0)H
+  PRE MB 09 (0)H
+  PRF MB 10 (1)H
+  PRF MB 11 (1)H
+  RCA ENABLE IR 2-7 L
+  RCB (JMP+JMS)H
+  RCC ST LSW EN H
+
+SIGNALS GENERATED HERE (54)
+  +3V J06U1 H
+  +3V K36U1 H
+  +3V L26V1 H
+  MPG 0-DF 03-04 H
+  MPG 0-DF 03-04 L
+  MPG 0-IF-IB 03-04 H
+  MPG 0-IF-IB 03-04 L
+  MPG 0-INT INHIBIT H
+  MPG DF 03 (0)H
+  MPG DF 03 (1)H
+  MPG DF 04 (0)H
+  MPG DF 04 (1)H
+  MPG EN SAVE FIELD H
+  MPG EN SAVE FIELD L
+  MPG EXT INST H
+  MPG IB 03 (0)H
+  MPG IB 03 (1)H
+  MPG IB 04 (0)H
+  MPG IB 04 (1)H
+  MPG IF 03 (0)H
+  MPG IF 03 (1)H
+  MPG IF 04 (0)H
+  MPG IF 04 (1)H
+  MPG INH SYNC (0)H
+  MPG INH SYNC (1)H
+  MPG INT INHIBIT (0)H
+  MPG INT INHIBIT (1)H
+  MPG IO PRESET L
+  MPG LINC SET DF L
+  MPG LINC SET L
+  MPG LMODE LD IF L
+  MPG LOAD IB 00-02 H
+  MPG LOAD IF 00-02 H
+  MPG LOAD IF 03-04 H
+  MPG LOAD SF H
+  MPG MEM EXT H
+  MPG MEM EXTN PRESET L
+  MPG SAVE FIELD LOAD L
+  MPG SAVE INST H
+  MPG SAVE INST L
+  MPG SET IB-IF 03 L
+  MPG SET INHIBIT L
+  MPG SF 06 (0)H
+  MPG SF 06 (1)H
+  MPG SF 07 (0)H
+  MPG SF 07 (1)H
+  MPG SF 08 (0)H
+  MPG SF 08 (1)H
+  MPG SF 09 (0)H
+  MPG SF 09 (1)H
+  MPG SLM GO H
+  MPG SLM GO L
+  MPG START CLEAR L
+  MPG TP4 JMPS L
+

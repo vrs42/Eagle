@@ -1,0 +1,20 @@
+# parts list for EP12-0-CPS
+# slot module  gates used  |  spare gates
+H26  M119   J2 U1                          | P2 V2
+H35  M117   L1 J2                          | E1 S1 P2 V2
+J05  M115   S2                             | D1 J1 N1 U1 H2 M2 V1
+J07  M617   P2 V2 L1 J2 U1                 | E1 S1
+J10  M112   S1                             | C1 F1 F2 K1 K2 N1 N2 S2 V2
+J11  M160   R1                             | V2 T2
+J12  M216   H2 E1                          | P2 S1 V2 L1
+J21  M617   J2                             | E1 L1 S1 P2 V2
+J29  M216   L1 E1                          | P2 S1 V2 H2
+K03  M113   F1 K1 K2 S1 V2 N1 S2 C1 V1 U1  | F2 N2
+K04  M115   J1 U1 D1 N1                    | H2 M2 S2 V1
+K05  M117   E1 L1 S1                       | J2 P2 V2
+K06  M216   E1 H2 L1 P2 S1 V2              | 
+K07  M216   E1 P2 H2 L1 S1 V2              | 
+K08  M160   T2                             | V2 R1
+K09  M111   E1 F2 H1 B1 D2 J2              | K1 M1 L2 P1 N2 S1 R2 U1 T2 V2
+K13  M115   N1                             | D1 J1 U1 H2 M2 S2 V1
+K22  M113   F1                             | C1 F2 K1 K2 N1 N2 S1 S2 V2

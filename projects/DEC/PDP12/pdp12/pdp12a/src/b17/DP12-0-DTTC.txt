@@ -1,0 +1,29 @@
+# Transcription of D-BS-DP12-0-DTTC rev B  "DTTC DATAPHONE CLOCK"  (DP12 TTY/Dataphone)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 202
+
+SHEET DP12-0-DTTC B "DTTC DATAPHONE CLOCK"
+SCALE 1.2
+
+PART N11 M405
+PART N12 M216
+PART N25 M304
+PART M08 M113
+
+GATE M08 V1 @300,2300  V1="+3V M08V1 H"
+
+# ---- crystal clock (M405 N11) and divide-by-64 chain (M216 N12) ----
+GATE N11 CLK @400,1300  J2=GND D2="DTTC CLOCK H" E2=NC
+GATE N12 E1 @1000,1300  C1="DTTC C00 (0)H" B1="DTTC CLOCK H" D1="+3V M08V1 H" A1="+3V M08V1 H" E1=NC F1="DTTC C00 (0)H"
+GATE N12 H2 @1600,1300  E2="DTTC C01 (0)H" D2="DTTC C00 (0)H" F2="+3V M08V1 H" H2=NC J2="DTTC C01 (0)H"
+GATE N12 L1 @2200,1300  J1="DTTC C02 (0)H" H1="DTTC C01 (0)H" K1="+3V M08V1 H" L1=NC M1="DTTC C02 (0)H"
+GATE N12 P2 @2800,1300  M2="DTTC C03 (0)H" L2="DTTC C02 (0)H" N2="+3V M08V1 H" K2="+3V M08V1 H" P2="DTTC C03 (1)H" R2="DTTC C03 (0)H"
+GATE N12 S1 @3400,1300  P1="DTTC C04 (0)H" N1="DTTC C03 (0)H" R1="+3V M08V1 H" S1=NC U1="DTTC C04 (0)H"
+GATE N12 V2 @4000,1300  T2="DTTC C05 (0)H" S2="DTTC C04 (0)H" U2="+3V M08V1 H" V2=NC V1="DTTC C05 (0)H"
+
+# ---- receiver clock pulse (M304 N25) ----
+GATE N25 J1 @3100,500  E1="DTTC C03 (1)H" E2="DTTC C03 (1)H" K2="VCC" J1="DTTC TTI CLOCK H" K1=NC
+
+NOTE DP12-A (110 baud teletype): the M405 (N11) and M216 (N12) are not used; a G718 in N11 jumpers N11 D1-E1 (TTO TTO CLOCK L -> DTTC C05 (0)H) and N11 H1-J1 (TTO N08J2 -> the N25 trigger), connecting the PDP-12 teletype clock to the DP12. Only the crystal-clock configuration (DP12-B) is placed here; the G718 alternative is not.
+NOTE DP12-B: the crystal (M405 N11) is 128 times the baud rate. For 10,000-100,000 baud the wire N12 L2-N12 M1 is removed and N12 L2-N11 D2 added (crystal 16 times the baud rate); the standard wiring (L2 from M1) is placed.
+NOTE Each N12 flop toggles (D from its own 0 output) and clocks the next from its 0 output; sets and resets are tied to +3V M08V1 H. The M304 K2 timing contact is tied to +5V (named +5V N25K2 H). Use cable BC01A-25 to the dataphone.
+NOTE N25 J1 K2 is VCC; K1 is open (2026-12-12 user reading).

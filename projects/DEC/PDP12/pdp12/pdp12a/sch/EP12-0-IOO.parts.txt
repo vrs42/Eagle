@@ -1,0 +1,11 @@
+# parts list for EP12-0-IOO
+# slot module  gates used  |  spare gates
+L18  M906   B1 D1 E1 H1 J1 L1 M1 P1 S1 D2 E2 H2 K2 | 
+L19  M906   B1 D1 E1 H1 J1 L1 M1 P1 S1 D2 E2 H2 K2 S2 M2 P2 T2 V2 | 
+L20  M906   B1                             | 
+M11  M660   S D K                          | 
+M12  M660   D K S                          | 
+M13  M660   D K S                          | 
+M14  M623   D1 K1 R1 H2 N2 U2              | 
+M15  M623   D1 K1 R1 H2 N2 U2              | 
+M16  M623   H2 D1 K1 R1                    | 

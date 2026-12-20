@@ -1,0 +1,46 @@
+# check report for XY12-0-PCL rev -
+gates: 8   parts: 2   nets: 28
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  The print draws the M704's internal logic (device decode, PEN RIGHT/LEFT, DRUM UP/DOWN, PEN UP/DOWN and PLTR FLAG flip-flops, 2.5 ms and 35 ms delays) with only its edge contacts labelled; it is placed here as the dec-m M704 block. BJ2 (2.5 ms) and BK2 (35 ms) are the delay test points, unlabelled on the print.
+  Cable: W025 N04 C2 is ground (connector pin 15); P2, R2, S2, T2, U2, V2 go to connector pins 4, 3, 1, 2, 9, 10 (pen right, pen left, drum up, drum down, pen up, pen down).
+  Skip and interrupt requests (BE2, BF2) are open-collector outputs (print note). The internal signals are printed PCL 50 INST H/L, PCL PLTR IOT H, DLY 2 (1)H; only the contacts' signals are named here.
+  Mar69 copy (no revision letter): the NF2 open-collector request drives INT INT RQST BUS L directly (rev A: PCL INT RQST BUS L, gathered on IOB L24 K1).
+
+SIGNALS COMING FROM OTHER SHEETS (14)
+  IOC IO PRESET H
+  IOC IOP 1 H
+  IOC IOP 1 L
+  IOC IOP 2 H
+  IOC IOP 2 L
+  IOC IOP 4 H
+  PRB MB 03 (1)H
+  PRC MB 04 (0)H
+  PRC MB 05 (1)H
+  PRD MB 06 (0)H
+  PRD MB 07 (0)H
+  PRD MB 07 (1)H
+  PRE MB 08 (0)H
+  PRE MB 08 (1)H
+
+SIGNALS GENERATED HERE (13)
+  INT INT RQST BUS L
+  INT SKIP BUS L
+  PCL 50 INST H
+  PCL DRUM DOWN H
+  PCL DRUM UP H
+  PCL FAST OP DONE L
+  PCL PEN DOWN H
+  PCL PEN L H
+  PCL PEN R H
+  PCL PEN UP H
+  PCL PLTR FLAG (0)H
+  PCL PLTR IOT H
+  PCL SLOW OP DONE L
+

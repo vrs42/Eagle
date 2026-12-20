@@ -1,0 +1,258 @@
+# check report for EP12-0-CIN rev D
+gates: 120   parts: 4   nets: 120
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (118)
+  line 14: 'MPG DF 04 (1)L' -> 'MPG DF 04 (0)H'
+  line 15: 'PRB MA 03 (1)L' -> 'PRB MA 03 (0)H'
+  line 16: 'IOR R 00 (1)L' -> 'IOR R 00 (0)H'
+  line 17: 'PRC PC 04 (1)L' -> 'PRC PC 04 (0)H'
+  line 18: 'INR IR 04 (1)L' -> 'INR IR 04 (0)H'
+  line 19: 'IOR R 02 (1)L' -> 'IOR R 02 (0)H'
+  line 20: 'PRB PC 03 (1)L' -> 'PRB PC 03 (0)H'
+  line 21: 'MPG DF 03 (1)L' -> 'MPG DF 03 (0)H'
+  line 22: 'INR IR 07 (1)L' -> 'INR IR 07 (0)H'
+  line 23: 'IOR R 01 (1)L' -> 'IOR R 01 (0)H'
+  line 24: 'INR IR 08 (1)L' -> 'INR IR 08 (0)H'
+  line 25: 'INR IR 03 (1)L' -> 'INR IR 03 (0)H'
+  line 26: 'PRB MA 02 (1)L' -> 'PRB MA 02 (0)H'
+  line 27: 'MXR IF 01 (1)L' -> 'MXR IF 01 (0)H'
+  line 28: 'INR IR 01 (1)L' -> 'INR IR 01 (0)H'
+  line 29: 'INR IR 00 (1)L' -> 'INR IR 00 (0)H'
+  line 30: 'PRB PC 02 (1)L' -> 'PRB PC 02 (0)H'
+  line 31: 'MPG IF 03 (1)L' -> 'MPG IF 03 (0)H'
+  line 32: 'PRA PC 00 (1)L' -> 'PRA PC 00 (0)H'
+  line 33: 'MXR IF 02 (1)L' -> 'MXR IF 02 (0)H'
+  line 34: 'MPG IF 04 (1)L' -> 'MPG IF 04 (0)H'
+  line 35: 'PRA MA 00 (1)L' -> 'PRA MA 00 (0)H'
+  line 36: 'PRA PC 01 (1)L' -> 'PRA PC 01 (0)H'
+  line 37: 'INR IR 06 (1)L' -> 'INR IR 06 (0)H'
+  line 38: 'MXR DF 00 (1)L' -> 'MXR DF 00 (0)H'
+  line 39: 'INR IR 02 (1)L' -> 'INR IR 02 (0)H'
+  line 40: 'MXR IF 00 (1)L' -> 'MXR IF 00 (0)H'
+  line 41: 'PRA MA 01 (1)L' -> 'PRA MA 01 (0)H'
+  line 42: 'MXR DF 02 (1)L' -> 'MXR DF 02 (0)H'
+  line 43: 'MXR DF 01 (1)L' -> 'MXR DF 01 (0)H'
+  line 46: 'PRF PC 10 (1)L' -> 'PRF PC 10 (0)H'
+  line 47: 'PRE MA 09 (1)L' -> 'PRE MA 09 (0)H'
+  line 48: 'LCS SEARCH (1)L' -> 'LCS SEARCH (0)H'
+  line 49: 'PRF PC 11 (1)L' -> 'PRF PC 11 (0)H'
+  line 50: 'PRF MA 10 (1)L' -> 'PRF MA 10 (0)H'
+  line 51: 'CPS FETCH (1)L' -> 'CPS FETCH (0)H'
+  line 52: 'PRE PC 09 (1)L' -> 'PRE PC 09 (0)H'
+  line 53: 'MQR MQ 00 (1)L' -> 'MQR MQ 00 (0)H'
+  line 54: 'CPS EXECUTE (1)L' -> 'CPS EXECUTE (0)H'
+  line 55: 'LCS IDLE (1)L' -> 'LCS IDLE (0)H'
+  line 56: 'CPS DEFER (1)L' -> 'CPS DEFER (0)H'
+  line 57: 'PRE MA 08 (1)L' -> 'PRE MA 08 (0)H'
+  line 58: 'PRC PC 05 (1)L' -> 'PRC PC 05 (0)H'
+  line 59: 'IOR R 04 (1)L' -> 'IOR R 04 (0)H'
+  line 60: 'PRD PC 06 (1)L' -> 'PRD PC 06 (0)H'
+  line 61: 'PRD MA 07 (1)L' -> 'PRD MA 07 (0)H'
+  line 62: 'PRE PC 08 (1)L' -> 'PRE PC 08 (0)H'
+  line 63: 'MQR MQ 01 (1)L' -> 'MQR MQ 01 (0)H'
+  line 64: 'PRD PC 07 (1)L' -> 'PRD PC 07 (0)H'
+  line 65: 'IOR R 03 (1)L' -> 'IOR R 03 (0)H'
+  line 66: 'MQR MQ 02 (1)L' -> 'MQR MQ 02 (0)H'
+  line 67: 'PRD MA 06 (1)L' -> 'PRD MA 06 (0)H'
+  line 68: 'PRC MA 04 (1)L' -> 'PRC MA 04 (0)H'
+  line 69: 'LCS BLOCK (1)L' -> 'LCS BLOCK (0)H'
+  line 70: 'INR IR 11 (1)L' -> 'INR IR 11 (0)H'
+  line 71: 'PRC MA 05 (1)L' -> 'PRC MA 05 (0)H'
+  line 72: 'IOR R 05 (1)L' -> 'IOR R 05 (0)H'
+  line 73: 'INR IR 05 (1)L' -> 'INR IR 05 (0)H'
+  line 74: 'INR IR 09 (1)L' -> 'INR IR 09 (0)H'
+  line 75: 'INR IR 10 (1)L' -> 'INR IR 10 (0)H'
+  line 78: 'PRC AC 05 (1)L' -> 'PRC AC 05 (0)H'
+  line 79: 'PRC MB 04 (1)L' -> 'PRC MB 04 (0)H'
+  line 80: 'LCX EX ADD FORMAT (1)L' -> 'LCX EX ADD FORMAT (0)H'
+  line 81: 'PRD AC 06 (1)L' -> 'PRD AC 06 (0)H'
+  line 82: 'PRC MB 05 (1)L' -> 'PRC MB 05 (0)H'
+  line 83: 'CPS BREAK (1)L' -> 'CPS BREAK (0)H'
+  line 84: 'PRC AC 04 (1)L' -> 'PRC AC 04 (0)H'
+  line 85: 'MQR MQ 05 (1)L' -> 'MQR MQ 05 (0)H'
+  line 86: 'MQR MQ 07 (1)L' -> 'MQR MQ 07 (0)H'
+  line 87: 'MQR MQ 06 (1)L' -> 'MQR MQ 06 (0)H'
+  line 88: 'LCX NO PAUSE (1)L' -> 'LCX NO PAUSE (0)H'
+  line 89: 'PRB MB 03 (1)L' -> 'PRB MB 03 (0)H'
+  line 90: 'PRA MB 00 (1)L' -> 'PRA MB 00 (0)H'
+  line 91: 'LCS CHK WRD (1)L' -> 'LCS CHK WRD (0)H'
+  line 92: 'FLK LINK (1)L' -> 'FLK LINK (0)H'
+  line 93: 'PRB AC 02 (1)L' -> 'PRB AC 02 (0)H'
+  line 94: 'PRB AC 03 (1)L' -> 'PRB AC 03 (0)H'
+  line 95: 'LIP PROGRESS (1)L' -> 'LIP PROGRESS (0)H'
+  line 96: 'PRA AC 01 (1)L' -> 'PRA AC 01 (0)H'
+  line 97: 'CPS INTER (1)L' -> 'CPS INTER (0)H'
+  line 98: 'CPS WC (1)L' -> 'CPS WC (0)H'
+  line 99: 'PRF MA 11 (1)L' -> 'PRF MA 11 (0)H'
+  line 100: 'PRA MB 01 (1)L' -> 'PRA MB 01 (0)H'
+  line 101: 'CPS CA (1)L' -> 'CPS CA (0)H'
+  line 102: 'MQR MQ 04 (1)L' -> 'MQR MQ 04 (0)H'
+  line 103: 'PRA AC 00 (1)L' -> 'PRA AC 00 (0)H'
+  line 104: 'LCS TURN ARND (1)L' -> 'LCS TURN ARND (0)H'
+  line 105: 'PRB MB 02 (1)L' -> 'PRB MB 02 (0)H'
+  line 106: 'MQR MQ 03 (1)L' -> 'MQR MQ 03 (0)H'
+  line 107: 'CPS EXC 2 (1)L' -> 'CPS EXC 2 (0)H'
+  line 110: 'IOC INT EN (1)L' -> 'IOC INT EN (0)H'
+  line 111: 'CPS EN TRAP (1)L' -> 'CPS EN TRAP (0)H'
+  line 112: 'LIN TINR 11 (1)L' -> 'LIN TINR 11 (0)H'
+  line 113: 'CPT INT PAUSE (1)L' -> 'CPT INT PAUSE (0)H'
+  line 114: 'CPT IOT PAUSE (1)L' -> 'CPT IOT PAUSE (0)H'
+  line 116: 'PRF MB 11 (1)L' -> 'PRF MB 11 (0)H'
+  line 117: 'MQR MQ 10 (1)L' -> 'MQR MQ 10 (0)H'
+  line 118: 'CST AUTO (1)L' -> 'CST AUTO (0)H'
+  line 119: 'CPR RUN (1)L' -> 'CPR RUN (0)H'
+  line 121: 'PRF AC 11 (1)L' -> 'PRF AC 11 (0)H'
+  line 122: 'PRD MB 07 (1)L' -> 'PRD MB 07 (0)H'
+  line 123: 'CPS T BREAK (1)L' -> 'CPS T BREAK (0)H'
+  line 124: 'PRE MB 08 (1)L' -> 'PRE MB 08 (0)H'
+  line 125: 'PRF AC 10 (1)L' -> 'PRF AC 10 (0)H'
+  line 126: 'PRF MB 10 (1)L' -> 'PRF MB 10 (0)H'
+  line 127: 'LIN TINR 10 (1)L' -> 'LIN TINR 10 (0)H'
+  line 128: 'PRE MB 09 (1)L' -> 'PRE MB 09 (0)H'
+  line 129: 'MQR MQ 08 (1)L' -> 'MQR MQ 08 (0)H'
+  line 130: 'FLE FLOW (1)L' -> 'FLE FLOW (0)H'
+  line 131: 'PRE AC 09 (1)L' -> 'PRE AC 09 (0)H'
+  line 132: 'PRD MB 06 (1)L' -> 'PRD MB 06 (0)H'
+  line 133: 'MQR MQ 11 (1)L' -> 'MQR MQ 11 (0)H'
+  line 134: 'MQR MQ 09 (1)L' -> 'MQR MQ 09 (0)H'
+  line 135: 'PRE AC 08 (1)L' -> 'PRE AC 08 (0)H'
+  line 136: 'LIN TINR 09 (1)L' -> 'LIN TINR 09 (0)H'
+  line 137: 'PRD AC 07 (1)L' -> 'PRD AC 07 (0)H'
+  line 138: 'LCX MARK (1)L' -> 'LCX MARK (0)H'
+  line 139: 'SKH SKIP (1)L' -> 'SKH SKIP (0)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  Each M900 contact carries one console indicator; A2-C2 and T1-V1 are drawn with no signal. Gates use dec-m's TOPn/BOTn names.
+  N31 F2 LIP PROGRESS (1)L is starred on the print: "this signal is connected to the IP light on the console light panel."
+  N32 F1 and M1 are the only H-level signals on the sheet (CPR 8 MODE H, CPR L MODE H), as printed.
+  Pencilled "ION" beside N32 A1 (IOC INT EN) is not transcribed.
+  N29 is also an M900 on IOR (relay buffer) with different signals on F2, K2, N2 and P2; see PROGRESS.
+
+SIGNALS COMING FROM OTHER SHEETS (120)
+  CPR 8 MODE H
+  CPR L MODE H
+  CPR RUN (0)H
+  CPS BREAK (0)H
+  CPS CA (0)H
+  CPS DEFER (0)H
+  CPS EN TRAP (0)H
+  CPS EXC 2 (0)H
+  CPS EXECUTE (0)H
+  CPS FETCH (0)H
+  CPS INTER (0)H
+  CPS T BREAK (0)H
+  CPS WC (0)H
+  CPT INT PAUSE (0)H
+  CPT IOT PAUSE (0)H
+  CST AUTO (0)H
+  FLE FLOW (0)H
+  FLK LINK (0)H
+  INR IR 00 (0)H
+  INR IR 01 (0)H
+  INR IR 02 (0)H
+  INR IR 03 (0)H
+  INR IR 04 (0)H
+  INR IR 05 (0)H
+  INR IR 06 (0)H
+  INR IR 07 (0)H
+  INR IR 08 (0)H
+  INR IR 09 (0)H
+  INR IR 10 (0)H
+  INR IR 11 (0)H
+  IOC INT EN (0)H
+  IOR R 00 (0)H
+  IOR R 01 (0)H
+  IOR R 02 (0)H
+  IOR R 03 (0)H
+  IOR R 04 (0)H
+  IOR R 05 (0)H
+  LCS BLOCK (0)H
+  LCS CHK WRD (0)H
+  LCS IDLE (0)H
+  LCS SEARCH (0)H
+  LCS TURN ARND (0)H
+  LCX EX ADD FORMAT (0)H
+  LCX MARK (0)H
+  LCX NO PAUSE (0)H
+  LIN TINR 09 (0)H
+  LIN TINR 10 (0)H
+  LIN TINR 11 (0)H
+  LIP PROGRESS (0)H
+  MPG DF 03 (0)H
+  MPG DF 04 (0)H
+  MPG IF 03 (0)H
+  MPG IF 04 (0)H
+  MQR MQ 00 (0)H
+  MQR MQ 01 (0)H
+  MQR MQ 02 (0)H
+  MQR MQ 03 (0)H
+  MQR MQ 04 (0)H
+  MQR MQ 05 (0)H
+  MQR MQ 06 (0)H
+  MQR MQ 07 (0)H
+  MQR MQ 08 (0)H
+  MQR MQ 09 (0)H
+  MQR MQ 10 (0)H
+  MQR MQ 11 (0)H
+  MXR DF 00 (0)H
+  MXR DF 01 (0)H
+  MXR DF 02 (0)H
+  MXR IF 00 (0)H
+  MXR IF 01 (0)H
+  MXR IF 02 (0)H
+  PRA AC 00 (0)H
+  PRA AC 01 (0)H
+  PRA MA 00 (0)H
+  PRA MA 01 (0)H
+  PRA MB 00 (0)H
+  PRA MB 01 (0)H
+  PRA PC 00 (0)H
+  PRA PC 01 (0)H
+  PRB AC 02 (0)H
+  PRB AC 03 (0)H
+  PRB MA 02 (0)H
+  PRB MA 03 (0)H
+  PRB MB 02 (0)H
+  PRB MB 03 (0)H
+  PRB PC 02 (0)H
+  PRB PC 03 (0)H
+  PRC AC 04 (0)H
+  PRC AC 05 (0)H
+  PRC MA 04 (0)H
+  PRC MA 05 (0)H
+  PRC MB 04 (0)H
+  PRC MB 05 (0)H
+  PRC PC 04 (0)H
+  PRC PC 05 (0)H
+  PRD AC 06 (0)H
+  PRD AC 07 (0)H
+  PRD MA 06 (0)H
+  PRD MA 07 (0)H
+  PRD MB 06 (0)H
+  PRD MB 07 (0)H
+  PRD PC 06 (0)H
+  PRD PC 07 (0)H
+  PRE AC 08 (0)H
+  PRE AC 09 (0)H
+  PRE MA 08 (0)H
+  PRE MA 09 (0)H
+  PRE MB 08 (0)H
+  PRE MB 09 (0)H
+  PRE PC 08 (0)H
+  PRE PC 09 (0)H
+  PRF AC 10 (0)H
+  PRF AC 11 (0)H
+  PRF MA 10 (0)H
+  PRF MA 11 (0)H
+  PRF MB 10 (0)H
+  PRF MB 11 (0)H
+  PRF PC 10 (0)H
+  PRF PC 11 (0)H
+  SKH SKIP (0)H
+
+SIGNALS GENERATED HERE (0)
+

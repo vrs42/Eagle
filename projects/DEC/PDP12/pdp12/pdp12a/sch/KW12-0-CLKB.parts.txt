@@ -1,0 +1,4 @@
+# parts list for KW12-0-CLKB
+# slot module  gates used  |  spare gates
+E04  M217   C D                            | A B
+E07  M217   A B C D CTL                    | 

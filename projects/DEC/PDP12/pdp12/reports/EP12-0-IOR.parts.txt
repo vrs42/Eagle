@@ -1,0 +1,6 @@
+# parts list for EP12-0-IOR
+# slot module  gates used  |  spare gates
+L04  M216   E1 H2 L1 P2 S1 V2              | 
+L05  M617   E1 L1 U1                       | J2 S1 P2 V2
+L08  M115   N1                             | D1 J1 U1 H2 M2 S2 V1
+N28  M900   TOP8 TOP7 TOP13 TOP6 TOP14 TOP12 TOP15 | 

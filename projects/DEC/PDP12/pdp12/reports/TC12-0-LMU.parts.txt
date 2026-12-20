@@ -1,0 +1,14 @@
+# parts list for TC12-0-LMU
+# slot module  gates used  |  spare gates
+B16  M113   C1 F1                          | F2 K1 K2 N1 N2 S1 S2 V2
+B29  M160   R1                             | V2 T2
+B33  M117   V2 J2                          | E1 L1 S1 P2
+B34  M115   S2                             | D1 J1 N1 U1 H2 M2 V1
+C16  M113   V2                             | C1 F1 F2 K1 K2 N1 N2 S1 S2
+C23  M117   E1                             | L1 S1 J2 P2 V2
+C26  M121   L1 J2                          | E1 S1 P2 V2
+C27  M115   N1 U1                          | D1 J1 H2 M2 S2 V1
+D19  M216   P2                             | E1 S1 V2 H2 L1
+E17  M117   P2 J2                          | E1 L1 S1 V2
+E18  M216   E1 H2 L1 P2 S1 V2              | 
+E19  M121   V1 J2 P2 V2                    | E1 L1 S1

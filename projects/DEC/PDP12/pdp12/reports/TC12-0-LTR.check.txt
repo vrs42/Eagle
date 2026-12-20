@@ -1,0 +1,58 @@
+# check report for TC12-0-LTR rev B
+gates: 61   parts: 12   nets: 41
+
+ERRORS (0)
+
+WARNINGS (2)
+  net 'LTR MARK ON L': wired-AND of 2 outputs (F13-D2, N37-H2)
+  net 'LTR WRITE ON L': wired-AND of 2 outputs (F13-L2, N37-F2)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (6)
+  Each channel: head ends to G882 D2/J2 (LTR HEAD x H) and E2/K2, through W032 cables A02/B02 (transport, part AB02) and E06/F06 (part EF06; E-row contacts are the A-prefixed pads, F-row the B-prefixed). The head centre taps and G882 F2 are on the grounded bus drawn across the channels; the cable shield contacts (AK, AS, AT, BE, BT and EK, ES, ET, FE, FT) are W032 ground pins.
+  G882 V2 is drawn as a stub on every channel and is not placed. Head selection relays are in the TU55 transport.
+  W603 F16 V2 (+3V B22U2 H) belongs to the D2 section, which is used here (LTR T READ); LTC no longer places that section. B22 is the B half of the LTRF M222 (AB22); its BU2 contact is the pull-up, placed here.
+  The N37 (G916) power-protect outputs H2 and F2 clamp LTR MARK ON L and LTR WRITE ON L, wired with the W512 drivers.
+  The write data are DEC -3V levels: W512 F13 drives LTR x WRITE -3 H, R107 F12 inverts it to -3 L; the G882 writes on R2 (enable) with N2/P2 (data).
+  F13 E2 is printed LCS MARK (1)H; spelled as LCX drives it, LCX MARK (1)H.
+
+SIGNALS COMING FROM OTHER SHEETS (7)
+  LCS WRITE (1)H
+  LCX MARK (1)H
+  LTRA RWB 00 OUT H
+  LTRC RWB 04 OUT H
+  LTRE RWB 08 OUT H
+  LTS TIME WRITE L
+  LWN MARK WRITE L
+
+SIGNALS GENERATED HERE (28)
+  +3V B22U2 H
+  LTR D1 CHAN L
+  LTR D1 READ H
+  LTR D2 CHAN L
+  LTR D2 READ H
+  LTR D3 CHAN L
+  LTR D3 READ H
+  LTR DATA 1 WRITE -3 H
+  LTR DATA 1 WRITE -3 L
+  LTR DATA 2 WRITE -3 H
+  LTR DATA 2 WRITE -3 L
+  LTR DATA 3 WRITE -3 H
+  LTR DATA 3 WRITE -3 L
+  LTR HEAD D1 H
+  LTR HEAD D2 H
+  LTR HEAD D3 H
+  LTR HEAD M H
+  LTR HEAD T H
+  LTR M READ H
+  LTR MARK CHAN L
+  LTR MARK ON L
+  LTR MARK WRITE -3 H
+  LTR MARK WRITE -3 L
+  LTR T READ -3 L
+  LTR T READ H
+  LTR TIME WRITE -3 H
+  LTR TIME WRITE -3 L
+  LTR WRITE ON L
+

@@ -1,0 +1,64 @@
+# check report for EP12-0-FLE rev C
+gates: 16   parts: 8   nets: 44
+
+ERRORS (0)
+
+WARNINGS (4)
+  J13 M160 gate T2: input H2 unconnected (NC on print)
+  J12 M216 gate P2: input L2 not listed
+  J12 M216 gate P2: input M2 not listed
+  J12 M216 gate P2: input N2 not listed
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (4)
+  line 17: '-PRA PARTIAL SUM 00 H' -> 'PRA PARTIAL SUM 00 L'
+  line 31: '-CPR L MODE L' -> 'CPR L MODE H'
+  line 32: '-PRF ADDER 11 H' -> 'PRF ADDER 11 L'
+  line 32: '-FLK ADDER LINK H' -> 'FLK ADDER LINK L'
+
+NOTES FROM TRANSCRIPTION (5)
+  J13 T2 input H2 is drawn with no connection; M2 and N2 are bracketed together on J09 R2 (inverted partial sum 00).
+  J13 J2 is joined (dotted line) to J09 P2, "-PRA PARTIAL SUM 00 H".
+  J12 FLOW flop outputs are unlabelled on the print; named "FLE FLOW (1)H" / "(0)H" (other sheets use "FLE FLOW (1)H").
+  H13 T2 H2 is printed "+3V L12V1" without its polarity letter.
+  The FLOW flop's clear K2 is shared by the M216's S1 and P2 flops; it is carried on a J12 P2 stub placement.
+
+SIGNALS COMING FROM OTHER SHEETS (28)
+  CPR L MODE H
+  CPS EXECUTE B (1)H
+  CPTP TP3 H
+  CPTP TP4 H
+  EAEC LOW SH IN H
+  EAET ON (1)H
+  FLK ADDER LINK L
+  FLK LINK (0)H
+  INR IR 07 B (0)H
+  INR IR 07 B (1)H
+  INS MUL L
+  INS N EQ 15 H
+  INS ROL H
+  INS ROR H
+  INS SCR L
+  INS SRO H
+  PRA AC 00 (0)H
+  PRA AC 00 (1)H
+  PRA ADDER 00 L
+  PRA PARTIAL SUM 00 L
+  PRA REG BUS 00 H
+  PRF ADDER 11 L
+  RCC EN MQ H
+  RES CLR LK-FL L
+  RES PRESET FLOW L
+  SLA (ADA+ADD)H
+  SLA (ADM+LAM)H
+  SLA OPR SHIFT EN H
+
+SIGNALS GENERATED HERE (8)
+  +3V L12V1 H
+  FLE ASR H
+  FLE FLOW (0)H
+  FLE FLOW (1)H
+  FLE HIGH END SHIFT IN H
+  FLE HIGH END SHIFT IN L
+  FLE LOW END SHIFT IN H
+  FLE LOW END SHIFT IN L
+

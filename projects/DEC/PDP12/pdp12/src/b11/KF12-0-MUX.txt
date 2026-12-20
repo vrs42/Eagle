@@ -1,0 +1,71 @@
+# Transcription of D-BS-KF12-0-MUX rev D  "MULTIPLEXER CONTROL"  (KF12 automatic priority interrupt)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 169
+
+SHEET KF12-0-MUX D "MULTIPLEXER CONTROL"
+SCALE 1.2
+
+PART P26 M903
+PART P31 M216
+PART P32 M133
+PART P34 M611
+PART P36 M121
+PART P37 M611
+PART R02 M627
+PART R07 M611
+PART R22 M906
+PART R31 M627
+PART R32 M611
+PART R34 M207X
+PART R40 M135
+
+GATE R02 U1 @300,2650  U1="+3V R02U1 H"
+GATE P36 U1 @4150,2250 U1="PRIORITY IN L"
+
+# ---- KF12 break request ----
+GATE R31 J2 @1150,620  D2="EXT0 BREAK RQST L" E2="EXT1 BREAK RQST L" F2="EXT2 BREAK RQST L" H2="CON API REQ OK L" J2="MUX KF12 BRK REQ H"
+
+# ---- level clock ----
+GATE R40 J1 @1100,1040 E1="CON BRK DONE (0)H" F1="-CPS SPECIAL CYCLE H" H1="CPS BSC (1)H" J1="MUX CLOCK LEV L"
+GATE R07 F2 @1650,1040 E2="MUX CLOCK LEV L" F2="MUX CLOCK LEV H"
+
+# ---- priority decode ----
+GATE R02 P2 @1200,1460 K2="+3V R02U1 H" L2="+3V R02U1 H" M2="MUX PRIORITY H" N2="MUX LEV 1 (1)H" P2="MUX PRI 1 L"
+GATE R02 V2 @1200,1850 R2="MUX PRIORITY H" S2="MUX LEV 1 (0)H" T2="MUX LEV 2 (1)H" U2="+3V R02U1 H" V2="MUX PRI 2 L"
+GATE R31 S1 @1900,2250 M1="MUX PRIORITY H" N1="MUX LEV 1 (0)H" P1="MUX LEV 2 (0)H" R1="MUX API (1)H" S1="MUX PRI API (1)L"
+GATE R07 B1 @2400,2250 A1="MUX PRI API (1)L" B1="MUX PRI API (1)H"
+
+# ---- request level flops (clocked by MUX CLOCK LEV, preset by IO1 IO PRESET) ----
+GATE R22 K2 @2600,480  K2="EXT0 BREAK RQST L"
+GATE R22 M2 @2600,990  M2="EXT1 BREAK RQST L"
+GATE R22 P2 @2600,1500 P2="EXT2 BREAK RQST L"
+GATE P31 E1 @3250,600  A1="+3V R31U1 H" C1="EXT0 BREAK RQST L" B1="MUX CLOCK LEV H" D1="IO1 IO PRESET L" F1="MUX LEV 0 (1)H" E1="MUX LEV 0 (0)H"
+GATE P31 H2 @3250,1110 E2="EXT1 BREAK RQST L" D2="MUX CLOCK LEV H" F2="IO1 IO PRESET L" J2="MUX LEV 1 (1)H" H2="MUX LEV 1 (0)H"
+GATE P31 L1 @3250,1620 J1="EXT2 BREAK RQST L" H1="MUX CLOCK LEV H" K1="IO1 IO PRESET L" M1="MUX LEV 2 (1)H" L1="MUX LEV 2 (0)H"
+GATE P31 P2 @3250,2130 K2="+3V R31U1 H" M2="CON API REQ OK L" L2="MUX CLOCK LEV H" N2="IO1 IO PRESET L" R2="MUX API (1)H" P2="MUX API (0)H"
+
+# ---- level 0 priority ----
+GATE P32 C1 @3800,350  A1="MUX LEV 0 (1)H" B1="PRIORITY IN L" C1="MUX PRI 0 L"
+GATE R32 H1 @4250,350  F1="MUX PRI 0 L" H1="MUX PRI 0 H"
+
+# ---- enable break flops (M207 R34, clocked by MUX TP1, cleared by CPTP LTP5) ----
+GATE P37 L2 @3750,850  K2="CPTP TP1 L" L2="MUX TP1 H"
+GATE P34 V2 @3750,1070 U2="MUX PRI 1 L" V2="MUX EN BRK 1 J H"
+GATE P37 M1 @3750,1420 L1="MUX PRI 2 L" M1="MUX EN BRK 2 J H"
+GATE R34 S1 @4450,850 R1="MUX PRI 0 H" N1="MUX TP1 H" P1="MUX PRI 0 L" S1="MUX EN BRK 0 (1)H" U1="MUX EN BRK 0 (0)H"
+GATE R34 V2 @4450,1300 U2="MUX EN BRK 1 J H" S2="MUX TP1 H" T2="MUX PRI 1 L" V2="MUX EN BRK 1 (1)H" V1="MUX EN BRK 1 (0)H"
+GATE R34 P2 @4450,1750 N2="MUX EN BRK 2 J H" L2="MUX TP1 H" M2="MUX PRI 2 L" P2="MUX EN BRK 2 (1)H" R2="MUX EN BRK 2 (0)H" K2="CPTP LTP5 L"
+
+# ---- priority in (cable from DM04) ----
+GATE P26 E2 @3800,2150 E2="PRIORITY IN L"
+GATE P32 F2 @4200,2000 D2="PRIORITY IN L" E2="MUX LEV 0 (0)H" F2=$P32_F2
+GATE P34 U1 @4550,2000 V1=$P32_F2 U1="MUX PRIORITY H"
+
+NOTE P31 flops are drawn with the shared reset (A1, K2) on top, tied to +3V, and the set input (D1, F2, K1, N2) below, cleared by IO1 IO PRESET L; (1) is the upper output as printed (F1, J2, M1, R2).
+NOTE R22 (M906) supplies pull-ups for the three external break requests (K2, M2, P2).
+NOTE P33 B1 and P32 D2 are printed "~PRIORITY IN H" (~ = not): drawn as PRIORITY IN L, which arrives on the M903 cable in P26 (E2) from DM04; its other contacts are grounds. P36 U1 is its pull-up.
+NOTE R34 K input P1 is printed "~MUX PRI 0 H" (corrected by hand to L): drawn as MUX PRI 0 L.
+NOTE An M906 in P28 (A1 grounding MUX KF12 BRK REQ H) is installed only when KF12 is not installed; not drawn.
+NOTE R34 is placed as M207X (one gate per flop): MUX EN BRK 0, 1, 2 are gates S1, V2, P2; the shared clear K2 is a pin of gate P2.
+NOTE The MUX PRI 0 gate (A1 MUX LEV 0 (1)H, B1 PRIORITY IN L, C1 MUX PRI 0 L) is printed M133 P33, but EP12-0-PRG uses P33 C1 and the module utilization drawing (EP12-0-1 sheet 2) lists two MUX gates in P32 and none in P33: placed in P32 C1 (the print label is a drafting error).
+NOTE The J inputs of MUX EN BRK 1 and 2 (from P34 V2 and P37 M1) are unnamed on the print; named MUX EN BRK 1 J H and MUX EN BRK 2 J H.
+NOTE R07 B1 inverts MUX PRI API (1)L; its output is MUX PRI API (1)H, as PRG P33 E2 and SSB P03 J1/H2 print it (owner).

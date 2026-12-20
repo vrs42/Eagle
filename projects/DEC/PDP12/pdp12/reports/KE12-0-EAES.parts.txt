@@ -1,0 +1,11 @@
+# parts list for KE12-0-EAES
+# slot module  gates used  |  spare gates
+M33  M113   U1 S1 S2 V2 K2 N1 K1 N2        | C1 F1 F2
+M34  M117   P2 V2 J2                       | E1 L1 S1
+M35  M160   T2 R1                          | V2
+M36  M160   T2 R1 V2                       | 
+M37  M216   E1 H2 L1 P2                    | S1 V2
+J29  M216   S1                             | P2 E1 V2 H2 L1
+L33  M111   T2 V2 R2 S1 U1                 | B1 D2 E1 H1 F2 K1 J2 M1 L2 P1 N2
+L34  M115   D1 J1                          | N1 U1 H2 M2 S2 V1
+L29  M115   D1                             | J1 N1 U1 H2 M2 S2 V1

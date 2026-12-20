@@ -1,0 +1,24 @@
+# merge of 102 sheets: 663 parts, 3450 gate placements, 2358 named nets
+
+LIBRARY ITEM CLASHES (0)
+
+PART TYPE CLASHES (0)
+
+GATES PLACED ON MORE THAN ONE SHEET (13) - extra placements removed
+  L07 P2: kept on old/sch/EP12-0-MPG.sch, removed from old/sch/EP12-0-CPR.sch
+  L07 P2: kept on old/sch/EP12-0-MPG.sch, removed from old/sch/EP12-0-CPT.sch
+  J29 E1: kept on old/sch/EP12-0-SKH.sch, removed from old/sch/EP12-0-CPS.sch
+  J12 E1: kept on old/sch/EP12-0-CPT.sch, removed from old/sch/EP12-0-CPS.sch
+  J03 E1: kept on old/sch/EP12-0-IOC.sch, removed from old/sch/EP12-0-CPT.sch
+  J06 U1: kept on old/sch/EP12-0-CPT.sch, removed from old/sch/EP12-0-MPG.sch
+  M39 P2: kept on old/sch/EP12-0-CST.sch, removed from old/sch/EP12-0-RCD.sch
+  J29 P2: kept on old/sch/EP12-0-CST.sch, removed from old/sch/EP12-0-RCA.sch
+  J12 P2: kept on old/sch/EP12-0-FLK.sch, removed from old/sch/EP12-0-FLE.sch
+  J12 P2: kept on old/sch/EP12-0-FLK.sch, removed from old/sch/EP12-0-RCD.sch
+  K14 U1: kept on old/sch/EP12-0-PMA.sch, removed from old/sch/EP12-0-PMB.sch
+  J32 U1: kept on old/sch/EP12-0-RCA.sch, removed from old/sch/EP12-0-RCL.sch
+  J32 U1: kept on old/sch/EP12-0-RCA.sch, removed from old/sch/EP12-0-SLA.sch
+
+PINS WITH TWO DIFFERENT NETS AFTER MERGING (0)
+
+PINS ON MORE THAN ONE NET IN THE MERGED FILE (0)

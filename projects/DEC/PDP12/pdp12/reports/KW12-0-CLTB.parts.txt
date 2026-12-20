@@ -1,0 +1,8 @@
+# parts list for KW12-0-CLTB
+# slot module  gates used  |  spare gates
+F18  M405   CLK                            | 
+F19  M216   S1 V2                          | P2 E1 H2 L1
+F20  M719   CNT                            | CH E1 D2 T2 M2
+F21  M719   CNT                            | CH E1 D2 T2 M2
+F22  M719   CNT                            | CH E1 D2 T2 M2
+D28  M304   J1 L1 P1                       | F1

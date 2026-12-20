@@ -1,0 +1,111 @@
+# Transcription of D-BS-EM12-0-MCT rev C  "MCT MEMORY CONTROL"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 106
+# Memory timing (M216 flops, M310 delay lines, M360 strobes), field/inhibit buffers, X/Y read-write drivers (G228),
+# and the memory regulator area (G826 power detector, G805 regulator, G624/G625 resistor boards). Reading notes: MCT-notes.md.
+
+SHEET EM12-0-MCT C "MCT MEMORY CONTROL"
+SCALE 1.5
+
+PART E08 M216
+PART B10 M617
+PART D21 M111
+PART B16 M113
+PART C25 M115
+PART E10 M310
+PART E11 M310
+PART E12 M310
+PART E13 M310
+PART E14 M360
+PART E15 M360
+PART C01 G228
+PART D01 G228
+PART A03 G624
+PART A01 G624
+PART B02 G624
+PART B01 G624 G625
+PART EF02 G826
+PART EF01 G805
+PART AB05 W025
+
+# ---- field, enable and inhibit buffers (M617 B10) ----
+GATE B10 E1 @700,380   A1=$E08_F1 B1="+3V B10V1 H" C1="+3V B10V1 H" D1="+3V B10V1 H" E1="MCT B MEM ENABLE H"
+GATE B10 S1 @1530,200  M1="MCT FIELD (1)H" N1="+3V B10V1 H" P1="+3V B10V1 H" R1="+3V B10V1 H" S1="MCT B FIELD (0)H"
+GATE B10 L1 @1530,360  F1="MCT FIELD (1)H" H1="+3V B10V1 H" J1="+3V B10V1 H" K1="+3V B10V1 H" L1="MCT B FIELD (0)H"
+GATE B10 V2 @2450,200  R2="+3V B10V1 H" S2="+3V B10V1 H" T2="+3V B10V1 H" U2="MCT FIELD (0)H" V2="MCT B FIELD (1)H"
+GATE B10 J2 @2450,360  D2="+3V B10V1 H" E2="+3V B10V1 H" F2="+3V B10V1 H" H2="MCT FIELD (0)H" J2="MCT B FIELD (1)H"
+GATE B10 P2 @3200,400  K2=$E08_R2 L2="+3V B10V1 H" M2="+3V B10V1 H" N2="+3V B10V1 H" P2="MCT B INHIBIT H"
+GATE B10 V1 @420,250   V1="+3V B10V1 H"
+GATE B10 U1 @420,900   U1="+3V B10U1 H"
+
+# ---- control flops (M216 E08; shared clears A1 and K2 = CST IO PRESET L) ----
+GATE E08 E1 @1150,720  D1="+3V B10U1 H" C1=$D21_J2 B1="CPTP START MEMORY H" A1="CST IO PRESET L" E1=NC F1=$E08_F1
+GATE E08 H2 @1650,720  F2="+3V B10U1 H" E2="MXF EA 2 H" D2=$D21_T2 H2="MCT FIELD (1)H" J2="MCT FIELD (0)H"
+GATE E08 L1 @2550,720  K1="MCT MEM BEGIN L" J1=GND H1=$E11_F1 L1="MCT READ (1)H" M1=NC
+GATE E08 P2 @3050,720  N2=$D21_V2 M2=GND L2="MCT MEM FINISH H" K2="CST IO PRESET L" P2=NC R2=$E08_R2
+GATE E08 S1 @3850,720  R1=$D21_U1 P1=GND N1="MCT MEM FINISH H" S1="MCT WRITE (1)H" U1=NC
+
+# ---- start and timing chain ----
+GATE B16 F2 @1100,1520 D2="-MXF EA 0 H" E2="-MXF EA 1 H" F2=$B16_F2
+GATE D21 J2 @700,1130  H2=$B16_F2 J2=$D21_J2
+GATE B16 K1 @1100,1130 H1=$D21_J2 J1="CPTP START MEMORY H" K1=$B16_K1
+GATE D21 T2 @1500,1130 S2=$B16_K1 T2=$D21_T2
+GATE E10 H2 @1850,1180 H2=$D21_T2 L2=$E10_L2 N2=$E10_N2
+GATE E10 F1 @2150,1060 E1=$E10_L2 F1=$E10_F1
+GATE E10 J1 @2150,1260 H1=$E10_N2 J1=$E10_J1
+GATE D21 K1 @1950,560  J1=$E10_F1 K1="MCT MEM BEGIN L"
+GATE D21 P1 @1950,720  N1=$E10_F1 P1="MCT MEM BEGIN L"
+GATE E11 H2 @2450,1180 H2=$E10_J1 R2=$E11_R2
+GATE E11 F1 @2700,1180 E1=$E11_R2 F1=$E11_F1
+GATE E12 H2 @3150,1180 H2=$E11_F1 M2=$E12_M2 N2=$E12_N2
+GATE E12 F1 @3330,1260 E1=$E12_M2 F1=$E12_F1
+GATE E12 J1 @3330,1080 H1=$E12_N2 J1=$E12_J1
+GATE D21 V2 @3550,1060 U2=$E12_F1 V2=$D21_V2
+GATE D21 U1 @3650,560  V1=$E12_J1 U1=$D21_U1
+GATE E13 H2 @3850,1200 H2=$E12_J1 T2=$E13_T2
+GATE E13 F1 @4150,1200 E1=$E13_T2 F1="MCT MEM FINISH H"
+GATE E14 G$1 @4400,1060 U2="MCT MEM FINISH H" V2="MCT MEM DONE L"
+
+# ---- read strobes (M360 E14; E15 only if MC12 is installed) ----
+GATE E14 T @3000,1420  P2=$E10_J1 R2="MCT FIELD (0)H" S2="MCT STROBE FIELD 0 H" T2="MCT STROBE L"
+GATE E15 T @3000,1640  P2=$E10_J1 R2="MCT FIELD (1)H" S2="MCT STROBE FIELD 1 H" T2="MCT STROBE L"
+WIREDAND "MCT STROBE L"
+
+# ---- power stop ----
+GATE C25 V1 @1100,1800 T2="PWF STOP OK H" U2="-MCT POWER OK H" V2="-MCT POWER OK H" V1="MCT PWR STOP L"
+
+# ---- X/Y read-write drivers (G228 C01 source, D01 return) ----
+GATE C01 G$1 @2750,2380 A1="+3V B10U1 H" E2="+3V B10U1 H" N2="+3V B10U1 H" D2="MCT READ (1)H" M2="MCT READ (1)H" D1="MCT WRITE (1)H" L1="MCT WRITE (1)H" V2="-30V" F2="MCT X R/W SOURCE" K1="MCT X R/W SOURCE" P2="MCT Y R/W SOURCE" S1="MCT Y R/W SOURCE" L2=$C01_L2 E1=$C01_E1 U2=NC M1=NC
+GATE D01 G$1 @3950,2380 A1="+3V B10U1 H" E2="+3V B10U1 H" N2="+3V B10U1 H" D2="MCT READ (1)H" M2="MCT READ (1)H" D1="MCT WRITE (1)H" L1="MCT WRITE (1)H" V2="-30V" F2="MCT X R/W RETURN" K1="MCT X R/W RETURN" P2="MCT Y R/W RETURN" S1="MCT Y R/W RETURN" L2=NC E1=NC U2=NC M1=NC
+
+# ---- resistor boards (G624 A03, A01, B02; G625 B01 placed as a G624) ----
+GATE A03 E @1750,1900  E2=GND H2="-6V"
+GATE A03 U @2050,1880  J2="-6V" U2="-6V" F2=NC
+GATE A03 D @2050,2030  B2="-15V" D2="MCT X R/W RETURN"
+GATE A01 U @2050,2120  J2="-6V" U2="-6V" F2=$C01_L2
+GATE A01 E @1800,2200  E2="-6V" H2=GND
+GATE A01 D @2050,2250  B2="-15V" D2="MCT X R/W SOURCE"
+GATE A01 R @1650,2330  M2="-6V" R2="-30V"
+GATE B02 U @2050,2480  J2="-6V" U2="-6V" F2=$C01_E1
+GATE B02 E @1800,2600  H2="-6V" E2=GND
+GATE B01 D @2150,2650  B2="-15V" D2="MCT Y R/W RETURN"
+GATE B01 E @1800,2800  H2="-6V" E2=GND
+
+# ---- regulator and power detector ----
+GATE AB05 BS @600,2380 R270  BS2=$THERM_A
+GATE AB05 BT @700,2380 R270  BT2=$THERM_B
+GATE EF02 G$1 @1050,2450  BR2=$THERM_A BS2=$THERM_B AJ2="-MCT POWER OK H" AS2="-MCT POWER CLEAR H" AH2="PWF STOP OK H" AF2="-MCT SHUTDOWN H" BJ2=$EF02_BJ2 BK2=NC AR2=NC AT2=NC BF2=NC BM2="-6V" BV2="-30V"
+GATE EF01 G$1 @2350,2950  AV2=$EF02_BJ2 AE2="-30V" BM2="-6V" BC2=GND
+
+NOTE E08 READ: D is printed "U1" (WRITE's 0 output); taken as J1, grounded like the other D inputs.
+NOTE "+3V B10U1" is printed with L at the E08 set inputs and with H at the G228 inputs; it is one pull-up (B10 U1), named +3V B10U1 H.
+NOTE MCT MEMORY SUPPLY +0 (the G624 J2/U2 node, pencil "-6V" on G826 FM2) is the -6V bus and -0 (G826 FV2, pencil "-30V") the -30V bus; the G805 busses its taps (pencil list FM2 +0 .. FV2 +6, EF2 -0 .. EN2 -6).
+NOTE B01 is a G625 here but a G624 on MCS (bits 8-11 inhibit resistors). Placed as a G624 valued G625; one print is wrong.
+NOTE UNREAD: the resistor-to-transistor pairing in the bundle between the G624s and the G228s is too dense to read with confidence. Connected only where clear (A01 U-F2 -> C01 L2, B02 U-F2 -> C01 E1, A01 D2 -> X R/W SOURCE); C01 U2/M1, D01 L2/E1/U2/M1, A03 F2 and the second B02 U2-F2 are left unconnected.
+NOTE A01 D2 is printed twice ("-15 -> D2" to both the X and Y source nodes), which would tie the nodes together; only the X source connection is made. The -15 resistors to the return nodes are taken as A03 D2 (X) and B01 D2 (Y).
+NOTE The G826 FK2 line and the pencilled 5K / 100 uF / 5.5 ohm parts in the regulator area are not transcribed; G805 EV2 transistor taken as AV2, fed from G826 FJ2.
+NOTE Pencilled notes ("inhibit connector in stack", "see III p8-1 -6V?", DEC part numbers on E15) are not transcribed.
+NOTE ERC pass: printed "MXF EA2 H" -> MXF EA 2 H (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).
+NOTE B10 S1/L1 (MCT B FIELD (0)H) and B10 V2/J2 (MCT B FIELD (1)H) are paralleled pairs, as are D21 K1/P1 (MCT MEM BEGIN L): two gates with the same inputs driving one line, for drive. Eagle ERC reports them as multiple drivers; expected (owner).
+NOTE The contact "E2 - MCT NEG CLAMP H" sits on the G805 (EF01) box, not B01: it is G805 AE2, one of the bussed A[EFHJKLMN]2 taps (the -0..-6 bus, our -30V; user confirmed the G805 busses them). So MCT NEG CLAMP H is the -30V net (2026-12-13).
+NOTE B01 E (G625 capacitor) hangs from the J2 node (-6V) to ground, like B02 E: H2 -6V, E2 GND (2026-12-13; was E2 = NEG CLAMP, H2 open).
+NOTE The G805 (AE2 -30V, BM2 -6V, BC2 GND) and G826 (BM2 -6V, BV2 -30V) supply contacts are dec-m supply pins and are wired explicitly (2026-12-13).

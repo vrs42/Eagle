@@ -1,0 +1,29 @@
+# Transcription of D-BS-EP12-0-TTI rev B  "TTI TELETYPE RECEIVER"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 85
+# The M706 (M06/N06) is drawn with its internals; dec-m's M706 is one symbol whose pins are named by pad
+# (print M.. = pads A.., N.. = pads B..).
+
+SHEET EP12-0-TTI B "TTI TELETYPE RECEIVER"
+SCALE 1.2
+
+PART M06 M706
+PART M08 M113
+PART N02 W076
+
+GATE M06 G$3 @2500,1300 AK2="TTI TT0 L" AR2="TTI TT1 L" AS2="TTI TT2 L" AL1="TTI TT3 L" AM1="TTI TT4 L" AP2="TTI TT5 L" AT2="TTI TT6 L" AN2="TTI TT7 L" BH2="TTI SKIP L" BD2="IOC IOP 1 H" AL2="TTI KEYBOARD SELECT H" AF2="TTI KEYBOARD FLAG (0)H" AR1="TTI DATA H" AM2="TTI DATA H" AK1="TTI TTI 2 (1)H" AJ2="TTI TTI 2 (1)H" BJ2="IOC IOP 2 H" BE2="TTI TT AC CLEAR L" BD1=GND BF2="IOC IO PRESET H" AE2="TTI KCC L" AV2="TTI KCC L" AD2="PRB MB 03 (0)H" AE1="PRC MB 04 (0)H" AF1="PRC MB 05 (0)H" AH1="PRD MB 06 (0)H" AH2="PRD MB 07 (1)H" AJ1="PRE MB 08 (1)H" BR1="+3V M08U1 H" BS2="TTI REC PRESET L" BU1="TTI CLOCK SCALE 2 (1)H" BT2="TTI CLOCK SCALE 2 (1)H" BK2="TTI SHIFT L" AS1="TTI SHIFT H" AN1="TTO TTI CLOCK H" BM2="TTI SERIAL INPUT" BS1=NC BP2=NC BU2=NC BV2=NC BN2=NC BR2="TTI IN STOP 2 (1)L" AU2="TTI READER ENABLE"
+GATE M08 K2 @2500,2700 H2="TTI KEYBOARD FLAG (1)L" J2="TTI KEYBOARD FLAG (1)L" K2="TTI KEYBOARD FLAG (1)H"
+GATE M08 U1 @3300,2700 U1="+3V M08U1 H"
+GATE M06 AP1 @3700,1830 AP1="+3V M08U1 H"
+GATE M06 BL2 @4150,2120 BL2=NC
+GATE N02 E @800,1300 E2="TTI SERIAL INPUT"
+GATE N02 M @4400,1300 M2="TTI READER ENABLE"
+
+WIRED "TTI KEYBOARD FLAG (1)L" : M08.H2 M08.J2
+
+NOTE The whole receiver is one M706 drawn gate by gate; only lettered pins are module pins. Outputs: TTI TT0-TT7 L, TTI SKIP L, KEYBOARD FLAG (0)H (MF2), TTI KCC L (ME2), TTI TT AC CLEAR L (NE2), TTI REC PRESET L (NS2), TTI SHIFT H (MS1), reader enable (MU2).
+NOTE Backplane loops shown by labels: MM2 (serial data out of the spike filter) and MR1 (TTI 0 D input) are both "TTI DATA H"; NT2 and NU1 are both TTI CLOCK SCALE 2 (1)H; MK1 (TTI 2 1 output) is drawn into MJ2 (TTI 3 D input), named "TTI TTI 2 (1)H" here.
+NOTE MP1 (pad AP1, "+3V M08U1 H" into the keyboard-select gate) and NL2 (pad BL2, the READER RUN flop's 1 output, an unlabelled stub) use the M706 gates AP1 and BL2 (added to dec-m, addlevel request). dec-m's AD1 is unused on this sheet.
+NOTE The keyboard-select input of the strobe gate is printed "PL2" with a pencilled "ML2"; transcribed as ML2. IOC IOP 4 H enters the same gate with no pin letter.
+NOTE NS1, NP2, NU2, NV2, NN2 (clock scale, in stop and in active flop outputs) are test pins drawn with no outside connection. NR2 is labelled "TTI IN STOP 2 (1)L".
+NOTE W076 N02 E2 is the Teletype serial input (pencilled) and M2 the reader enable (pencilled); net names "TTI SERIAL INPUT" and "TTI READER ENABLE" are made up here.
+NOTE KEYBOARD FLAG (1)L for M08 K2 is the flop's (0)H output by the (1)L = (0)H convention.

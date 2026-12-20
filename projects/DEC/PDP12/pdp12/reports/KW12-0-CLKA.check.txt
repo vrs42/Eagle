@@ -1,0 +1,59 @@
+# check report for KW12-0-CLKA rev -
+gates: 8   parts: 2   nets: 42
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  M217 has no module print; each bit (counter flop, buffer flop, AC load gate, bus gate) is placed as a provisional M217 section A-D, and the shared clear/load/strobe contacts as section CTL. The counter ripples from bit D (clock V1) to bit A inside the module; between modules V1 takes the next lower-order module's bit-A CNT (0) output (C1).
+  The print gives no revision. "CLKB CNT 06 (0)H" (E04 R2) drawn at the top right is the internal clock of bit 05; the E04 control contacts are drawn on both CLKA and CLKB and placed here.
+
+SIGNALS COMING FROM OTHER SHEETS (12)
+  CLC AC TO BUF H
+  CLC BUF TO AC H
+  CLC CLR BUF L
+  CLC CLR CNT L
+  CLC CNT TO BUF H
+  CLR LOAD CNT H
+  PRA AC 00 (1)H
+  PRA AC 01 (1)H
+  PRB AC 02 (1)H
+  PRB AC 03 (1)H
+  PRC AC 04 (1)H
+  PRC AC 05 (1)H
+
+SIGNALS GENERATED HERE (30)
+  CLKA BUF 00 (0)H
+  CLKA BUF 00 (1)H
+  CLKA BUF 01 (0)H
+  CLKA BUF 01 (1)H
+  CLKA BUF 02 (0)H
+  CLKA BUF 02 (1)H
+  CLKA BUF 03 (0)H
+  CLKA BUF 03 (1)H
+  CLKA BUF 04 (0)H
+  CLKA BUF 04 (1)H
+  CLKA BUF 05 (0)H
+  CLKA BUF 05 (1)H
+  CLKA CNT 00 (0)H
+  CLKA CNT 00 (1)H
+  CLKA CNT 01 (0)H
+  CLKA CNT 01 (1)H
+  CLKA CNT 02 (0)H
+  CLKA CNT 02 (1)H
+  CLKA CNT 03 (0)H
+  CLKA CNT 03 (1)H
+  CLKA CNT 04 (0)H
+  CLKA CNT 04 (1)H
+  CLKA CNT 05 (0)H
+  CLKA CNT 05 (1)H
+  INT IO BUS 00 L
+  INT IO BUS 01 L
+  INT IO BUS 02 L
+  INT IO BUS 03 L
+  INT IO BUS 04 L
+  INT IO BUS 05 L
+

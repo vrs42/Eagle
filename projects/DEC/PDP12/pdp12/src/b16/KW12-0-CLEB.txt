@@ -1,0 +1,25 @@
+# Transcription of D-BS-KW12-0-CLEB rev D  "CLEB INPUT CHAN 2"  (KW12 real-time clock)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 215
+
+SHEET KW12-0-CLEB D "CLEB INPUT CHAN 2"
+SCALE 1.2
+
+PART F25 G783
+PART F23 M503
+PART F21 M719
+PART D24 M113
+
+# ---- external input 2: cable G783 F25, Schmitt trigger and pulse amplifier M503 F23 ----
+GATE F25 H1 @400,350  H1="CLEB EXT IN HI"
+GATE F25 E1 @400,570  E1="CLEB EXT IN LO"
+GATE F25 M1 @400,790  M1="CLEB EXT THR"
+GATE F23 ST2 @900,420  K2="CLEB EXT IN HI" K1="CLEB EXT IN LO" L2="CLEB EXT THR" R2="CLEB ST OUT H"
+GATE F23 PA2 @1400,420  U2="CLEB ST OUT H" R1=NC V2="CLEB PA OUT L"
+GATE D24 V1 @1900,900  V1="+3V D24V1 H"
+
+# ---- clock channel 2 (M719 F21), drawn as its internal logic on the print ----
+GATE F21 CH @2300,1600  F2="CLC LD CTRL 1 H" J1="CLC LD CTRL 2 H" K2="CLC STROBE EVENTS H" J2="CLC SYNC STROBE 1 H" H2="PRE AC 09 (1)H" K1="PRE AC 08 (1)H" S1="CLC CLR STATUS L" P1="CLC CLOCK PRESET H" F1="CLEB PA OUT L" N1="+3V D24V1 H" R1="CLEB INPUT 2 (0)H" R2="CLEB PRE EVENT 2 (0)H" M1="CLEB EVENT 2 (0)H" L1="CLEB EN INPUT 2 (0)H" V2="CLEB EN EV 2 INT (1)H" L2="CLEB CNT TO BUF L" U2="CLEB INT REQ L"
+
+NOTE M719 (F21) has no module print; the channel logic drawn on the print (input, pre-event, event, enable-input and enable-event-interrupt flops and their gating) is placed as the provisional M719 CH section, contacts labelled by function. Outputs without a contact on the print (e.g. the (1) sides of the flops) are internal.
+NOTE M503 (F23) is placed as provisional Schmitt-trigger (ST2) and pulse-amplifier (PA2) sections. The ST output is jumpered to the PA input on the backplane; the PA low output drives the channel input F1. The cable contacts are named CLEB EXT IN HI/IN -/THR here.
+NOTE Two flop outputs are printed "CLEA EN INPUT 2 (1)H" and "CLEA EN EV 2 INT (1)H/(0)H" (CLEB corrected in pencil); they are CLEB signals. The M503 F23 HQ supply contacts are placed on KW12-0-CLEA.

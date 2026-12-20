@@ -1,0 +1,89 @@
+# check report for EP12-0-RCA rev A
+gates: 32   parts: 17   nets: 79
+
+ERRORS (0)
+
+WARNINGS (4)
+  J29 M216 gate P2: input L2 not listed
+  J29 M216 gate P2: input M2 not listed
+  J29 M216 gate P2: input N2 not listed
+  net 'RCA SET AC H': 2 paralleled gates drive it (L10-N2, L10-N1) - same type, same inputs
+
+NOTES FROM TRANSCRIPTION (7)
+  L10 N1 and N2 are two M112 gates with the same inputs and their outputs tied (paralleled for drive).
+  J29 (M216, "RCA EN TT INT"): the print labels the "1" output V1 and the "0" output V2; dec-m's M216 gate V2 has 1=V2, 0=V1, and M39 on EP12-0-RCD (drawn the other way up) agrees with dec-m. Implied output names follow dec-m: (1) on V2. Please confirm against the M216 module print.
+  J29 K2 (drawn at the top of the flip-flop) is the common reset of that group; in dec-m it belongs to gate P2, so P2 is placed with only K2 connected.
+  J29 K2 is "+3V M34U1 H" - a pull-up pin of slot M34, whose module type is not on this sheet (no part placed for it).
+  J28 V2 input S1 printed "INS LDH" with no polarity; transcribed as INS LDH H (the EP12-0-INS signal).
+  H14 P1 printed faintly "SLA (DSC*EXECUTE 2) H" - first letter of DSC hard to read.
+  "+3V L22U1 H" and "+3V J32U1 H" are pull-up pins (L22 U1 M117, J32 U1 M119); both placed.
+
+SIGNALS COMING FROM OTHER SHEETS (48)
+  +3V M34U1 H
+  -IOB AC CLEAR H
+  -RCC T5 COMP AC H
+  CPS EXECUTE (1)H
+  CPS FETCH B (1)H
+  CPT TS1 (1)H
+  CPT TS2 (1)H
+  CPT TS3 (1)H
+  CPT TS4 (1)H
+  CPT TS5 (1)H
+  CPT TS5 (1)L
+  CST IO PRESET L
+  INR IR 07 B (1)H
+  INS (L INDEX*B EQ 0)L
+  INS LDH H
+  INS LJMP H
+  INS MSC H
+  INS N EQ 01 L
+  INS N EQ 02 H
+  INS N EQ 04 H
+  INS N EQ 17 L
+  INS SET H
+  INS STH H
+  PRC MB 04 (0)H
+  PRC MB 04 (0)L
+  PRC MB 04 (1)H
+  PRD AC 06 (1)L
+  PRD MB 06 (0)H
+  PRD MB 06 (1)H
+  PRG EN AC L
+  RCB (STC+DCA+STA)H
+  RCB AC ADDS L
+  RCC BSE EN AC L
+  RCC EN IO BUS H
+  RCL LOAD MSC 4 H
+  SKH H (1)H
+  SLA (ADM+LAM)H
+  SLA (DIS+XSK)L
+  SLA (DSC*EXECUTE 2)H
+  SLA EX TS3 H
+  SLA EX TS4 H
+  SLA EX TS5 H
+  SLA L ROTATES L
+  SLA MUL ADD L
+  SLA MUL GO H
+  SLA OPR1 H
+  SLA OPR1 L
+  SLA OPR2 H
+
+SIGNALS GENERATED HERE (17)
+  +3V J32U1 H
+  +3V L22U1 H
+  RCA (OPR2*TS5)H
+  RCA (OPR2*TS5)L
+  RCA DSC SET AC H
+  RCA EN AC 0-5 H
+  RCA EN AC 6-11 H
+  RCA EN LD MSC 4 H
+  RCA EN MSC 4 H
+  RCA EN MSC 4 L
+  RCA EN TT INT (0)H
+  RCA EN TT INT (1)H
+  RCA ENABLE IR 2-7 H
+  RCA ENABLE IR 2-7 L
+  RCA ENABLE IR 8-11 H
+  RCA SET AC H
+  RCA T3 ADDS L
+

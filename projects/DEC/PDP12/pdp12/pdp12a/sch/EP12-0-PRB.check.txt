@@ -1,0 +1,83 @@
+# check report for EP12-0-PRB rev C
+gates: 13   parts: 1   nets: 61
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (7)
+  The M221 (H16/J16) is drawn with its internals: the source-select, function-select, adder, shift-mux, flip-flop, carry-OK and AC=MB logic. Only lettered pins are module pins; unlettered gate inputs are internal.
+  Pins shared by both bits (JL2 HV1 HK1 HD2 HJ1, JD1 HT2 JH1 HS2 JE1, HE1 HJ2 HF1 HC1, flop clocks JF2 JA1 JC1 HU2) are drawn on both bits on the print; here they are on the bit-02 gates only.
+  HP2 and JH2 (function-select outputs) feed the adders internally and are left unconnected outside.
+  Bit 02 shift-right input HB1 is "-PRB ADDER 01 H" and bit 03 shift-left input HL2 is "-PRB ADDER 04 H" (names as printed; PRA and PRC make "PRA ADDER 01 L" and "PRC ADDER 04 L").
+  Bit 03 adder carry input HM1 is "PRC CARRY 04 L".
+  ERC pass: printed "RCC EN-AC H" -> RCC EN -AC H (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).
+  Shift inputs HB1/HL2 take the neighbouring bit's adder output from the neighbouring PR board; a label printed with this board's prefix (-PRx ADDER nn H) is the driver PRy ADDER nn L of the board that has bit nn (owner).
+
+SIGNALS COMING FROM OTHER SHEETS (37)
+  CSI LSW 02 H
+  CSI LSW 03 H
+  CSI RSW 02 H
+  CSI RSW 03 H
+  IOA DATA ADD 02 H
+  IOA DATA ADD 03 H
+  MCS MEM 02 H
+  MCS MEM 03 H
+  MQR MQ 02 (1)H
+  MQR MQ 03 (1)H
+  PMA BMSC 02 H
+  PMA BMSC 03 H
+  PMA TMSC 02 H
+  PMA TMSC 03 H
+  PRA ADDER 01 L
+  PRC ADDER 04 L
+  PRC CARRY 04 L
+  RCA EN AC 0-5 H
+  RCA SET AC H
+  RCB EN MA 0-4 H
+  RCB EN MB 2-4 H
+  RCB EN MEM 0-5 H
+  RCC EN -AC H
+  RCC EN BCL H
+  RCC EN BSE H
+  RCC EN LSW H
+  RCC EN MQ H
+  RCC EN PC 2-11 H
+  RCD EN DATA ADD H
+  RCD EN RSW 0-5 H
+  RCL LOAD AC H
+  RCL LOAD MA H
+  RCL LOAD MB H
+  RCL LOAD PC H
+  RCS EN NO SHIFT H
+  RCS EN SHIFT LEFT H
+  RCS EN SHIFT RIGHT H
+
+SIGNALS GENERATED HERE (24)
+  PRB AC 02 (0)H
+  PRB AC 02 (1)H
+  PRB AC 03 (0)H
+  PRB AC 03 (1)H
+  PRB AC-EQ MB 2-3 L
+  PRB ADDER 02 L
+  PRB ADDER 03 L
+  PRB ADDRESS MATCH 2-3 H
+  PRB CARRY 02 L
+  PRB CARRY OK 2-3 L
+  PRB MA 02 (0)H
+  PRB MA 02 (1)H
+  PRB MA 03 (0)H
+  PRB MA 03 (1)H
+  PRB MB 02 (0)H
+  PRB MB 02 (1)H
+  PRB MB 03 (0)H
+  PRB MB 03 (1)H
+  PRB PARTIAL SUM 02 L
+  PRB PARTIAL SUM 03 L
+  PRB PC 02 (0)H
+  PRB PC 03 (0)H
+  PRB REG BUS 02 H
+  PRB REG BUS 03 H
+

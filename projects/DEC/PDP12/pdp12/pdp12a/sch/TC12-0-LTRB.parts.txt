@@ -1,0 +1,5 @@
+# parts list for TC12-0-LTRB
+# slot module  gates used  |  spare gates
+AB18 M222   M                              | 
+A16  M169   A1 K1                          | M1 V2
+C26  M121   U1 E1                          | L1 S1 J2 P2 V2

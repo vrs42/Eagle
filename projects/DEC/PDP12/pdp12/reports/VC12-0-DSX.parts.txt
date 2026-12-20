@@ -1,0 +1,5 @@
+# parts list for VC12-0-DSX
+# slot module  gates used  |  spare gates
+EF37 A615   DA                             | 
+F38  W028   D E H K M P S T V              | 
+F39  W028   D E H K M P S T V              | 

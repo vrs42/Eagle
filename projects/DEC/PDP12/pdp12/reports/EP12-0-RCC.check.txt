@@ -1,0 +1,86 @@
+# check report for EP12-0-RCC rev B
+gates: 28   parts: 10   nets: 72
+
+ERRORS (0)
+
+WARNINGS (2)
+  H24 M113 gate K2: input J2 unconnected (NC on print)
+  net 'RCC J28 R2 TIE': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 33: 'CPT IOT PAUSE (1)L' -> 'CPT IOT PAUSE (0)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  J28 R2,S2 are tied together and run off to the left with no signal name (likely tied high or to a pull-up; not shown). Named "RCC J28 R2 TIE" here so the open question stays visible.
+  H24 J2 has no connection drawn; a floating TTL input reads high, so K2 = NOT(INS BCL H).
+  H10 R1 printed "SLA EC TS5 L"; transcribed as SLA EX TS5 L - EP12-0-SLA (J08 P2) makes SLA EX TS5 L.
+  "RCC EN =AC H" printed with '='; companion signal is "EAEC ENABLE -AC L" - confirm against the sheets that use it.
+  "SKH H (0)H" printed as shown.
+
+SIGNALS COMING FROM OTHER SHEETS (44)
+  CPR 8 MODE H
+  CPS FETCH (1)H
+  CPS FETCH B (1)H
+  CPS FETCH SET L
+  CPS INTER (1)H
+  CPT IOT PAUSE (0)H
+  CPT TS1 (1)H
+  CPT TS3 (1)H
+  CPT TS4 (1)H
+  CSI (FILL+EXAM)H
+  CSI KEY ST LSW H
+  CST DO (1)H
+  CST MFTS1 (0)H
+  CST MFTS1 (1)H
+  CST MFTS2 (1)H
+  EAEC ENABLE -AC L
+  EAEC ENABLE MQ L
+  FLK LINK (1)H
+  INS AND H
+  INS BCL H
+  INS BCO H
+  INS BSE H
+  INS N EQ 01 H
+  INS N EQ 02 H
+  INS N EQ 05 H
+  INS N EQ 17 H
+  PRA AC 00 (1)H
+  PRD MB 06 (1)H
+  PRG EN MQ L
+  PRG EN PC L
+  RCB (JMP*SAVE PC)L
+  RCB (LJMP+JMS)H
+  RCC J28 R2 TIE
+  SKH H (0)H
+  SLA (LOPR*TS5)H
+  SLA (MSC*TS5)H
+  SLA 2 WORD FORMAT H
+  SLA EX TS3 H
+  SLA EX TS3 L
+  SLA EX TS4 H
+  SLA EX TS4 L
+  SLA EX TS5 L
+  SLA MUL GO H
+  SLA OPR1 H
+
+SIGNALS GENERATED HERE (19)
+  RCC (EXTS4+EXTS5)H
+  RCC BSE EN AC L
+  RCC EN =AC H
+  RCC EN BCL H
+  RCC EN BSE H
+  RCC EN DO LSW L
+  RCC EN IO BUS H
+  RCC EN LSW H
+  RCC EN LSW L
+  RCC EN MQ H
+  RCC EN PC 0-1 H
+  RCC EN PC 2-11 H
+  RCC LSW EN1 L
+  RCC PC FOR MA H
+  RCC SET PC 0-1 H
+  RCC ST LSW EN H
+  RCC ST LSW EN L
+  RCC T5 COMP AC L
+  RCC TS3 JMPS+INTER L
+

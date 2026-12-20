@@ -1,0 +1,8 @@
+# parts list for TC12-0-LTD
+# slot module  gates used  |  spare gates
+C17  M304   F1 J1 L1 P1                    | 
+C27  M115   J1                             | D1 N1 U1 H2 M2 S2 V1
+C28  M307   R1 K1 H2                       | 
+C30  M307   R1 K1 H2                       | 
+D18  M304   F1 J1 L1 P1                    | 
+D21  M111   S1                             | B1 D2 E1 H1 F2 K1 J2 M1 L2 P1 N2 R2 U1 T2 V2

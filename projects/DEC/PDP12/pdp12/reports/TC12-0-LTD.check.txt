@@ -1,0 +1,52 @@
+# check report for TC12-0-LTD rev H
+gates: 16   parts: 6   nets: 40
+
+ERRORS (0)
+
+WARNINGS (1)
+  net 'VCC': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (3)
+  line 20: 'LMU DIRECTION (0)L' -> 'LMU DIRECTION (1)H'
+  line 21: 'LMU DIRECTION (1)L' -> 'LMU DIRECTION (0)H'
+  line 22: 'LMU MOTION (1)L' -> 'LMU MOTION (0)H'
+
+NOTES FROM TRANSCRIPTION (3)
+  Delay settings (from the print's table): TTOK 48 us, ACIP 180 ms, XTLK 7 us, TAPE FAIL 300 ms, MARK CLOCK 7.5 us; see B-CS-M307-0-1 for the switch settings on M307 rev B and later.
+  The M307 timing contacts are drawn as straps under each one-shot; they are modelled as local nets joining the strapped contacts.
+  The M304 AUX contacts of C17 F1/J1/L1 are drawn to +5V H (placed as VCC); the D18 and C17 P1 AUX contacts are stubs.
+
+SIGNALS COMING FROM OTHER SHEETS (11)
+  LIP IN PROGRESS (1)H
+  LIP MTP SETUP 2 L
+  LMU DIRECTION (0)H
+  LMU DIRECTION (1)H
+  LMU MOTION (0)H
+  LTM SIMULATE TP0 L
+  LTMR MAINT (0)H
+  LTP8 SET 8 MTN L
+  LTT READ 0 L
+  LTT TP0 L
+  LTT TP3 L
+
+SIGNALS GENERATED HERE (19)
+  +3V C28R1 H
+  +3V C30R1 H
+  LTD ACIP H
+  LTD ACIP L
+  LTD MTN DLY 1 H
+  LTD MTN DLY 2 H
+  LTD MTN DLY 3 H
+  LTD MTN DLY 4 H
+  LTD MTN DLY 4 L
+  LTD NO TAPE H
+  LTD NO TAPE L
+  LTD TAPE FAIL DELAY H
+  LTD TAPE FAIL H
+  LTD TAPE FAIL L
+  LTD TTOK H
+  LTD TTOK L
+  LTD XTLK H
+  LTD XTLK L
+  VCC
+

@@ -1,0 +1,77 @@
+# check report for EM12-0-MCT rev C
+gates: 52   parts: 20   nets: 58
+
+ERRORS (0)
+
+WARNINGS (11)
+  net 'MCT B FIELD (0)H': 2 paralleled gates drive it (B10-S1, B10-L1) - same type, same inputs
+  net 'MCT B FIELD (1)H': 2 paralleled gates drive it (B10-V2, B10-J2) - same type, same inputs
+  net 'MCT MEM BEGIN L': 2 paralleled gates drive it (D21-K1, D21-P1) - same type, same inputs
+  net 'MCT STROBE L': wired-AND of 2 outputs (E14-T2, E15-T2)
+  net '-30V': name does not end in H or L
+  net 'MCT X R/W SOURCE': name does not end in H or L
+  net 'MCT Y R/W SOURCE': name does not end in H or L
+  net 'MCT X R/W RETURN': name does not end in H or L
+  net 'MCT Y R/W RETURN': name does not end in H or L
+  net '-6V': name does not end in H or L
+  net '-15V': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (5)
+  line 48: '-MXF EA 0 H' -> 'MXF EA 0 L'
+  line 48: '-MXF EA 1 H' -> 'MXF EA 1 L'
+  line 74: '-MCT POWER OK H' -> 'MCT POWER OK L'
+  line 96: '-MCT POWER CLEAR H' -> 'MCT POWER CLEAR L'
+  line 96: '-MCT SHUTDOWN H' -> 'MCT SHUTDOWN L'
+
+NOTES FROM TRANSCRIPTION (13)
+  E08 READ: D is printed "U1" (WRITE's 0 output); taken as J1, grounded like the other D inputs.
+  "+3V B10U1" is printed with L at the E08 set inputs and with H at the G228 inputs; it is one pull-up (B10 U1), named +3V B10U1 H.
+  MCT MEMORY SUPPLY +0 (the G624 J2/U2 node, pencil "-6V" on G826 FM2) is the -6V bus and -0 (G826 FV2, pencil "-30V") the -30V bus; the G805 busses its taps (pencil list FM2 +0 .. FV2 +6, EF2 -0 .. EN2 -6).
+  B01 is a G625 here but a G624 on MCS (bits 8-11 inhibit resistors). Placed as a G624 valued G625; one print is wrong.
+  UNREAD: the resistor-to-transistor pairing in the bundle between the G624s and the G228s is too dense to read with confidence. Connected only where clear (A01 U-F2 -> C01 L2, B02 U-F2 -> C01 E1, A01 D2 -> X R/W SOURCE); C01 U2/M1, D01 L2/E1/U2/M1, A03 F2 and the second B02 U2-F2 are left unconnected.
+  A01 D2 is printed twice ("-15 -> D2" to both the X and Y source nodes), which would tie the nodes together; only the X source connection is made. The -15 resistors to the return nodes are taken as A03 D2 (X) and B01 D2 (Y).
+  The G826 FK2 line and the pencilled 5K / 100 uF / 5.5 ohm parts in the regulator area are not transcribed; G805 EV2 transistor taken as AV2, fed from G826 FJ2.
+  Pencilled notes ("inhibit connector in stack", "see III p8-1 -6V?", DEC part numbers on E15) are not transcribed.
+  ERC pass: printed "MXF EA2 H" -> MXF EA 2 H (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).
+  B10 S1/L1 (MCT B FIELD (0)H) and B10 V2/J2 (MCT B FIELD (1)H) are paralleled pairs, as are D21 K1/P1 (MCT MEM BEGIN L): two gates with the same inputs driving one line, for drive. Eagle ERC reports them as multiple drivers; expected (owner).
+  The contact "E2 - MCT NEG CLAMP H" sits on the G805 (EF01) box, not B01: it is G805 AE2, one of the bussed A[EFHJKLMN]2 taps (the -0..-6 bus, our -30V; user confirmed the G805 busses them). So MCT NEG CLAMP H is the -30V net (2026-12-13).
+  B01 E (G625 capacitor) hangs from the J2 node (-6V) to ground, like B02 E: H2 -6V, E2 GND (2026-12-13; was E2 = NEG CLAMP, H2 open).
+  The G805 (AE2 -30V, BM2 -6V, BC2 GND) and G826 (BM2 -6V, BV2 -30V) supply contacts are dec-m supply pins and are wired explicitly (2026-12-13).
+
+SIGNALS COMING FROM OTHER SHEETS (7)
+  CPTP START MEMORY H
+  CST IO PRESET L
+  MCT POWER CLEAR L
+  MCT POWER OK L
+  MXF EA 0 L
+  MXF EA 1 L
+  MXF EA 2 H
+
+SIGNALS GENERATED HERE (26)
+  +3V B10U1 H
+  +3V B10V1 H
+  -15V
+  -30V
+  -6V
+  MCT B FIELD (0)H
+  MCT B FIELD (1)H
+  MCT B INHIBIT H
+  MCT B MEM ENABLE H
+  MCT FIELD (0)H
+  MCT FIELD (1)H
+  MCT MEM BEGIN L
+  MCT MEM DONE L
+  MCT MEM FINISH H
+  MCT PWR STOP L
+  MCT READ (1)H
+  MCT SHUTDOWN L
+  MCT STROBE FIELD 0 H
+  MCT STROBE FIELD 1 H
+  MCT STROBE L
+  MCT WRITE (1)H
+  MCT X R/W RETURN
+  MCT X R/W SOURCE
+  MCT Y R/W RETURN
+  MCT Y R/W SOURCE
+  PWF STOP OK H
+

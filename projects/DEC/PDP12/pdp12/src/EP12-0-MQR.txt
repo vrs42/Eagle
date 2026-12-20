@@ -1,0 +1,30 @@
+# Transcription of D-BS-EP12-0-MQR rev B  "MUL QUOTIENT"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 65
+# Uses dec-m M212 (checked against the module schematic).
+
+SHEET EP12-0-MQR B "MUL QUOTIENT"
+SCALE 1.2
+
+PART K23 M617
+PART K24 M212
+PART K25 M212
+
+GATE K24 D1 @1050,470 P2="PRA AC 00 (0)H" L2="PRA AC 00 (1)H" D1="MQR MQ 00 (1)H" D2="MQR MQ 00 (0)H" U2="RCS EN -AC TO MQ H" L1="RCS EN MQ SH RIGHT H" N1="RCS EN AC TO MQ H" P1="RCS EN MQ SH LEFT H" C1="RCL LOAD MQ H" B1="+3V K23U1 H" M1="PRF ADDER 11 H"
+GATE K24 F1 @1050,1015 R1="PRA AC 01 (0)H" M2="PRA AC 01 (1)H" F1="MQR MQ 01 (1)H" E1="MQR MQ 01 (0)H"
+GATE K24 H2 @1050,1560 S1="PRB AC 02 (0)H" N2="PRB AC 02 (1)H" H2="MQR MQ 02 (1)H" E2="MQR MQ 02 (0)H"
+GATE K24 H1 @1050,2105 U1="PRB AC 03 (0)H" R2="PRB AC 03 (1)H" H1="MQR MQ 03 (1)H" F2="MQR MQ 03 (0)H"
+GATE K24 K2 @2550,470 A1="PRC AC 04 (0)H" V1="PRC AC 04 (1)H" K2="MQR MQ 04 (1)H" J2="MQR MQ 04 (0)H"
+GATE K24 K1 @2550,1015 T2="PRC AC 05 (0)H" V2="PRC AC 05 (1)H" K1="MQR MQ 05 (1)H" J1="MQR MQ 05 (0)H" S2="MQR MQ 06 (1)H"
+GATE K25 D1 @2550,1560 P2="PRD AC 06 (0)H" L2="PRD AC 06 (1)H" D1="MQR MQ 06 (1)H" D2="MQR MQ 06 (0)H" U2="RCS EN -AC TO MQ H" L1="RCS EN MQ SH RIGHT H" N1="RCS EN AC TO MQ H" P1="RCS EN MQ SH LEFT H" C1="RCL LOAD MQ H" B1="+3V K23V1 H" M1="MQR MQ 05 (1)H"
+GATE K25 F1 @2550,2105 R1="PRD AC 07 (0)H" M2="PRD AC 07 (1)H" F1="MQR MQ 07 (1)H" E1="MQR MQ 07 (0)H"
+GATE K25 H2 @4100,470 S1="PRE AC 08 (0)H" N2="PRE AC 08 (1)H" H2="MQR MQ 08 (1)H" E2="MQR MQ 08 (0)H"
+GATE K25 H1 @4100,1015 U1="PRE AC 09 (0)H" R2="PRE AC 09 (1)H" H1="MQR MQ 09 (1)H" F2="MQR MQ 09 (0)H"
+GATE K25 K2 @4100,1560 A1="PRF AC 10 (0)H" V1="PRF AC 10 (1)H" K2="MQR MQ 10 (1)H" J2="MQR MQ 10 (0)H"
+GATE K25 K1 @4100,2105 T2="PRF AC 11 (0)H" V2="PRF AC 11 (1)H" K1="MQR MQ 11 (1)H" J1="MQR MQ 11 (0)H" S2="EAEC MQ 11 INSERT H"
+GATE K23 U1 @1500,2350 U1="+3V K23U1 H"
+GATE K23 V1 @4500,2350 V1="+3V K23V1 H"
+
+NOTE Each MQ bit is one M212 position: a 4-way AND-OR (EN -AC TO MQ * AC(0), SH RIGHT * left neighbour, EN AC TO MQ * AC(1), SH LEFT * right neighbour) into a D flip-flop clocked by RCL LOAD MQ H.
+NOTE The selects (U2 L1 N1 P1), clock C1 and clear B1 are drawn on every bit; here they are on each module's bit-0 gate (D1). Interior shift inputs are labelled on the print with the neighbouring bit's output pin and are internal to the M212.
+NOTE MQ 00 AC(0) input is printed "F2"; F2 is MQ 03's 0 output, and the same position on K25 (MQ 06) is P2. Transcribed as P2.
+NOTE MQ 05 left-shift input S2 is MQR MQ 06 (1)H (K25 D1) and MQ 06 right-shift input M1 is MQR MQ 05 (1)H (K24 K1): the two M212s are chained on the backplane.

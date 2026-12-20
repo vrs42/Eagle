@@ -1,0 +1,14 @@
+# erc of merge/PDP12-master.sch: 122 sheets, 3637 nets, 3973 placed gates
+
+MULTIPLE DRIVERS (0) (4 more approved)
+
+ONLY INPUT PINS (0) (1 more approved)
+
+UNCONNECTED INPUTS (0) (26 more approved)
+
+PULL-UP NETS WHOSE PULL-UP GATE IS NOT PLACED (0)
+
+ONLY ONE PIN (1) (266 more approved)
+  IO1_IOT_SET_LEV_H: P08.OUT(out,s87)
+
+NO OUTPUT USED (0) (5 more accepted in unused-ok.txt)

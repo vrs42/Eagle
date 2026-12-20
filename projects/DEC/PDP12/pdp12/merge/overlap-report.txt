@@ -1,0 +1,4 @@
+EP12-0-CST:   label 'PWF RESTART L' at KL32-AR2 overlaps a gate body
+EP12-0-CST:   label 'CST MFTP1 H' at KL32-AE2 overlaps a gate body
+EP12-0-CST:   label 'CST MFTS0 H' at KL32-AM2 overlaps a gate body
+EP12-0-CST:   label 'CST MFTP0 H' at KL32-AT2 overlaps a gate body

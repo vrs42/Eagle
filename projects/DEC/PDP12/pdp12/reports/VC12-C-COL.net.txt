@@ -1,0 +1,18 @@
+# netlist for VC12-C-COL rev A COLOR SCOPE CONTROL
+# net : slot-pin(direction) ...
+COL BUSY+TP5 H : D36-H1(out)
+COL DSC BUSY H : D36-L1(out)
+COL RED (0)H : D36-E1(out)
+COL RED DELAY : D36-V1(out)
+COL RED L : D36-B1(out)
+CPTP TP5 H : D36-F1(in)
+DSC BUSY L : D36-M1(in)
+DSY CHAN (0)H : D36-U2(in) D36-V2(in) D36-U1(in)
+GND : D36-S1(in)
+INS N EQ 06 H : D36-R2(in)
+INS N EQ 07 H : D36-K1(in)
+IOC IO PRESET L : D36-P1(in)
+PRE AC 08 (1)H : D36-P2(in)
+PRE AC 09 (1)H : D36-R1(in)
+RCL LOAD MSC 4 H : D36-N1(in)
+SKL I SENSE L : D36-J1(oc)

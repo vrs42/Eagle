@@ -1,0 +1,3 @@
+# parts list for KE12-0-EAED
+# slot module  gates used  |  spare gates
+K27  M906   B1 D1 E1 H1 J1 L1 V2 P1 S1 D2 E2 H2 K2 M2 P2 N2 R2 F1 K1 N1 R1 F2 J2 | 

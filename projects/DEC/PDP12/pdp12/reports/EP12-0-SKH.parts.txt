@@ -1,0 +1,18 @@
+# parts list for EP12-0-SKH
+# slot module  gates used  |  spare gates
+H22  M115   D1                             | J1 N1 U1 H2 M2 S2 V1
+H30  M117   E1 L1                          | S1 J2 P2 V2
+H31  M115   V1                             | D1 J1 N1 U1 H2 M2 S2
+H32  M112   K2 N2                          | C1 F1 F2 K1 N1 S1 S2 V2
+H33  M121   L1 S1                          | E1 J2 P2 V2
+J27  M160   V2                             | R1 T2
+J29  M216   E1 H2                          | P2 S1 V2 L1
+J30  M115   D1 J1                          | N1 U1 H2 M2 S2 V1
+J31  M113   F1 F2                          | C1 K1 K2 N1 N2 S1 S2 V2
+J32  M119   V2                             | J2 P2
+K31  M160   T2                             | V2 R1
+K33  M113   K2 N2 S1 S2 U1                 | C1 F1 F2 K1 N1 V2
+K34  M111   S1 P1 R2                       | B1 D2 E1 H1 F2 K1 J2 M1 L2 N2 U1 T2 V2
+K35  M115   S2                             | D1 J1 N1 U1 H2 M2 V1
+K37  M160   T2                             | V2 R1
+P02  M905   R1                             | 

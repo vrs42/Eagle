@@ -1,0 +1,79 @@
+# check report for EP12-0-IOB rev F
+gates: 34   parts: 12   nets: 59
+
+ERRORS (0)
+
+WARNINGS (3)
+  net 'IOB M19 J2 TIE': name does not end in H or L
+  net 'IOB M19 P2 TIE': name does not end in H or L
+  net 'IOB M19 V2 TIE': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 29: 'PWF PWR LOW (1)L' -> 'PWF PWR LOW (0)H'
+
+NOTES FROM TRANSCRIPTION (6)
+  M21 (M623 bus drivers) outputs U2 and V2 are open-collector and wired together onto INT SKIP BUS L, which feeds M19 B1. T2 (common input) is grounded.
+  M19 (M516) spare inputs E2/F2/H2, L2/M2/N2 and S2/T2/U2 are each tied together in a box with no other connection; transcribed as a local tie net per gate (the second input's internal pull-up holds the tie high). Print note: the first M516 input is clamped at ground and +3V with 220 ohms to +5V, the second is effectively a 500-ohm load to +3.3V - both serve collector-ORed bus inputs; the third and fourth are standard TTL inputs.
+  M40 H1 (from L24) drives M19 K1; "INT INT RQST BUS L" on M19 H1 is the bus made by P07 S2.
+  Print note: all signals prefixed "EXT", and IOB DATA IN, IOB CA INCREMENT and the IOB XL signals, come from the external IO bus; cable connections are on drawing ICB. The M906 L17/L18 terminators sit on those lines.
+  L24 K1 is printed PCL INT REQ L; spelled as the driver (XY12-0-PCL, M704 BF2) prints it, PCL INT RQST BUS L.
+  P07 R1 is printed "CLIO INT REQ L"; the driver spelling CLIO INT RQST L (KW12-0-CLIO, M623 D26 U2) is used.
+
+SIGNALS COMING FROM OTHER SHEETS (24)
+  CLIO INT RQST L
+  DTTI SKIP TO BUS L
+  DTTI TT AC CLEAR L
+  DTTI TT INT L
+  EXT AC CLEAR BUS L
+  EXT EXT DATA ADD 00 L
+  EXT EXT DATA ADD 01 L
+  EXT EXT DATA ADD 02 L
+  EXT INT RQST BUS L
+  EXT SKIP BUS L
+  INT AC CLEAR BUS L
+  IOB M19 J2 TIE
+  IOB M19 P2 TIE
+  IOB M19 V2 TIE
+  LIP TAPE INTERRUPT L
+  LIP TAPE SKIP L
+  MUX KF12 BRK REQ L
+  PCL INT RQST BUS L
+  PWF PWR LOW (0)H
+  PWF PWR SKIP L
+  TSS INT RQST L
+  TTI TT AC CLEAR L
+  TTO TT INT REQ L
+  TTO TT SKIP L
+
+SIGNALS GENERATED HERE (30)
+  EXT 3 CYCLE L
+  EXT BREAK RQST L
+  EXT INCREMENT MB L
+  INT INT RQST BUS L
+  INT SKIP BUS L
+  IOB 3 CYCLE H
+  IOB AC CLEAR H
+  IOB AC CLEAR L
+  IOB BREAK REQ H
+  IOB CA INCREMENT H
+  IOB DATA IN H
+  IOB DATA IN L
+  IOB EXT DA 00 H
+  IOB EXT DA 01 H
+  IOB EXT DA 02 H
+  IOB INCREMENT MB H
+  IOB INT REQ H
+  IOB IO SKIP H
+  IOB XL 00 H
+  IOB XL 01 H
+  IOB XL 02 H
+  IOB XL 03 H
+  IOB XL 04 H
+  IOB XL 05 H
+  IOB XL 06 H
+  IOB XL 07 H
+  IOB XL 10 H
+  IOB XL 11 H
+  IOB XL 12 H
+  IOB XL 13 H
+

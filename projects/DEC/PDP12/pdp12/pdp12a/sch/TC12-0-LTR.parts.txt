@@ -1,0 +1,14 @@
+# parts list for TC12-0-LTR
+# slot module  gates used  |  spare gates
+TU55-AB02 W032   AF AJ AH AN AR AP BD AU AV BJ BF BH BP BM BN | 
+EF06 W032   AF AJ AH AN AR AP BD AU AV BJ BF BH BP BM BN | 
+F04  G882   U2 J2                          | 
+F05  G882   U2 J2                          | 
+F07  G882   U2 J2                          | 
+F08  G882   U2 J2                          | 
+F09  G882   U2 J2                          | 
+F12  R107   D F J L N                      | 
+F13  W512   F J N R T D L V                | 
+F16  W603   D2 F2 J2 L2 N2                 | T2 R2
+N37  G916   H2 F2                          | D2 E2
+AB22 M222   BU2                            | M

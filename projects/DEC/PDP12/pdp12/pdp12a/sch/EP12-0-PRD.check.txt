@@ -1,0 +1,83 @@
+# check report for EP12-0-PRD rev C
+gates: 13   parts: 1   nets: 61
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 11: '-PRC ADDER 05 H' -> 'PRC ADDER 05 L'
+  line 12: '-PRE ADDER 08 H' -> 'PRE ADDER 08 L'
+
+NOTES FROM TRANSCRIPTION (5)
+  The M221 (H18/J18) is drawn with its internals: the source-select, function-select, adder, shift-mux, flip-flop, carry-OK and AC=MB logic. Only lettered pins are module pins; unlettered gate inputs are internal.
+  Pins shared by both bits (JL2 HV1 HK1 HD2 HJ1, JD1 HT2 JH1 HS2 JE1, HE1 HJ2 HF1 HC1, flop clocks JF2 JA1 JC1 HU2) are drawn on both bits on the print; here they are on the bit-06 gates only.
+  HP2 and JH2 (function-select outputs) feed the adders internally and are left unconnected outside.
+  Bit 06 MA-enable gate has its internal input printed "PRD MA 05(1)H" (should be PRD MA 06); internal, not a pin.
+  ERC pass: printed "RCC EN-AC H" -> RCC EN -AC H (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).
+
+SIGNALS COMING FROM OTHER SHEETS (37)
+  CSI LSW 06 H
+  CSI LSW 07 H
+  CSI RSW 06 H
+  CSI RSW 07 H
+  IOA DATA ADD 06 H
+  IOA DATA ADD 07 H
+  MCS MEM 06 H
+  MCS MEM 07 H
+  MQR MQ 06 (1)H
+  MQR MQ 07 (1)H
+  PMB BMSC 06 H
+  PMB BMSC 07 H
+  PMB TMSC 06 H
+  PMB TMSC 07 H
+  PRC ADDER 05 L
+  PRE ADDER 08 L
+  PRE CARRY 08 L
+  RCA EN AC 6-11 H
+  RCA SET AC H
+  RCB EN MA 5-11 H
+  RCB EN MB 5-11 H
+  RCB EN MEM 6-11 H
+  RCC EN -AC H
+  RCC EN BCL H
+  RCC EN BSE H
+  RCC EN LSW H
+  RCC EN MQ H
+  RCC EN PC 2-11 H
+  RCD EN DATA ADD H
+  RCD EN RSW 6-11 H
+  RCL LOAD AC H
+  RCL LOAD MA H
+  RCL LOAD MB H
+  RCL LOAD PC H
+  RCS EN NO SHIFT H
+  RCS EN SHIFT LEFT H
+  RCS EN SHIFT RIGHT H
+
+SIGNALS GENERATED HERE (24)
+  PRD AC 06 (0)H
+  PRD AC 06 (1)H
+  PRD AC 07 (0)H
+  PRD AC 07 (1)H
+  PRD AC-EQ MB 6-7 L
+  PRD ADDER 06 L
+  PRD ADDER 07 L
+  PRD ADDRESS MATCH 6-7 H
+  PRD CARRY 06 L
+  PRD CARRY OK 6-7 L
+  PRD MA 06 (0)H
+  PRD MA 06 (1)H
+  PRD MA 07 (0)H
+  PRD MA 07 (1)H
+  PRD MB 06 (0)H
+  PRD MB 06 (1)H
+  PRD MB 07 (0)H
+  PRD MB 07 (1)H
+  PRD PARTIAL SUM 06 L
+  PRD PARTIAL SUM 07 L
+  PRD PC 06 (0)H
+  PRD PC 07 (0)H
+  PRD REG BUS 06 H
+  PRD REG BUS 07 H
+

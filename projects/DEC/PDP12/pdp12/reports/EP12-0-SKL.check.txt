@@ -1,0 +1,92 @@
+# check report for EP12-0-SKL rev C
+gates: 14   parts: 8   nets: 68
+
+ERRORS (0)
+
+WARNINGS (2)
+  net 'SKL I SENSE L': wired-AND of 4 outputs (K38-K1, K38-A1, K38-B1, K40-K1)
+  net 'SKL X SENSE L': wired-AND of 4 outputs (K40-B1, K40-A1, K39-B1, K39-A1)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (3)
+  line 16: '-SKL ACL EQ MBL H' -> 'SKL ACL EQ MBL L'
+  line 16: '-SKL ACR EQ MBR H' -> 'SKL ACR EQ MBR L'
+  line 18: '-CYI CARRY OK L' -> 'CYI CARRY OK H'
+
+NOTES FROM TRANSCRIPTION (5)
+  M141 AND-NOR outputs (K38 K1/A1/B1, K40 K1) are wire-ANDed onto SKL I SENSE L, and K40 B1/A1, K39 B1/A1 onto SKL X SENSE L; each is drawn with a pull-up resistor whose source is not shown.
+  K40 L2 and M2 are both printed "INS N EQ 16 H" - one is probably a misprint.
+  K31 C1/D1 are bracketed to "-SKL ACL EQ MBL H".
+  K38 R1 "INS N EQ 10 H" is starred: pencil note "for 06 & 07 see M12-C-002" (partly legible).
+  K33 J1 is printed "-CYI CARRY OK L".
+
+SIGNALS COMING FROM OTHER SHEETS (60)
+  CSI SNS 00 H
+  CSI SNS 01 H
+  CSI SNS 02 H
+  CSI SNS 03 H
+  CSI SNS 04 H
+  CSI SNS 05 H
+  CYI CARRY OK H
+  FLE FLOW (1)H
+  FLK LINK (0)H
+  INS N EQ 00 H
+  INS N EQ 01 H
+  INS N EQ 02 H
+  INS N EQ 03 H
+  INS N EQ 04 H
+  INS N EQ 05 H
+  INS N EQ 06 H
+  INS N EQ 07 H
+  INS N EQ 10 H
+  INS N EQ 11 H
+  INS N EQ 12 H
+  INS N EQ 13 H
+  INS N EQ 14 H
+  INS N EQ 15 H
+  INS N EQ 16 H
+  INS N EQ 17 H
+  INS SAE H
+  INS SHD H
+  INS SRO H
+  INS XSK H
+  IOB XL 00 H
+  IOB XL 01 H
+  IOB XL 02 H
+  IOB XL 03 H
+  IOB XL 04 H
+  IOB XL 05 H
+  IOB XL 06 H
+  IOB XL 07 H
+  IOB XL 10 H
+  IOB XL 11 H
+  IOB XL 12 H
+  IOB XL 13 H
+  LIP PROGRESS (0)H
+  LIP TAPE WORD (1)H
+  LPT8 BLOCK (1)H
+  LPT8 WORD H
+  LWN IM H
+  MQR MQ 11 (0)H
+  PRA AC 00 (0)H
+  PRA AC EQ MB 0-1 H
+  PRA CARRY 02 H
+  PRA MB 00 (0)H
+  PRB AC EQ MB 2-3 H
+  PRC AC EQ MB 4-5 H
+  PRD AC EQ MB 6-7 H
+  PRE AC EQ MB 8-9 H
+  PRF AC EQ MB 10-11 H
+  SKH AC EQ 0 L
+  SKH H (0)H
+  SKH H (1)H
+  TTI KEYBOARD FLAG (1)H
+
+SIGNALS GENERATED HERE (7)
+  SKL AC EQ MB H
+  SKL ACL EQ MBL L
+  SKL ACR EQ MBR L
+  SKL I SENSE L
+  SKL LINC EX SKIP H
+  SKL LINC EX SKIP L
+  SKL X SENSE L
+

@@ -1,0 +1,20 @@
+# Transcription of D-BS-KW12-0-CLKB  "CLKB CLOCK & BUFFER 06-11"  (KW12 real-time clock)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 219
+
+SHEET KW12-0-CLKB - "CLKB CLOCK & BUFFER 06-11"
+SCALE 1.2
+
+PART E04 M217
+PART E07 M217
+
+GATE E04 C @800,900  F1="PRD AC 06 (1)H" P2="CLKB CNT 06 (1)H" R2="CLKB CNT 06 (0)H" M2="CLKB BUF 06 (1)H" P1="CLKB BUF 06 (0)H" L1="INT IO BUS 06 L"
+GATE E04 D @2300,900  H1="PRD AC 07 (1)H" T2="CLKB CNT 07 (1)H" U2="CLKB CNT 07 (0)H" R1="CLKB BUF 07 (1)H" S1="CLKB BUF 07 (0)H" N1="INT IO BUS 07 L" V1="CLKB CNT 08 (0)H"
+GATE E07 A @3800,900  D2="PRE AC 08 (1)H" B1="CLKB CNT 08 (1)H" C1="CLKB CNT 08 (0)H" J2="CLKB BUF 08 (1)H" H2="CLKB BUF 08 (0)H" K2="INT IO BUS 08 L"
+GATE E07 B @800,1800  D1="PRE AC 09 (1)H" F2="CLKB CNT 09 (1)H" E2="CLKB CNT 09 (0)H" K1="CLKB BUF 09 (1)H" A1="CLKB BUF 09 (0)H" J1="INT IO BUS 09 L"
+GATE E07 C @2300,1800  F1="PRF AC 10 (1)H" P2="CLKB CNT 10 (1)H" R2="CLKB CNT 10 (0)H" M2="CLKB BUF 10 (1)H" P1="CLKB BUF 10 (0)H" L1="INT IO BUS 10 L"
+GATE E07 D @3800,1800  H1="PRF AC 11 (1)H" T2="CLKB CNT 11 (1)H" U2="CLKB CNT 11 (0)H" R1="CLKB BUF 11 (1)H" S1="CLKB BUF 11 (0)H" N1="INT IO BUS 11 L" V1="CLR COUNT (0)H"
+
+GATE E07 CTL @2500,2650  V2="CLC CLR CNT L" L2="CLR LOAD CNT H" N2="CLC CNT TO BUF H" S2="CLC CLR BUF L" E1="CLC AC TO BUF H" M1="CLC BUF TO AC H"
+
+NOTE M217 has no module print; each bit (counter flop, buffer flop, AC load gate, bus gate) is placed as a provisional M217 section A-D, and the shared clear/load/strobe contacts as section CTL. The counter ripples from bit D (clock V1) to bit A inside the module; between modules V1 takes the next lower-order module's bit-A CNT (0) output (C1).
+NOTE The print gives no revision. The E04 control contacts (also drawn here) are placed on KW12-0-CLKA.

@@ -1,0 +1,15 @@
+# parts list for EP12-0-PRG
+# slot module  gates used  |  spare gates
+P03  M133   F1                             | C1 F2 K1 K2 N1 N2 S1 S2 V2
+P06  M135   V1                             | D1 J1 N1 U1 H2 M2 S2
+P08  M611   T2                             | B1 E1 H1 K1 M1 S1 F2 J2 L2
+P28  M906   B1 D1                          | 
+P30  M133   V2                             | C1 F1 F2 K1 K2 N1 N2 S1 S2
+P32  M133   N1 S2 K1 N2 V2 K2 S1           | C1 F1 F2
+P33  M133   N2 C1 F1 F2 K1 K2              | N1 S1 S2 V2
+P34  M611   S1 B1 J2 F2 H1 M1 K1 L2        | E1 T2
+R02  M627   L1 E1                          | S1 J2 P2 V2
+R29  M112   K2                             | C1 F1 F2 K1 N1 N2 S1 S2 V2
+R30  M133   N1                             | C1 F1 F2 K1 K2 N2 S1 S2 V2
+R32  M611   E1                             | B1 H1 K1 M1 S1 F2 J2 L2 T2
+R40  M135   V1 S2                          | D1 J1 N1 U1 H2 M2

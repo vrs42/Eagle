@@ -1,0 +1,57 @@
+# check report for TC12-0-LCXF rev A
+gates: 24   parts: 6   nets: 49
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  The E22 J2 output is printed LCXF EN AC TO TF H; its three loads (E23 B1, E1, E2) are printed LCX EN AC TO TF H. Transcribed as one net under the driver spelling, LCXF EN AC TO TF H.
+  C22 (an M119, see LIN) supplies the +3V C22V1/C22U1 H pull-ups first used here.
+  The TF/TIF/TDF outputs are unlabeled on the print; they are named after the flops.
+  E22 J2 inputs are printed -LRE EN DF L and -LRE EN IF L; taken as LRE EN TDF H and LRE EN TIF H (LRE A26 F1/K1), as used by E22 E1/L1/S1.
+
+SIGNALS COMING FROM OTHER SHEETS (16)
+  LCX EX ADD FORMAT (0)H
+  LCX LOAD EXT OP REG L
+  LIP MTP SETUP 2 H
+  LRE EN TDF H
+  LRE EN TIF H
+  LRL (BM*SEARCH)H
+  LTT TP4 H
+  MXR DF 00 (1)H
+  MXR DF 01 (1)H
+  MXR DF 02 (1)H
+  MXR IF 00 (1)H
+  MXR IF 01 (1)H
+  MXR IF 02 (1)H
+  PRA AC 00 (1)H
+  PRA AC 01 (1)H
+  PRB AC 02 (1)H
+
+SIGNALS GENERATED HERE (22)
+  +3V C22U1 H
+  +3V C22V1 H
+  +3V E22V1 H
+  LCXF EN AC TO TF H
+  LCXF TDF 00 (0)H
+  LCXF TDF 00 (1)H
+  LCXF TDF 01 (0)H
+  LCXF TDF 01 (1)H
+  LCXF TDF 02 (0)H
+  LCXF TDF 02 (1)H
+  LCXF TF 00 (0)H
+  LCXF TF 00 (1)H
+  LCXF TF 01 (0)H
+  LCXF TF 01 (1)H
+  LCXF TF 02 (0)H
+  LCXF TF 02 (1)H
+  LCXF TIF 00 (0)H
+  LCXF TIF 00 (1)H
+  LCXF TIF 01 (0)H
+  LCXF TIF 01 (1)H
+  LCXF TIF 02 (0)H
+  LCXF TIF 02 (1)H
+

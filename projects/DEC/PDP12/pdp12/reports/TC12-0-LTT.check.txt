@@ -1,0 +1,51 @@
+# check report for TC12-0-LTT rev C
+gates: 20   parts: 8   nets: 39
+
+ERRORS (0)
+
+WARNINGS (1)
+  net 'VCC': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (5)
+  line 19: '-LTD XTLK H' -> 'LTD XTLK L'
+  line 24: '-LTR T READ L' -> 'LTR T READ H'
+  line 24: '-LTP8 TAPE SEL L' -> 'LTP8 TAPE SEL H'
+  line 25: 'LTP8 TAPE (1)L' -> 'LTP8 TAPE (0)H'
+  line 44: '-LTS TIMING OK L' -> 'LTS TIMING OK H'
+
+NOTES FROM TRANSCRIPTION (3)
+  The M304 AUX contacts drawn to +5V H are placed as VCC; those drawn as stubs are NC. B30 R2/S2 (M602 pulse-width contacts) are stubs.
+  TP0 and TP3 are ORed in the M304 trigger inputs from the read path (E19 E1 / B25 V2, gated by mark and crosstalk) and from the maintenance IOTs (LTM SIMULATE TP0/TP3 L on S1 / R1).
+  The T-channel read edge (D16 N2) fires C18 F1 directly and C18 J1 through the D21 R2 inverter, giving LTT READ 0 L and the read-1 path.
+
+SIGNALS COMING FROM OTHER SHEETS (13)
+  LCX MARK (1)H
+  LIP MTP SETUP L
+  LIP TAPE PRESET L
+  LTD XTLK L
+  LTM SIMULATE TP0 L
+  LTM SIMULATE TP3 L
+  LTP8 TAPE (0)H
+  LTP8 TAPE SEL H
+  LTR T READ H
+  LTS TC 00 (0)H
+  LTS TC 00 (1)H
+  LTS TIMING OK H
+  LTS TIMING OK L
+
+SIGNALS GENERATED HERE (14)
+  LTT CLOSE WINDOW L
+  LTT READ 0 L
+  LTT T READ L
+  LTT TP0 H
+  LTT TP0 L
+  LTT TP1 H
+  LTT TP1 L
+  LTT TP2 H
+  LTT TP2 L
+  LTT TP3 H
+  LTT TP3 L
+  LTT TP4 H
+  LTT TP4 L
+  VCC
+

@@ -1,0 +1,59 @@
+# check report for EP12-0-TTO rev -
+gates: 7   parts: 4   nets: 36
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (3)
+  line 14: '-TTO CLOCK H' -> 'TTO CLOCK L'
+  line 18: 'TTI KEYBOARD FLAG (1)L' -> 'TTI KEYBOARD FLAG (0)H'
+  line 18: 'TTO TPR FLG (1)L' -> 'TTO TPR FLG (0)H'
+
+NOTES FROM TRANSCRIPTION (8)
+  The transmitter is one M707 drawn gate by gate; only lettered pins are module pins. All 39 signal pins of dec-m's M707 appear on this print.
+  Backplane loops shown by labels: MK2 (TTO ENB 1 output) into MK1 (TTO ENB (1)H input of the stop logic); NN1 (OUT STOP 2 0 output) into NN2; ML1 (TTO ENB 0 output) taken as the MH1 input of the TTO = 0 gate (line drawn, label not printed).
+  NP2 (FREQ DIV clock) is printed "-TTO CLOCK H" (renamed TTO CLOCK L, which the M452 drives on K2).
+  The seventh input of the select gate is NJ1, printed "+3V NJ1 H". MR1 (the select-gate OR input pair) and the 1/0 test outputs MJ1, MD2, MD1, NR2, NP1, NK2 have no outside connection.
+  W076 N02: "TTO MAGNET DRIVER H" is drawn between H2 and J2 (pencilled 6 and 7); dec-m's W076 has H but no J, so H2 is used. Pencilled notes mark the M707 MV2 output as a PNP open-collector driver.
+  M08 F1 output is "TTO TT INT L"; another sheet uses "TTO TT INT L". M452 J2 and P2 are joined (880 Hz clock).
+  No revision letter is printed in the title block.
+  ERC pass: printed "TTO TT INT REQ L" -> TTO TT INT L (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).
+
+SIGNALS COMING FROM OTHER SHEETS (23)
+  +3V M08U1 H
+  IOC IO PRESET H
+  IOC IOP 1 H
+  IOC IOP 2 H
+  IOC IOP 4 H
+  PRB MB 03 (0)H
+  PRC AC 04 (1)H
+  PRC AC 05 (1)H
+  PRC MB 04 (0)H
+  PRC MB 05 (0)H
+  PRD AC 06 (1)H
+  PRD AC 07 (1)H
+  PRD MB 06 (1)H
+  PRD MB 07 (0)H
+  PRE AC 08 (1)H
+  PRE AC 09 (1)H
+  PRE MB 08 (0)H
+  PRF AC 10 (1)H
+  PRF AC 11 (1)H
+  RCA EN TT INT (0)H
+  TTI KEYBOARD FLAG (0)H
+  TTI SKIP L
+  TTO TPR FLG (0)H
+
+SIGNALS GENERATED HERE (10)
+  +3V NJ1 H
+  TTO CLOCK L
+  TTO ENB (0)H
+  TTO ENB (1)H
+  TTO MAGNET DRIVER H
+  TTO OUT STOP 2 (0)H
+  TTO SKIP L
+  TTO TT INT L
+  TTO TT SKIP L
+  TTO TTI CLOCK H
+

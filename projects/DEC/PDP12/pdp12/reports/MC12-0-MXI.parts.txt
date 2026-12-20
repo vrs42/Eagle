@@ -1,0 +1,9 @@
+# parts list for MC12-0-MXI
+# slot module  gates used  |  spare gates
+A14  G624   P R S T E                      | 
+A15  G624   P R S T E                      | 
+B15  G624   P R S T E                      | 
+A13  G228   H2 F1 R2 N1 G$1                | 
+B13  G228   H2 F1 R2 N1 G$1                | 
+B14  G228   H2 F1 R2 N1 G$1                | 
+AB12 W025   AC AD AE AF AH AJ AK AL AM AN AP AR BC BD BE BF BH BJ BK BL BM BN BP BR | 

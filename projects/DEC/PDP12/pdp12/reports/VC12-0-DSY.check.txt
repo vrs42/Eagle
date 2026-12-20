@@ -1,0 +1,57 @@
+# check report for VC12-0-DSY rev B
+gates: 1   parts: 1   nets: 31
+
+ERRORS (0)
+
+WARNINGS (3)
+  net '+15V HQ': name does not end in H or L
+  net '-15V HQ': name does not end in H or L
+  net 'HQ GND 36': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (5)
+  line 10: 'PRD AC 07 (1)L' -> 'PRD AC 07 (0)H'
+  line 10: 'PRE AC 08 (1)L' -> 'PRE AC 08 (0)H'
+  line 10: 'PRE AC 09 (1)L' -> 'PRE AC 09 (0)H'
+  line 10: 'PRF AC 10 (1)L' -> 'PRF AC 10 (0)H'
+  line 10: 'PRF AC 11 (1)L' -> 'PRF AC 11 (0)H'
+
+NOTES FROM TRANSCRIPTION (3)
+  A615 (E/F36) is placed as one provisional block (see VC12-0-DSX). Here bits 7 and 8 are driven into the ladder by the DSC (DSC 7 L, DSC 8 L on EP2/ER2); their own 0 outputs ET2/FF1 are unused.
+  The CHAN flop (FS2/FT2/FV2) is not used on this print; the VC12-C colour option (VC12-C-COL) drives it (D = COL RED (0)H, C = COL BUSY+TP5 H) and takes its 0 output, named DSY CHAN (0)H here. Those three contacts are placed on this sheet so the A615 gate appears once.
+  +3V is drawn without a source; +3V B35U1 H (VC12-0-DSI) is used. V3 D is PRB AC 03 (0)H, as printed (the other bits use (1)).
+
+SIGNALS COMING FROM OTHER SHEETS (23)
+  +15V HQ
+  +3V B35U1 H
+  -15V HQ
+  COL BUSY+TP5 H
+  COL RED (0)H
+  DSC 7 L
+  DSC 8 L
+  DSC CLR V7 L
+  DSC CLR V8-11 L
+  DSC INITIALIZE L
+  DSC LD VERT H
+  DSC VA 10 H
+  DSC VA 9 H
+  HQ GND 36
+  PRB AC 03 (0)H
+  PRC AC 04 (1)H
+  PRC AC 05 (1)H
+  PRD AC 06 (1)H
+  PRD AC 07 (0)H
+  PRE AC 08 (0)H
+  PRE AC 09 (0)H
+  PRF AC 10 (0)H
+  PRF AC 11 (0)H
+
+SIGNALS GENERATED HERE (8)
+  DSY CHAN (0)H
+  DSY V7 (1)H
+  DSY V8 (1)H
+  DSY VA 10 (0)H
+  DSY VA 9 (0)H
+  DSY VA 9 (1)H
+  DSY Y DEF L
+  DSY Y OUT L
+

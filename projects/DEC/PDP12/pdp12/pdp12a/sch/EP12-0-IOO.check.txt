@@ -1,0 +1,104 @@
+# check report for EP12-0-IOO rev A
+gates: 57   parts: 9   nets: 82
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (4)
+  line 67: 'CPT TS5 (1)L' -> 'CPT TS5 (0)H'
+  line 68: 'CPT TS2 (1)L' -> 'CPT TS2 (0)H'
+  line 71: 'IOC ADD ACCEPTED (0)L' -> 'IOC ADD ACCEPTED (1)H'
+  line 72: 'IOC WC OVERFLOW (0)L' -> 'IOC WC OVERFLOW (1)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  M623 bus drivers: each gate is a pair of NANDs whose shared input (C) is grounded; outputs are open collector and each carries an M906 terminator pin (L18, L19, L20) drawn on the line.
+  M660 drivers: both inputs of each gate are bracketed to the one signal.
+  Print note: IOO BA INITIALIZE H and IOO BB INITIALIZE H are logically identical but go out on separate wires.
+  The 12-bit MB bus is sent both ways: e.g. M15 K1 sends PRB MB 02 (1)H and PRB MB 03 (0)H; the pairing is as printed.
+
+SIGNALS COMING FROM OTHER SHEETS (40)
+  CPR RUN (0)H
+  CPS BREAK (0)H
+  CPT TS2 (0)H
+  CPT TS5 (0)H
+  IOC ADD ACCEPTED (1)H
+  IOC IO PRESET L
+  IOC IOP 1 L
+  IOC IOP 2 L
+  IOC IOP 4 L
+  IOC WC OVERFLOW (1)H
+  PRA AC 00 (1)H
+  PRA AC 01 (1)H
+  PRA MB 00 (1)H
+  PRA MB 01 (1)H
+  PRB AC 02 (1)H
+  PRB AC 03 (1)H
+  PRB MB 02 (1)H
+  PRB MB 03 (0)H
+  PRB MB 03 (1)H
+  PRC AC 04 (1)H
+  PRC AC 05 (1)H
+  PRC MB 04 (0)H
+  PRC MB 04 (1)H
+  PRC MB 05 (0)H
+  PRC MB 05 (1)H
+  PRD AC 06 (1)H
+  PRD AC 07 (1)H
+  PRD MB 06 (0)H
+  PRD MB 06 (1)H
+  PRD MB 07 (0)H
+  PRD MB 07 (1)H
+  PRE AC 08 (1)H
+  PRE AC 09 (1)H
+  PRE MB 08 (0)H
+  PRE MB 08 (1)H
+  PRE MB 09 (1)H
+  PRF AC 10 (1)H
+  PRF AC 11 (1)H
+  PRF MB 10 (1)H
+  PRF MB 11 (1)H
+
+SIGNALS GENERATED HERE (41)
+  IOO ADD ACCEPTED (0)H
+  IOO B BREAK (0)H
+  IOO B RUN (0)H
+  IOO BA INITIALIZE H
+  IOO BAC 00 (1)H
+  IOO BAC 01 (1)H
+  IOO BAC 02 (1)H
+  IOO BAC 03 (1)H
+  IOO BAC 04 (1)H
+  IOO BAC 05 (1)H
+  IOO BAC 06 (1)H
+  IOO BAC 07 (1)H
+  IOO BAC 08 (1)H
+  IOO BAC 09 (1)H
+  IOO BAC 10 (1)H
+  IOO BAC 11 (1)H
+  IOO BB INITIALIZE H
+  IOO BIOP 1 H
+  IOO BIOP 2 H
+  IOO BIOP 4 H
+  IOO BMB 00 (1)H
+  IOO BMB 01 (1)H
+  IOO BMB 02 (1)H
+  IOO BMB 03 (0)H
+  IOO BMB 03 (1)H
+  IOO BMB 04 (0)H
+  IOO BMB 04 (1)H
+  IOO BMB 05 (0)H
+  IOO BMB 05 (1)H
+  IOO BMB 06 (0)H
+  IOO BMB 06 (1)H
+  IOO BMB 07 (0)H
+  IOO BMB 07 (1)H
+  IOO BMB 08 (0)H
+  IOO BMB 08 (1)H
+  IOO BMB 09 (1)H
+  IOO BMB 10 (1)H
+  IOO BMB 11 (1)H
+  IOO BTS 2 (1)H
+  IOO BTS 5 (1)H
+  IOO WC OVERFLOW (0)H
+

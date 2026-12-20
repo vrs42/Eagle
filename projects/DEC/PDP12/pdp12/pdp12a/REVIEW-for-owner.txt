@@ -1,0 +1,43 @@
+PDP-12A (Mar69) re-reads: items for the owner to review
+=======================================================
+
+Judgement calls on the older prints
+1. CPS (rev L, p.43): pen corrections around BREAK SET / TAPE SET. Transcribed as printed:
+   BREAK SET = M115 K13 (CPS GNI H, CPS BREAK SYNC (1)H, -CPS TAPE SET H) -> N1;
+   TAPE SET = M113 K03 T2/U2 (CPS GNI H, CPS TAPE SYNC (1)H) -> V2.
+   The leading minus on "-CPS TAPE SET H" is under the pen strike (read with the minus, as on K05).
+   Pen version swaps them (rev R arrangement, without P03/P04). Keep printed, or adopt the pen fix?
+2. CIN N31 L1: scan scribbled; read MQR MQ 06 (MQ 08 is already on N32 J2).
+3. CST N25 B1: open on rev J (about 1 us AUTO RESTART pulse vs 0.1 us on rev K). Agreed 2026-12-14.
+4. RCC J28 H2: "+3V H23U1 H" pull-up, placed on RCC (first use).
+5. TSS: printed M21 N2 "INT INT REQ BUS L" merged with INT INT RQST BUS L (IPC M02 A2, CLIO D26 U2)
+   so the wired-OR bus connects. TSS U INT flop is the H29 H1-M1 section on rev C.
+6. YADC C36: M760, placed as dec-m M7600 with value M760 (no library change).
+7. CLEC rev C: F24 D1 = +6.2V, E1 = -6.2V (agrees with the M503 module print; rev D reverses them).
+
+Library / tooling (no action needed unless you disagree)
+8. No dec-m.lbr changes in the re-read batch.
+9. bs2eagle: WIRED needs a quoted net name; local ($) nets are drawn as wires anyway.
+
+Per-sheet change log: old/TODO-reread.txt ("done (...)" lines); each sheet carries "rev X" NOTE lines.
+
+Added after the second batch (2026-12-14)
+10. INS (rev E): no connection difference found from rev H at screen resolution; worth a closer look.
+11. CPR (rev E): IF SW 1 / IF SW 2 inverters printed in "M141 E38" / "M141 E09"; those slots hold M216s,
+    so K38/K39 are used. K12 J1 tied to H1; K12 P1 printed MCT PWR CLR L (driver spelling MCT POWER CLEAR L).
+12. RCL (rev E): J30 N2 printed "SLA (DSC*EXECUTE) L", taken as SLA (DSC*EXECUTE 2) L.
+13. MXR (rev D): M32 U2 drawn open; DF clears printed MXF0-IF-IB-DF0-2 L (= MXF 0-IF-IB-DF0-2 L).
+14. DSX (rev C): cable D2 is DSX CHAN (1)H (rev F: (0)H). The (0)H/(1)H swap may be a print fix; check against the DSX flop.
+15. DTTO: pen note on the scan describes a stop-bit selector switch (NN2->NR2 one stop bit, NN2->NN1 two); not transcribed.
+16. Remaining ERC on the older tree: COL BUSY+TP5 H / COL RED (0)H inputs on EF36 (sheet s79) have no driver -
+    the color/S611 option appears in rev F only; DTTO/TTO TPR FLG (0)H on M08 (same as current tree).
+
+Remaining four sheets (2026-12-14)
+17. IPCM (both revs) vs IPC: four wires differ between the two cable ends, transcribed as printed on each sheet:
+    A39 T2 IOC IO STROBE L (IPC H02 T2: ...H); B39 T2 CST IO PRESET H (J02 T2: ...L);
+    C39 V2 LIP TAPE BRK REQ (0)H (K02 V2: CPS T BREAK (1)H); E39 J1 INR IR 07 B (0)H (M02 J1: INR IR 07 (0)H).
+    In the master these stay separate nets, though physically each is one cable wire. Which end is right?
+18. IPCM A40 A2/C2 and E39 C2 are unlabelled on the print (IPC shows VCC/GND); left unconnected at the IPCM end.
+19. EAED and CLUB are alternatives (no KE12 / KW12B-C instead of KW12A): built as standalone sheets, not merged.
+    Should either become a separate "option" master, or is standalone enough?
+20. CLUB F25 M870: new provisional block in dec-m (no print). F18 placed as M401 (KW12B); KW12C would be M405.

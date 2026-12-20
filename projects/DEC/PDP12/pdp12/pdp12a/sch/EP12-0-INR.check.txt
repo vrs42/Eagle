@@ -1,0 +1,96 @@
+# check report for EP12-0-INR rev C
+gates: 41   parts: 10   nets: 85
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (6)
+  line 36: '-INS SAM H' -> 'INS SAM L'
+  line 46: '-INS N EQ 10 H' -> 'INS N EQ 10 L'
+  line 63: '-INS N EQ 00 H' -> 'INS N EQ 00 L'
+  line 63: '-INS N EQ 01 H' -> 'INS N EQ 01 L'
+  line 65: 'CPS FETCH (1)L' -> 'CPS FETCH (0)H'
+  line 65: 'CPT TS3 (1)L' -> 'CPT TS3 (0)H'
+
+NOTES FROM TRANSCRIPTION (8)
+  Layout: the print has the twelve IR flip-flops in one row; here they are in two rows of six (IR 00-05, IR 06-11) so the labels fit.
+  IR 00-11 are M216 flip-flops drawn the dec-m way (D, C, "1" on dec-m's 1 pin); their outputs run off unnamed, so the implied names INR IR nn (1)H / (0)H are used.
+  The top (set) line is three nets on the print: H39 D1/F2/K1 (IR 00-02) on "IOR IO PRESET L" (so an IO preset loads 7 into IR 0-2); H39 N2/R1/U2 (IR 03-05) on "+3V H36U1 H"; H40 D1-U2 (IR 06-11) on "+3V H36V1 H". The line is broken after IR 02's K1 and after IR 05's U2.
+  "IOR IO PRESET L" is printed with IOR (EP12-0-CPT uses IOC IO PRESET L); kept as printed.
+  IR 02 (H39 L1) is only faintly drawn on the print; its pins (J1, H1, K1, M1, A1) are read from the faint image and the pattern of the other flops.
+  H38 E1's inputs A1-D1 are drawn with dashed lines from IR 07's 1 output.
+  H36 F2's E2 is bracketed to the INR COUNT ENAB H line below it.
+  H37 S2 R2 is printed "~INS N EQ 10 H" (a leading mark like CPS's "~IOB DATA IN L"); transcribed as -INS N EQ 10 H.
+
+SIGNALS COMING FROM OTHER SHEETS (32)
+  CPR L MODE H
+  CPS DEFER (0)H
+  CPS EXC 2 (0)H
+  CPS EXECUTE (0)H
+  CPS FETCH (0)H
+  CPS FETCH B (1)H
+  CPT RECYCLE SYNC (1)H
+  CPT TS3 (0)H
+  CPTP TP2 H
+  CPTP TP3 H
+  CPTP TP5D H
+  INS N EQ 00 H
+  INS N EQ 00 L
+  INS N EQ 01 L
+  INS N EQ 10 L
+  INS SAM L
+  IOR IO PRESET L
+  PRA REG BUS 00 H
+  PRA REG BUS 01 H
+  PRB REG BUS 02 H
+  PRB REG BUS 03 H
+  PRC REG BUS 04 H
+  PRC REG BUS 05 H
+  PRD REG BUS 06 H
+  PRD REG BUS 07 H
+  PRE REG BUS 08 H
+  PRE REG BUS 09 H
+  PRF REG BUS 10 H
+  PRF REG BUS 11 H
+  SLA (MUL*EXECUTE)H
+  SLA L ROTATES H
+  SLA MUL GO H
+
+SIGNALS GENERATED HERE (35)
+  +3V H36U1 H
+  +3V H36V1 H
+  INR (FETCH*TS3)H
+  INR CARRY 10 L
+  INR CLEAR IR L
+  INR COUNT ENAB H
+  INR COUNT ENAB L
+  INR IR 00 (0)H
+  INR IR 00 (1)H
+  INR IR 01 (0)H
+  INR IR 01 (1)H
+  INR IR 02 (0)H
+  INR IR 02 (1)H
+  INR IR 03 (0)H
+  INR IR 03 (1)H
+  INR IR 04 (0)H
+  INR IR 04 (1)H
+  INR IR 05 (0)H
+  INR IR 05 (1)H
+  INR IR 06 (0)H
+  INR IR 06 (1)H
+  INR IR 07 (0)H
+  INR IR 07 (1)H
+  INR IR 07 B (0)H
+  INR IR 07 B (1)H
+  INR IR 08 (0)H
+  INR IR 08 (1)H
+  INR IR 09 (0)H
+  INR IR 09 (1)H
+  INR IR 10 (0)H
+  INR IR 10 (1)H
+  INR IR 11 (0)H
+  INR IR 11 (1)H
+  INR LOAD IR 0-7 H
+  INR LOAD IR 8-11 H
+

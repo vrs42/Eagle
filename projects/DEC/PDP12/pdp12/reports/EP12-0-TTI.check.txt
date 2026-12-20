@@ -1,0 +1,61 @@
+# check report for EP12-0-TTI rev B
+gates: 7   parts: 3   nets: 35
+
+ERRORS (0)
+
+WARNINGS (3)
+  M06 M706 gate G$3: input BP2 unconnected (NC on print)
+  net 'TTI SERIAL INPUT': name does not end in H or L
+  net 'TTI READER ENABLE': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 13: 'TTI IN STOP 2 (1)L' -> 'TTI IN STOP 2 (0)H'
+  line 14: 'TTI KEYBOARD FLAG (1)L' -> 'TTI KEYBOARD FLAG (0)H'
+
+NOTES FROM TRANSCRIPTION (7)
+  The whole receiver is one M706 drawn gate by gate; only lettered pins are module pins. Outputs: TTI TT0-TT7 L, TTI SKIP L, KEYBOARD FLAG (0)H (MF2), TTI KCC L (ME2), TTI TT AC CLEAR L (NE2), TTI REC PRESET L (NS2), TTI SHIFT H (MS1), reader enable (MU2).
+  Backplane loops shown by labels: MM2 (serial data out of the spike filter) and MR1 (TTI 0 D input) are both "TTI DATA H"; NT2 and NU1 are both TTI CLOCK SCALE 2 (1)H; MK1 (TTI 2 1 output) is drawn into MJ2 (TTI 3 D input), named "TTI TTI 2 (1)H" here.
+  MP1 (pad AP1, "+3V M08U1 H" into the keyboard-select gate) and NL2 (pad BL2, the READER RUN flop's 1 output, an unlabelled stub) use the M706 gates AP1 and BL2 (added to dec-m, addlevel request). dec-m's AD1 is unused on this sheet.
+  The keyboard-select input of the strobe gate is printed "PL2" with a pencilled "ML2"; transcribed as ML2. IOC IOP 4 H enters the same gate with no pin letter.
+  NS1, NP2, NU2, NV2, NN2 (clock scale, in stop and in active flop outputs) are test pins drawn with no outside connection. NR2 is labelled "TTI IN STOP 2 (1)L".
+  W076 N02 E2 is the Teletype serial input (pencilled) and M2 the reader enable (pencilled); net names "TTI SERIAL INPUT" and "TTI READER ENABLE" are made up here.
+  KEYBOARD FLAG (1)L for M08 K2 is the flop's (0)H output by the (1)L = (0)H convention.
+
+SIGNALS COMING FROM OTHER SHEETS (13)
+  IOC IO PRESET H
+  IOC IOP 1 H
+  IOC IOP 2 H
+  PRB MB 03 (0)H
+  PRC MB 04 (0)H
+  PRC MB 05 (0)H
+  PRD MB 06 (0)H
+  PRD MB 07 (1)H
+  PRE MB 08 (1)H
+  TTI IN STOP 2 (0)H
+  TTI KEYBOARD SELECT H
+  TTI SERIAL INPUT
+  TTO TTI CLOCK H
+
+SIGNALS GENERATED HERE (21)
+  +3V M08U1 H
+  TTI CLOCK SCALE 2 (1)H
+  TTI DATA H
+  TTI KCC L
+  TTI KEYBOARD FLAG (0)H
+  TTI KEYBOARD FLAG (1)H
+  TTI READER ENABLE
+  TTI REC PRESET L
+  TTI SHIFT H
+  TTI SHIFT L
+  TTI SKIP L
+  TTI TT AC CLEAR L
+  TTI TT0 L
+  TTI TT1 L
+  TTI TT2 L
+  TTI TT3 L
+  TTI TT4 L
+  TTI TT5 L
+  TTI TT6 L
+  TTI TT7 L
+  TTI TTI 2 (1)H
+

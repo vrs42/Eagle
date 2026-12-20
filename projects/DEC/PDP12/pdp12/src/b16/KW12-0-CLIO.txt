@@ -1,0 +1,39 @@
+# Transcription of D-BS-KW12-0-CLIO rev B  "CLIO CLOCK IO INPUT"  (KW12 real-time clock)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 217
+
+SHEET KW12-0-CLIO B "CLIO CLOCK IO INPUT"
+SCALE 1.2
+
+PART D26 M623
+PART F19 M216
+PART C27 M115
+PART D23 M115
+PART D24 M113
+PART F20 M719
+PART F22 M719
+
+# ---- status bits to the IO bus (M623 D26; the third input of each pair is the common enable) ----
+GATE D26 D1 @3700,350  C1="CLC EN STATUS TO AC L" A1="CLR OVERFLOW (1)L" D1="INT IO BUS 00 L" B1="CLEA EVENT 1 (1)L" E1="INT IO BUS 06 L"
+GATE D26 K1 @3700,750  J1="CLC EN STATUS TO AC L" F1="CLEA PRE EVENT 1 (1)L" K1="INT IO BUS 07 L" H1="CLEB EVENT 2 (1)L" L1="INT IO BUS 08 L"
+GATE D26 R1 @3700,1150 P1="CLC EN STATUS TO AC L" M1="CLEB PRE EVENT 2 (1)L" R1="INT IO BUS 09 L" N1="CLEC EVENT 3 (1)L" S1="INT IO BUS 10 L"
+GATE D26 H2 @3700,1550 F2="CLC EN STATUS TO AC L" D2="CLEC PRE EVENT 3 (1)L" H2="INT IO BUS 11 L" E2=NC J2=NC
+
+# ---- overflow interrupt enable ----
+GATE F19 H2 @900,1650  F2="+3V D22U1 H" E2="PRC AC 05 (1)H" D2="CLC LD CTRL 2 H" H2="CLIO EN OVF INT (1)H" J2="CLIO EN OVF INT (0)H"
+
+# ---- AC clear ----
+GATE D24 N1 @2900,1950 L1="CLC IOP 2 H" M1="PRE MB 09 (1)H" N1=$D24_N1
+GATE D26 N2 @3700,2000 M2=GND K2=$D24_N1 N2="INT AC CLEAR BUS L" L2="CLR LOAD CNT EN H" P2="CLR LOAD CNT H"
+
+# ---- interrupt request and skip ----
+GATE C27 D1 @1900,2350 A1="CLEA INT REQ L" B1="CLEB INT REQ L" C1="CLEC INT REQ L" D1=$C27_D1
+GATE D24 K1 @1300,2650 H1="CLIO EN OVF INT (1)H" J1="CLR OVERFLOW (1)H" K1=$D24_K1
+GATE F22 D2 @1900,2650 E2=$D24_K1 D2=$F22_D2
+GATE F20 M2 @2500,2450 P2=$C27_D1 N2=$F22_D2 M2=$F20_M2
+GATE D23 S2 @2500,2850 N2="CLC IOP 1 H" P2="PRE MB 09 (0)H" R2="PRF MB 10 (0)H" S2=$D23_S2
+GATE D26 U2 @3300,2600 T2=GND R2=$F20_M2 U2="CLIO INT RQST L" S2=$D23_S2 V2="INT SKIP BUS L"
+
+NOTE M623 D26: each section is two drivers sharing an enable (third contact): D1 C1, K1 J1, R1 P1, H2 F2, N2 M2, U2 T2. The N2 and U2 enables are grounded on the print. The N2 section's second driver (L2 to P2) is drawn on KW12-0-CLR (CLR LOAD CNT H); it is placed here, with that sheet's nets, so the gate appears once.
+NOTE F19 H2's reset is the shared contact A1 (CLC CLOCK PRESET L), placed with F19 E1 on KW12-0-CLC.
+NOTE F19 H2 C is printed "CLC LD CONTROL 2 H"; the driver spelling CLC LD CTRL 2 H is used. M719 F20 M2 and F22 D2 are provisional M719 sections.
+NOTE F19 H2 D is printed "PRF AC 05 (1)H"; AC bit 05 is on PRC, so PRC AC 05 (1)H is used.

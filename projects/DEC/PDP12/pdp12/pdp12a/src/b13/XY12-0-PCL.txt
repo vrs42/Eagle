@@ -1,0 +1,26 @@
+# Transcription of D-BS-XY12-0-PCL rev A  "PCL PLOTTER CONTROL"  (XY12 incremental plotter)
+# Source: PDP-12 Maint. Manual Vol III (Mar 69), PDF page 165 (rev -); edited from the Jun 72 rev A transcription
+# The M704 in M05/N05 is a quad: print contacts Mxx are its A side, Nxx its B side.
+
+SHEET XY12-0-PCL - "PCL PLOTTER CONTROL"
+SCALE 1.2
+
+PART MN05 M704
+PART N04 W025
+
+# ---- plotter control module (M704): IOT 65xx decode, pen/drum flops, plotter flag, delays ----
+GATE MN05 G$1 @2300,1450 AF2="PRB MB 03 (1)H" AH2="PRC MB 04 (0)H" AE2="PRC MB 05 (1)H" AD2="PRD MB 06 (0)H" AS2="PRD MB 07 (1)H" BU1="PRD MB 07 (0)H" AK2="PRE MB 08 (1)H" BV1="PRE MB 08 (0)H" BH2="IOC IOP 1 H" BL2="IOC IOP 1 L" BM2="IOC IOP 2 L" BP2="IOC IOP 2 H" BT2="IOC IOP 4 H" BN2="IOC IO PRESET H" AJ2="PCL PEN R H" AL2="PCL PEN L H" AN2="PCL DRUM UP H" AR2="PCL DRUM DOWN H" AT2="PCL PEN UP H" AV2="PCL PEN DOWN H" BJ2=NC BK2=NC AP2="PCL FAST OP DONE L" BD2="PCL SLOW OP DONE L" AU2="PCL 50 INST H" AM2="PCL PLTR IOT H" BS2="PCL PLTR FLAG (0)H" BE2="INT SKIP BUS L" BF2="INT INT RQST BUS L"
+
+# ---- plotter cable (W025 in N04, to the Cannon SK-19-210-1/2 connector) ----
+GATE N04 AC @3700,500  AC2=GND
+GATE N04 AP @3700,750  AP2="PCL PEN R H"
+GATE N04 AR @3700,1000 AR2="PCL PEN L H"
+GATE N04 AS @3700,1250 AS2="PCL DRUM UP H"
+GATE N04 AT @3700,1500 AT2="PCL DRUM DOWN H"
+GATE N04 AU @3700,1750 AU2="PCL PEN UP H"
+GATE N04 AV @3700,2000 AV2="PCL PEN DOWN H"
+
+NOTE The print draws the M704's internal logic (device decode, PEN RIGHT/LEFT, DRUM UP/DOWN, PEN UP/DOWN and PLTR FLAG flip-flops, 2.5 ms and 35 ms delays) with only its edge contacts labelled; it is placed here as the dec-m M704 block. BJ2 (2.5 ms) and BK2 (35 ms) are the delay test points, unlabelled on the print.
+NOTE Cable: W025 N04 C2 is ground (connector pin 15); P2, R2, S2, T2, U2, V2 go to connector pins 4, 3, 1, 2, 9, 10 (pen right, pen left, drum up, drum down, pen up, pen down).
+NOTE Skip and interrupt requests (BE2, BF2) are open-collector outputs (print note). The internal signals are printed PCL 50 INST H/L, PCL PLTR IOT H, DLY 2 (1)H; only the contacts' signals are named here.
+NOTE Mar69 copy (no revision letter): the NF2 open-collector request drives INT INT RQST BUS L directly (rev A: PCL INT RQST BUS L, gathered on IOB L24 K1).

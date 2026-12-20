@@ -1,0 +1,10 @@
+# parts list for TC12-0-LTT
+# slot module  gates used  |  spare gates
+B25  M121   V2                             | E1 L1 S1 J2 P2
+B30  M602   L                              | F
+C18  M304   F1 L1 J1 P1                    | 
+C19  M304   L1 P1                          | F1 J1
+C20  M304   F1 J1 L1 P1                    | 
+D16  M112   K1 N1 V2 N2 F2                 | C1 F1 K2 S1 S2
+D21  M111   D2 R2                          | B1 E1 H1 F2 K1 J2 M1 L2 P1 N2 S1 U1 T2 V2
+E19  M121   E1                             | L1 S1 J2 P2 V2

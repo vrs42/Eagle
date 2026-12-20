@@ -1,0 +1,148 @@
+# check report for EP12-0-CPS rev R
+gates: 57   parts: 20   nets: 131
+
+ERRORS (0)
+
+WARNINGS (6)
+  J29 M216 gate E1: input B1 not listed
+  J29 M216 gate E1: input C1 not listed
+  J29 M216 gate E1: input D1 not listed
+  J12 M216 gate E1: input B1 not listed
+  J12 M216 gate E1: input C1 not listed
+  J12 M216 gate E1: input D1 not listed
+
+NOTES FROM TRANSCRIPTION (10)
+  M216 drawing modes: K06 E1/H2/L1/P2/S1/V2, K07 E1/H2/L1 and J12 H2 are drawn inverted (D input bubbled; the print's "1" is dec-m's 0 pin and its top set bubble is dec-m's R). K07 P2/S1/V2 and J29 L1 are drawn the dec-m way. Implied (1)/(0) names follow the print.
+  The top tie line is two nets: "+3V K03V1 H" ties K06 A1 and K06 K2; "+3V K03U1 H" ties K07 A1, K07 N2, K07 R1, K07 U2 (and J07 J1, K1). The line is broken between K06 V2 and K07 E1 on the print.
+  J12 E1 and J29 E1 are placed only to carry A1 (dec-m puts the shared A1 pin in gate E1). J12 A1 is "+3V J06U1 H" - pull-up of slot J06, whose module type is not on this sheet (no part placed).
+  J29 ("CPS BSC") D input J1 is tied to ground. J29 bottom pin A1 is "SKH CLR SKIPS L": print note says it serves only for power clear, common with a flip-flop on the SKH print.
+  K08 L2/M2 are tied to ground (that AND leg unused).
+  K22 E1 is printed "INS N-2 H" (possibly INS N EQ 02 H); kept as printed.
+  K04 C1 printed "CST(FILLS+EX)MFTS0 L".
+  Print note for PDP-12s with DM01: J10 P1 "CPTP TP5S H" (**) is replaced with CPTP TP3 H, and J21 D2 "CPTP TP5S L" and K04 K1 "CPTP TP5 L" (***) with CPT TP3 L (partly illegible); a list of wiring changes follows (H35 H2-J10 P1 DEL, J10 P1-J04 K1 DEL, H35 H2-J04 K1 ADD, ...). Transcribed as drawn (non-DM01).
+  "(1)L" names (CPS FETCH (1)L, CPS DEFER (1)L, CPS EXECUTE (1)L, CPS WC (1)L, CPS CA (1)L, CPS INT SYNC (1)L) are, by DEC convention, the same wires as the flip-flops' (0)H outputs on this sheet; kept as printed.
+  Layout: the "CPS WC (1)H" output label touches the CA flop clock label ("CPTP TP1 H"); cosmetic only.
+
+SIGNALS COMING FROM OTHER SHEETS (61)
+  +3V J06U1 H
+  -CPR IOT 6141 H
+  -CPS 8(OPR+IOT)H
+  -CPS BREAK SET H
+  -CPS DEFER SET H
+  -CPS EXC 2 SET H
+  -CPS GNI H
+  -CPS INTERRUPT SET H
+  -CPS SPECIAL CYCLE H
+  -CPS TAPE SET H
+  -CSI KEY CONT H
+  -INS 8 JMP H
+  -INS N EQ 00 H
+  -INS N EQ 16 H
+  -INS N EQ 17 H
+  -IOC IO PRESET H
+  -SLA L 1 WORD FORMAT H
+  CPR 8 MODE H
+  CPS CA (1)L
+  CPS DEFER (1)L
+  CPS EXECUTE (1)L
+  CPS FETCH (1)L
+  CPS INT SYNC (1)L
+  CPS WC (1)L
+  CPT IO PRESET L
+  CPT TS1 (1)H
+  CPTP OFF PAUSE H
+  CPTP TP1 H
+  CPTP TP2 L
+  CPTP TP4 H
+  CPTP TP5 L
+  CPTP TP5S H
+  CPTP TP5S L
+  CST (FILLS+EX) MFTS0 L
+  CST MFTP0 H
+  EAEC LONG INST H
+  INR IR 00 (1)H
+  INR IR 01 (1)H
+  INR IR 03 (1)H
+  INR IR 07 B (0)H
+  INS LINC INDIR H
+  INS LOPR H
+  INS MSC H
+  INS N-2 H
+  INS NO INST L
+  INS SET H
+  INS TAPE TRAP L
+  IOB 3 CYCLE H
+  IOB BREAK REQ H
+  IOB INT REQ H
+  IOC INT DELAY (1)H
+  IOC INT EN (0)L
+  IOC OFF SAMPLE L
+  IOC START IO TIME H
+  IOC START IO TIME L
+  LIP TAPE BRK REQ (1)H
+  MPG INT INHIBIT (0)H
+  PRB AC 02 (1)L
+  RCL LOAD MSC 4 H
+  SKH CLR SKIPS L
+  SLA (DSC+SET)H
+
+SIGNALS GENERATED HERE (58)
+  +3V H26U1 H
+  +3V J07U1 H
+  +3V K03U1 H
+  +3V K03V1 H
+  CPS 8(OPR+IOT)L
+  CPS BREAK (0)H
+  CPS BREAK (1)H
+  CPS BREAK SET H
+  CPS BREAK SET L
+  CPS BREAK SYNC (0)H
+  CPS BREAK SYNC (1)H
+  CPS BRK SYNC CLK H
+  CPS BSC (0)H
+  CPS BSC (1)H
+  CPS CA (0)H
+  CPS CA (1)H
+  CPS CLOCK SYNC H
+  CPS CLR STATES L
+  CPS DEFER (0)H
+  CPS DEFER (1)H
+  CPS DEFER B (1)H
+  CPS DEFER SET L
+  CPS EN TRAP (0)H
+  CPS EN TRAP (1)H
+  CPS EXC 2 (0)H
+  CPS EXC 2 (1)H
+  CPS EXC 2 SET L
+  CPS EXC SET L
+  CPS EXECUTE (0)H
+  CPS EXECUTE (1)H
+  CPS EXECUTE B (1)H
+  CPS FETCH (0)H
+  CPS FETCH (1)H
+  CPS FETCH B (1)H
+  CPS FETCH SET H
+  CPS FETCH SET L
+  CPS GNI H
+  CPS GNI L
+  CPS INT SYNC (0)H
+  CPS INT SYNC (1)H
+  CPS INTER (0)H
+  CPS INTER (1)H
+  CPS INTERRUPT SET H
+  CPS INTERRUPT SET L
+  CPS SET B FIELD H
+  CPS SPECIAL CYCLE H
+  CPS SPECIAL CYCLE L
+  CPS T BREAK (0)H
+  CPS T BREAK (1)H
+  CPS TAPE SET H
+  CPS TAPE SET L
+  CPS TAPE SYNC (0)H
+  CPS TAPE SYNC (1)H
+  CPS TRAP H
+  CPS TRAP L
+  CPS WC (0)H
+  CPS WC (1)H
+  CPS WORD COUNT SET L
+

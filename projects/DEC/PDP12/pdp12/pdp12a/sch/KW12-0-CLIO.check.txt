@@ -1,0 +1,62 @@
+# check report for KW12-0-CLIO rev A
+gates: 13   parts: 7   nets: 41
+
+ERRORS (0)
+
+WARNINGS (1)
+  D26 M623 gate H2: input E2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (7)
+  line 16: 'CLR OVERFLOW (1)L' -> 'CLR OVERFLOW (0)H'
+  line 16: 'CLEA EVENT 1 (1)L' -> 'CLEA EVENT 1 (0)H'
+  line 17: 'CLEA PRE EVENT 1 (1)L' -> 'CLEA PRE EVENT 1 (0)H'
+  line 17: 'CLEB EVENT 2 (1)L' -> 'CLEB EVENT 2 (0)H'
+  line 18: 'CLEB PRE EVENT 2 (1)L' -> 'CLEB PRE EVENT 2 (0)H'
+  line 18: 'CLEC EVENT 3 (1)L' -> 'CLEC EVENT 3 (0)H'
+  line 19: 'CLEC PRE EVENT 3 (1)L' -> 'CLEC PRE EVENT 3 (0)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  M623 D26: each section is two drivers sharing an enable (third contact): D1 C1, K1 J1, R1 P1, H2 F2, N2 M2, U2 T2. The N2 and U2 enables are grounded on the print. The N2 section's second driver (L2 to P2) is drawn on KW12-0-CLR (CLR LOAD CNT H); it is placed here, with that sheet's nets, so the gate appears once.
+  F19 H2's reset is the shared contact A1 (CLC CLOCK PRESET L), placed with F19 E1 on KW12-0-CLC.
+  F19 H2 C is printed "CLC LD CONTROL 2 H"; the driver spelling CLC LD CTRL 2 H is used. M719 F20 M2 and F22 D2 are provisional M719 sections.
+  F19 H2 D is printed "PRF AC 05 (1)H"; AC bit 05 is on PRC, so PRC AC 05 (1)H is used.
+  rev A: D26 U2 drives INT INT RQST BUS L directly (rev B renames it CLIO INT RQST L, carried on IPC M02 A2).
+
+SIGNALS COMING FROM OTHER SHEETS (21)
+  +3V D22U1 H
+  CLC EN STATUS TO AC L
+  CLC IOP 1 H
+  CLC IOP 2 H
+  CLC LD CTRL 2 H
+  CLEA EVENT 1 (0)H
+  CLEA INT REQ L
+  CLEA PRE EVENT 1 (0)H
+  CLEB EVENT 2 (0)H
+  CLEB INT REQ L
+  CLEB PRE EVENT 2 (0)H
+  CLEC EVENT 3 (0)H
+  CLEC INT REQ L
+  CLEC PRE EVENT 3 (0)H
+  CLR LOAD CNT EN H
+  CLR OVERFLOW (0)H
+  CLR OVERFLOW (1)H
+  PRC AC 05 (1)H
+  PRE MB 09 (0)H
+  PRE MB 09 (1)H
+  PRF MB 10 (0)H
+
+SIGNALS GENERATED HERE (13)
+  CLIO EN OVF INT (0)H
+  CLIO EN OVF INT (1)H
+  CLR LOAD CNT H
+  INT AC CLEAR BUS L
+  INT INT RQST BUS L
+  INT IO BUS 00 L
+  INT IO BUS 06 L
+  INT IO BUS 07 L
+  INT IO BUS 08 L
+  INT IO BUS 09 L
+  INT IO BUS 10 L
+  INT IO BUS 11 L
+  INT SKIP BUS L
+

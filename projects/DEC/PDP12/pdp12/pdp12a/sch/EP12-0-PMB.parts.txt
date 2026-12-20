@@ -1,0 +1,8 @@
+# parts list for EP12-0-PMB
+# slot module  gates used  |  spare gates
+K13  M115   J1                             | D1 N1 U1 H2 M2 S2 V1
+K14  M113   C1 F1 K1 N1 S1 F2 K2 U1        | N2 S2 V2
+K18  M169   A1 M1 K1 V2                    | 
+K19  M169   A1 M1 K1 V2                    | 
+K20  M169   A1 M1 K1 V2                    | 
+L21  M113   S1                             | C1 F1 F2 K1 K2 N1 N2 S2 V2

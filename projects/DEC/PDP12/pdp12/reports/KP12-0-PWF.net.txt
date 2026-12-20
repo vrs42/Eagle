@@ -1,0 +1,18 @@
+# netlist for KP12-0-PWF rev - POWER FAILURE / RESTART
+# net : slot-pin(direction) ...
+CST IO PRESET L : F03-S2(in)
+IOC IOP 2 L : A35-K2(in)
+MCT SHUTDOWN L : F03-U2(in)
+PRB MB 03 (0)H : F03-D2(in)
+PRC MB 04 (0)H : F03-E2(in)
+PRC MB 05 (1)H : F03-F2(in)
+PRD MB 06 (0)H : F03-H2(in)
+PRD MB 07 (0)H : F03-J2(in)
+PRE MB 08 (0)H : F03-K2(in)
+PWF PWR LOW (0)H : F03-R2(out)
+PWF PWR LOW (1)H : F03-T2(out)
+PWF PWR SKIP L : F03-L2(out) J25-U1(pas)
+PWF RESTART H : F03-N2(out)
+PWF RESTART L : F03-U1(out)
+PWF STOP OK H : F03-P2(out)
+$A35_L2 : A35-L2(out) F03-M2(in)

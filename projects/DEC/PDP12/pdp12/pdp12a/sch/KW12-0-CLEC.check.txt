@@ -1,0 +1,54 @@
+# check report for KW12-0-CLEC rev C
+gates: 10   parts: 3   nets: 26
+
+ERRORS (0)
+
+WARNINGS (8)
+  net 'CLEC EXT IN HI': name does not end in H or L
+  net 'CLEC EXT IN LO': name does not end in H or L
+  net 'CLEC EXT THR': name does not end in H or L
+  net 'CLEC+6.2V': name does not end in H or L
+  net 'CLEC -6.2V': name does not end in H or L
+  net '+15V HQ': name does not end in H or L
+  net '-15V HQ': name does not end in H or L
+  net 'HQ GND': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (5)
+  M719 (F22) has no module print; the channel logic drawn on the print (input, pre-event, event, enable-input and enable-event-interrupt flops and their gating) is placed as the provisional M719 CH section, contacts labelled by function. Outputs without a contact on the print (e.g. the (1) sides of the flops) are internal.
+  M503 (F24) is placed as provisional Schmitt-trigger (ST1) and pulse-amplifier (PA1) sections. The ST output is jumpered to the PA input on the backplane; the PA low output drives the channel input F1. The cable contacts are named CLEC EXT IN HI/IN -/THR here.
+  One label is printed "CLEA EN INPUT 2 (1)H" (CLEC in pencil); it is internal. F24 D1/E1 are the +6.2V/-6.2V threshold references brought out on the cable (F25 C1/D1).
+  rev C: F24 D1 = +6.2V and E1 = -6.2V, agreeing with the M503 module print (rev D reverses them).
+  rev C: M503 F24 inputs swapped relative to rev D (ECO EM12-00055): H1 takes G783 K1 and H2 takes J1.
+
+SIGNALS COMING FROM OTHER SHEETS (12)
+  +3V D24V1 H
+  CLC CLOCK PRESET H
+  CLC CLR STATUS L
+  CLC LD CTRL 1 H
+  CLC LD CTRL 2 H
+  CLC STROBE EVENTS H
+  CLC SYNC STROBE 1 H
+  CLEC EXT IN HI
+  CLEC EXT IN LO
+  CLEC EXT THR
+  PRF AC 10 (1)H
+  PRF AC 11 (1)H
+
+SIGNALS GENERATED HERE (14)
+  +15V HQ
+  -15V HQ
+  CLEC -6.2V
+  CLEC CNT TO BUF L
+  CLEC EN EV 3 INT (1)H
+  CLEC EN INPUT 3 (0)H
+  CLEC EVENT 3 (0)H
+  CLEC INPUT 3 (0)H
+  CLEC INT REQ L
+  CLEC PA OUT L
+  CLEC PRE EVENT 3 (0)H
+  CLEC ST OUT H
+  CLEC+6.2V
+  HQ GND
+

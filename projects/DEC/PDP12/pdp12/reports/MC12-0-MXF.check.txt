@@ -1,0 +1,86 @@
+# check report for MC12-0-MXF rev L
+gates: 31   parts: 10   nets: 69
+
+ERRORS (0)
+
+WARNINGS (1)
+  L24 M117 gate V2: input U2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 39: '-CSI (FILLS+EX)MFTS0 L' -> 'CSI (FILLS+EX)MFTS0 H'
+  line 39: 'MXF IF EN (1)L' -> 'MXF IF EN (0)H'
+
+NOTES FROM TRANSCRIPTION (7)
+  L27 is the M216 MPG also draws (INT INHIBIT, INH SYNC); IF EN uses its P2 flop, which MPG had placed only as a stub for the shared clear K2 (MPG IO PRESET L) - the stub is removed from MPG.
+  L24 V2 input U2 is drawn with no signal; left unconnected. S2 is printed "MFG SAVE FIELD LOAD L" (MPG).
+  M141 K40 F2 output is printed "MXF EX 2 L" with the X corrected by hand: MXF EA 2 L, as CPR uses it.
+  "-CSI (FILLS+EX)MFTS0 L" and "CSI (FILLS+EX)MFTS0 H" are printed without the space CSI uses ("(FILLS+EX) MFTS0"); kept as printed - see ISSUES.
+  M27 is the M113 whose V1 pull-up MXB uses (+3V M27V1 H); the pull-up is placed on MXB. M26 V1 (+3V M26V1 H) is first used here.
+  MXR (IF/DF/BF registers) and LCXF TF come from MC12-0-MXR and the LINC tape sheets.
+  The M112 is printed in slot C10, which MXY gives to a G221 Y selector. Placed in L10 (an M112 whose S2 is otherwise free), which the older module locators list as feeding MXF.
+
+SIGNALS COMING FROM OTHER SHEETS (34)
+  +3V M26U1 H
+  CPS BREAK SET H
+  CPS SET B FIELD H
+  CPS TAPE SET H
+  CPT IO SET TS1 L
+  CPTP LTP5 L
+  CSI (FILLS+EX)MFTS0 H
+  CSI IF SW 0 H
+  CSI IF SW 1 H
+  CSI IF SW 2 H
+  IOC IOP 1 H
+  LCXF TF 00 (1)H
+  LCXF TF 01 (1)H
+  LCXF TF 02 (1)H
+  MEA EN DF H
+  MEA EN IF H
+  MPG 0-DF 03-04 H
+  MPG 0-IF-IB 03-04 H
+  MPG IO PRESET L
+  MPG LINC SET DF L
+  MPG MEM EXT H
+  MPG MEM EXTN PRESET L
+  MPG SAVE FIELD LOAD L
+  MXR BF 00 (1)H
+  MXR BF 01 (1)H
+  MXR BF 02 (1)H
+  MXR DF 00 (1)H
+  MXR DF 01 (1)H
+  MXR DF 02 (1)H
+  MXR IF 00 (1)H
+  MXR IF 01 (1)H
+  MXR IF 02 (1)H
+  PRF MB 10 (1)H
+  PRF MB 11 (1)H
+
+SIGNALS GENERATED HERE (27)
+  +3V M26V1 H
+  MXF 0-IF-IB L
+  MXF 0-IF-IB-DF0-2 L
+  MXF BF EN (0)H
+  MXF BF EN (1)H
+  MXF DF EN (0)H
+  MXF DF EN (1)H
+  MXF EA 0 H
+  MXF EA 0 L
+  MXF EA 1 H
+  MXF EA 1 L
+  MXF EA 2 H
+  MXF EA 2 L
+  MXF EN CDF L
+  MXF EN IF ADD H
+  MXF EN MB 6-8 H
+  MXF IF EN (0)H
+  MXF IF EN (1)H
+  MXF LD BFCK H
+  MXF LOAD BF H
+  MXF LOAD BF L
+  MXF LOAD DF0-2 H
+  MXF SET FLD 0 L
+  MXF SET FLD 1 L
+  MXF SET FLD 2 L
+  MXF TF EN (0)H
+  MXF TF EN (1)H
+

@@ -1,0 +1,10 @@
+# parts list for TC12-0-LRL
+# slot module  gates used  |  spare gates
+A23  M617   V2 J2 E1 S1                    | L1 P2
+A24  M617   V2 P2                          | J2 E1 L1 S1
+A25  M117   E1 L1 S1                       | J2 P2 V2
+B23  M617   V2                             | J2 E1 L1 S1 P2
+B24  M113   C1 F1 F2 K1 K2                 | N1 N2 S1 S2 V2
+B25  M121   E1 S1 L1                       | J2 P2 V2
+B27  M115   U1 M2 D1 J1 H2 N1              | S2 V1
+C21  M111   K1 M1                          | B1 D2 E1 H1 F2 J2 L2 P1 N2 S1 R2 U1 T2 V2

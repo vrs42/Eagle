@@ -1,0 +1,72 @@
+# check report for EP12-0-FLK rev D
+gates: 19   parts: 10   nets: 58
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (8)
+  line 19: '-SLA OPR1 H' -> 'SLA OPR1 L'
+  line 24: '-PRA CARRY 00 H' -> 'PRA CARRY 00 L'
+  line 24: '-FLK ADDER LINK H' -> 'FLK ADDER LINK L'
+  line 25: '-PRF ADDER 11 H' -> 'PRF ADDER 11 L'
+  line 27: '-RCS MUL COM AC TO MQ H' -> 'RCS MUL COM AC TO MQ L'
+  line 27: '-RCS MUL AC TO MQ H' -> 'RCS MUL AC TO MQ L'
+  line 31: '-INS AND H' -> 'INS AND L'
+  line 41: '-FLK LINK EN L' -> 'FLK LINK EN H'
+
+NOTES FROM TRANSCRIPTION (4)
+  H12 T2 inputs are bracketed in pairs on the print: E2-H2 (FLK COMP L H), J2-K2 (K28 S1), L2-M2 (INS LAM H), P2-R2 (H10 S2).
+  The LINK flop (J12 P2) has its D from J13 R1 and clock from H12 V2. FLE carries the FLOW flop (J12 S1) and shows the shared clear K2 too.
+  H12 T2 output is printed "-FLK LINK EN L", while K21 U2 here uses "FLK LINK EN H". Kept as printed ("-X L" names are not renamed).
+  "FLK COMP L H" is printed with both L and H; kept as printed.
+
+SIGNALS COMING FROM OTHER SHEETS (38)
+  CPR 8 MODE H
+  EAEC INST H
+  EAEC LINK DISABLE L
+  EAEC LINK LD EN H
+  EAEC MUL ADD L
+  EAET ON (0)H
+  FLE ASR H
+  INR IR 07 B (1)H
+  INS AND L
+  INS LAM H
+  INS MSC H
+  INS MUL H
+  INS N EQ 11 H
+  INS N EQ 17 H
+  PRA AC 00 (0)H
+  PRA ADDER 00 L
+  PRA CARRY 00 H
+  PRA CARRY 00 L
+  PRC MB 05 (0)H
+  PRC MB 05 (1)H
+  PRD MB 07 (0)H
+  PRD MB 07 (1)H
+  PRF ADDER 11 L
+  RCC EN -AC H
+  RCL LOAD AC H
+  RCL MUL SET MQ L
+  RCS EN AC TO MQ H
+  RCS EN NO SHIFT H
+  RCS EN SHIFT LEFT H
+  RCS EN SHIFT RIGHT H
+  RCS MUL AC TO MQ L
+  RCS MUL COM AC TO MQ L
+  RES CLR LK-FL L
+  RES PRESET LINK L
+  SLA (OPR1*TS4)H
+  SLA L ROTATES H
+  SLA MUL GO H
+  SLA OPR1 L
+
+SIGNALS GENERATED HERE (7)
+  +3V L12U1 H
+  FLK (MSC*N EQ 11)L
+  FLK ADDER LINK L
+  FLK COMP L H
+  FLK LINK (0)H
+  FLK LINK (1)H
+  FLK LINK EN H
+

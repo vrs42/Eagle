@@ -1,0 +1,104 @@
+# check report for EP12-0-PMB rev A
+gates: 22   parts: 6   nets: 91
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 21: 'PRD AC 07 (1)L' -> 'PRD AC 07 (0)H'
+  line 21: 'DSC SIZE (1)L' -> 'DSC SIZE (0)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  Same M169 structure as PMA: the enables of each pair are on the A1 and M1 gates. The X pins of K18 and K19 are driven by K13 J1 and by M113 gates in L21 and K14; K20's X pins are pulled up by "+3V K14U1 H".
+  K18 C1 is labelled "RCA DSC SET AC H" on the A1 section; on the K1 section its partner input H2 is driven by K14 F1 (PRD AC 07 (1)L + DSC SIZE (1)L).
+  K18 V2 output is printed "PMB BNSC 07 H"; transcribed as "PMB BMSC 07 H".
+  K14 S1 input R1 is tied to "+3V K14U1 H" (one-input use of the NAND).
+
+SIGNALS COMING FROM OTHER SHEETS (69)
+  CPR L MODE H
+  CPS INTERRUPT SET H
+  CPT TS1 (1)H
+  CSI KEY ST 20 H
+  CST MFTS1 (1)H
+  DSC SIZE (0)H
+  EAEC ENABLE SC H
+  EAES SC 00 (1)H
+  EAES SC 01 (1)H
+  EAES SC 02 (1)H
+  EAES SC 03 (1)H
+  EAES SC 04 (1)H
+  INR IR 06 (1)H
+  INR IR 07 (1)H
+  INR IR 08 (1)H
+  INR IR 09 (1)H
+  INR IR 10 (1)H
+  INR IR 11 (1)H
+  IOA DATA 06 H
+  IOA DATA 07 H
+  IOA DATA 08 H
+  IOA DATA 09 H
+  IOA DATA 10 H
+  IOA DATA 11 H
+  IOA IO BUS 06 H
+  IOA IO BUS 07 H
+  IOA IO BUS 08 H
+  IOA IO BUS 09 H
+  IOA IO BUS 10 H
+  IOA IO BUS 11 H
+  IOR R 00 (1)H
+  IOR R 01 (1)H
+  IOR R 02 (1)H
+  IOR R 03 (1)H
+  IOR R 04 (1)H
+  IOR R 05 (1)H
+  LTRD TAPE BUS 06 H
+  LTRD TAPE BUS 07 H
+  LTRE TAPE BUS 08 H
+  LTRE TAPE BUS 09 H
+  LTRF TAPE BUS 10 H
+  LTRF TAPE BUS 11 H
+  PMA SIZE (1)H
+  PRA AC 00 (1)H
+  PRA AC 01 (1)H
+  PRB AC 02 (1)H
+  PRB AC 03 (1)H
+  PRC AC 04 (1)H
+  PRC AC 05 (1)H
+  PRD AC 06 (1)H
+  PRD AC 07 (0)H
+  RCA DSC SET AC H
+  RCA EN MSC 4 H
+  RCA EN TT INT (1)H
+  RCA ENABLE IR 2-7 H
+  RCA ENABLE IR 8-11 H
+  RCC EN IO BUS H
+  RCD EN A D H
+  RCD EN AC N-6 R H
+  RCD EN DATA BITS H
+  RCD EN RELAYS H
+  RCD EN TAPE BUS H
+  SLA DSC CNT MB H
+  YADC AD 06 (0)H
+  YADC AD 07 (0)H
+  YADC AD 08 (0)H
+  YADC AD 09 (0)H
+  YADC AD 10 (0)H
+  YADC AD 11 (0)H
+
+SIGNALS GENERATED HERE (14)
+  +3V K14U1 H
+  PMB BMSC 06 H
+  PMB BMSC 07 H
+  PMB BMSC 08 H
+  PMB BMSC 09 H
+  PMB BMSC 10 H
+  PMB BMSC 11 H
+  PMB SET INT ADD L
+  PMB TMSC 06 H
+  PMB TMSC 07 H
+  PMB TMSC 08 H
+  PMB TMSC 09 H
+  PMB TMSC 10 H
+  PMB TMSC 11 H
+

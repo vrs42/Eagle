@@ -1,0 +1,84 @@
+# check report for TC12-0-LTRD rev B
+gates: 17   parts: 3   nets: 63
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (3)
+  line 13: '-LTC UNIT 6 H' -> 'LTC UNIT 6 L'
+  line 21: '-LTC UNIT 7 H' -> 'LTC UNIT 7 L'
+  line 30: 'LCX EX ADD FORMAT (1)L' -> 'LCX EX ADD FORMAT (0)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  M222 AB20 (printed A20, B20) holds bits 06 and 07. The gating outputs AN2, BN1, BB2 and BB1 (contacts used as test points) feed the adder inside the module and are left NC.
+  Bit 06 MSC input (AP2) is grounded.
+  BN2 is printed LTM MAINT (1)H and BC1 LCS WRITE CYCLE H; spelled as driven: LTMR MAINT (1)H (LTMR) and LCS WRITE CYCLE (1)H (LCS).
+  AV1 (RWB 07 serial input) comes from C26 P2: MAINT * AC 10 or not MAINT * LTR D2 READ.
+  The print draws the TBN 06 and TBN 07 flops twice.
+
+SIGNALS COMING FROM OTHER SHEETS (43)
+  +3V C26U1 H
+  LCS WRITE (1)H
+  LCS WRITE CYCLE (1)H
+  LCX EX ADD FORMAT (0)H
+  LIN CHK H
+  LIN WRI H
+  LRE EN AC H
+  LRE EN EX OP BUF H
+  LRE EN EX OP BUF L
+  LRE EN MB 3-11 H
+  LRE EN RWB H
+  LRE EN TAC H
+  LRE EN TB H
+  LRE EN TBN H
+  LRE EN TMA H
+  LRE EN TMA SETUP H
+  LRL LOAD TAC H
+  LRL LOAD TB H
+  LRL LOAD TBN H
+  LRL LOAD TMA H
+  LRL LOAD TMA SET UP H
+  LRL SHIFT RWB H
+  LRL TB TO RWB H
+  LTC UNIT 6 L
+  LTC UNIT 7 L
+  LTM EN INSTR H
+  LTM EN MARK WIND H
+  LTM EN STATES H
+  LTM EN STATUS 1 H
+  LTM EN UNITS H
+  LTMR MAINT (0)H
+  LTMR MAINT (1)H
+  LTR D2 READ H
+  LTRC RWB 04 OUT H
+  LTRE CARRY OUT 08 L
+  LTRE RWB 08 OUT H
+  LWN CM H
+  LWN GM H
+  PRD AC 06 (1)H
+  PRD AC 07 (1)H
+  PRD MB 06 (1)H
+  PRD MB 07 (1)H
+  PRF AC 10 (1)H
+
+SIGNALS GENERATED HERE (18)
+  LTRD CARRY OUT 06 L
+  LTRD MSC IN 07 H
+  LTRD RWB 06 OUT H
+  LTRD RWB 07 (1)H
+  LTRD TAC 06 (0)H
+  LTRD TAC 06 (1)H
+  LTRD TAC 07 (0)H
+  LTRD TAC 07 (1)H
+  LTRD TAPE BUS 06 H
+  LTRD TAPE BUS 07 H
+  LTRD TB 06 (1)H
+  LTRD TB 07 (1)H
+  LTRD TBN 06 (1)H
+  LTRD TBN 07 (1)H
+  LTRD TMA 06 (1)H
+  LTRD TMA 07 (1)H
+  LTRD TMA SETUP 06 (1)H
+  LTRD TMA SETUP 07 (1)H
+

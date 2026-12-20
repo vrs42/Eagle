@@ -1,0 +1,4 @@
+# parts list for KW12-0-CLKA
+# slot module  gates used  |  spare gates
+E03  M217   A B C D CTL                    | 
+E04  M217   A B CTL                        | C D

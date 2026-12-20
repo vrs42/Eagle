@@ -1,0 +1,6 @@
+# parts list for VC12-0-DSI
+# slot module  gates used  |  spare gates
+B35  M117   U1 V1                          | E1 L1 S1 J2 P2 V2
+C38  M101   B1 E1 H1 K1 M1 P1 S1 U1 F2 J2 L2 | N2 R2 T2 V2
+D38  M216   E1 H2 L1 P2 S1 V2              | 
+E38  M216   E1 H2 L1 P2 S1 V2              | 

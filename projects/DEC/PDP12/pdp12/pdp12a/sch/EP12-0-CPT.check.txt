@@ -1,0 +1,101 @@
+# check report for EP12-0-CPT rev E
+gates: 35   parts: 13   nets: 75
+
+ERRORS (0)
+
+WARNINGS (6)
+  J03 M216 gate E1: input B1 not listed
+  J03 M216 gate E1: input C1 not listed
+  J03 M216 gate E1: input D1 not listed
+  L07 M216 gate P2: input L2 not listed
+  L07 M216 gate P2: input M2 not listed
+  L07 M216 gate P2: input N2 not listed
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 34: 'CPT TS1 (1)L' -> 'CPT TS1 (0)H'
+  line 53: 'CPT TS5 (1)L' -> 'CPT TS5 (0)H'
+
+NOTES FROM TRANSCRIPTION (10)
+  TS1-TS4 are cross-coupled gate latches: each "(1)H" output feeds the reset gate and each "(0)H" output feeds the set gate. CPT IO PRESET L sets TS1 and clears TS2-TS4.
+  J03 P2 ("CPT TS5"), J03 S1/V2 and J03 H2/L1, J12 E1 are drawn the dec-m way. L07 S1 ("CPT MEM IDLE") is drawn inverted (top pin K2, "1" on dec-m's 0 pin U1); outputs are labelled on the print.
+  J03 S1's D input is printed "F1" (faint); dec-m's S1 flip-flop has D = P1, transcribed as P1.
+  J03 P2 (TS5) clear K2 is printed "CPT TS1 (1)L" (= CPT TS1 (0)H by DEC convention); kept as printed. The same K2 line runs on to J03 S1 and J03 V2 (dec-m's shared K2).
+  L07 P2 is placed only for the shared K2. This print labels it "CPT IO PRESET L"; EP12-0-CPR (the RUN flop) labels it "CST IO PRESET L". Resolved 2026-12-06 in favour of CPR: CST IO PRESET L is used.
+  J03 E1 is placed only for the shared A1 = "IOC IO PRESET L" (resets J03 H2 and J03 L1).
+  J04 V1 (pull-up) is drawn on the incoming MCT MEM DONE L line, which feeds both J04 H2 and J2.
+  L20 (M906) E1 "EXT ENAB INT PAUSE H": print note - this signal permits an I/O device to pause the CPU if the ground wire is removed from N16V2. Data breaks and tape breaks are still permitted.
+  L11 D2-H2 and N2-S2 are printed "GND *11" (tied to ground). "+3V L12V1 H" (L11 K2, L2) is a pull-up of slot L12, whose module type is not on this sheet (no part placed).
+  "+3V J06U1 H" ties J12 A1 here; EP12-0-CPS places a J12 E1 stub for the same pin and net.
+
+SIGNALS COMING FROM OTHER SHEETS (34)
+  +3V L12V1 H
+  CPS EXECUTE B (1)H
+  CPTP OFF PAUSE H
+  CPTP SET CYCLE DONE L
+  CPTP TP1 L
+  CPTP TP1D H
+  CPTP TP2 L
+  CPTP TP3 H
+  CPTP TP3 L
+  CPTP TP4 H
+  CPTP TP4 L
+  CPTP TP5 H
+  CST AUTO (0)H
+  CST FILL STEP (1)H
+  CST IO PRESET H
+  CST IO PRESET L
+  CST MFTS0 H
+  DSC BUSY H
+  EAET RECYCLE L
+  INR COUNT ENAB L
+  INS DIS L
+  INS DSC L
+  INS IOT H
+  IOB BREAK REQ H
+  IOC IO CLOCK H
+  IOC IO PRESET L
+  IOC IOP 3 (0)H
+  IOC OFF IOP H
+  LIP TAPE BRK REQ (0)H
+  LIP TAPE BRK REQ (1)H
+  LIP TAPE PAUSE H
+  MCT STROBE L
+  SLA (MUL*EX TS4)L
+  YADC A-D RECYCLE L
+
+SIGNALS GENERATED HERE (34)
+  +3V J04U1 H
+  +3V J06U1 H
+  +3V J06V1 H
+  CPT (DSC+DIS)H
+  CPT CYCLE DONE (0)H
+  CPT CYCLE DONE (1)H
+  CPT EN INT PAUSE L
+  CPT INT PAUSE (0)H
+  CPT INT PAUSE (1)H
+  CPT IO PRESET L
+  CPT IO SET TS1 L
+  CPT IOT PAUSE (0)H
+  CPT IOT PAUSE (1)H
+  CPT MEM DONE H
+  CPT MEM IDLE (0)H
+  CPT MEM IDLE (1)H
+  CPT RECYCLE SYNC (0)H
+  CPT RECYCLE SYNC (1)H
+  CPT SET TS1 L
+  CPT T5 RECYCLE (0)H
+  CPT T5 RECYCLE (1)H
+  CPT TS1 (0)H
+  CPT TS1 (1)H
+  CPT TS2 (0)H
+  CPT TS2 (1)H
+  CPT TS3 (0)H
+  CPT TS3 (1)H
+  CPT TS4 (0)H
+  CPT TS4 (1)H
+  CPT TS5 (0)H
+  CPT TS5 (1)H
+  CPT TS5 B (1)H
+  EXT ENAB INT PAUSE H
+  MCT MEM DONE L
+

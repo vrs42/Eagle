@@ -1,0 +1,18 @@
+# parts list for EP12-0-INS
+# slot module  gates used  |  spare gates
+H14  M113   V2                             | C1 F1 F2 K1 K2 N1 N2 S1 S2
+H31  M115   J1 M2 N1 S2 H2 U1              | D1 V1
+H34  M111   R2 L2 H1 J2 F2 B1 P1           | D2 E1 K1 M1 N2 S1 U1 T2 V2
+J09  M111   S1                             | B1 D2 E1 H1 F2 K1 J2 M1 L2 P1 N2 R2 U1 T2 V2
+J14  M627   E1                             | L1 S1 J2 P2 V2
+J32  M119   J2                             | P2 V2
+J33  M113   U1 K1 C1 F1 N1 N2 F2 S1 S2     | K2 V2
+J34  M161   G$1                            | 
+J35  M161   G$1                            | 
+J36  M161   G$1                            | 
+J37  M161   G$1                            | 
+J38  M161   G$1                            | 
+J39  M161   G$1                            | 
+J40  M161   G$1                            | 
+K29  M115   U1                             | D1 J1 N1 H2 M2 S2 V1
+L15  M111   S1                             | B1 D2 E1 H1 F2 K1 J2 M1 L2 P1 N2 R2 U1 T2 V2

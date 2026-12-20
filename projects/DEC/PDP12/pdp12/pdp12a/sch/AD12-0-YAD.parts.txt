@@ -1,0 +1,8 @@
+# parts list for AD12-0-YAD
+# slot module  gates used  |  spare gates
+F33  G783   E1 H1 J1 K1 L1 M1 N1 P1 D1 C1 F1 R1 | 
+D34  A215   BUF                            | 
+D33  A131   MUX                            | 
+EF34 A404   SH                             | 
+CD35 A811   ADC                            | 
+E35  W023   S                              | 

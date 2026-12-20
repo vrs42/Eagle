@@ -1,0 +1,13 @@
+# parts list for KW12-0-CLR
+# slot module  gates used  |  spare gates
+E09  M216   E1 H2 L1 P2 S1 V2              | 
+D22  M117   U1 V1 E1 L1 S1 J2 P2 V2        | 
+D23  M115   D1 J1                          | N1 U1 H2 M2 S2 V1
+D21  M111   L2                             | B1 D2 E1 H1 F2 K1 J2 M1 P1 N2 S1 R2 U1 T2 V2
+F19  M216   L1 P2                          | E1 S1 V2 H2
+F21  M719   M2 T2                          | CH CNT E1 D2
+F22  M719   M2 E1 B2 T2                    | CH CNT D2
+F24  M503   PA2                            | ST1 PA1 ST2 REF
+D27  M304   P1                             | L1 F1 J1
+D24  M113   F1 K2 C1                       | F2 K1 N1 N2 S1 S2 V2
+D17  M617   U1                             | J2 E1 L1 S1 P2 V2

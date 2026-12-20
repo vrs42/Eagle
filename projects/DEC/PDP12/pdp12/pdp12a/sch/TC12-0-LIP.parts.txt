@@ -1,0 +1,23 @@
+# parts list for TC12-0-LIP
+# slot module  gates used  |  spare gates
+A31  M119   V1 V2                          | J2 P2
+A32  M115   V1                             | D1 J1 N1 U1 H2 M2 S2
+A36  M113   V2                             | C1 F1 F2 K1 K2 N1 N2 S1 S2
+B16  M113   N1                             | C1 F1 F2 K1 K2 N2 S1 S2 V2
+B27  M115   S2                             | D1 J1 N1 U1 H2 M2 V1
+B28  M617   P2 U1 J2 S1                    | E1 L1 V2
+B32  M121   P2                             | E1 L1 S1 J2 V2
+B34  M115   V1                             | D1 J1 N1 U1 H2 M2 S2
+C16  M113   F1 F2 N1 C1 K1 N2              | K2 S1 S2 V2
+C19  M304   J1                             | L1 F1 P1
+C21  M111   N2                             | B1 D2 E1 H1 F2 K1 J2 M1 L2 P1 S1 R2 U1 T2 V2
+C22  M119   P2                             | J2 V2
+C23  M117   S1 L1                          | E1 J2 P2 V2
+C25  M115   U1 H2 S2 M2                    | D1 J1 N1 V1
+C27  M115   V1                             | D1 J1 N1 U1 H2 M2 S2
+C29  M115   U1                             | D1 J1 N1 H2 M2 S2 V1
+C31  M216   V2                             | P2 E1 S1 H2 L1
+D16  M112   K2 C1 F1                       | F2 K1 N1 N2 S1 S2 V2
+D19  M216   E1 H2 L1                       | P2 S1 V2
+D21  M111   B1                             | D2 E1 H1 F2 K1 J2 M1 L2 P1 N2 S1 R2 U1 T2 V2
+E22  M121   P2                             | E1 L1 S1 J2 V2
