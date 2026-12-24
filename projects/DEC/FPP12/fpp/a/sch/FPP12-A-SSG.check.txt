@@ -1,0 +1,39 @@
+# check report for FPP12-A-SSG rev -
+gates: 6   parts: 5   nets: 21
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  Some inputs are live on an -AB (SGB MINI STATE 4 H, SGB ST1 H, SGB ENBL 0 TO MEM H, SGB ENAB SET EXIT H from fitted SGB buffers; CAR8 CR7 (0)H, ARS1 SET IGNR TRAP L), but SGB FETCH H (K22), SGB MINI STATE 2 H (K06), SGB ST14 L (printed "SGB ST 14 L"; no driver: the SGB sheet makes only SGB ST14 H, see REVIEW) and the SSG ENABLE signals (L06/L07) are EPM. The loads (TMSC L05 via K05 A1, TMSC K19, SGB M18, L12) are EPM.
+  K20 J1: third input printed H1 over an erasure ("SGB ST1 H"). B15 V1 and B30 C1 (ALIGN) are base-row gates that feed TMSC K19 (EPM); the SPI2 inputs are from SPI sheets not yet transcribed. B30 is printed "B3 0" (B30).
+  The rest of the sheet is EPM; to be transcribed with the EPM set. Printed note: in L07, pins C1, M2 and N2 are grounded.
+
+SIGNALS COMING FROM OTHER SHEETS (15)
+  ARS1 SET IGNR TRAP L
+  CAR8 CR7 (0)H
+  ID1 ATX H
+  SGB ENAB SET EXIT H
+  SGB ENBL 0 TO MEM H
+  SGB FETCH H
+  SGB MINI STATE 2 H
+  SGB MINI STATE 4 H
+  SGB ST1 H
+  SGB ST14 L
+  SPI2 ALN ON X H
+  SPI2 LD SHFT CNTR H
+  SPI2 XCT2 SHFT H
+  SSG ENABLE 0 H
+  STG MINI STATE 4 BUF H
+
+SIGNALS GENERATED HERE (6)
+  SSG ALN CLR EPM EN L
+  SSG ALN SET EPM EN 1 L
+  SSG DEP CLR EPM EN L
+  SSG EXIT SET SPECIAL L
+  SSG EXIT TRAPPED L
+  SSG FETCH START TMG L
+

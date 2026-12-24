@@ -1,0 +1,56 @@
+# check report for FPP12-A-MQR1-1A rev -
+gates: 14   parts: 4   nets: 40
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (1)
+  Each M129 gate selects the MQ load data for one bit: MQR1 DIVIDE SHFT H with the bit to the right (MQR1 n+1, i.e. a left shift for divide) or MQR1 DIVIDE SHFT L with MLSW/MMSW B n. Printed "~X H" names are written as the X L wire throughout ("~MQR1 23 H" = MQR1 23 L, "~MQR1 LD 23 L" = MQR1 LD 23 H, "~MQR1 DIVIDE SHFT H" = MQR1 DIVIDE SHFT L). Spare AND inputs go to the column +3V bus; the print labels it +3V D15U1, D15V1, D20U1 and D20V1 at different points down the columns, and each gate is given the label above it.
+
+SIGNALS COMING FROM OTHER SHEETS (26)
+  MLSW B 12 L
+  MLSW B 13 L
+  MLSW B 14 L
+  MLSW B 15 L
+  MLSW B 16 L
+  MLSW B 17 L
+  MLSW B 18 L
+  MLSW B 19 L
+  MLSW B 20 L
+  MLSW B 21 L
+  MLSW B 22 L
+  MLSW B 23 L
+  MQR1 13 L
+  MQR1 14 L
+  MQR1 15 L
+  MQR1 16 L
+  MQR1 17 L
+  MQR1 18 L
+  MQR1 19 L
+  MQR1 20 L
+  MQR1 21 L
+  MQR1 22 L
+  MQR1 23 L
+  MQR1 DIVIDE SHFT H
+  MQR1 DIVIDE SHFT L
+  MQR1 MQ 24 L
+
+SIGNALS GENERATED HERE (14)
+  +3V D15U1 H
+  +3V D15V1 H
+  MQR1 LD 12 H
+  MQR1 LD 13 H
+  MQR1 LD 14 H
+  MQR1 LD 15 H
+  MQR1 LD 16 H
+  MQR1 LD 17 H
+  MQR1 LD 18 H
+  MQR1 LD 19 H
+  MQR1 LD 20 H
+  MQR1 LD 21 H
+  MQR1 LD 22 H
+  MQR1 LD 23 H
+

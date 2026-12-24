@@ -1,0 +1,13 @@
+# parts list for FPP12-A-AST0
+# slot module  gates used  |  spare gates
+C12  M117   L1                             | E1 S1 J2 P2 V2
+C19  M135   M2 V1                          | D1 J1 N1 U1 H2 S2
+C29  M611   T2                             | B1 E1 H1 K1 M1 S1 F2 J2 L2 P1 R2 U1 V2
+D12  M135   J1 N1 U1 H2 M2 S2 V1           | D1
+D13  M135   D1 J1 N1                       | U1 H2 M2 S2 V1
+D14  M133   F1 F2 K1 K2 N1                 | C1 N2 S1 S2 V2
+D15  M112   C1 F1                          | F2 K1 K2 N1 N2 S1 S2 V2
+D16  M611   B1                             | E1 H1 K1 M1 S1 F2 J2 L2 T2 P1 R2 U1 V2
+D22  M135   S2 V1 U1                       | D1 J1 N1 H2 M2
+H05  M112   N2                             | C1 F1 F2 K1 K2 N1 S1 S2 V2
+H15  M112   N2                             | C1 F1 F2 K1 K2 N1 S1 S2 V2

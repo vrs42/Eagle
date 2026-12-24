@@ -1,0 +1,79 @@
+# check report for FPP12-A-MLSW-1A rev -
+gates: 8   parts: 2   nets: 62
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  M178 (8-input multiplexer, H/J double slot; pads A.. = print H.., B.. = print J..). The eight select lines are on gate G$1; each of the six bit gates ORs its eight data inputs gated by the selects, output inverted. Print columns, left to right, are SEL7..SEL0.
+  Select names aligned to the RG7-RG9 drivers: "RG7 ENABLE SC TO A H" -> RG7 ENABLE SC-A H, "RG7 ENABLE MB TO ALSW H" -> RG7 ENABLE MB-ALSW H, "RG7 ENAB O TO A H" -> RG7 ENAB 0-A H. Data: "CAR3 FAC 18-23 (1)H" written CAR2 FAC (the register name), "CAR7 GATED IR 06-08 H" -> ... (1)H (CAR7 spelling).
+  H23 C1/V2 (bottom of the printed sheet) make MLSW PLUS (4000)8 H = DEP3 0-B or (DEP2 LOAD A and CAR6 SC-0); it selects DEP3 0-B L into A 13-17 and itself into A 12 on H30 (sheet 1B). DEP2 LOAD A H has no driver yet (DEP2 drives DEP2 LOAD A L).
+
+SIGNALS COMING FROM OTHER SHEETS (54)
+  ALSW OUT 18 H
+  ALSW OUT 19 H
+  ALSW OUT 20 H
+  ALSW OUT 21 H
+  ALSW OUT 22 H
+  ALSW OUT 23 H
+  AMLA MUXED EXT 00 H
+  CAR2 FAC 18 (1)H
+  CAR2 FAC 19 (1)H
+  CAR2 FAC 20 (1)H
+  CAR2 FAC 21 (1)H
+  CAR2 FAC 22 (1)H
+  CAR2 FAC 23 (1)H
+  CAR3 FAC EXP 06 (1)H
+  CAR3 FAC EXP 07 (1)H
+  CAR3 FAC EXP 08 (1)H
+  CAR3 FAC EXP 09 (1)H
+  CAR3 FAC EXP 10 (1)H
+  CAR3 FAC EXP 11 (1)H
+  CAR6 SC-0 H
+  CAR6 SHIFT 0 H
+  CAR6 SHIFT 1 H
+  CAR6 SHIFT 2 H
+  CAR6 SHIFT 3 H
+  CAR6 SHIFT 4 H
+  CAR6 SIGN OR MSB H
+  CAR7 GATED IR 06 (1)H
+  CAR7 GATED IR 07 (1)H
+  CAR7 GATED IR 08 (1)H
+  CAR7 IR A H
+  CAR7 IR B H
+  CAR7 IR C H
+  CI1 BMB 06 (1)H
+  CI1 BMB 07 (1)H
+  CI1 BMB 08 (1)H
+  CI1 BMB 09 (1)H
+  CI1 BMB 10 (1)H
+  CI1 BMB 11 (1)H
+  DEP2 LOAD A H
+  DEP3 0-B L
+  MQR1 18 H
+  MQR1 19 H
+  MQR1 20 H
+  MQR1 21 H
+  MQR1 22 H
+  MQR1 23 H
+  RG7 ENAB 0-A H
+  RG7 ENAB IR 9-11 H
+  RG7 ENABLE MB-ALSW H
+  RG7 ENABLE SC-A H
+  RG8 ENABLE DIV SHFT H
+  RG8 ENABLE MQ TO A H
+  RG9 ENABLE FAC EXP TO A H
+  RG9 ENABLE FAC TO A H
+
+SIGNALS GENERATED HERE (7)
+  MLSW A 18 L
+  MLSW A 19 L
+  MLSW A 20 L
+  MLSW A 21 L
+  MLSW A 22 L
+  MLSW A 23 L
+  MLSW PLUS (4000)8 H
+

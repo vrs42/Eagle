@@ -1,0 +1,13 @@
+# merge of 111 sheets: 544 parts, 2716 gate placements, 2534 named nets
+
+LIBRARY ITEM CLASHES (0)
+
+PART TYPE CLASHES (0)
+
+GATES PLACED ON MORE THAN ONE SHEET (2) - extra placements removed
+  F12 U1: kept on /tmp/tmp.VB6zr9pJ2u/FPP12-A-AT2.sch, removed from /tmp/tmp.VB6zr9pJ2u/FPP12-A-CAR7.sch
+  C32 U1: kept on /tmp/tmp.VB6zr9pJ2u/FPP12-A-CAR6.sch, removed from /tmp/tmp.VB6zr9pJ2u/FPP12-A-STG1.sch
+
+PINS WITH TWO DIFFERENT NETS AFTER MERGING (0)
+
+PINS ON MORE THAN ONE NET IN THE MERGED FILE (0)

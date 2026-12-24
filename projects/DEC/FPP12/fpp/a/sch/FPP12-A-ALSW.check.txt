@@ -1,0 +1,97 @@
+# check report for FPP12-A-ALSW rev -
+gates: 16   parts: 5   nets: 77
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (5)
+  Three M190 4-bit arithmetic elements: F24 bits 20-23, F25 16-19, F26 12-15. A3/B3 = the lowest-numbered bit of each group (MLSW A20 L on F24 J1); F0-F3 = ALSW OUT (group+3 .. group) L. G/P = ALSW GEN/PROP 0, 1, 2 L. CN+4 (N2) and COM (B2) not connected.
+  B register chain: F26 B SER = AMSW BREG LSB3 H, B-LSB -> ALSW BREG LSB 2 H -> F25 B SER; F25 B-LSB -> LSB 1 -> F24 B SER; F24 B-LSB = ALSW BREG LSB 0 H. A-MSB outputs ALSW AREG MSB 0, 1, 2 H. O serial: F25 from ALSW OUT 20 L, F26 from ALSW OUT 16 L. Carry in EXT C0/C1/C2 H.
+  F24 O SERIAL (V2) is typed in as "AMLA MUXED EXT 00 L" on the A print; the FPP12 print has EXT OUT 00 L here. AMLA (K23, K21) is EPM-only (rows K-N empty on an -AB), so check what F24 V2 is wired to on the -AB (REVIEW item 18).
+  A STROBE is printed "RG1 STROBE ALSW L" on F24 and "RG1 STROBE ALSW L" on F25/F26; one net, written RG1 STROBE ALSW L (the RG1 spelling). A CLOCK on "+3V H25V1" (placed here, first use).
+  F27 (M611) inverts ALSW OUT 12-23 L to ALSW OUT 12-23 H (some labels hand-lettered "A LSW"). Title "ADDER LSW"; no revision letter printed.
+
+SIGNALS COMING FROM OTHER SHEETS (40)
+  AMLA MUXED EXT 00 L
+  AMSW BREG LSB3 H
+  EXT C0 H
+  EXT C1 H
+  EXT C2 H
+  MLSW A 12 L
+  MLSW A 13 L
+  MLSW A 14 L
+  MLSW A 15 L
+  MLSW A 16 L
+  MLSW A 17 L
+  MLSW A 18 L
+  MLSW A 19 L
+  MLSW A 20 L
+  MLSW A 21 L
+  MLSW A 22 L
+  MLSW A 23 L
+  MLSW B 12 L
+  MLSW B 13 L
+  MLSW B 14 L
+  MLSW B 15 L
+  MLSW B 16 L
+  MLSW B 17 L
+  MLSW B 18 L
+  MLSW B 19 L
+  MLSW B 20 L
+  MLSW B 21 L
+  MLSW B 22 L
+  MLSW B 23 L
+  RG1 CLOCK 0 H
+  RG1 CLOCK LSW B H
+  RG1 ENAB SHFT 0 L
+  RG1 ENAB SHFT B L
+  RG1 INV A H
+  RG1 STROBE ALSW L
+  RG6 INH CARRY H
+  RG6 S0 H
+  RG6 S1 H
+  RG6 S2 H
+  RG6 S3 H
+
+SIGNALS GENERATED HERE (37)
+  +3V H25V1 H
+  ALSW AREG MSB 0 H
+  ALSW AREG MSB 1 H
+  ALSW AREG MSB 2 H
+  ALSW BREG LSB 0 H
+  ALSW BREG LSB 1 H
+  ALSW BREG LSB 2 H
+  ALSW GEN 0 L
+  ALSW GEN 1 L
+  ALSW GEN 2 L
+  ALSW OUT 12 H
+  ALSW OUT 12 L
+  ALSW OUT 13 H
+  ALSW OUT 13 L
+  ALSW OUT 14 H
+  ALSW OUT 14 L
+  ALSW OUT 15 H
+  ALSW OUT 15 L
+  ALSW OUT 16 H
+  ALSW OUT 16 L
+  ALSW OUT 17 H
+  ALSW OUT 17 L
+  ALSW OUT 18 H
+  ALSW OUT 18 L
+  ALSW OUT 19 H
+  ALSW OUT 19 L
+  ALSW OUT 20 H
+  ALSW OUT 20 L
+  ALSW OUT 21 H
+  ALSW OUT 21 L
+  ALSW OUT 22 H
+  ALSW OUT 22 L
+  ALSW OUT 23 H
+  ALSW OUT 23 L
+  ALSW PROP 0 L
+  ALSW PROP 1 L
+  ALSW PROP 2 L
+

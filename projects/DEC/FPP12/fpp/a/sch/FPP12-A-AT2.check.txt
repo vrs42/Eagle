@@ -1,0 +1,73 @@
+# check report for FPP12-A-AT2 rev A
+gates: 17   parts: 11   nets: 54
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (6)
+  Normalize tests: F12 (three M139s) on "~AMSW OUT 02-11 H" / "~ALSW OUT 12-23 H" (= the L wires): NORM TST A L (bits 02-09, printed "AT2 NOPM TST A L"), NORM TST B L (10-17), NORM TST D L (18-23 with ATLS OREG LSWS EQ 0 H on M1 and J22 S2 on U2). E13 K1 gives AT2 NORM TSTS AB H; D16 T2 NORM TST D H.
+  J22 S2 (NAND of EXT OUT 00 H and "~TMSC EPM H" = TMSC EPM L) is printed "M113 J22"; J22 is an M133 on AT1 and in the module utilization (same pinout), so M133 is used. ATLS OREG LSWS EQ 0 H (F12 M1) and TMSC EPM come from EPM sheets (REVIEW items 20, 6).
+  F19 OP SIGN flop (M205, gate U2): D S1 CI1 BMB 00 (1)H, clock R1 from F14 F2 (NOR of "AS10 MB-BMSW L", read as AST0 MB-BMSW L, and STG 4 PULSES L), T2 and P1 on +3V F13U1 (placed on AT1). 1 = U2, 0 = V2 as in the library. Outputs drawn as stubs; named AT2 OP SIGN (1)H / (0)H, the names used at F13 here and on AST sheets.
+  Product/quotient sign: F13 N2 (FAC 00 (1) and OP SIGN (0)) -> AT2 PROD QUO NEG A L, F13 S1 (FAC 00 (0) and OP SIGN (1)) -> NEG B L, F13 S2 -> AT2 PROD QUO NEG H, F18 L2 -> AT2 PROD QUO POS L. AST2 uses "AT2 PROD-QUO NEG H" (respelt to this sheet's AT2 PROD QUO NEG H) and "AT2 PROD-QUO POS H", which no sheet drives (REVIEW item 21).
+  J24 (M127): AT2 NORMALIZED L = NOR of (STG STATE CHANGE H, +3V J24V1), (AMSW OUT 00 BUF H, "~AMSW OUT 01 BUF H" = 01 BUF L), ("~AMSW OUT 00 BUF H" = 00 BUF L, AMSW OUT 01 BUF H), (+3V J24V1, AT2 NORM TSTS AB H, AT2 NORM TST D H); F28 V2 inverts. D25 L1 (M137): AT2 0 EQ-1 L from AMSW OUT 00 BUF H, "~AMSW OUT 01 BUF H", NORM TSTS AB H, NORM TST D H.
+  Pull-ups placed here: +3V J24V1, +3V F12U1. Revision A (change FPP12A-00005, 9-21-73).
+
+SIGNALS COMING FROM OTHER SHEETS (36)
+  +3V F13U1 H
+  ALSW OUT 12 L
+  ALSW OUT 13 L
+  ALSW OUT 14 L
+  ALSW OUT 15 L
+  ALSW OUT 16 L
+  ALSW OUT 17 L
+  ALSW OUT 18 L
+  ALSW OUT 19 L
+  ALSW OUT 20 L
+  ALSW OUT 21 L
+  ALSW OUT 22 L
+  ALSW OUT 23 L
+  AMSW OUT 00 BUF H
+  AMSW OUT 00 BUF L
+  AMSW OUT 01 BUF H
+  AMSW OUT 01 BUF L
+  AMSW OUT 02 L
+  AMSW OUT 03 L
+  AMSW OUT 04 L
+  AMSW OUT 05 L
+  AMSW OUT 06 L
+  AMSW OUT 07 L
+  AMSW OUT 08 L
+  AMSW OUT 09 L
+  AMSW OUT 10 L
+  AMSW OUT 11 L
+  AST0 MB-BMSW L
+  ATLS OREG LSWS EQ 0 H
+  CAR2 FAC 00 (0)H
+  CAR2 FAC 00 (1)H
+  CI1 BMB 00 (1)H
+  EXT OUT 00 H
+  STG 4 PULSES L
+  STG STATE CHANGE H
+  TMSC EPM L
+
+SIGNALS GENERATED HERE (16)
+  +3V F12U1 H
+  +3V J24V1 H
+  AT2 0 EQ-1 L
+  AT2 NORM TST A L
+  AT2 NORM TST B L
+  AT2 NORM TST D H
+  AT2 NORM TST D L
+  AT2 NORM TSTS AB H
+  AT2 NORMALIZED H
+  AT2 NORMALIZED L
+  AT2 OP SIGN (0)H
+  AT2 OP SIGN (1)H
+  AT2 PROD QUO NEG A L
+  AT2 PROD QUO NEG B L
+  AT2 PROD QUO NEG H
+  AT2 PROD QUO POS L
+

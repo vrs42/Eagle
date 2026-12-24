@@ -1,0 +1,105 @@
+# check report for FPP12-A-MQR1-2 rev -
+gates: 33   parts: 6   nets: 88
+
+ERRORS (0)
+
+WARNINGS (1)
+  E09 M245 gate D1: input K2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  M245 shift registers: F09 D1 holds MQR1 24-27 (always loading, LOAD on +3V E07U1, SHIFT grounded): D <- AMSW CARRY OUT H, C <- MQR1 27, B <- 26, A <- 25 (printed "MQR1 21 H" and "MQR4 26 H" on DC/DB: read as MQR1 27 H and MQR1 26 H; see REVIEW). F09 M1, F10 and F11/E09 load MQR1 LD 00-23 (RG4 LD MQLSW H for 12-23, RG4 LD MQ MSW H for 00-11), shift on RG4 MQ SHFT H, clock RG4 CLOCK MQ H, clear RG4 ZERO MQ L; each DS serial input is the D output of the next lower register (MQR1 19/15/11/07/03 H); F09 D1 DS is +3V E12U1. E09 D1 DS (K2) is drawn as a stub with no name; left unconnected.
+  "RG4 LD MQ LSW H" written RG4 LD MQLSW H (RG4 H25 V2 spelling). F11 M1 DA printed "MQR1 LD 09 H" read as MQR1 LD 04 H (this hand writes 4 like 9). D11 F2 printed slot "C11". D11 V2 output printed "MQR1 DIVIDE SHFT L": an inverter of MQR1 DIVIDE SHFT L, so written MQR1 DIVIDE SHFT H (used on sheet 1). Printed note "M139 F08 V1 +3V F08V1" has no user on this sheet; not drawn.
+
+SIGNALS COMING FROM OTHER SHEETS (33)
+  +3V E07U1 H
+  +3V E12U1 H
+  AMSW CARRY OUT H
+  AST2 ENAB MSB SHFT H
+  MQR1 LD 00 H
+  MQR1 LD 01 H
+  MQR1 LD 02 H
+  MQR1 LD 03 H
+  MQR1 LD 04 H
+  MQR1 LD 05 H
+  MQR1 LD 06 H
+  MQR1 LD 07 H
+  MQR1 LD 08 H
+  MQR1 LD 09 H
+  MQR1 LD 10 H
+  MQR1 LD 11 H
+  MQR1 LD 12 H
+  MQR1 LD 13 H
+  MQR1 LD 14 H
+  MQR1 LD 15 H
+  MQR1 LD 16 H
+  MQR1 LD 17 H
+  MQR1 LD 18 H
+  MQR1 LD 19 H
+  MQR1 LD 20 H
+  MQR1 LD 21 H
+  MQR1 LD 22 H
+  MQR1 LD 23 H
+  RG4 CLOCK MQ H
+  RG4 LD MQ MSW H
+  RG4 LD MQLSW H
+  RG4 MQ SHFT H
+  RG4 ZERO MQ L
+
+SIGNALS GENERATED HERE (54)
+  MQR1 00 H
+  MQR1 01 H
+  MQR1 01 L
+  MQR1 02 H
+  MQR1 02 L
+  MQR1 03 H
+  MQR1 03 L
+  MQR1 04 H
+  MQR1 04 L
+  MQR1 05 H
+  MQR1 05 L
+  MQR1 06 H
+  MQR1 06 L
+  MQR1 07 H
+  MQR1 07 L
+  MQR1 08 H
+  MQR1 08 L
+  MQR1 09 H
+  MQR1 09 L
+  MQR1 10 H
+  MQR1 10 L
+  MQR1 11 H
+  MQR1 11 L
+  MQR1 12 H
+  MQR1 12 L
+  MQR1 13 H
+  MQR1 13 L
+  MQR1 14 H
+  MQR1 14 L
+  MQR1 15 H
+  MQR1 15 L
+  MQR1 16 H
+  MQR1 16 L
+  MQR1 17 H
+  MQR1 17 L
+  MQR1 18 H
+  MQR1 18 L
+  MQR1 19 H
+  MQR1 19 L
+  MQR1 20 H
+  MQR1 20 L
+  MQR1 21 H
+  MQR1 21 L
+  MQR1 22 H
+  MQR1 22 L
+  MQR1 23 H
+  MQR1 23 L
+  MQR1 24 H
+  MQR1 24 L
+  MQR1 25 H
+  MQR1 26 H
+  MQR1 27 H
+  MQR1 DIVIDE SHFT H
+  MQR1 DIVIDE SHFT L
+

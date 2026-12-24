@@ -1,0 +1,127 @@
+# check report for FPP12-A-ID1 rev -
+gates: 41   parts: 12   nets: 103
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 25: 'CAR7 FPIR 03 (0)L' -> 'CAR7 FPIR 03 (1)H'
+  line 25: 'CAR7 FPIR 04 (0)L' -> 'CAR7 FPIR 04 (1)H'
+
+NOTES FROM TRANSCRIPTION (8)
+  The print's "IDI" prefix is the sheet name ID1.
+  A06 G1 (L2) and G2 (M2) are both drawn to ground (always enabled; FPIR 0-2 select, ID1 FPIR 3 AND 4 EQ 0 H on the D input). A07, A08, A09 are enabled by ID1 CLASS 1 L, ID1 CLASS 2 L, ID1 OPERATE L on G1, G2 grounded; A09 D (K1) is grounded.
+  The A13 C1 output is printed "ID1 FPIR 3 AND 4 0 H" at A06 K1 and "ID1 FPIR 3AND4 EQ 0 H" at B28 F1; one net, written ID1 FPIR 3 AND 4 EQ 0 H.
+  B28 H1, J1, K1 are printed "~ID1 CLASS 1 H", "~ID1 CLASS 2 H", "~ID1 JXN H": the ID1 CLASS 1 L, ID1 CLASS 2 L, ID1 JXN L wires from A06. B28 is an M137 (same contacts as M117).
+  A09 2^0 (F1) is drawn with an input bubble, fed by AMLA GATED IR11 H.
+  Spellings kept as printed: ID1 DOU P ADD SUB L (A12 K1 output printed "ID1 DOUPADD SUB H", written ID1 DOU P ADD SUB H), ID1 DOU PA L/H, ID1 DIVA L (A06 3) and ID1 DIV H/L.
+  A24 K1 is printed in slot A24 (the other gates of that group are B24).
+  No revision letter is printed in the title block.
+
+SIGNALS COMING FROM OTHER SHEETS (14)
+  AMLA GATED IR11 H
+  CAR7 FPIR 00 (1)H
+  CAR7 FPIR 01 (1)H
+  CAR7 FPIR 02 (1)H
+  CAR7 FPIR 03 (1)H
+  CAR7 FPIR 04 (1)H
+  CAR7 FPIR 05 (1)H
+  CAR7 FPIR 06 (1)H
+  CAR7 FPIR 07 (1)H
+  CAR7 FPIR 08 (1)H
+  CAR7 FPIR 09 (1)H
+  CAR7 FPIR 10 (1)H
+  CAR8 CR0 (0)H
+  CAR8 CR0 (1)H
+
+SIGNALS GENERATED HERE (88)
+  ID1 ADD H
+  ID1 ADD L
+  ID1 ADD SUB H
+  ID1 ADDI L
+  ID1 ADM L
+  ID1 ADX H
+  ID1 ADX L
+  ID1 ALN H
+  ID1 ALN L
+  ID1 ATX H
+  ID1 ATX L
+  ID1 CLASS 1 L
+  ID1 CLASS 2 L
+  ID1 CLR L
+  ID1 DIV H
+  ID1 DIV L
+  ID1 DIVA L
+  ID1 DOU P ADD SUB H
+  ID1 DOU P ADD SUB L
+  ID1 DOU PA H
+  ID1 DOU PA L
+  ID1 EXT L
+  ID1 FADD SUB H
+  ID1 FADD SUB L
+  ID1 FPIR 3 AND 4 EQ 0 H
+  ID1 JEG H
+  ID1 JEG L
+  ID1 JGE H
+  ID1 JGE L
+  ID1 JGT H
+  ID1 JGT L
+  ID1 JLE H
+  ID1 JLE L
+  ID1 JLT H
+  ID1 JLT L
+  ID1 JMK H
+  ID1 JMK L
+  ID1 JMP L
+  ID1 JNZ H
+  ID1 JNZ L
+  ID1 JSB H
+  ID1 JSB L
+  ID1 JXN L
+  ID1 JZR H
+  ID1 JZR L
+  ID1 LDA H
+  ID1 LDA L
+  ID1 LDX H
+  ID1 LDX L
+  ID1 MLM L
+  ID1 MUL H
+  ID1 MUL L
+  ID1 MUL-DIV H
+  ID1 MUL-DIV L
+  ID1 MULT L
+  ID1 MVP H
+  ID1 MVP L
+  ID1 MVX H
+  ID1 MVX L
+  ID1 NEG L
+  ID1 NOP 01 L
+  ID1 NOP 03 L
+  ID1 NOP 04 L
+  ID1 NOP 05 L
+  ID1 NOP 06 L
+  ID1 NOP 07 L
+  ID1 NOP 08 L
+  ID1 NOP 09 L
+  ID1 NOP 10 L
+  ID1 NOP 11 L
+  ID1 NOP 12 L
+  ID1 NOP 13 L
+  ID1 NOP 14 L
+  ID1 NRM L
+  ID1 OPERATE L
+  ID1 PSK L
+  ID1 RTN L
+  ID1 STD L
+  ID1 STE L
+  ID1 STF L
+  ID1 STR H
+  ID1 STR L
+  ID1 SUB H
+  ID1 SUB L
+  ID1 UNDEFINED H
+  ID1 UNDEFINED L
+  ID1 XTA H
+  ID1 XTA L
+

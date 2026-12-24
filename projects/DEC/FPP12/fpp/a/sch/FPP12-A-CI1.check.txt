@@ -1,0 +1,118 @@
+# check report for FPP12-A-CI1 rev A
+gates: 50   parts: 6   nets: 77
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (24)
+  line 14: 'CI1 BMB 00 (1)L' -> 'CI1 BMB 00 (0)H'
+  line 16: 'CI1 BMB 01 (1)L' -> 'CI1 BMB 01 (0)H'
+  line 18: 'CI1 BMB 02 (1)L' -> 'CI1 BMB 02 (0)H'
+  line 20: 'CI1 BMB 03 (1)L' -> 'CI1 BMB 03 (0)H'
+  line 22: 'CI1 BMB 04 (1)L' -> 'CI1 BMB 04 (0)H'
+  line 24: 'CI1 BMB 05 (1)L' -> 'CI1 BMB 05 (0)H'
+  line 26: 'CI1 BMB 06 (1)L' -> 'CI1 BMB 06 (0)H'
+  line 28: 'CI1 BMB 07 (1)L' -> 'CI1 BMB 07 (0)H'
+  line 30: 'CI1 BMB 08 (1)L' -> 'CI1 BMB 08 (0)H'
+  line 32: 'CI1 BMB 09 (1)L' -> 'CI1 BMB 09 (0)H'
+  line 34: 'CI1 BMB 10 (1)L' -> 'CI1 BMB 10 (0)H'
+  line 36: 'CI1 BMB 11 (1)L' -> 'CI1 BMB 11 (0)H'
+  line 38: 'CI1 BAC 00 (1)L' -> 'CI1 BAC 00 (0)H'
+  line 40: 'CI1 BAC 01 (1)L' -> 'CI1 BAC 01 (0)H'
+  line 42: 'CI1 BAC 02 (1)L' -> 'CI1 BAC 02 (0)H'
+  line 44: 'CI1 BAC 03 (1)L' -> 'CI1 BAC 03 (0)H'
+  line 46: 'CI1 BAC 04 (1)L' -> 'CI1 BAC 04 (0)H'
+  line 48: 'CI1 BAC 05 (1)L' -> 'CI1 BAC 05 (0)H'
+  line 50: 'CI1 BAC 06 (1)L' -> 'CI1 BAC 06 (0)H'
+  line 52: 'CI1 BAC 07 (1)L' -> 'CI1 BAC 07 (0)H'
+  line 54: 'CI1 BAC 08 (1)L' -> 'CI1 BAC 08 (0)H'
+  line 56: 'CI1 BAC 09 (1)L' -> 'CI1 BAC 09 (0)H'
+  line 58: 'CI1 BAC 10 (1)L' -> 'CI1 BAC 10 (0)H'
+  line 60: 'CI1 BAC 11 (1)L' -> 'CI1 BAC 11 (0)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  Twelve BMB and twelve BAC receivers (M101, enabled together on the common C1 input), each followed by an M611 inverter: IOO BMB/BAC nn (1)H -> CI1 BMB/BAC nn (1)L -> CI1 BMB/BAC nn (1)H. Following the naming rule the (1)L wires are written (0)H.
+  The E03 (BMB) common input C1 is tied to +3V E07U1 (E07 is an M133; slot chart). The E04 (BAC) common input is driven by F03 B1: CI2 or CI3 DEVICE ENABLE H through F14 S2 (NOR) and the F03 A1/B1 inverter.
+  Printed note: replace M101 with M100 when using the negative bus (marked on E04). This is the -AB (PDP-12) set: M101.
+  Revision A (revision block: FPP12A-00011, Moore).
+
+SIGNALS COMING FROM OTHER SHEETS (27)
+  +3V E07U1 H
+  CI2 DEVICE ENABLE H
+  CI3 DEVICE ENABLE H
+  IOO BAC 00 (1)H
+  IOO BAC 01 (1)H
+  IOO BAC 02 (1)H
+  IOO BAC 03 (1)H
+  IOO BAC 04 (1)H
+  IOO BAC 05 (1)H
+  IOO BAC 06 (1)H
+  IOO BAC 07 (1)H
+  IOO BAC 08 (1)H
+  IOO BAC 09 (1)H
+  IOO BAC 10 (1)H
+  IOO BAC 11 (1)H
+  IOO BMB 00 (1)H
+  IOO BMB 01 (1)H
+  IOO BMB 02 (1)H
+  IOO BMB 03 (1)H
+  IOO BMB 04 (1)H
+  IOO BMB 05 (1)H
+  IOO BMB 06 (1)H
+  IOO BMB 07 (1)H
+  IOO BMB 08 (1)H
+  IOO BMB 09 (1)H
+  IOO BMB 10 (1)H
+  IOO BMB 11 (1)H
+
+SIGNALS GENERATED HERE (48)
+  CI1 BAC 00 (0)H
+  CI1 BAC 00 (1)H
+  CI1 BAC 01 (0)H
+  CI1 BAC 01 (1)H
+  CI1 BAC 02 (0)H
+  CI1 BAC 02 (1)H
+  CI1 BAC 03 (0)H
+  CI1 BAC 03 (1)H
+  CI1 BAC 04 (0)H
+  CI1 BAC 04 (1)H
+  CI1 BAC 05 (0)H
+  CI1 BAC 05 (1)H
+  CI1 BAC 06 (0)H
+  CI1 BAC 06 (1)H
+  CI1 BAC 07 (0)H
+  CI1 BAC 07 (1)H
+  CI1 BAC 08 (0)H
+  CI1 BAC 08 (1)H
+  CI1 BAC 09 (0)H
+  CI1 BAC 09 (1)H
+  CI1 BAC 10 (0)H
+  CI1 BAC 10 (1)H
+  CI1 BAC 11 (0)H
+  CI1 BAC 11 (1)H
+  CI1 BMB 00 (0)H
+  CI1 BMB 00 (1)H
+  CI1 BMB 01 (0)H
+  CI1 BMB 01 (1)H
+  CI1 BMB 02 (0)H
+  CI1 BMB 02 (1)H
+  CI1 BMB 03 (0)H
+  CI1 BMB 03 (1)H
+  CI1 BMB 04 (0)H
+  CI1 BMB 04 (1)H
+  CI1 BMB 05 (0)H
+  CI1 BMB 05 (1)H
+  CI1 BMB 06 (0)H
+  CI1 BMB 06 (1)H
+  CI1 BMB 07 (0)H
+  CI1 BMB 07 (1)H
+  CI1 BMB 08 (0)H
+  CI1 BMB 08 (1)H
+  CI1 BMB 09 (0)H
+  CI1 BMB 09 (1)H
+  CI1 BMB 10 (0)H
+  CI1 BMB 10 (1)H
+  CI1 BMB 11 (0)H
+  CI1 BMB 11 (1)H
+

@@ -1,0 +1,75 @@
+FPP12A -AB TRANSCRIPTION - OWNER TO-DO LIST (as of 2026-12-15, after batch 19)
+=====================================================================================
+Files: src/ (82 sheet sources), sch/ (82 Eagle 6.6 sheets), merge/FPP12A-AB-draft.sch (all 82 sheets merged,
+draft), batchcheck-report.txt, merge/merge-report.txt, merge/erc-report.txt, REVIEW.txt (detail), NAMES.txt.
+Batchcheck: 0 slot conflicts, 0 pins with two signals, 0 gates drawn twice.
+
+1. CHECK ON THE BOARD (updated 2026-12-22)
+   STILL TO DO - pins and details in CONTINUITY-QUESTIONS.txt, "STILL TO DO" section at the top:
+     Q31  spare-looking outputs: AT1 D20 N2, CNR B07 buffers, CI2 F03 E1 (optional; nothing in ERC depends on them)
+   DONE: A20 is an M137; all bus drivers M623; F07 M1 - F04 K1; A04 M904 box kept (slot wiring);
+     continuity Q1, Q3, Q6, Q9, Q19/27, Q20, Q24, Q25, Q26, Q28, Q29, Q30 applied; Q23 confirms the drawing; pull-ups D04U1/E19V1/F08U1 bare; the rest closed by logic or by
+     your Eagle edits (list in CONTINUITY-QUESTIONS "DONE / CLOSED").
+   Not a check: two pull-up gates are drawn on two sheets (harmless, merge keeps one): F12 U1 (AT2, CAR7),
+     C32 U1 (CAR6, STG1).
+
+2. SPELLING / POLARITY DECISIONS (Eagle net names; used name, then nearest driven names after "~")
+   The same list as backplane continuity checks, with results so far: CONTINUITY-QUESTIONS.txt.
+   AST0_MB-BLSW_L                     on RG7
+      ~ AST2_MB-BLSW_L  |  AST1_MB-BLSW_L
+   AT2_OREG_EQ_0_L                    on SPI1-1A
+      ~ AT1_OREG_EQ_0_L
+   AT2_PROD_QUO_POS_H                 on AST2
+      ~ AT2_PROD_QUO_POS_L
+   CAR7_SELECT_6-8_L                  on CAR7
+      ~ CAR7_SELECT_6-8_H
+   CAR7_SELECT_9-11_L                 on CAR7
+      ~ CAR7_SELECT_9-11_H
+   DEP1_GO_TO_ST14_H                  on DEP1
+      ~ DEP1_GO_TO_ST14_L  |  DEP1_GO_TO_ST14A_L
+   FTH1_A_PLUS_B_(ST2)L               on RG6
+      ~ FTH1_A_PLUS_B_(ST2)-O_L
+   ID1_JMR_L                          on SPI1-1A
+      ~ ID1_JZR_L  |  ID1_JMP_L
+   RG1_C_CLOCK_BLSW_L                 on ADEN
+      ~ RG1_C_CLOCK_B_LSW_L  |  RG1_CLOCK_B_LSW_L
+   RG1_INV_A_L                        on AMSW
+      ~ RG1_INV_A_H
+   RG4_STROBE_B_LEAST_L               on ADEN
+      ~ RG1_STROBE_B_LEAST_L  |  RG1_STROBE_B_LEAST_H
+   SGB_10MHZ_CLOCK_H                  on ADEN
+      ~ STG_10_MHZ_CLOCK_H
+   SGB_MINI_STATE_2_H                 on SGB, SSG
+      ~ STG_MINI_STATE_2_H  |  SGB_MINI_STATE_4_H
+   SGB_MINI_STATE_3_H                 on SGB
+      ~ STG_MINI_STATE_3_H  |  SGB_MINI_STATE_4_H
+   SGB_ST14_L                         on SSG
+      ~ STG_ST14_L  |  SGB_ST14_H
+   STG_MINI_STATE_2_BUF_L             on AST2
+      ~ STG_MINI_STATE_2_BUF_H  |  STG_MINI_STATE_2_BUF_A_H
+   TMSC_EPM_EN_H                      on ADEN, AMLA, ATLS, CAR6
+      ~ TMSC_EPM_EN_(1)H  |  TMSC_EPM_EN_(0)H
+   TMSC_EPM_START_TMG_H               on ARS1, TMSC
+      ~ TMSC_EPM_START_TMG_L
+   TMSC_EPM_TMG_ON_H                  on STG, TMSC
+      ~ TMSC_EPM_TMG_ON_L
+
+3. SIGNALS WITH NO DRIVER: 50 left (UNDRIVEN-SORTED.txt has the 2026-12-20 sort, before the I/O connectors)
+   The I/O connector sheet (p.109) is now drawn (IOC-1, IOC-2); the PDP-12 bus and data-break lines arrive there.
+   Left: about 28 EPM-only inputs (open on an -AB), the name decisions in section 2, and a few print questions.
+   New question (REVIEW 34): B05 S2/T2/V2 EXT EXT DATA ADD 1/2/3 L - the same lines as EXT EXT DATA ADD 00-02 L?
+
+4. ERC ON THE MERGED DRAFT (merge/erc-report.txt)
+   Unconnected inputs: all reviewed (REVIEW 33). M734 code pins confirmed bare; the rest are drawn unused on the
+   prints and marked NC (optional: glance that those pins are bare too).
+   "Only one pin" (278) and "No output used" (91) are mostly signals whose other end is on EPM sheets.
+
+5. HOW TO LOOK AROUND
+   Open merge/FPP12A-AB-draft.sch in Eagle 6.6: one sheet per drawing, in srclist.txt order. Named nets join
+   across sheets by name, so Eagle "SHOW <net>" finds every use. Supply symbols were renamed per sheet
+   (S<n>_SUPPLY_...) to merge cleanly. The draft has no index or locator sheet.
+
+6. LEFT FOR LATER
+   EPM sheets (epm/): ADEN, ALS1-3 and the rest, for the -AE form.
+   Batch-19 fixes to near-miss names applied this round: SPI1 CLR 0, SPI1 ENBL PROCESS, SPI1 MB-ALSW,
+   SPI1 NO JMP, CAR2 FAC 00 (0)/(1)H, CAR7 FPIR 04 (1)H, CI2 CLA AC H, ID1 MVP H / MVX H (see NAMES.txt).

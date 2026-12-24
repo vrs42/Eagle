@@ -1,0 +1,4 @@
+# parts list for FPP12-A-MQ-2
+# slot module  gates used  |  spare gates
+M09  M611   B1 E1 H1 F2 K1 J2 M1 L2 P1 S1 R2 U1 T2 V2 | 
+M10  M611   B1 E1 H1 F2 K1 J2 M1 L2 P1 S1 R2 U1 | T2 V2

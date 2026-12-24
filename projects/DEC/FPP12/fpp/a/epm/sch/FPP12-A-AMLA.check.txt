@@ -1,0 +1,84 @@
+# check report for FPP12-A-AMLA rev -
+gates: 22   parts: 12   nets: 65
+
+ERRORS (0)
+
+WARNINGS (4)
+  K24 M191 gate E2: input H1 unconnected (NC on print)
+  K24 M191 gate E2: input J1 unconnected (NC on print)
+  K24 M191 gate E2: input J2 unconnected (NC on print)
+  K24 M191 gate E2: input H2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  "K25/K24 M191 look-ahead: K25 E2 covers ALS3 groups 0-2 and ALS2 group 3 (carry in RG6 CARRY IN H, carries AMLA C0-C2 H); K25 N2 covers ALS2 4-5 and ALS1 6-7 (carry in AMLA CARRY 0 H, carries AMLA C3-C5 H); K24 E2 combines the two (AMLA CARRY 0/1 H). K24 P3/G3/P2/G2 and its P, G, CN+Z are bare on the print. "ASL2 PROP 5 L" read as ALS2."
+  "Muxes (K23, M126): select the base signal when TMSC EPM EN L is high and the EPM signal when TMSC EPM EN H is high. Printed note: K21 M?, K21 N?, K21 C1 and K23 L? grounded (last characters illegible; not drawn)."
+  "K09 M202 STF ROUND flop: the print draws L2/M2/N2 on the J gate and J1/K1/L1 on the K gate, the reverse of the library (from the module schematic); wired by contact. K2 (tied to the L2 rail) and K1/L1/L2 on +3V L08U1; clock M1 = SGB MINI STATE 2 H; N1 = SGB EPM RESET L. P2 = AMLA STF ROUND (1)H, H1 = AMLA STF ROUND (0)H (held by the K05 M906 terminator H2 on an -AB, drawn on ARS1). "SGB ST 14 H" written SGB ST14 H."
+  "K12 S2/V2 FAC 24 RND latch, set by L04 V1 (AMLA STF ROUND (1)H . EAC1 FAC 24 (1)H); cleared by "AMLA STF ROUND (0)L" written AMLA STF ROUND (1)H. Pull-ups +3V L08U1 and L03U1 placed here (first use)."
+
+SIGNALS COMING FROM OTHER SHEETS (33)
+  ALS1 GEN 6 L
+  ALS1 GEN 7 L
+  ALS1 GEN 8 H
+  ALS1 OUT 24 H
+  ALS1 PROP 6 L
+  ALS1 PROP 7 L
+  ALS1 PROP 8 H
+  ALS2 GEN 3 L
+  ALS2 GEN 4 L
+  ALS2 GEN 5 L
+  ALS2 PROP 3 L
+  ALS2 PROP 4 L
+  ALS2 PROP 5 L
+  ALS3 GEN 0 L
+  ALS3 GEN 1 L
+  ALS3 GEN 2 L
+  ALS3 PROP 0 L
+  ALS3 PROP 1 L
+  ALS3 PROP 2 L
+  CAR7 FPIR 11 (1)H
+  EAC1 FAC 24 (1)H
+  EXT CGEN L
+  EXT OUT 00 H
+  EXT PROP L
+  ID1 STF L
+  RG6 CARRY IN H
+  SGB EPM RESET L
+  SGB MINI STATE 2 H
+  SGB ST14 H
+  SPI3 NRM LD B L
+  TMSC EPM EN H
+  TMSC EPM EN L
+  TMSC EPM H
+
+SIGNALS GENERATED HERE (28)
+  +3V L03U1 H
+  +3V L08U1 H
+  AMLA C0 H
+  AMLA C1 H
+  AMLA C2 H
+  AMLA C3 H
+  AMLA C4 H
+  AMLA C5 H
+  AMLA CARRY 0 H
+  AMLA CARRY 1 H
+  AMLA FAC 24 RND (0)H
+  AMLA FAC 24 RND (1)H
+  AMLA FAC 24 TO BEXT L
+  AMLA GATED IR11 H
+  AMLA GEN OUT 0 L
+  AMLA GEN OUT 1 L
+  AMLA H27 M1 H
+  AMLA MUXED EXT 00 H
+  AMLA MUXED EXT 00 L
+  AMLA MUXED EXT CARRY H
+  AMLA MUXED EXT GEN L
+  AMLA MUXED EXT PROP L
+  AMLA NRM LD B H
+  AMLA PROP OUT 0 L
+  AMLA PROP OUT 1 L
+  AMLA SET FAC 24 RND L
+  AMLA STF ROUND (0)H
+  AMLA STF ROUND (1)H
+

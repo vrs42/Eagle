@@ -1,0 +1,8 @@
+# parts list for FPP12-A-CAR5
+# slot module  gates used  |  spare gates
+F17  M139   U1 V1                          | J2 P2 V2
+J13  M216   P2 S1 V2                       | E1 H2 L1
+J15  M216   E1 H2 L1 P2 S1 V2              | 
+J16  M216   E1 H2 L1 P2 S1 V2              | 
+J14  M129   G$4                            | G$1 G$2 G$3
+J17  M129   G$3 G$1                        | G$2 G$4

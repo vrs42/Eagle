@@ -1,0 +1,8 @@
+# parts list for FPP12-A-MXEN
+# slot module  gates used  |  spare gates
+K30  M611   B1 K1 E1 F2 H1 J2 M1           | S1 L2 T2 P1 R2 U1 V2
+L18  M133   C1                             | F1 F2 K1 K2 N1 N2 S1 S2 V2
+L19  M135   D1 N1 J1                       | U1 H2 M2 S2 V1
+L21  M611   T2                             | B1 E1 H1 K1 M1 S1 F2 J2 L2 P1 R2 U1 V2
+M15  M611   B1 E1 H1 T2 F2 K1 J2 S1 R2 U1 M1 L2 P1 V2 | 
+M17  M611   M1 L2 P1 B1 E1 H1 F2 K1 J2 S1 R2 U1 T2 V2 | 

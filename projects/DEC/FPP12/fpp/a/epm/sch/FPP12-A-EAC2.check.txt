@@ -1,0 +1,77 @@
+# check report for FPP12-A-EAC2 rev -
+gates: 18   parts: 3   nets: 60
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  "M216 flip-flops: D = ALS OUT, clock = SGB LD FAC LSW, direct set = the +3V pull-up, direct clear (A1 / K2, shared by three flops) = SGB CLR FAC. Outputs are unlabelled on the print; named EAC2 FAC nn (1)H / (0)H, as the MLS sheets use them."
+  "The pull-up sources +3V N12U1, M18U1 and M19U1 are named after their slots; the pull-up gates (M139 U1 in N12, M18, M19) are drawn on ATLS-1/2, with the other gates."
+
+SIGNALS COMING FROM OTHER SHEETS (24)
+  +3V M18U1 H
+  +3V M19U1 H
+  ALS2 OUT 42 H
+  ALS2 OUT 43 H
+  ALS2 OUT 44 H
+  ALS2 OUT 45 H
+  ALS2 OUT 46 H
+  ALS2 OUT 47 H
+  ALS3 OUT 48 H
+  ALS3 OUT 49 H
+  ALS3 OUT 50 H
+  ALS3 OUT 51 H
+  ALS3 OUT 52 H
+  ALS3 OUT 53 H
+  ALS3 OUT 54 H
+  ALS3 OUT 55 H
+  ALS3 OUT 56 H
+  ALS3 OUT 57 H
+  ALS3 OUT 58 H
+  ALS3 OUT 59 H
+  SGB CLR FAC2 L
+  SGB CLR FAC3 L
+  SGB LD FAC LSW2 L
+  SGB LD FAC LSW3 L
+
+SIGNALS GENERATED HERE (36)
+  EAC2 FAC 42 (0)H
+  EAC2 FAC 42 (1)H
+  EAC2 FAC 43 (0)H
+  EAC2 FAC 43 (1)H
+  EAC2 FAC 44 (0)H
+  EAC2 FAC 44 (1)H
+  EAC2 FAC 45 (0)H
+  EAC2 FAC 45 (1)H
+  EAC2 FAC 46 (0)H
+  EAC2 FAC 46 (1)H
+  EAC2 FAC 47 (0)H
+  EAC2 FAC 47 (1)H
+  EAC2 FAC 48 (0)H
+  EAC2 FAC 48 (1)H
+  EAC2 FAC 49 (0)H
+  EAC2 FAC 49 (1)H
+  EAC2 FAC 50 (0)H
+  EAC2 FAC 50 (1)H
+  EAC2 FAC 51 (0)H
+  EAC2 FAC 51 (1)H
+  EAC2 FAC 52 (0)H
+  EAC2 FAC 52 (1)H
+  EAC2 FAC 53 (0)H
+  EAC2 FAC 53 (1)H
+  EAC2 FAC 54 (0)H
+  EAC2 FAC 54 (1)H
+  EAC2 FAC 55 (0)H
+  EAC2 FAC 55 (1)H
+  EAC2 FAC 56 (0)H
+  EAC2 FAC 56 (1)H
+  EAC2 FAC 57 (0)H
+  EAC2 FAC 57 (1)H
+  EAC2 FAC 58 (0)H
+  EAC2 FAC 58 (1)H
+  EAC2 FAC 59 (0)H
+  EAC2 FAC 59 (1)H
+

@@ -1,0 +1,56 @@
+# check report for FPP12-A-ARS2 rev -
+gates: 24   parts: 6   nets: 38
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  B17 L2 is printed "STG MINI STATE H" with the number missing; STG MINI STATE 3 H used, as on the gate above (B17 H2, the other ST6 step) (REVIEW item 15). B16 H1 "~STG ST 6 H" = STG ST6 L.
+  Printed comments: ARS2 LD AMSW L "enable MB -> AMSW, enable MB 6-8 -> X0 ADDRS 0-2, enable MB 3-5 -> P0 ADDRS 0-2"; ARS2 LD FPC L "request outbreak using ARS addrs"; ARS2 SET OP ADDR L "0 -> op addr"; ARS2 SET FPC L "op addr -> FPC"; ARS2 LD X0/P0 ADDRS L, LD FAC EXP L, LD FAC MSW L "request outbreak using ARS addr(s)"; ARS2 LD FAC LSW L "... and set fetch"; ARS2 INC AGAIN L "inc ARS addrs"; ARS2 ENABLE FAC EXP L "enable MB -> FAC EXP".
+  Title "INITIATE"; no revision letter printed.
+
+SIGNALS COMING FROM OTHER SHEETS (14)
+  CNR INITIATE (1)H
+  STG MINI STATE 1 BUF A H
+  STG MINI STATE 1 H
+  STG MINI STATE 2 H
+  STG MINI STATE 3 H
+  STG MINI STATE 4 H
+  STG ST0 H
+  STG ST1 H
+  STG ST2 H
+  STG ST3 H
+  STG ST4 H
+  STG ST5 H
+  STG ST6 H
+  STG ST6 L
+
+SIGNALS GENERATED HERE (24)
+  +3V B13U1 H
+  ARS2 ENAB A-0 L
+  ARS2 ENABLE 0 TO FAC L
+  ARS2 ENABLE A TO 0 L
+  ARS2 ENABLE ALSW L
+  ARS2 ENABLE AMSW L
+  ARS2 ENABLE FAC EXP L
+  ARS2 ENABLE P0 L
+  ARS2 ENABLE X0 L
+  ARS2 INC AGAIN L
+  ARS2 INC ARS ADDRS L
+  ARS2 LD ALSW L
+  ARS2 LD AMSW L
+  ARS2 LD FAC EXP L
+  ARS2 LD FAC LSW L
+  ARS2 LD FAC MSW L
+  ARS2 LD FPC H
+  ARS2 LD FPC L
+  ARS2 LD P0 ADDRS L
+  ARS2 LD X0 ADDRS L
+  ARS2 SET FPC L
+  ARS2 SET OP ADDR L
+  ARS2 START H
+  ARS2 START L
+

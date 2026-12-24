@@ -1,0 +1,87 @@
+# check report for FPP12-A-SPI1-1A rev A
+gates: 34   parts: 13   nets: 78
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 43: 'CAR7 FPIR 05 (1)L' -> 'CAR7 FPIR 05 (0)H'
+  line 47: 'CNR PROCESS (1)L' -> 'CNR PROCESS (0)H'
+
+NOTES FROM TRANSCRIPTION (2)
+  A15 V2 (M139) ORs the jump-condition gates (A14 and A16 C1: JZR/FAC EQ 0, JGE/FAC POS, JLE/FAC LEQ 0, JNZ/not EQ 0, JLT/FAC NEG, JGT/FAC GT 0, JEQ?/AMSW OUT 00) with ID1 JMP L into SPI1 JMP ENABLE H. "ID1 JEG H" kept as printed (ID1 spelling). "~X H" names written as the X L wire (AT1 FAC EQ 0 L, SPI1 JMP ENABLE L, SPI1 NO JMP L, SPI3 ONE STATE INS L, ID1 JMR L). "CAR2 FAC 00 BUF (0)/(1) H" kept in the spelling of the other consumers (no H driver yet).
+  The SPI1 CLR 0 gate (F1-K1 -> L1) is labelled M137 A28, but SPI3 shows A28 is an M133 (nine 2-input gates, including F1 and K1 outputs, and the V2 gate here is an M133 T2/U2 gate). Drawn as A20 L1, the free 4-input gate on the M137 at A20 (0/8 misread on the print); owner confirmed A20 is an M137. Printed comments: SPI1 NO JMP L "(go to state 0 with fetch still set)", SPI1 ENBL PROCESS L "(reset fetch + set process)", SPI1 TRANSFER L "(request outbreak using op addrs) (reset process + set fetch)", SPI1 MB-ALSW L "(enable MB -> ALSW + FIR 9/11 -> AMSW)", SPI1 A TO 0 L "(enable A -> 0 + inc FPC)", SPI1 0 TO OP ADDRS L "(enable 0 -> op)", SPI1 ENABLE FPC L "(op addrs to FPC)", SPI1 INC BRK H "(request inc MB using op address)", SPI1 CLR 0 L "(logical 0 -> 0)", SPI1 SET 0 L "(logical 1 -> 0)", SPI1 NO JXN TRF L "(inc FPC, reset process + set fetch)".
+
+SIGNALS COMING FROM OTHER SHEETS (44)
+  AMSW OUT 00 BUF H
+  AT1 FAC EQ 0 H
+  AT1 FAC EQ 0 L
+  AT1 FAC GT 0 H
+  AT1 FAC LEQ 0 H
+  AT1 OREG EQ 0 H
+  AT2 OREG EQ 0 L
+  CAR2 FAC 00 (0)H
+  CAR2 FAC 00 (1)H
+  CAR7 FPIR 05 (0)H
+  CAR8 CR0 (1)H
+  CI1 WC OVERFLOW (1)H
+  CNR FETCH (1)H
+  CNR PROCESS (0)H
+  CNR PROCESS (1)H
+  FTH1 SPECIAL L
+  ID1 JEG H
+  ID1 JGE H
+  ID1 JGT H
+  ID1 JLE H
+  ID1 JLT H
+  ID1 JMK L
+  ID1 JMP L
+  ID1 JMR L
+  ID1 JNZ H
+  ID1 JSB L
+  ID1 JXN L
+  ID1 JZR H
+  ID1 LDA H
+  ID1 STR H
+  ID2 JUMP H
+  SPI1 ADV H
+  SPI1 GET BRK L
+  SPI1 SUB CALL 2 L
+  SPI3 ONE STATE INS L
+  STG MINI STATE 1 H
+  STG MINI STATE 2 H
+  STG MINI STATE 3 H
+  STG MINI STATE 4 H
+  STG ST0 H
+  STG ST0 L
+  STG ST1 H
+  STG ST2 H
+  STG ST3 H
+
+SIGNALS GENERATED HERE (24)
+  +3V A30U1 H
+  SPI1 0 TO OP ADDRS L
+  SPI1 A TO 0 L
+  SPI1 CLR 0 L
+  SPI1 DP LD OR STR H
+  SPI1 DP LD OR STR L
+  SPI1 ENABLE FPC L
+  SPI1 ENBL PROCESS L
+  SPI1 INC BRK H
+  SPI1 INC BRK L
+  SPI1 INC FPC L
+  SPI1 JMP ENABLE H
+  SPI1 JMP ENABLE L
+  SPI1 JXN TRF L
+  SPI1 LD ADDRS H
+  SPI1 MB-ALSW L
+  SPI1 NO JMP H
+  SPI1 NO JMP L
+  SPI1 NO JXN TRF L
+  SPI1 SET 0 L
+  SPI1 SET FPC H
+  SPI1 SUB CALL H
+  SPI1 TRANSFER L
+  SPI1 XCT JXN H
+

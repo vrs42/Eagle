@@ -1,0 +1,44 @@
+# check report for FPP12-A-DBC3-1C rev A
+gates: 15   parts: 7   nets: 35
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 21: 'DBC1 REQ BRK CYCLE (1)L' -> 'DBC1 REQ BRK CYCLE (0)H'
+
+NOTES FROM TRANSCRIPTION (2)
+  F05 (M623 open-collector, M633 on a negative bus per note 1): EXT MB INCREMENTED L and "IOB DATA IN H" (as printed) share F2 = "DBC1 REQ BRK CYCLE (?)L" (faint; read as (1)L, renamed (0)H); EXT DATA 09-11 L carry CAR1 FPC 00-02 when D04 N2 (DBC1 ENAB DATA and SPI1 SUB CALL 3) is active; the EXT DATA 02, 07 and 08 L drivers have their data inputs grounded.
+  The H05 N1 inputs are faint: read as SPI1 INC BRK H (L1) and FTH3 ENAB H (M1). F04 J2/L2/R2 invert the RG10 enables into F08, so that any EXT DATA transfer, the SPI1 SUB CALL 3 / ARS1 / SSG / DBL terms raise "IOB DATA IN H". K05 E1/H1 (EPM disable, note 2) terminate SSG EXIT 0 TO MEM L and DBL EPM IN BRK L (printed "DBL EPM INBRK L"). Pull-up +3V F08U1 is drawn here.
+
+SIGNALS COMING FROM OTHER SHEETS (17)
+  ARS1 ENBL 0 TO MEM L
+  ARS1 OP ADDRS-TBL L
+  CAR1 FPC 00 L
+  CAR1 FPC 01 L
+  CAR1 FPC 02 L
+  DBC1 ENAB DATA H
+  DBC1 ENAB INC MB H
+  DBC1 REQ BRK CYCLE (0)H
+  DBL EPM IN BRK L
+  FTH3 ENAB H
+  RG10 A MSW TO EXT DATA H
+  RG10 B LSW TO EXT DATA H
+  RG10 FIELD BITS TO EXT DATA H
+  SPI1 INC BRK H
+  SPI1 SUB CALL 3 H
+  SPI1 SUB CALL 3 L
+  SSG EXIT 0 TO MEM L
+
+SIGNALS GENERATED HERE (9)
+  +3V F08U1 H
+  EXT DATA 02 L
+  EXT DATA 07 L
+  EXT DATA 08 L
+  EXT DATA 09 L
+  EXT DATA 10 L
+  EXT DATA 11 L
+  EXT MB INCREMENTED L
+  IOB DATA IN H
+

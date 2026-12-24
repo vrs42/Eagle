@@ -1,0 +1,70 @@
+# check report for FPP12-A-MLS1-A rev -
+gates: 6   parts: 1   nets: 30
+
+ERRORS (0)
+
+WARNINGS (24)
+  M21 M178 gate G$1: input AJ1 unconnected (NC on print)
+  M21 M178 gate G$1: input AK1 unconnected (NC on print)
+  M21 M178 gate G$1: input AC1 unconnected (NC on print)
+  M21 M178 gate G$1: input AA1 unconnected (NC on print)
+  M21 M178 gate G$2: input AP1 unconnected (NC on print)
+  M21 M178 gate G$2: input AR1 unconnected (NC on print)
+  M21 M178 gate G$2: input AJ2 unconnected (NC on print)
+  M21 M178 gate G$2: input AL1 unconnected (NC on print)
+  M21 M178 gate G$3: input AU1 unconnected (NC on print)
+  M21 M178 gate G$3: input AV1 unconnected (NC on print)
+  M21 M178 gate G$3: input AR2 unconnected (NC on print)
+  M21 M178 gate G$3: input AP2 unconnected (NC on print)
+  M21 M178 gate G$4: input BE2 unconnected (NC on print)
+  M21 M178 gate G$4: input BF2 unconnected (NC on print)
+  M21 M178 gate G$4: input BB1 unconnected (NC on print)
+  M21 M178 gate G$4: input BA1 unconnected (NC on print)
+  M21 M178 gate G$5: input BM1 unconnected (NC on print)
+  M21 M178 gate G$5: input BN1 unconnected (NC on print)
+  M21 M178 gate G$5: input BH1 unconnected (NC on print)
+  M21 M178 gate G$5: input BH2 unconnected (NC on print)
+  M21 M178 gate G$6: input BT2 unconnected (NC on print)
+  M21 M178 gate G$6: input BV2 unconnected (NC on print)
+  M21 M178 gate G$6: input BN2 unconnected (NC on print)
+  M21 M178 gate G$6: input BM2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  "M178 in M/N21 (print pins M.. = library A.., N.. = library B..). Columns 1-4 have the select grounded and the data inputs open."
+  "ALS1 OUT 36 H printed for bit 36; written ALS2 OUT 36 H"
+
+SIGNALS COMING FROM OTHER SHEETS (23)
+  ALS1 OUT 30 H
+  ALS1 OUT 31 H
+  ALS1 OUT 32 H
+  ALS1 OUT 33 H
+  ALS1 OUT 34 H
+  ALS1 OUT 35 H
+  ALS2 OUT 36 H
+  CI1 BMB 06 (1)H
+  CI1 BMB 07 (1)H
+  CI1 BMB 08 (1)H
+  CI1 BMB 09 (1)H
+  CI1 BMB 10 (1)H
+  CI1 BMB 11 (1)H
+  EAC1 FAC 30 (1)H
+  EAC1 FAC 31 (1)H
+  EAC1 FAC 32 (1)H
+  EAC1 FAC 33 (1)H
+  EAC1 FAC 34 (1)H
+  EAC1 FAC 35 (1)H
+  MXEN 0 SHFT TO AMLS1 H
+  MXEN 0 TO AMLS1 H
+  MXEN FAC TO AMLS1 H
+  MXEN MB TO AMLS1 H
+
+SIGNALS GENERATED HERE (6)
+  MLS1 A 30 L
+  MLS1 A 31 L
+  MLS1 A 32 L
+  MLS1 A 33 L
+  MLS1 A 34 L
+  MLS1 A 35 L
+

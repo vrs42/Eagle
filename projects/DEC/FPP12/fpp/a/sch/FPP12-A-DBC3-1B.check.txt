@@ -1,0 +1,76 @@
+# check report for FPP12-A-DBC3-1B rev A
+gates: 2   parts: 2   nets: 54
+
+ERRORS (0)
+
+WARNINGS (5)
+  H02 M734 gate M: input AE2 unconnected (NC on print)
+  H02 M734 gate M: input AF2 unconnected (NC on print)
+  H02 M734 gate M: input AH2 unconnected (NC on print)
+  H02 M734 gate M: input AJ2 unconnected (NC on print)
+  H02 M734 gate M: input AK2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  H02 (M734): the state word on CI2 READ STATES H (STG CT0-3, CNR DEPOSIT/FETCH/EXECUTE/EXIT/INITIATE/PROCESS (1)H, TMSC SPECIAL ST (1)H and TMSC EXECUTE (1)H; printed "CNR ... FLOP (1)H" written CNR ... (1)H as on CNR), CAR1 ADRS 03-14 on CI2 READ APT H, CAR1 OP ADD 03-14 on DBC3 OP ADD-TBL H. Printed note 3: the TMSC SPECIAL ST and TMSC EXECUTE bits are EPM signals and read as 1s with no EPM modules (their K-row drivers are EPM slots).
+  "M734 code inputs AE2, AF2, AH2, AJ2, AK2: owner reports the backplane pins are bare (2026-12-20); open TTL inputs float high, enabling the code AND with AD2 alone."
+
+SIGNALS COMING FROM OTHER SHEETS (41)
+  ARS1 OP ADDRS-TBL L
+  CAR1 ADRS 03 H
+  CAR1 ADRS 04 H
+  CAR1 ADRS 05 H
+  CAR1 ADRS 06 H
+  CAR1 ADRS 07 H
+  CAR1 ADRS 08 H
+  CAR1 ADRS 09 H
+  CAR1 ADRS 10 H
+  CAR1 ADRS 11 H
+  CAR1 ADRS 12 H
+  CAR1 ADRS 13 H
+  CAR1 ADRS 14 H
+  CAR1 OP ADD 03 H
+  CAR1 OP ADD 04 H
+  CAR1 OP ADD 05 H
+  CAR1 OP ADD 06 H
+  CAR1 OP ADD 07 H
+  CAR1 OP ADD 08 H
+  CAR1 OP ADD 09 H
+  CAR1 OP ADD 10 H
+  CAR1 OP ADD 11 H
+  CAR1 OP ADD 12 H
+  CAR1 OP ADD 13 H
+  CAR1 OP ADD 14 H
+  CI2 READ APT H
+  CI2 READ OP ADD L
+  CI2 READ STATES H
+  CNR DEPOSIT (1)H
+  CNR EXECUTE (1)H
+  CNR EXIT (1)H
+  CNR FETCH (1)H
+  CNR INITIATE (1)H
+  CNR PROCESS (1)H
+  DBC1 ENAB DATA H
+  STG CT0 H
+  STG CT1 H
+  STG CT2 H
+  STG CT3 H
+  TMSC EXECUTE (1)H
+  TMSC SPECIAL ST (1)H
+
+SIGNALS GENERATED HERE (13)
+  DBC3 DATA 00 L
+  DBC3 DATA 01 L
+  DBC3 DATA 02 L
+  DBC3 DATA 03 L
+  DBC3 DATA 04 L
+  DBC3 DATA 05 L
+  DBC3 DATA 06 L
+  DBC3 DATA 07 L
+  DBC3 DATA 08 L
+  DBC3 DATA 09 L
+  DBC3 DATA 10 L
+  DBC3 DATA 11 L
+  DBC3 OP ADD-TBL H
+

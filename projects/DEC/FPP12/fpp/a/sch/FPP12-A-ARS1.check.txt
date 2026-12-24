@@ -1,0 +1,83 @@
+# check report for FPP12-A-ARS1 rev -
+gates: 36   parts: 7   nets: 65
+
+ERRORS (0)
+
+WARNINGS (1)
+  net 'VCC': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (5)
+  B18 F1/F2 is the ARS1 IGNR TRAP latch: set by ARS1 SET IGNR TRAP L (DEP3 SET UNDERFLOW with CAR8 CR1 (0)H), cleared by E13 V2 (CNR FETCH FLOP (1)H or CI3 CPU EXIT (1)H). "CNR EXIT/FETCH FLOP (1) H" written CNR EXIT (1)H / CNR FETCH (1)H (NAMES.txt). "~ID2 RESULTS TO MEM H", "~STG ST2 H", "~STG ST7 H", "~STG EXIT INC ACTIVE H" written as the L wires. B18 N2's output (to B32 N1) is labelled "ARS1 STR REG L" (partly legible). B15 S2 is printed "M115" (M135 meant).
+  B13 H2 is printed "~STG EXIT INC ACTIVE H", joined by a dashed line to "M906 K05 B1" (EPM DISABLE MODULE). It is the EPM sheet SSG's SSG EXIT INC ACTIV L (L10 D1), written so (driver spelling); on the -AB (no EPM) only the K05 B1 terminator holds it.
+  Printed comments: ARS1 ZRO FAC L "enable 0 -> FAC, reset exit, set fetch"; ARS1 INC OP ADDRS L "enable inc op address"; ARS1 DEC OP ADDRS L "enable dec op addrs"; ARS1 0-MEM DONE L "enable reset exit and set fetch"; ARS1 FB TO TBL L "also reset exit and go to ST0"; ARS1 DEC ARS REG L "enable dec ARS reg"; ARS1 NOT FAC L "start timing and go to state 3"; ARS1 FAC LSW-TBL L "request in brk using ARS address"; ARS1 NOT OP ADDRS L "enable timing". Note: CR4 set by AC 05, CR5 by AC 06, CR6 by AC 04.
+  Title "EXIT"; no revision letter printed.
+  K05 (M906 EPM DISABLE MODULE, fitted on the -AB only, MU p.106 "+"; drawn as a box with an M916 of value M906, pins on its edge): "gnd" pins are grounded on the M906 and hold EPM control lines low; "term" pins are its terminator resistors on lines whose EPM drivers are absent. B1 from this sheet. A1 (TMSC EPM START TMG H = L05 F2), F1 (TMSC L07 R2 L = K08 L2 clear), K1 (TMSC CLR EPM EN L = M07 P1 / K08 D2), S1 (TMSC EPM EN (1)H), E2 (TMSC L05 K1 L = F05 S2) and H2 (AMLA STF ROUND (0)H) are drawn on the EPM sheets TMSC and AMLA and lead only to empty EPM slots on an -AB, so they are placed here. Power A2 (+5V) and C2 (GND) are drawn explicitly here (M916 pins carry no implicit supplies). Other K05 pins: CAR6 (N1, R1, D2), STG (C1), CI3 (F2).
+
+SIGNALS COMING FROM OTHER SHEETS (37)
+  AMLA STF ROUND (0)H
+  CAR8 CR1 (0)H
+  CAR8 CR4 (0)H
+  CAR8 CR4 (1)H
+  CAR8 CR5 (0)H
+  CAR8 CR5 (1)H
+  CAR8 CR6 (0)H
+  CAR8 CR6 (1)H
+  CAR8 CR7 (0)H
+  CAR8 CR7 (1)H
+  CI3 CPU EXIT (1)H
+  CNR EXIT (1)H
+  CNR FETCH (1)H
+  DEP3 SET UNDERFLOW L
+  ID2 RESULTS TO MEM H
+  ID2 RESULTS TO MEM L
+  SSG EXIT INC ACTIV L
+  STG FLOP B (1)H
+  STG MINI STATE 2 H
+  STG ST0 H
+  STG ST0 L
+  STG ST1 H
+  STG ST1 L
+  STG ST2 H
+  STG ST2 L
+  STG ST3 H
+  STG ST4 H
+  STG ST5 H
+  STG ST6 H
+  STG ST7 H
+  STG ST7 L
+  TMSC CLR EPM EN L
+  TMSC EPM EN (1)H
+  TMSC EPM START TMG H
+  TMSC L05 K1 L
+  TMSC L07 R2 L
+  VCC
+
+SIGNALS GENERATED HERE (25)
+  ARS1 0-MEM DONE L
+  ARS1 DEC ARS REG L
+  ARS1 DEC OP ADDRS L
+  ARS1 ENBL 0 TO MEM H
+  ARS1 ENBL 0 TO MEM L
+  ARS1 FAC EXP-TBL L
+  ARS1 FAC LSW-TBL L
+  ARS1 FAC MSW-TBL L
+  ARS1 FB TO TBL L
+  ARS1 FPC TO TBL L
+  ARS1 IGNR TRAP (0)H
+  ARS1 IGNR TRAP (1)H
+  ARS1 INC OP ADDRS L
+  ARS1 NOT FAC L
+  ARS1 NOT OP ADDRS L
+  ARS1 NOT P0 ADDRS L
+  ARS1 NOT X0 ADDRS L
+  ARS1 OP ADDRS-TBL L
+  ARS1 P0 ADDRS-TBL L
+  ARS1 SET IGNR TRAP L
+  ARS1 ST0 THRU 2 H
+  ARS1 STR REG H
+  ARS1 STR REG L
+  ARS1 X0 ADDRS-TBL L
+  ARS1 ZRO FAC L
+

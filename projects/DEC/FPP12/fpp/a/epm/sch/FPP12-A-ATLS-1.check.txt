@@ -1,0 +1,60 @@
+# check report for FPP12-A-ATLS-1 rev -
+gates: 15   parts: 7   nets: 52
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 26: 'TMSC EPM EN (0)L' -> 'TMSC EPM EN (1)H'
+
+NOTES FROM TRANSCRIPTION (2)
+  "ALS1-3 OUT 24-59 zero detect: M19/M18 M139 and M16 E1 (bits 56-59) through L11/M20 inverters into K11 P2. The print labels the K11 output F2; the library M139 gate with inputs F1-N2 outputs on P2, taken as P2. K11 L2/M2/N2 tied to "+3V K11 V1" (the M139 V1 pull-up). "-ALSn OUT nn H" written ALSn OUT nn L."
+  "K26 V2: "TMSC EPM EN (0)L" kept as printed. Pull-ups +3V M18U1/M19U1 (used on EAC1/EAC2) are drawn here with their slots. Printed grounded-pin list (K10 L1, L11 N2, L11 C1, M19 E1, M17 L1, M19 S1, M18 E1, M18 L1, M18 S1, K11 E1, K11 L1, K11 S1) not drawn."
+
+SIGNALS COMING FROM OTHER SHEETS (37)
+  ALS1 OUT 24 L
+  ALS1 OUT 25 L
+  ALS1 OUT 26 L
+  ALS1 OUT 27 L
+  ALS1 OUT 28 L
+  ALS1 OUT 29 L
+  ALS1 OUT 30 L
+  ALS1 OUT 31 L
+  ALS1 OUT 32 L
+  ALS1 OUT 33 L
+  ALS1 OUT 34 L
+  ALS1 OUT 35 L
+  ALS2 OUT 36 L
+  ALS2 OUT 37 L
+  ALS2 OUT 38 L
+  ALS2 OUT 39 L
+  ALS2 OUT 40 L
+  ALS2 OUT 41 L
+  ALS2 OUT 42 L
+  ALS2 OUT 43 L
+  ALS2 OUT 44 L
+  ALS2 OUT 45 L
+  ALS2 OUT 46 L
+  ALS2 OUT 47 L
+  ALS3 OUT 48 L
+  ALS3 OUT 49 L
+  ALS3 OUT 50 L
+  ALS3 OUT 51 L
+  ALS3 OUT 52 L
+  ALS3 OUT 53 L
+  ALS3 OUT 54 L
+  ALS3 OUT 55 L
+  ALS3 OUT 56 L
+  ALS3 OUT 57 L
+  ALS3 OUT 58 L
+  ALS3 OUT 59 L
+  TMSC EPM EN (1)H
+
+SIGNALS GENERATED HERE (5)
+  +3V K11V1 H
+  +3V M18U1 H
+  +3V M19U1 H
+  ATLS LSWS EQ 0 L
+  ATLS OREG LSWS EQ 0 H
+

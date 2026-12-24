@@ -1,0 +1,14 @@
+# parts list for FPP12-A-CNR
+# slot module  gates used  |  spare gates
+B06  M216   E1 L1 H2 P2 S1                 | V2
+B07  M611   B1 S1 E1 U1 R2 K1 P1 J2 L2 T2 F2 V2 | H1 M1
+B09  M133   F1 F2 C1 K1 N1 U1              | K2 N2 S1 S2 V2
+C12  M117   V2                             | E1 L1 S1 J2 P2
+C17  M611   V2                             | B1 E1 H1 K1 M1 S1 F2 J2 L2 T2 P1 R2 U1
+C18  M611   V2 T2                          | B1 E1 H1 K1 M1 S1 F2 J2 L2 P1 R2 U1
+C23  M139   V2                             | J2 P2
+D28  M139   P2 U1                          | J2 V2
+F08  M139   V2                             | J2 P2
+F19  M205   J2                             | E1 M1 R2 U2
+H15  M112   C1                             | F1 F2 K1 K2 N1 N2 S1 S2 V2
+J23  M117   J2 S1                          | E1 L1 P2 V2

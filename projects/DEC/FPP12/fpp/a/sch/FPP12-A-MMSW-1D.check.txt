@@ -1,0 +1,55 @@
+# check report for FPP12-A-MMSW-1D rev -
+gates: 6   parts: 1   nets: 39
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  M178 (8-input multiplexer, E/F double slot; pads A.. = print E.., B.. = print F..). Select lines on gate G$1; print columns, left to right, are SEL7..SEL0.
+  SEL5 (FU2) and SEL4 (EH2) and their data inputs are grounded on the print. SEL6 (MUL SHFT) brings AMSW CARRY OUT (1)H into bit 00 (no driver; AMSW has AMSW CARRY OUT H/L and the CARRY FF (1)H, see REVIEW).
+
+SIGNALS COMING FROM OTHER SHEETS (32)
+  AMSW CARRY OUT H
+  AMSW OUT 00 H
+  AMSW OUT 01 H
+  AMSW OUT 02 H
+  AMSW OUT 03 H
+  AMSW OUT 04 H
+  AMSW OUT 05 H
+  CAR2 FAC 00 (1)H
+  CAR2 FAC 01 (1)H
+  CAR2 FAC 02 (1)H
+  CAR2 FAC 03 (1)H
+  CAR2 FAC 04 (1)H
+  CAR2 FAC 05 (1)H
+  CI1 BMB 00 (1)H
+  CI1 BMB 01 (1)H
+  CI1 BMB 02 (1)H
+  CI1 BMB 03 (1)H
+  CI1 BMB 04 (1)H
+  CI1 BMB 05 (1)H
+  MLSW B 12 H
+  MQR1 00 H
+  MQR1 01 H
+  MQR1 02 H
+  MQR1 03 H
+  MQR1 04 H
+  MQR1 05 H
+  RG10 SIGN EXTEND BMSW H
+  RG7 ENABLE MB-BMSW H
+  RG8 ENABLE 0 TO B H
+  RG8 ENABLE FAC TO B H
+  RG8 ENABLE MQ BMSW H
+  RG8 ENABLE MUL SHFT H
+
+SIGNALS GENERATED HERE (6)
+  MMSW B 00 L
+  MMSW B 01 L
+  MMSW B 02 L
+  MMSW B 03 L
+  MMSW B 04 L
+  MMSW B 05 L
+

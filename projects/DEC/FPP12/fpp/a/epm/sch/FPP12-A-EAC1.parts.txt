@@ -1,0 +1,5 @@
+# parts list for FPP12-A-EAC1
+# slot module  gates used  |  spare gates
+N13  M216   E1 H2 L1 P2 S1 V2              | 
+N14  M216   E1 H2 L1 P2 S1 V2              | 
+N15  M216   E1 H2 L1 P2 S1 V2              | 

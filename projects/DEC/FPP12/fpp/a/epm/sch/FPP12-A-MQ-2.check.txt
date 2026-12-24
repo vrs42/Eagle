@@ -1,0 +1,67 @@
+# check report for FPP12-A-MQ-2 rev -
+gates: 26   parts: 2   nets: 52
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (0)
+
+SIGNALS COMING FROM OTHER SHEETS (26)
+  MQ 25 H
+  MQ 26 H
+  MQ 28 H
+  MQ 29 H
+  MQ 30 H
+  MQ 32 H
+  MQ 33 H
+  MQ 34 H
+  MQ 36 H
+  MQ 37 H
+  MQ 38 H
+  MQ 40 H
+  MQ 41 H
+  MQ 42 H
+  MQ 44 H
+  MQ 45 H
+  MQ 46 H
+  MQ 48 H
+  MQ 49 H
+  MQ 50 H
+  MQ 52 H
+  MQ 53 H
+  MQ 54 H
+  MQ 56 H
+  MQ 57 H
+  MQ 58 H
+
+SIGNALS GENERATED HERE (26)
+  MQ 25 L
+  MQ 26 L
+  MQ 28 L
+  MQ 29 L
+  MQ 30 L
+  MQ 32 L
+  MQ 33 L
+  MQ 34 L
+  MQ 36 L
+  MQ 37 L
+  MQ 38 L
+  MQ 40 L
+  MQ 41 L
+  MQ 42 L
+  MQ 44 L
+  MQ 45 L
+  MQ 46 L
+  MQ 48 L
+  MQ 49 L
+  MQ 50 L
+  MQ 52 L
+  MQ 53 L
+  MQ 54 L
+  MQ 56 L
+  MQ 57 L
+  MQ 58 L
+

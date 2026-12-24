@@ -1,0 +1,93 @@
+# check report for FPP12-A-EXT rev -
+gates: 20   parts: 10   nets: 78
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  E22 and F23 (M129) are the B and A input muxes of the F22 M190 (bits 24-27 of the extended word, EXT 00-03): E22 selects MQR1 24-27 (RG8 ENABLE MQ TO B H) or the right-shifted word (RG8 ENABLE MUL SHFT H: EXT OUT 02-00 and ALSW OUT 23 H); F23 selects MQR1 24-27 (RG8 ENABLE MQ TO A H) or the left-shifted word (RG8 ENABLE DIV SHFT H: EXT OUT 01-03, ground into bit 03). Unused AND inputs (INAB, B1/D1/M1/S1 and K2/F2/P1/V1) go to +3V E07V1.
+  The E22 outputs are named EXT LD BIT B0-3 L as printed; they are ORed with the AST2 0 TO B (MUL) terms on EXT sheet 2 (J22/K20) to make EXT LD B0-3 H, buffered by H24 into the EXT LD B0-3 L at F22. Printed "EXT BLSE H" read as EXT BLSB H; "ALSW B REG LS B0 H" written ALSW BREG LSB 0 H (ALSW F24 spelling); "RG1 STROBE A LSW L" written RG1 STROBE ALSW L (RG1 spelling).
+  F21 (M191 look-ahead): section E2 makes the carries EXT C0-C2 H into the ALSW M190s from ALSW GEN/PROP 0-2 and the AMLA-muxed EXT GEN/PROP; section N2 chains EXT G0/P0 into AMSW GEN/PROP 3-5 for EXT C3-C5 H. D32 L1 gives EXT CGEN L = (EXT OUT 00 and DEP1 ST11 A+B-0) or (EXT GEN and not DEP1 ST11 A+B-0); "DEP1 ST 11 A+B TO O L" written DEP1 ST11 A+B-0 L (RG6 spelling).
+
+SIGNALS COMING FROM OTHER SHEETS (44)
+  +3V E20U1 H
+  +3V H25V1 H
+  ALSW BREG LSB 0 H
+  ALSW GEN 0 L
+  ALSW GEN 1 L
+  ALSW GEN 2 L
+  ALSW OUT 23 H
+  ALSW PROP 0 L
+  ALSW PROP 1 L
+  ALSW PROP 2 L
+  AMLA MUXED EXT CARRY H
+  AMLA MUXED EXT GEN L
+  AMLA MUXED EXT PROP L
+  AMSW GEN 3 L
+  AMSW GEN 4 L
+  AMSW GEN 5 L
+  AMSW PROP 3 L
+  AMSW PROP 4 L
+  AMSW PROP 5 L
+  DEP1 ST11 A+B-0 L
+  EXT LD B0 L
+  EXT LD B1 L
+  EXT LD B2 L
+  EXT LD B3 L
+  MQR1 24 H
+  MQR1 25 H
+  MQR1 26 H
+  MQR1 27 H
+  RG1 CLOCK 0 H
+  RG1 CLOCK LSW B H
+  RG1 ENAB SHFT 0 L
+  RG1 ENAB SHFT B L
+  RG1 INV A H
+  RG1 STROBE ALSW L
+  RG6 CARRY IN H
+  RG6 INH CARRY H
+  RG6 S0 H
+  RG6 S1 H
+  RG6 S2 H
+  RG6 S3 H
+  RG8 ENABLE DIV SHFT H
+  RG8 ENABLE MQ TO A H
+  RG8 ENABLE MQ TO B H
+  RG8 ENABLE MUL SHFT H
+
+SIGNALS GENERATED HERE (31)
+  +3V C32V1 H
+  +3V E07V1 H
+  EXT A MSB H
+  EXT BLSB H
+  EXT C0 H
+  EXT C1 H
+  EXT C2 H
+  EXT C3 H
+  EXT C4 H
+  EXT C5 H
+  EXT CGEN L
+  EXT G0 L
+  EXT GEN L
+  EXT LD A0 L
+  EXT LD A1 L
+  EXT LD A2 L
+  EXT LD A3 L
+  EXT LD BIT B0 L
+  EXT LD BIT B1 L
+  EXT LD BIT B2 L
+  EXT LD BIT B3 L
+  EXT OUT 00 H
+  EXT OUT 00 L
+  EXT OUT 01 H
+  EXT OUT 01 L
+  EXT OUT 02 H
+  EXT OUT 02 L
+  EXT OUT 03 H
+  EXT OUT 03 L
+  EXT P0 L
+  EXT PROP L
+

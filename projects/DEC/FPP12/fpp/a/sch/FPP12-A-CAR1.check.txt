@@ -1,0 +1,114 @@
+# check report for FPP12-A-CAR1 rev -
+gates: 21   parts: 7   nets: 111
+
+ERRORS (0)
+
+WARNINGS (1)
+  H06 M238 gate F2: input D2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (6)
+  Three 15-bit up/down counters, each four M238 halves chained (low half's CO/BO into the next half's UP/DN; the bit-00 half's CO/BO and QD are stubs). CLEAR inputs grounded throughout.
+  FPC (program counter, H06/H07): parallel load from CAR1 OP ADD 00-14 on "~RG2 LOAD FPC LS12B H" (written RG2 LOAD FPC LS12B L, as printed; spelling to be matched to RG2); the top half's D input (H06 D2) is drawn as an unlabelled stub, left NC. Counts on RG2 INC/DEC FPC L.
+  OP ADD (operand address, H08/J04): loads AMSW OUT 08-11 H into the top half (D..A, QD unused) and ALSW OUT 12-23 H below, on "~RG2 LOAD OP ADD H" (= RG2 LOAD OP ADD L). Printed "AM SW OUT"/"A LSW OUT" written AMSW OUT/ALSW OUT, to be matched to the AMSW/ALSW sheets. H08 P2's DN is lettered "J2" on the print (U2 meant).
+  ADRS (active register address, J05/J07): bits 00-02 load from CI1 BAC 09-11 (1)H on "~CI3 LOAD COM REG H" (= CI3 LOAD COM REG L, the CI3 B31 U1 output; "load upper 3 bits of ARS"), J05 D2 grounded; bits 03-14 load from CI1 BAC 00-11 (1)H on "~CI3 LOAD ARS H" (= CI3 LOAD ARS L). Counts on RG2 INC/DEC ACTIV L.
+  J06 (M611) inverters give the low-true copies of bits 00-02 of each register. The ADRS 01 input is printed "CAR1 ADRS 21 H" (01 meant).
+  No revision letter printed.
+
+SIGNALS COMING FROM OTHER SHEETS (38)
+  ALSW OUT 12 H
+  ALSW OUT 13 H
+  ALSW OUT 14 H
+  ALSW OUT 15 H
+  ALSW OUT 16 H
+  ALSW OUT 17 H
+  ALSW OUT 18 H
+  ALSW OUT 19 H
+  ALSW OUT 20 H
+  ALSW OUT 21 H
+  ALSW OUT 22 H
+  ALSW OUT 23 H
+  AMSW OUT 08 H
+  AMSW OUT 09 H
+  AMSW OUT 10 H
+  AMSW OUT 11 H
+  CI1 BAC 00 (1)H
+  CI1 BAC 01 (1)H
+  CI1 BAC 02 (1)H
+  CI1 BAC 03 (1)H
+  CI1 BAC 04 (1)H
+  CI1 BAC 05 (1)H
+  CI1 BAC 06 (1)H
+  CI1 BAC 07 (1)H
+  CI1 BAC 08 (1)H
+  CI1 BAC 09 (1)H
+  CI1 BAC 10 (1)H
+  CI1 BAC 11 (1)H
+  CI3 LOAD ARS L
+  CI3 LOAD COM REG L
+  RG2 DEC ACTIV L
+  RG2 DEC FPC L
+  RG2 DEC OP ADD L
+  RG2 INC ACTIV L
+  RG2 INC FPC L
+  RG2 INC OP ADD L
+  RG2 LOAD FPC LS12B L
+  RG2 LOAD OP-ADD L
+
+SIGNALS GENERATED HERE (54)
+  CAR1 ADRS 00 H
+  CAR1 ADRS 00 L
+  CAR1 ADRS 01 H
+  CAR1 ADRS 01 L
+  CAR1 ADRS 02 H
+  CAR1 ADRS 02 L
+  CAR1 ADRS 03 H
+  CAR1 ADRS 04 H
+  CAR1 ADRS 05 H
+  CAR1 ADRS 06 H
+  CAR1 ADRS 07 H
+  CAR1 ADRS 08 H
+  CAR1 ADRS 09 H
+  CAR1 ADRS 10 H
+  CAR1 ADRS 11 H
+  CAR1 ADRS 12 H
+  CAR1 ADRS 13 H
+  CAR1 ADRS 14 H
+  CAR1 FPC 00 H
+  CAR1 FPC 00 L
+  CAR1 FPC 01 H
+  CAR1 FPC 01 L
+  CAR1 FPC 02 H
+  CAR1 FPC 02 L
+  CAR1 FPC 03 H
+  CAR1 FPC 04 H
+  CAR1 FPC 05 H
+  CAR1 FPC 06 H
+  CAR1 FPC 07 H
+  CAR1 FPC 08 H
+  CAR1 FPC 09 H
+  CAR1 FPC 10 H
+  CAR1 FPC 11 H
+  CAR1 FPC 12 H
+  CAR1 FPC 13 H
+  CAR1 FPC 14 H
+  CAR1 OP ADD 00 H
+  CAR1 OP ADD 00 L
+  CAR1 OP ADD 01 H
+  CAR1 OP ADD 01 L
+  CAR1 OP ADD 02 H
+  CAR1 OP ADD 02 L
+  CAR1 OP ADD 03 H
+  CAR1 OP ADD 04 H
+  CAR1 OP ADD 05 H
+  CAR1 OP ADD 06 H
+  CAR1 OP ADD 07 H
+  CAR1 OP ADD 08 H
+  CAR1 OP ADD 09 H
+  CAR1 OP ADD 10 H
+  CAR1 OP ADD 11 H
+  CAR1 OP ADD 12 H
+  CAR1 OP ADD 13 H
+  CAR1 OP ADD 14 H
+

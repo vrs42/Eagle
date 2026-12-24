@@ -1,0 +1,113 @@
+FPP12A -AB: SIGNALS WITH NO DRIVER IN THE -AB SET, SORTED (2026-12-20)
+83 names (of 102 undriven; the other 19 are the name decisions in CONTINUITY-QUESTIONS / TODO-OWNER).
+Columns: Eagle net name, the -AB backplane pins that use it, the sheets.
+
+A. TERMINATED BY THE K05 M906 "EPM DISABLE" MODULE (15)
+   Drivers are on EPM sheets (rows K-N, absent on an -AB); K05 holds each line at a defined level, as drawn.
+   Nothing to do: these are correct for the -AB. (VCC is K05 A2, the M906 +5V pin, wired to VCC as the MU note asks; fine.)
+   AMLA_FAC_24_TO_BEXT_L          K20 R2                               EXT-2
+   AMLA_STF_ROUND_(0)H            D14 B1                               AMLA, ARS1
+   DBL_BRK_REQ_OPADDR_L           F06 T2                               DBC2-1B
+   DBL_EPM_IN_BRK_L               F08 N2                               DBC3-1C
+   SSG_0_TO_A_TOP_L               E19 D1, K26 A1                       ADEN, RG7
+   SSG_A_PLUS_A_TO_0_L            K26 P2                               ADEN
+   SSG_EXIT_0_TO_MEM_L            F08 M2                               DBC3-1C
+   SSG_EXIT_INC_ACTIV_L           B13 H2, L15 J1                       ARS1, SGB
+   SSG_INIT_DEC_ACTIV_L           K14 U2                               RG2
+   TMSC_CLR_EPM_EN_L              K08 D2                               ARS1, TMSC
+   TMSC_EPM_H                     K10 M1, K10 S2, K14 J1, K14 J2, K20 K2, K23 R2 AST2, CAR6, MQR1-1B, SGB
+   TMSC_EPM_L                     D29 D1, J22 R2, K10 N2, K14 M2, K23 U2 AST2, AT2, CAR6, CAR8, MQR1-1B
+   TMSC_L05_K1_L                  F05 S2                               ARS1, CAR8
+   TMSC_L07_R2_L                  K08 L2                               ARS1, TMSC
+   VCC                                                                 ARS1
+
+B. EPM-ONLY: USED ONLY BY FITTED K/L-ROW GATES, DRIVER IN AN ABSENT EPM SLOT (28)
+   On an -AB these inputs are open (TTL high). The fitted K/L gates are the ones the -AB keeps (REVIEW 27).
+   Nothing to wire; they get drivers when the EPM sheets are drawn. Optional: are these pins bare on your board?
+   ADEN_L19_H2                    K26 L1                               ADEN
+   ADEN_L19_M2                    K26 L2                               ADEN
+   ADEN_L19_U1                    K26 H2                               ADEN
+   ADEN_M16_J2                    K26 D2                               ADEN
+   ADEN_M16_P2                    K26 H1                               ADEN
+   ADEN_M16_S1                    K26 D1                               ADEN
+   ALS1_GEN_8_H                   K23 C1                               AMLA
+   ALS1_OUT_24_H                  K23 H2                               AMLA
+   ALS1_PROP_8_H                  K23 K2                               AMLA
+   AMLA_CARRY_1_H                 K23 E1                               AMLA
+   ATLS_LSWS_EQ_0_L               K26 U2                               ATLS
+   ATLS_M18_L1_L                  K10 H1                               ATLS
+   DRI_EXC1_MIN_ST_1_H            K14 E1                               DRI
+   DRI_EXC2_MIN_ST_1_H            K14 E2                               DRI
+   MQ_24_H                        K23 S2                               MQR1-1B
+   MQ_59_H                        K10 K2                               AST2
+   SGB_AST0_ENABLE_H              K20 D2                               DRI
+   SGB_FETCH_H                    L15 L1                               SSG
+   SGB_L12_J2_H                   L15 B1                               SGB
+   SGB_M07_R2_H                   L15 J2                               SGB
+   SGB_M18_V2_L                   K14 H1                               SGB
+   SGB_XTA_CLR_FAC_L              K20 L2                               SGB
+   SSG_ENABLE_0_H                 L15 M1                               SSG
+   SSG_INIT_INC_ACTIV_L           L15 H1                               SGB
+   TMSC_CLK_EPM_L                 K08 M2                               TMSC
+   TMSC_EPM_EN_L                  K10 B1, K10 R1, K23 F2, K23 H1, K23 N1, K23 N2 AMLA, ATLS, CAR6
+   TMSC_K19_V2_H                  K08 E2                               TMSC
+   TMSC_L04_M2_L                  K08 P2                               TMSC
+
+C1. PDP-12 I/O BUS, ARRIVING ON THE M904 CABLES IN A01-A03 (33)
+   The MU (FPP12-A-01 p.102) lists the I/O bus cables in A01-A03 (and B01-B03), carrying IOO BAC, BMB, BIOP,
+   BTS, BA INIT and the break lines. "Model the slot wiring" means drawing these cable slots as boxes, like A04.
+   I need the pin for each line. The PDP-12 side's bus terminators (EP12-0-IOO, L18/L19/L20 M906) give:
+     BAC 00-11 (1)H: B1 D1 E1 H1 J1 L1 M1 P1 S1 D2 E2 H2;  BMB 00-02 (1)H: B1 D1 E1; BMB 03-07 (1)H: J1 M1 S1 E2 K2;
+     BMB 08-11 (1)H: M2 P2 T2 V2;  B BREAK (0)H: L20 B1.
+   That covers the BAC and BMB cables if DEC's cables are pin-for-pin (they are, for M904/M906).
+   Still needed (question for you): the cable pins of BIOP 1/2/4, BTS 2 and 5, BA INITIALIZE, B ADD ACCEPTED (0)H,
+   B WC OVERFLOW (0)H, and which of A01/A02/A03 is the BAC, BMB and control cable on the FPP.
+   IOO_B_ADD_ACCEPTED_(0)H        B08 R1                               CI1-2
+   IOO_B_BREAK_(0)H               B08 E2                               CI1-2
+   IOO_B_WC_OVERFLOW_(0)H         B08 V1                               CI1-2
+   IOO_BA_INITIALIZE_H            B08 N1                               CI1-2
+   IOO_BAC_00_(1)H                E04 A1                               CI1
+   IOO_BAC_01_(1)H                E04 D1                               CI1
+   IOO_BAC_02_(1)H                E04 F1                               CI1
+   IOO_BAC_03_(1)H                E04 J1                               CI1
+   IOO_BAC_04_(1)H                E04 L1                               CI1
+   IOO_BAC_05_(1)H                E04 N1                               CI1
+   IOO_BAC_06_(1)H                E04 R1                               CI1
+   IOO_BAC_07_(1)H                E04 V1                               CI1
+   IOO_BAC_08_(1)H                E04 E2                               CI1
+   IOO_BAC_09_(1)H                E04 H2                               CI1
+   IOO_BAC_10_(1)H                E04 K2                               CI1
+   IOO_BAC_11_(1)H                E04 M2                               CI1
+   IOO_BIOP_1_H                   B08 A1                               CI1-2
+   IOO_BIOP_2_H                   B08 D1                               CI1-2
+   IOO_BIOP_4_H                   B08 F1                               CI1-2
+   IOO_BMB_00_(1)H                E03 A1                               CI1
+   IOO_BMB_01_(1)H                E03 D1                               CI1
+   IOO_BMB_02_(1)H                E03 F1                               CI1
+   IOO_BMB_03_(1)H                E03 J1                               CI1
+   IOO_BMB_04_(1)H                E03 L1                               CI1
+   IOO_BMB_05_(1)H                E03 N1                               CI1
+   IOO_BMB_06_(1)H                E03 R1                               CI1
+   IOO_BMB_07_(1)H                E03 V1                               CI1
+   IOO_BMB_08_(1)H                E03 E2                               CI1
+   IOO_BMB_09_(1)H                E03 H2                               CI1
+   IOO_BMB_10_(1)H                E03 K2                               CI1
+   IOO_BMB_11_(1)H                E03 M2                               CI1
+   IOO_BTS_2_(1)H                 B08 J1                               CI1-2
+   IOO_BTS_5_(1)H                 B08 L1                               CI1-2
+
+C2. OTHERS (7)
+   ARS1 0-TBL L, ARS2 NOT P0 L (STG C22 K1, C23 K2): faint inputs read from the FPP12 print; probably misreads
+     of names ARS1/ARS2 do drive. A print question for me (REVIEW 1).
+   AST2+1 TO CARRY IN L (RG6 E18 E2): no AST2 driver; a print question for me.
+   DBL BRK REQ ACTIV L (DBC2-1B F07 N1): DBL is an EPM sheet; like DBL BRK REQ OPADDR, probably via K05.
+   SEGA BFPP BRK GNTD H (A04 D1): on the A04 cable, external; correct as drawn.
+   TMSC EXECUTE (1)H, TMSC SPECIAL ST (1)H (H02 AV1, AU1): DBC3 note 3 reads them as 1s with no EPM;
+     probably tied high on an -AB. Optional check: are H02 AV1 / AU1 (backplane H02 V1, U1) wired, and to what?
+   ARS1_0-TBL_L                   C22 K1                               STG
+   ARS2_NOT_P0_L                  C23 K2                               STG
+   AST2+1_TO_CARRY_IN_L           E18 E2                               RG6
+   DBL_BRK_REQ_ACTIV_L            F07 N1                               DBC2-1B
+   SEGA_BFPP_BRK_GNTD_H           A04 D1                               DBC1
+   TMSC_EXECUTE_(1)H              H02 AV1                              DBC3-1B
+   TMSC_SPECIAL_ST_(1)H           H02 AU1                              DBC3-1B

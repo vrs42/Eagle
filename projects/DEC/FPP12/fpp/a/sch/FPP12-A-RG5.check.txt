@@ -1,0 +1,53 @@
+# check report for FPP12-A-RG5 rev -
+gates: 11   parts: 5   nets: 36
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  The 8-input gate driving RG5 LD SHIFT C H is labelled "M139 H23"; H23 is an M133 (RG4, and the three M133 gates here), and H28 is the M139 whose P2 and V2 gates are drawn on this sheet, so H28 J2 is used (REVIEW item 25). H28 J2 F2 is fed by H15 S1 (NOR of RG5 ZERO SC H and CI2 LOAD SC H); A1 printed "AS10 SET SHFT FAC FRAC L" (AST0).
+  Pull-ups +3V H28U1 and +3V H28V1 placed here. No revision letter printed.
+  Respelt to the driver sheets (driver spelling wins): AST0 A MINUS B-0 ADD SUB L -> AST0 A MINUS B-0/ADD SUB L, AST2 SET SHFT OP FRAC L -> AST0 SET SHFT OP FRAC L.
+
+SIGNALS COMING FROM OTHER SHEETS (25)
+  AST0 A MINUS B-0/ADD SUB L
+  AST0 SET SHFT FAC FRAC L
+  AST0 SET SHFT L
+  AST0 SET SHFT OP FRAC L
+  AST0 ZERO-A L
+  AST1 NO SHFT DEPOSIT L
+  AST2 CLK 0 L
+  AST2 ENAB CLOCK 0 L
+  AST2 ENAB SHIFT B-LSB L
+  AST2 NO SHFT DEP L
+  AST2 OP EQ 0 DEPOSIT L
+  AST3 B-0 L
+  AST3 ENAB SHFT B L
+  CI2 LOAD SC H
+  DEP1 B-0 L
+  DEP1 ENAB SHFT 0 L
+  SPI2 FAC TO B L
+  SPI2 LD SHFT CNTR L
+  SPI2 NO SHFT L
+  SPI2 SHFT 0 L
+  SPI2 SHFT B L
+  SPI3 NRM LD B L
+  STG 10 MHZ CLK DLYD H
+  STG 10 MHZ CLOCK H
+  STG1 ZERO SC L
+
+SIGNALS GENERATED HERE (10)
+  +3V H28U1 H
+  +3V H28V1 H
+  RG5 DEC SHIFT C (A)H
+  RG5 DEC SHIFT C L
+  RG5 INC SHIFT C (A)H
+  RG5 INC SHIFT C L
+  RG5 LD SHIFT C H
+  RG5 LOAD SHIFT C L
+  RG5 ZERO SC H
+  RG5 ZERO SC L
+

@@ -1,0 +1,121 @@
+# check report for FPP12-A-AT1 rev -
+gates: 37   parts: 12   nets: 98
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (3)
+  line 55: 'AMSW AREG MSB (0)L' -> 'AMSW AREG MSB (1)H'
+  line 55: 'AMSW B SIGN (0)L' -> 'AMSW B SIGN (1)H'
+  line 57: 'AMSW B SIGN (1)L' -> 'AMSW B SIGN (0)H'
+
+NOTES FROM TRANSCRIPTION (6)
+  FAC zero test: F16 (three M139s) on the FAC (0) outputs 00-22, AT1 FAC EQ 0 A/B/C L, through F18 to F15 D1 -> AT1 FAC EQ 0 L -> F18 S1 AT1 FAC EQ 0 H. The print labels bits 18-22 "CAR3 FAC nn (0)H"; written CAR2 FAC nn (0)H, as on CAR3 (the register is named CAR2 FAC throughout). F16 U2 is "ATLS FAC LSWS EQ 0 H" on the A print where the FPP12 print has CAR3 FAC 23 (0)H (REVIEW item 20).
+  O-register zero test: F17 on "~AMSW OUT 00-11 H" / "~ALSW OUT 12-23 H" (= the L wires), F18, F15 J1 -> AT1 OMOST EQ 0 L, H27 -> AT1 OMOST EQ 0 H; on the A print this is ANDed in J22 S1 with ATLS OREG LSWS EQ 0 H to give AT1 OREG EQ 0 L (the FPP12 print goes straight from F15 J1 through F18 V1). ATLS is an EPM sheet (REVIEW item 20).
+  D20 N2 "~AT1 OREG EQ 0 L" / "~AMSW OUT 00 BUF L" and D20 S1/T2, F20 A1 "~..." inputs written as the complement wires. "CAR2 FAC 00 BUF (1)L" / "BUF (0)L" written CAR2 FAC 00 (1) BUF L / (0) BUF L (NAMES). F13 F2 output labelled "AT1 0 LEQ 0 H (NEGATION IS 0)".
+  F19 ADD STORE flop (M205, library gate M1): D K1 RG6 A PLUS B L, clock J1 AT1 SET ADD ST L (F13 F1: STG 4 PULSES H and (RG6 A PLUS B or A MINUS B-1)), H1 and L1 on +3V F13U1. The print marks N1 as 1 and M1 as 0 (dec-m has 1 = M1); wired by contact (DEC "backwards" practice). "RGG" on F13 A1/B1 read as RG6.
+  Overflow: F15 N1 / D20 V2 (OVFLO F, A), F15 U1 / F20 C1 (OVFLO J, C), D20 S2 / F15 H2 (OVFLO H, B), F14 C1 / F15 M2 (OVFLO K, D); F14 F1 (OVFLO E) and H18 P2 (M137) give AT1 OVERFLOW H, F18 F2 AT1 OVERFLOW L. F15 K1 and P1 both read "AMSW AREG MSB (1)H" (P1 faint). "AT2 O EQ-1 L" written AT2 0 EQ-1 L. Pull-up +3V F13U1 placed here.
+  Title "ARITHMETIC TESTS 1"; no revision letter printed.
+
+SIGNALS COMING FROM OTHER SHEETS (60)
+  ALSW OUT 12 L
+  ALSW OUT 13 L
+  ALSW OUT 14 L
+  ALSW OUT 15 L
+  ALSW OUT 16 L
+  ALSW OUT 17 L
+  ALSW OUT 18 L
+  ALSW OUT 19 L
+  ALSW OUT 20 L
+  ALSW OUT 21 L
+  ALSW OUT 22 L
+  ALSW OUT 23 L
+  AMSW AREG MSB (1)H
+  AMSW B SIGN (0)H
+  AMSW B SIGN (1)H
+  AMSW OUT 00 BUF H
+  AMSW OUT 00 BUF L
+  AMSW OUT 00 L
+  AMSW OUT 01 L
+  AMSW OUT 02 L
+  AMSW OUT 03 L
+  AMSW OUT 04 L
+  AMSW OUT 05 L
+  AMSW OUT 06 L
+  AMSW OUT 07 L
+  AMSW OUT 08 L
+  AMSW OUT 09 L
+  AMSW OUT 10 L
+  AMSW OUT 11 L
+  AT2 0 EQ-1 L
+  ATLS FAC LSWS EQ 0 H
+  ATLS OREG LSWS EQ 0 H
+  CAR2 FAC 00 (0) BUF L
+  CAR2 FAC 00 (0)H
+  CAR2 FAC 00 (1) BUF L
+  CAR2 FAC 01 (0)H
+  CAR2 FAC 02 (0)H
+  CAR2 FAC 03 (0)H
+  CAR2 FAC 04 (0)H
+  CAR2 FAC 05 (0)H
+  CAR2 FAC 06 (0)H
+  CAR2 FAC 07 (0)H
+  CAR2 FAC 08 (0)H
+  CAR2 FAC 09 (0)H
+  CAR2 FAC 10 (0)H
+  CAR2 FAC 11 (0)H
+  CAR2 FAC 12 (0)H
+  CAR2 FAC 13 (0)H
+  CAR2 FAC 14 (0)H
+  CAR2 FAC 15 (0)H
+  CAR2 FAC 16 (0)H
+  CAR2 FAC 17 (0)H
+  CAR2 FAC 18 (0)H
+  CAR2 FAC 19 (0)H
+  CAR2 FAC 20 (0)H
+  CAR2 FAC 21 (0)H
+  CAR2 FAC 22 (0)H
+  RG6 A MINUS B-1 L
+  RG6 A PLUS B L
+  STG 4 PULSES H
+
+SIGNALS GENERATED HERE (37)
+  +3V F13U1 H
+  AT1 0 GT 0 H
+  AT1 0 LEQ 0 H
+  AT1 ADD STORE (0)H
+  AT1 ADD STORE (1)H
+  AT1 FAC EQ 0 A H
+  AT1 FAC EQ 0 A L
+  AT1 FAC EQ 0 B H
+  AT1 FAC EQ 0 B L
+  AT1 FAC EQ 0 C H
+  AT1 FAC EQ 0 C L
+  AT1 FAC EQ 0 H
+  AT1 FAC EQ 0 L
+  AT1 FAC GT 0 H
+  AT1 FAC LEQ 0 H
+  AT1 OMOST EQ 0 H
+  AT1 OMOST EQ 0 L
+  AT1 OREG EQ 0 A H
+  AT1 OREG EQ 0 A L
+  AT1 OREG EQ 0 B H
+  AT1 OREG EQ 0 B L
+  AT1 OREG EQ 0 C H
+  AT1 OREG EQ 0 C L
+  AT1 OREG EQ 0 H
+  AT1 OREG EQ 0 L
+  AT1 OVERFLOW H
+  AT1 OVERFLOW L
+  AT1 OVFLO A H
+  AT1 OVFLO B L
+  AT1 OVFLO C H
+  AT1 OVFLO D L
+  AT1 OVFLO E L
+  AT1 OVFLO F L
+  AT1 OVFLO H H
+  AT1 OVFLO J L
+  AT1 OVFLO K H
+  AT1 SET ADD ST L
+

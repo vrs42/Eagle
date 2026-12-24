@@ -1,0 +1,69 @@
+FPP12A full (-AE) set - outputs with no consumer, and why                     2026-12-21
+
+Source: "SIGNALS DRIVEN BUT NOT USED" in epm/batchcheck-AE.txt (105 before this pass, 101 after), with the
+one-pin nets in epm/merge/erc-report.txt. PG = FPP12A_schem_Sep73 PDF page.
+
+A. FIXED - the consumer was there under another name (4 nets; ONLY INPUT errors 14 -> 10)
+   AST2 +1-CARRY IN L    AST2 D17 M2 -> RG6 E18 E2. The RG6 note said "respelt to the driver" but the line
+                         still read "AST2 +1 TO CARRY IN L". Now joined.
+   CAR7 SELECT 6-8 H     H22 K2 / B23 V1 -> J28 (all six select inputs), PG 41. The J28 inputs are printed
+   CAR7 SELECT 9-11 H    "~CAR7 SELECT 6-8 H", and I had read the "~" as the complement (as it is on the J28
+                         outputs and F18 T2). But the M129 AND-NOR only passes FPIR 06-11 (0)H when the select is
+                         high, and H22/B23 are the only drivers; so the "~" can't mean a separate L wire here.
+   AT2 PROD QUO POS L    AT2 F18 L2 -> AST2 C06 L2 (printed "AT2 PROD-QUO POS H" there). F18 inverts AT2 PROD QUO
+                         NEG H, so its output is high for a positive result, which is what C06 needs. One wire,
+                         labelled L on AT2 and H on AST2 (old REVIEW item 21).
+
+B. EXPLAINED BY THE PRINTS' OPTION NOTES (wired only on another bus/computer option)
+   CI1 INIT H            PG 44 note **: on the negative bus (FPP12-AN), B31 P2 moves from A21 D1 (CI1 INIT L) to
+                         A21 E1 (CI1 INIT H). On the positive bus A21 E1 has no load.
+   CI1 BTS 5 (1)H        PG 44 / PG 49 note 1: on PDP-8 positive-bus computers D30 N1 takes CI1 BTS 5 (1)H from
+                         A11 T2 in place of CI1 ADD ACC (1)L. Not wired on the PDP-12.
+   CI1 BTS 2 (0)H        B08 K1, the BTS 2 receiver; same family as BTS 5, no load on this option. (Question 6.)
+
+C. NORMAL: the unused side of a flip-flop (the print names both outputs)
+   CAR3 FAC EXP 00-11 (0)H, CAR4 X0 00-14 (0)H, CAR5 P0 00-14 (0)H, CAR7 FPIR 00-02 (0)H, CAR8 CR1/CR2 (1)H,
+   CR3/CR8 (0)H, SR1-SR6 (1)H, AMSW CARRY FF (0)/(1)H, AST2 DELAY (0)H, AST3 OVERFLOW (0)H, CI1 WC OVERFLOW (0)H,
+   CI2 OLSW1-3 EN (0)H, CI3 SKIP ACTUATED (0)H, STG STEP (0)H.
+
+D. NORMAL: ends of chains and unused module outputs
+   ALSW AREG MSB 0-2 H, AMSW AREG MSB3/4 H   M190 A-MSB outputs (the A register is not shifted through them).
+   ALS3 BREG LSB0 L                          last B-LSB of the EPM B shift chain.
+   EXT A MSB H, EXT BLSB H                   EXT chain ends (printed labels, no load).
+   CI3 IOT 3-2 L, CI3 IOT 6-2 L              unused decodes of the E01 M107 IOT decoder.
+   DBL STROBE 1-3 H                          K02 M734 strobe outputs; on DBL the M734 is driven through its
+                                             selects, so the strobes are only test points. (I named them; on
+                                             H01-H03 the same pins are left as bare stubs.)
+   STG ST8 H, ST9 H, ST10 H                  C18 inverters for states 8-10. No sheet uses states 8, 9 or 10
+                                             (FTH 0-7, DEP1 11-12, DEP2 13-14, DEP3 15, SPI/ARS/AST 0-6), so these
+                                             are spare decodes: the flow diagram (PG 7-18) never mentions states 8-10 either
+                                             (checked 2026-12-21; PG 1-6 are the drawing directory).
+
+E. QUESTIONS - drawn on the print with a name, but nothing uses that name
+   1. Pull-up sources +3V D04U1 (DBC1, PG 49), +3V E19V1 (RG7, PG 87), +3V F08U1 (DBC3-1C, PG 52). Each print
+      draws the pull-up as a named source, the way it does for pull-ups that other pages use, but no page uses
+      these three names. Either a consumer elsewhere is printed with another slot (as +3V D04V1 on SPI3-1, E19U1,
+      ...), or they are spare. Continuity: does D04 U1, E19 V1 or F08 U1 go anywhere?
+      RESOLVED 2026-12-22: owner found no wires on any of the three; spare pull-ups, approved.
+   2. AT1 0 GT 0 H (AT1 D20 N2, PG 32; printed "AT1 O GT 0 H"). Its twin AT1 0 LEQ 0 H (F13 F2) is used on DEP3.
+      Nothing uses the GT one. Continuity: does D20 N2 go anywhere?
+   3. CNR EXECUTE (0) / FETCH (0) / INITIATE (0) / PROCESS (0) / PROCESS (1) BUF L (CNR B07, PG 48). Five
+      buffered state outputs with no load in the print set. I'd guess they leave the board (indicators or a
+      maintenance cable not in this set). Continuity: B07 J2, L2, T2, V2, F2.
+      Owner (2026-12-21): no consumer found on the prints either.
+   4. CI2 DEVICE ENABLE L (CI2 F03 E1, PG 45). The H side is used (CI1 F14 R2); the L side has no load.
+      Continuity: F03 E1.
+   5. MQR1 24 L (MQR1-2 D10 T2, PG 79). Continuity: D10 T2.
+   6. CI1 DATA ADD 00-02 L (CI1-2 B08 J2/L2/N2, PG 44; printed "~CI1 DATA ADD 00 H" etc.) - receivers of
+      EXT EXT DATA ADD 00-02 L with no load; and the B05 cable pins S2/T2/V2, printed EXT EXT DATA ADD 1/2/3 L,
+      are still unconnected. These two may belong together.
+      Update 2026-12-22: B05 joined by the owner's Eagle edit. CI1 DATA ADD 00-02 now thought to feed the KM11
+      lamps on A05 (Q30). Continuity: B08 J2, L2, N2 and B05 S2, T2, V2.
+      RESOLVED 2026-12-22 (Q30): B08 J2/L2/N2 beep to A05 C1/T2/U2; renamed CI1 DATA ADD 00-02 H and joined.
+   7. DBC2 DATA ADD 01 H / 02 H and +8V on the A05 cable (CI2-2, PG 46) - cable pins with no on-board load;
+      probably fine (they leave the board), listed for completeness.
+      RESOLVED 2026-12-22: the data-address lamps are CI1 DATA ADD 00-02 H (item 6); +8V stays approved.
+
+The 10 nets that still have only inputs (ARS1 0-TBL L, ARS2 NOT P0 L, AST0 MB-BLSW L, AT2 OREG EQ 0 L,
+DEP1 GO TO ST14 H, FTH1 A PLUS B (ST2)L, ID1 JMR L, RG1 INV A L, SGB ST14 L, STG MINI STATE 2 BUF L) are the
+naming questions already in TODO-OWNER / UNDRIVEN-SORTED; none of them matches an output above.

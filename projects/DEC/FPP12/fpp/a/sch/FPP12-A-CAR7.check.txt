@@ -1,0 +1,87 @@
+# check report for FPP12-A-CAR7 rev -
+gates: 27   parts: 9   nets: 61
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (7)
+  line 30: 'CAR7 FPIR 05 (1)L' -> 'CAR7 FPIR 05 (0)H'
+  line 31: 'CAR7 FPIR 06 (1)L' -> 'CAR7 FPIR 06 (0)H'
+  line 32: 'CAR7 FPIR 07 (1)L' -> 'CAR7 FPIR 07 (0)H'
+  line 33: 'CAR7 FPIR 08 (1)L' -> 'CAR7 FPIR 08 (0)H'
+  line 38: 'CAR7 FPIR 09 (1)L' -> 'CAR7 FPIR 09 (0)H'
+  line 38: 'CAR7 FPIR 10 (1)L' -> 'CAR7 FPIR 10 (0)H'
+  line 38: 'CAR7 FPIR 11 (1)L' -> 'CAR7 FPIR 11 (0)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  FPIR (FPP instruction register) bits 00-11: M216 J26 (00-05) and J27 (06-11), D from CI1 BMB nn (1)H, clocked by CAR7 MB-FPIR H (F18 R2, from FTH1 MB-FPIR L); direct inputs at the top (D1 K1 F2 N2 R1 U2) on +3V F12U1 (J26) / +3V F12V1 (J27), at the bottom (A1, K2) on CI3 7-4 RSET A L. Outputs unlabelled; named CAR7 FPIR nn (1)H / (0)H by the printed 1/0 marks (1 = E1, L1, H2, P2, S1, V2, the library's own 1 outputs). The other sheets' "CAR7 FPIR nn (1)L" are the (0)H wires by the naming rule.
+  F14 (M112): CAR7 GATED IR 05-08 (1)H = FPIR 05-08 gated by FTH1 FPIR 5-11-ALSW L. C14 S2 / V1 (M135): CAR7 FPIR 6-8 NEQ 0 H and 9-11 NEQ 0 H; F18 T2 gives "~CAR7 FPIR 6-8 EQ 0 L" (= CAR7 FPIR 6-8 EQ 0 H).
+  J28 (M129): CAR7 IR C/B/A (printed "~CAR7 IR C L" etc.) = FPIR 06/07/08 (0)H with "~CAR7 SELECT 6-8 H", or FPIR 09/10/11 (0)H with "~CAR7 SELECT 9-11 H"; the "~" inputs are written as the L wires (CAR7 SELECT 6-8 L / 9-11 L), which no sheet drives so far (H22 K2 and B23 V1 here drive the H wires). Spare inputs and common X on +3V J19V1 (placed on CAR6). Which select line feeds which AND input within a section is read from the bus crossings.
+  No revision letter printed.
+
+SIGNALS COMING FROM OTHER SHEETS (22)
+  +3V J19V1 H
+  CAR7 SELECT 6-8 L
+  CAR7 SELECT 9-11 L
+  CI1 BMB 00 (1)H
+  CI1 BMB 01 (1)H
+  CI1 BMB 02 (1)H
+  CI1 BMB 03 (1)H
+  CI1 BMB 04 (1)H
+  CI1 BMB 05 (1)H
+  CI1 BMB 06 (1)H
+  CI1 BMB 07 (1)H
+  CI1 BMB 08 (1)H
+  CI1 BMB 09 (1)H
+  CI1 BMB 10 (1)H
+  CI1 BMB 11 (1)H
+  CI3 7-4 RSET A L
+  FTH1 FPIR 5-11-ALSW L
+  FTH1 FPIR 9-11-ALSW L
+  FTH1 MB-FPIR L
+  FTH2 FPIR 6-8-ALSW L
+  SPI1 CAL X ADDRS L
+  SPI2 CLASS1 GET X L
+
+SIGNALS GENERATED HERE (39)
+  +3V F12U1 H
+  +3V F12V1 H
+  CAR7 FPIR 00 (0)H
+  CAR7 FPIR 00 (1)H
+  CAR7 FPIR 01 (0)H
+  CAR7 FPIR 01 (1)H
+  CAR7 FPIR 02 (0)H
+  CAR7 FPIR 02 (1)H
+  CAR7 FPIR 03 (0)H
+  CAR7 FPIR 03 (1)H
+  CAR7 FPIR 04 (0)H
+  CAR7 FPIR 04 (1)H
+  CAR7 FPIR 05 (0)H
+  CAR7 FPIR 05 (1)H
+  CAR7 FPIR 06 (0)H
+  CAR7 FPIR 06 (1)H
+  CAR7 FPIR 07 (0)H
+  CAR7 FPIR 07 (1)H
+  CAR7 FPIR 08 (0)H
+  CAR7 FPIR 08 (1)H
+  CAR7 FPIR 09 (0)H
+  CAR7 FPIR 09 (1)H
+  CAR7 FPIR 10 (0)H
+  CAR7 FPIR 10 (1)H
+  CAR7 FPIR 11 (0)H
+  CAR7 FPIR 11 (1)H
+  CAR7 FPIR 6-8 EQ 0 H
+  CAR7 FPIR 6-8 NEQ 0 H
+  CAR7 FPIR 9-11 NEQ 0 H
+  CAR7 GATED IR 05 (1)H
+  CAR7 GATED IR 06 (1)H
+  CAR7 GATED IR 07 (1)H
+  CAR7 GATED IR 08 (1)H
+  CAR7 IR A H
+  CAR7 IR B H
+  CAR7 IR C H
+  CAR7 MB-FPIR H
+  CAR7 SELECT 6-8 H
+  CAR7 SELECT 9-11 H
+

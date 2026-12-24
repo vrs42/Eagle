@@ -1,0 +1,40 @@
+# check report for FPP12-A-MMSW-2 rev -
+gates: 12   parts: 1   nets: 24
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (1)
+  E28 (M611) buffers MMSW A 00-11 to the H wires.
+
+SIGNALS COMING FROM OTHER SHEETS (12)
+  MMSW A 00 L
+  MMSW A 01 L
+  MMSW A 02 L
+  MMSW A 03 L
+  MMSW A 04 L
+  MMSW A 05 L
+  MMSW A 06 L
+  MMSW A 07 L
+  MMSW A 08 L
+  MMSW A 09 L
+  MMSW A 10 L
+  MMSW A 11 L
+
+SIGNALS GENERATED HERE (12)
+  MMSW A 00 H
+  MMSW A 01 H
+  MMSW A 02 H
+  MMSW A 03 H
+  MMSW A 04 H
+  MMSW A 05 H
+  MMSW A 06 H
+  MMSW A 07 H
+  MMSW A 08 H
+  MMSW A 09 H
+  MMSW A 10 H
+  MMSW A 11 H
+

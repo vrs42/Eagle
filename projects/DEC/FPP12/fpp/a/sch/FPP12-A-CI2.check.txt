@@ -1,0 +1,84 @@
+# check report for FPP12-A-CI2 rev -
+gates: 24   parts: 11   nets: 68
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  M107 (C01/D01): device code from CI1 BMB 03 (1), 04 (0), 05 (1), 06 (1), 07 (1), 08 (0) on CD2-CK2 (device 56 octal); DD2 is not labelled and is taken with DE2 to +3V C08U1 (bracketed together on the print). IOP inputs printed "CI1 BIOP 1/2/4 H": the CI1 sheet 2 driver spelling CI1 IOP 1/2/4 H is used. Decoder outputs as printed: 1-1 DH2 MAINT STEP, 2-2 DM2 READ STATES, 3-1 DJ2 READ OMSW, 3-2 DN2 (none), 4-4 DS2 READ OLSW, 5-1 DK2 READ APT, 5-4 DT2 (none), 6-2 DP2 READ OP ADD, 6-4 DU2 (none), 7-1 DL2 LD SC/RD OLSWS, 7-2 DR2 CLA AC, 7-4 DV2 READ OLSWS.
+  C05 (M623) bus drivers, enabled together by CI2 MAINT READ L (E05 T2): bit 00 input printed "EXT DATA 00 L", bits 01-11 "DBC3 DATA nn L"; kept as printed until DBC3 is done. Printed note 3: replace M623 with M633 on the negative bus (-AB uses M623). Notes 1-2: MMSW A00-A11 and MLSW B12-B23 are connected to external data lines.
+  H16 N1 / H23 S2 form a latch: set by CI2 LOAD SC L, cleared by STG STATE CHANGE L.
+  D25 and L03 are M137s (as M117). Sheet 1 of 2. No revision letter printed.
+
+SIGNALS COMING FROM OTHER SHEETS (29)
+  CI1 BAC 00 (0)H
+  CI1 BAC 03 (0)H
+  CI1 BAC 04 (0)H
+  CI1 BAC 05 (0)H
+  CI1 BMB 03 (1)H
+  CI1 BMB 04 (0)H
+  CI1 BMB 05 (1)H
+  CI1 BMB 06 (1)H
+  CI1 BMB 07 (1)H
+  CI1 BMB 08 (0)H
+  CI1 BMB 09 (1)H
+  CI1 BMB 10 (1)H
+  CI1 BMB 11 (1)H
+  CI1 IOP 1 H
+  CI1 IOP 2 H
+  CI1 IOP 4 H
+  DBC3 DATA 01 L
+  DBC3 DATA 02 L
+  DBC3 DATA 03 L
+  DBC3 DATA 04 L
+  DBC3 DATA 05 L
+  DBC3 DATA 06 L
+  DBC3 DATA 07 L
+  DBC3 DATA 08 L
+  DBC3 DATA 09 L
+  DBC3 DATA 10 L
+  DBC3 DATA 11 L
+  EXT DATA 00 L
+  STG STATE CHANGE L
+
+SIGNALS GENERATED HERE (36)
+  +3V C08U1 H
+  CI2 AC OK L
+  CI2 CLA AC H
+  CI2 CLA AC L
+  CI2 DEVICE ENABLE H
+  CI2 DEVICE ENABLE L
+  CI2 EN AC TO SC (0)H
+  CI2 EN AC TO SC (1)H
+  CI2 LD SC/RD OLSWS L
+  CI2 LOAD SC H
+  CI2 LOAD SC L
+  CI2 MAINT READ L
+  CI2 MAINT STEP L
+  CI2 READ APT H
+  CI2 READ APT L
+  CI2 READ LSW L
+  CI2 READ OLSW L
+  CI2 READ OLSWS H
+  CI2 READ OLSWS L
+  CI2 READ OMSW H
+  CI2 READ OMSW L
+  CI2 READ OP ADD L
+  CI2 READ STATES H
+  CI2 READ STATES L
+  EXT AC BUS 00 L
+  EXT AC BUS 01 L
+  EXT AC BUS 02 L
+  EXT AC BUS 03 L
+  EXT AC BUS 04 L
+  EXT AC BUS 05 L
+  EXT AC BUS 06 L
+  EXT AC BUS 07 L
+  EXT AC BUS 08 L
+  EXT AC BUS 09 L
+  EXT AC BUS 10 L
+  EXT AC BUS 11 L
+

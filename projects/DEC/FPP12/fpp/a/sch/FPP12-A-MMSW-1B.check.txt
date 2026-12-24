@@ -1,0 +1,62 @@
+# check report for FPP12-A-MMSW-1B rev -
+gates: 6   parts: 1   nets: 46
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  M178 (8-input multiplexer, E/F double slot; pads A.. = print E.., B.. = print F..). Select lines on gate G$1; print columns, left to right, are SEL7..SEL0.
+  SEL4 (EH2) and its six data inputs are grounded on the print.
+
+SIGNALS COMING FROM OTHER SHEETS (39)
+  AMSW OUT 00 H
+  AMSW OUT 01 H
+  AMSW OUT 02 H
+  AMSW OUT 03 H
+  AMSW OUT 04 H
+  AMSW OUT 05 H
+  AMSW OUT 06 H
+  CAR1 FPC 03 H
+  CAR1 FPC 04 H
+  CAR1 FPC 05 H
+  CAR1 FPC 06 H
+  CAR1 FPC 07 H
+  CAR1 FPC 08 H
+  CAR2 FAC 00 (1)H
+  CAR2 FAC 01 (1)H
+  CAR2 FAC 02 (1)H
+  CAR2 FAC 03 (1)H
+  CAR2 FAC 04 (1)H
+  CAR2 FAC 05 (1)H
+  CI1 BMB 00 (1)H
+  CI1 BMB 01 (1)H
+  CI1 BMB 02 (1)H
+  CI1 BMB 03 (1)H
+  CI1 BMB 04 (1)H
+  CI1 BMB 05 (1)H
+  MLSW A 12 H
+  MQR1 00 H
+  MQR1 01 H
+  MQR1 02 H
+  MQR1 03 H
+  MQR1 04 H
+  MQR1 05 H
+  RG10 FPC TO A-MSW H
+  RG7 ENAB 0-A H
+  RG7 ENABLE MB TO AMSW H
+  RG8 ENABLE DIV SHFT H
+  RG8 ENABLE MQ TO A H
+  RG9 ENABLE FAC TO A H
+  RG9 SIGN EXT AMSW L
+
+SIGNALS GENERATED HERE (6)
+  MMSW A 00 L
+  MMSW A 01 L
+  MMSW A 02 L
+  MMSW A 03 L
+  MMSW A 04 L
+  MMSW A 05 L
+

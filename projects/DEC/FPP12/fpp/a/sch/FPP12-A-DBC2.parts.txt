@@ -1,0 +1,6 @@
+# parts list for FPP12-A-DBC2
+# slot module  gates used  |  spare gates
+H01  M734   M                              | 
+F02  M135   J1 N1                          | D1 U1 H2 M2 S2 V1
+H05  M112   F1 F2                          | C1 K1 K2 N1 N2 S1 S2 V2
+D05  M623   D1 K1 R1 H2 N2 U2              | 

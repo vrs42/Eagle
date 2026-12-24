@@ -1,0 +1,53 @@
+# check report for FPP12-A-AST3 rev -
+gates: 15   parts: 8   nets: 34
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  E27 (M205) AST3 OVERFLOW flop: D printed "AST3 0-B L", taken as C12 S1's output AST3 0-B (ST LSB) L; clocked by STG PULSE 2 H; direct inputs on +3V D26U1; drawn 1 = F1 (AST3 OVERFLOW (1)H, to C12 E2), 0 = E1.
+  J23 L1 (M137): inputs lettered F1(E1?)/H1/J1/K1 on the scan; printed "~CAR6 DONE H", "~AST3 REQ OUT BRK H", "~CAR6 SC EQ 1 OR 0 H" written as the L wires. Printed note: AST3 ENAB SHFT B L permits shifting of B until shift counter = 0 when aligning a number during a floating add or subtract; the shift counter starts negative and increments to 0; ~CAR6 SC EQ 1 OR 0 H has fewer gate delays than ~CAR6 DONE H.
+  "ID1 MUL DIV H" (C08 P2) written ID1 MUL-DIV H; C14 L1 "~ID1 MUL-DIV H" = ID1 MUL-DIV L; "ID2 FSUB L" written ID2 F SUB L (ID2 driver spelling); "ID1 FADD SUB H" kept as printed. Printed comments: AST3 REQ OUT BRK L "use op add"; AST3 MB TO MQ LSW L and AST3 MUL-DIV DEPOSIT L "inc op add"; AST3 B-0 L "increment shift counter".
+  The title block of this scan is faint; sheet number taken from the page order (AST3, PDF p.31). No revision letter legible.
+
+SIGNALS COMING FROM OTHER SHEETS (18)
+  AST0 SHFT FAC FRAC (0)H
+  AST0 SHFT FAC FRAC (1)H
+  AT1 OVERFLOW H
+  CAR6 DONE H
+  CAR6 DONE L
+  CAR6 SC EQ 1 OR 0 L
+  CNR EXECUTE (1)H
+  ID1 FADD SUB H
+  ID1 MUL-DIV H
+  ID1 MUL-DIV L
+  ID2 F SUB L
+  ID2 FADD H
+  STG MINI STATE 1 BUF H
+  STG MINI STATE 2 BUF H
+  STG MINI STATE 3 BUF H
+  STG MINI STATE 4 BUF H
+  STG PULSE 2 H
+  STG ST3 H
+
+SIGNALS GENERATED HERE (16)
+  +3V D26U1 H
+  AST3 0-B (ST LSB)L
+  AST3 A MINUS B-0 L
+  AST3 A PLUS B L
+  AST3 A+B+CARRY L
+  AST3 ADD-SUB DEPOSIT L
+  AST3 B-0 L
+  AST3 ENAB FSUB H
+  AST3 ENAB SHFT B L
+  AST3 ENABLE H
+  AST3 ENABLE L
+  AST3 MB TO MQ LSW L
+  AST3 MUL-DIV DEPOSIT L
+  AST3 OVERFLOW (0)H
+  AST3 OVERFLOW (1)H
+  AST3 REQ OUT BRK L
+

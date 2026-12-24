@@ -1,0 +1,74 @@
+# check report for FPP12-A-DBC3-1A rev A
+gates: 1   parts: 1   nets: 52
+
+ERRORS (0)
+
+WARNINGS (5)
+  H03 M734 gate M: input AE2 unconnected (NC on print)
+  H03 M734 gate M: input AF2 unconnected (NC on print)
+  H03 M734 gate M: input AH2 unconnected (NC on print)
+  H03 M734 gate M: input AJ2 unconnected (NC on print)
+  H03 M734 gate M: input AK2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  H03 (M734, H/J double slot; print pins H.. = pads A.., J.. = B..) puts one of three 12-bit words on DBC3 DATA 00-11 L, gated by DBC1 ENAB DATA H (HD2): the field bits (CAR1 OP ADD, CAR5 P0, CAR4 X0, CAR1 FPC 00-02) on RG10 FIELD BITS TO EXT DATA H (HM2), MLSW B 12-23 on RG10 BLSW TO EXT DATA H (HN2, written RG10 B LSW TO EXT DATA H, the RG10 spelling), MMSW A 00-11 on RG10 AMSW TO EXT DATA H (HP2, written RG10 A MSW TO EXT DATA H). The address-code inputs AE2-AK2 are not drawn; left open.
+  "M734 code inputs AE2, AF2, AH2, AJ2, AK2: owner reports the backplane pins are bare (2026-12-20); open TTL inputs float high, enabling the code AND with AD2 alone."
+
+SIGNALS COMING FROM OTHER SHEETS (40)
+  CAR1 FPC 00 H
+  CAR1 FPC 01 H
+  CAR1 FPC 02 H
+  CAR1 OP ADD 00 H
+  CAR1 OP ADD 01 H
+  CAR1 OP ADD 02 H
+  CAR4 X0 00 (1)H
+  CAR4 X0 01 (1)H
+  CAR4 X0 02 (1)H
+  CAR5 P0 00 (1)H
+  CAR5 P0 01 (1)H
+  CAR5 P0 02 (1)H
+  DBC1 ENAB DATA H
+  MLSW B 12 H
+  MLSW B 13 H
+  MLSW B 14 H
+  MLSW B 15 H
+  MLSW B 16 H
+  MLSW B 17 H
+  MLSW B 18 H
+  MLSW B 19 H
+  MLSW B 20 H
+  MLSW B 21 H
+  MLSW B 22 H
+  MLSW B 23 H
+  MMSW A 00 H
+  MMSW A 01 H
+  MMSW A 02 H
+  MMSW A 03 H
+  MMSW A 04 H
+  MMSW A 05 H
+  MMSW A 06 H
+  MMSW A 07 H
+  MMSW A 08 H
+  MMSW A 09 H
+  MMSW A 10 H
+  MMSW A 11 H
+  RG10 A MSW TO EXT DATA H
+  RG10 B LSW TO EXT DATA H
+  RG10 FIELD BITS TO EXT DATA H
+
+SIGNALS GENERATED HERE (12)
+  DBC3 DATA 00 L
+  DBC3 DATA 01 L
+  DBC3 DATA 02 L
+  DBC3 DATA 03 L
+  DBC3 DATA 04 L
+  DBC3 DATA 05 L
+  DBC3 DATA 06 L
+  DBC3 DATA 07 L
+  DBC3 DATA 08 L
+  DBC3 DATA 09 L
+  DBC3 DATA 10 L
+  DBC3 DATA 11 L
+

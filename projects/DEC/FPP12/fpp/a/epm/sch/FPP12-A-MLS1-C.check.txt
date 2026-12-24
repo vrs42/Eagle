@@ -1,0 +1,72 @@
+# check report for FPP12-A-MLS1-C rev -
+gates: 6   parts: 1   nets: 37
+
+ERRORS (0)
+
+WARNINGS (18)
+  M23 M178 gate G$1: input AK1 unconnected (NC on print)
+  M23 M178 gate G$1: input AC1 unconnected (NC on print)
+  M23 M178 gate G$1: input AA1 unconnected (NC on print)
+  M23 M178 gate G$2: input AR1 unconnected (NC on print)
+  M23 M178 gate G$2: input AJ2 unconnected (NC on print)
+  M23 M178 gate G$2: input AL1 unconnected (NC on print)
+  M23 M178 gate G$3: input AV1 unconnected (NC on print)
+  M23 M178 gate G$3: input AR2 unconnected (NC on print)
+  M23 M178 gate G$3: input AP2 unconnected (NC on print)
+  M23 M178 gate G$4: input BF2 unconnected (NC on print)
+  M23 M178 gate G$4: input BB1 unconnected (NC on print)
+  M23 M178 gate G$4: input BA1 unconnected (NC on print)
+  M23 M178 gate G$5: input BN1 unconnected (NC on print)
+  M23 M178 gate G$5: input BH1 unconnected (NC on print)
+  M23 M178 gate G$5: input BH2 unconnected (NC on print)
+  M23 M178 gate G$6: input BV2 unconnected (NC on print)
+  M23 M178 gate G$6: input BN2 unconnected (NC on print)
+  M23 M178 gate G$6: input BM2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  "M178 in M/N23 (print pins M.. = library A.., N.. = library B..). Columns 1-3 have the select grounded and the data inputs open."
+  "The MQ column fifth input is printed MA1 (as on all three first B-word modules, MN23, MN27, MN31); taken as MP1, the pin the same column uses on MN24, MN28, MN32. Check."
+  "MQ select printed MXEN MQ TO BMLS1 H; written MXEN MQ TO BLS1 H (MXEN driver)."
+
+SIGNALS COMING FROM OTHER SHEETS (30)
+  ALS1 OUT 29 H
+  ALS1 OUT 30 H
+  ALS1 OUT 31 H
+  ALS1 OUT 32 H
+  ALS1 OUT 33 H
+  ALS1 OUT 34 H
+  ALS1 OUT 35 H
+  CI1 BMB 06 (1)H
+  CI1 BMB 07 (1)H
+  CI1 BMB 08 (1)H
+  CI1 BMB 09 (1)H
+  CI1 BMB 10 (1)H
+  CI1 BMB 11 (1)H
+  EAC1 FAC 30 (1)H
+  EAC1 FAC 31 (1)H
+  EAC1 FAC 32 (1)H
+  EAC1 FAC 33 (1)H
+  EAC1 FAC 34 (1)H
+  EAC1 FAC 35 (1)H
+  MQ 30 H
+  MQ 31 H
+  MQ 32 H
+  MQ 33 H
+  MQ 34 H
+  MQ 35 H
+  MXEN 0 SHFT TO BMLS1 H
+  MXEN 0 TO BMLS1 H
+  MXEN FAC TO BMLS1 H
+  MXEN MB TO BMLS1 H
+  MXEN MQ TO BLS1 H
+
+SIGNALS GENERATED HERE (6)
+  MLS1 B 30 L
+  MLS1 B 31 L
+  MLS1 B 32 L
+  MLS1 B 33 L
+  MLS1 B 34 L
+  MLS1 B 35 L
+

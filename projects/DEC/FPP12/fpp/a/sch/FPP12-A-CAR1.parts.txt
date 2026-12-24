@@ -1,0 +1,9 @@
+# parts list for FPP12-A-CAR1
+# slot module  gates used  |  spare gates
+H06  M238   F2 P2                          | 
+H07  M238   F2 P2                          | 
+H08  M238   F2 P2                          | 
+J04  M238   F2 P2                          | 
+J05  M238   F2 P2                          | 
+J06  M611   B1 E1 H1 K1 M1 P1 S1 U1 F2     | J2 L2 T2 R2 V2
+J07  M238   F2 P2                          | 

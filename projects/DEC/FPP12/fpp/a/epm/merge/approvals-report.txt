@@ -1,0 +1,9 @@
+# approvals applied to fpp/a/epm/merge/FPP12A-AE-draft.sch: 576 kept (2 re-anchored), 0 dropped as resolved, 0 dropped (sheet/part/gate gone)
+
+RESOLVED (no longer an ERC item) (0)
+
+RE-ANCHORED (moved) (2)
+  114 FPP12-A-CNR B09.K2.IN1 
+  114 FPP12-A-CNR B09.K2.IN2 
+
+GONE (0)

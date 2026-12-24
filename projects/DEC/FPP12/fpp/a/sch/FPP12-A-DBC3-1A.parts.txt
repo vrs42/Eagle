@@ -1,0 +1,3 @@
+# parts list for FPP12-A-DBC3-1A
+# slot module  gates used  |  spare gates
+H03  M734   M                              | 

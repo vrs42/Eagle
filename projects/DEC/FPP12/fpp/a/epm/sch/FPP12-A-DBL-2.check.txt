@@ -1,0 +1,78 @@
+# check report for FPP12-A-DBL-2 rev -
+gates: 1   parts: 1   nets: 55
+
+ERRORS (0)
+
+WARNINGS (5)
+  K02 M734 gate M: input AE2 unconnected (NC on print)
+  K02 M734 gate M: input AF2 unconnected (NC on print)
+  K02 M734 gate M: input AH2 unconnected (NC on print)
+  K02 M734 gate M: input AJ2 unconnected (NC on print)
+  K02 M734 gate M: input AK2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  "Printed note 1: DBC1 ENAB DATA H qualifies the outputs ENAB 1, 2 or 3 H as qualified by the inputs KM2, KN2 or KP2. Code inputs KE2-KK2 drawn unconnected."
+  "The strobes are printed KA1 ENAB 1 H, KB1 ENAB 2 H, KC1 ENAB 3 H at the word blocks, but KC1 ENAB 2 H / KB1 ENAB 3 H at the decoder box; named DBL STROBE 1-3 H after the word blocks (A, B, C)."
+  "Bus outputs LA1-LN1 are the DBC3 DATA 00-11 L lines shared with H02/H03 on DBC3."
+
+SIGNALS COMING FROM OTHER SHEETS (40)
+  DBC1 ENAB DATA H
+  DBL ENAB 1 H
+  DBL ENAB 2 H
+  DBL ENAB 3 H
+  MLS1 B 24 H
+  MLS1 B 25 H
+  MLS1 B 26 H
+  MLS1 B 27 H
+  MLS1 B 28 H
+  MLS1 B 29 H
+  MLS1 B 30 H
+  MLS1 B 31 H
+  MLS1 B 32 H
+  MLS1 B 33 H
+  MLS1 B 34 H
+  MLS1 B 35 H
+  MLS2 B 36 H
+  MLS2 B 37 H
+  MLS2 B 38 H
+  MLS2 B 39 H
+  MLS2 B 40 H
+  MLS2 B 41 H
+  MLS2 B 42 H
+  MLS2 B 43 H
+  MLS2 B 44 H
+  MLS2 B 45 H
+  MLS2 B 46 H
+  MLS2 B 47 H
+  MLS3 B 48 H
+  MLS3 B 49 H
+  MLS3 B 50 H
+  MLS3 B 51 H
+  MLS3 B 52 H
+  MLS3 B 53 H
+  MLS3 B 54 H
+  MLS3 B 55 H
+  MLS3 B 56 H
+  MLS3 B 57 H
+  MLS3 B 58 H
+  MLS3 B 59 H
+
+SIGNALS GENERATED HERE (15)
+  DBC3 DATA 00 L
+  DBC3 DATA 01 L
+  DBC3 DATA 02 L
+  DBC3 DATA 03 L
+  DBC3 DATA 04 L
+  DBC3 DATA 05 L
+  DBC3 DATA 06 L
+  DBC3 DATA 07 L
+  DBC3 DATA 08 L
+  DBC3 DATA 09 L
+  DBC3 DATA 10 L
+  DBC3 DATA 11 L
+  DBL STROBE 1 H
+  DBL STROBE 2 H
+  DBL STROBE 3 H
+

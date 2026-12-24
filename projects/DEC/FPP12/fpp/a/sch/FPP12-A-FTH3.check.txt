@@ -1,0 +1,54 @@
+# check report for FPP12-A-FTH3 rev -
+gates: 20   parts: 5   nets: 33
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (6)
+  Three enables: B21 C1 (STG ST5) gives FTH3 ENAB L/H (REQ INC BRK OP ADD); B21 F1 (STG ST6) gives FTH3 REQ BRK L (USE OP ADD) and FTH3 ENAB A H; B21 N1 (STG ST7) gives FTH3 ENAB B L (SET EXECUTE) and FTH3 ENAB B H.
+  The left-hand outputs carry a "1" (FTH3 MB-ALSW 1 L, FTH3 O-B 1 L, FTH3 A PLUS B-O 1 L) to tell them from the right-hand FTH3 MB-ALSW L, FTH3 O-B L, FTH3 A PLUS B-O L; spelled as printed.
+  B23 M2: the line from the B20 H2 input (FTH3 ADV L) is taken to K2, and STG MINI STATE 1 H to L2 and B24 B1. B23 S1 is joined to M1 (CAR8 CR0 (0)H).
+  D25 is an M137 (same contacts as M117): placed as M117, value M137.
+  Output comments: B23 M2 "(FPIR 9-11 -> AMSW) (INC FPC)", B21 F2 "(0-AMSW)", B24 K1 "(USE FPC)".
+  No revision letter is printed in the title block.
+
+SIGNALS COMING FROM OTHER SHEETS (13)
+  CAR7 FPIR 04 (1)H
+  CAR7 FPIR 6-8 EQ 0 H
+  CAR8 CR0 (0) BUF H
+  CAR8 CR0 (0)H
+  CNR FETCH (1)H
+  ID1 MUL-DIV H
+  STG MINI STATE 1 H
+  STG MINI STATE 2 H
+  STG MINI STATE 3 H
+  STG MINI STATE 4 H
+  STG ST5 H
+  STG ST6 H
+  STG ST7 H
+
+SIGNALS GENERATED HERE (20)
+  FTH3 A PLUS A-O L
+  FTH3 A PLUS B-O 1 L
+  FTH3 A PLUS B-O L
+  FTH3 ADV H
+  FTH3 ADV L
+  FTH3 ENAB A H
+  FTH3 ENAB B H
+  FTH3 ENAB B L
+  FTH3 ENAB H
+  FTH3 ENAB L
+  FTH3 INC OP ADD L
+  FTH3 MB-ALSW 1 L
+  FTH3 MB-ALSW L
+  FTH3 MQ-A L
+  FTH3 O TO OP ADD L
+  FTH3 O-B 1 L
+  FTH3 O-B L
+  FTH3 REQ BRK L
+  FTH3 REQ OUT BRK L
+  FTH3 SKIP TO 7 L
+

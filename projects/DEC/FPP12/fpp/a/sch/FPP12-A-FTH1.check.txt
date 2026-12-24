@@ -1,0 +1,56 @@
+# check report for FPP12-A-FTH1 rev -
+gates: 22   parts: 5   nets: 35
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 33: 'CAR7 FPIR 03 (1)L' -> 'CAR7 FPIR 03 (0)H'
+  line 33: 'CAR8 CR0 (1)L' -> 'CAR8 CR0 (0)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  Two enables, as printed: B25 C1 (STG ST0 and FETCH) gives FTH1 ENABLE L/H (REQ OUT BRK, USE FPC); B25 K1 (STG ST1 and FETCH) gives FTH1 ENAB L/H (ADVANCE).
+  B20 is drawn with output E1 on the A1 inverter; the M611 inverter with input A1 drives B1, so B1 is used.
+  Printed comments on outputs: F1 "(+23 -> A+FAC EXP -> B)", F2 "(A MINUS B -> 0)", B25 S1 "(STROBE A-LSW)", B19 C1 "(P0 ADD-B)".
+  B22 H2: the vertical FTH1 ST2 H line is taken as D2 and STG MINI STATE 4 H as E2 (one AND; the order does not matter).
+  No revision letter is printed in the title block.
+
+SIGNALS COMING FROM OTHER SHEETS (13)
+  CAR7 FPIR 03 (0)H
+  CAR7 FPIR 03 (1)H
+  CAR7 FPIR 04 (0)H
+  CAR8 CR0 (0)H
+  CNR FETCH (1)H
+  ID1 MUL-DIV L
+  STG MINI STATE 1 H
+  STG MINI STATE 2 H
+  STG MINI STATE 3 H
+  STG MINI STATE 4 H
+  STG ST0 H
+  STG ST1 H
+  STG ST2 H
+
+SIGNALS GENERATED HERE (21)
+  FTH1 0-A MSW L
+  FTH1 A PLUS A TO O L
+  FTH1 A PLUS B (ST2)-O L
+  FTH1 A PLUS B TO O L
+  FTH1 ENAB H
+  FTH1 ENAB L
+  FTH1 ENABLE H
+  FTH1 ENABLE L
+  FTH1 FPIR 5-11-ALSW L
+  FTH1 FPIR 9-11-ALSW L
+  FTH1 GO TO EXECUTE L
+  FTH1 GO TO ST4 L
+  FTH1 INC FPC L
+  FTH1 INC OP ADD L
+  FTH1 MB-FPIR L
+  FTH1 O TO OP-ADDR L
+  FTH1 O-A L
+  FTH1 O-B L
+  FTH1 SPECIAL L
+  FTH1 ST2 H
+  FTH1 ST2 L
+

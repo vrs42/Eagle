@@ -1,0 +1,72 @@
+# check report for FPP12-A-MLS2-D rev -
+gates: 6   parts: 1   nets: 37
+
+ERRORS (0)
+
+WARNINGS (18)
+  M28 M178 gate G$1: input AK1 unconnected (NC on print)
+  M28 M178 gate G$1: input AC1 unconnected (NC on print)
+  M28 M178 gate G$1: input AA1 unconnected (NC on print)
+  M28 M178 gate G$2: input AR1 unconnected (NC on print)
+  M28 M178 gate G$2: input AJ2 unconnected (NC on print)
+  M28 M178 gate G$2: input AL1 unconnected (NC on print)
+  M28 M178 gate G$3: input AV1 unconnected (NC on print)
+  M28 M178 gate G$3: input AR2 unconnected (NC on print)
+  M28 M178 gate G$3: input AP2 unconnected (NC on print)
+  M28 M178 gate G$4: input BF2 unconnected (NC on print)
+  M28 M178 gate G$4: input BB1 unconnected (NC on print)
+  M28 M178 gate G$4: input BA1 unconnected (NC on print)
+  M28 M178 gate G$5: input BN1 unconnected (NC on print)
+  M28 M178 gate G$5: input BH1 unconnected (NC on print)
+  M28 M178 gate G$5: input BH2 unconnected (NC on print)
+  M28 M178 gate G$6: input BV2 unconnected (NC on print)
+  M28 M178 gate G$6: input BN2 unconnected (NC on print)
+  M28 M178 gate G$6: input BM2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  "M178 in M/N28 (print pins M.. = library A.., N.. = library B..). Columns 1-3 have the select grounded and the data inputs open."
+  "ALS2 OUT 35 H printed for bit 35; written ALS1 OUT 35 H"
+  "MQ select printed MXEN MQ TO BMLS2 H; written MXEN MQ TO BLS2 H (MXEN driver)."
+
+SIGNALS COMING FROM OTHER SHEETS (30)
+  ALS1 OUT 35 H
+  ALS2 OUT 36 H
+  ALS2 OUT 37 H
+  ALS2 OUT 38 H
+  ALS2 OUT 39 H
+  ALS2 OUT 40 H
+  ALS2 OUT 41 H
+  CI1 BMB 00 (1)H
+  CI1 BMB 01 (1)H
+  CI1 BMB 02 (1)H
+  CI1 BMB 03 (1)H
+  CI1 BMB 04 (1)H
+  CI1 BMB 05 (1)H
+  EAC1 FAC 36 (1)H
+  EAC1 FAC 37 (1)H
+  EAC1 FAC 38 (1)H
+  EAC1 FAC 39 (1)H
+  EAC1 FAC 40 (1)H
+  EAC1 FAC 41 (1)H
+  MQ 36 H
+  MQ 37 H
+  MQ 38 H
+  MQ 39 H
+  MQ 40 H
+  MQ 41 H
+  MXEN 0 SHFT TO BMLS2 H
+  MXEN 0 TO BMLS2 H
+  MXEN FAC TO BMLS2 H
+  MXEN MB TO BMLS2 H
+  MXEN MQ TO BLS2 H
+
+SIGNALS GENERATED HERE (6)
+  MLS2 B 36 L
+  MLS2 B 37 L
+  MLS2 B 38 L
+  MLS2 B 39 L
+  MLS2 B 40 L
+  MLS2 B 41 L
+

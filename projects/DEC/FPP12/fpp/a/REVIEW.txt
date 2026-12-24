@@ -1,0 +1,218 @@
+FPP12A transcription - items for the owner (2026-12-15)
+
+1. STG (sheet 1) C22 P2 inputs, faint on the FPP12A scan, read from the FPP12 set's STG rev B:
+   H1 SPI3 XCT EXT L, J1 DEP3 INTERRUPT L, K1 "ARS1 0-TBL L" (least sure), K2 SPI3 TRP INS L,
+   L2 SPI1 NO JXN TRF L, M2 AST1 INTERRUPT L, N2 +3V C22U1. F1 has no line on either print (left NC).
+   Will be confirmed when the ARS1/SPI/DEP/AST sheets show these signals' drivers.
+2. STG (sheet 1) C26 decoder enables: ~TMSC EPM TMG ON L (EPM logic, new on the A) comes down to the
+   corner of the L2/M2 bracket. Taken as M2 only (L2 = STG D (1)H from C24 D2). On a machine without EPM,
+   what holds TMSC EPM TMG ON H low? Hardware check: is C26 M2 connected to C26 L2 (and C24 D2)?
+3. (resolved 2026-12-15) STG sheet 2 E27 L2 "+3V E07U1": E07 is an M133 on the slot chart (pull-ups U1, V1),
+   so the label is right as printed. STG sheet 1's M245 is E09 (misread as E07); MQR1 uses its other register.
+4. (resolved, see 3) The provisional M245's U1 is register 2's RD, as MQR1 draws it.
+5. (resolved) CAR7 FPIR nn (0)H: CAR7 now drives FPIR 00-11 (1)H/(0)H, matching the FTH spellings.
+6. (resolved 2026-12-15) K05 M906 "EPM DISABLE MODULE" is fitted on the -AB (MU p.106 "+"). On CI3 its F2 (ground)
+   line runs to H05 R2 ("CI2 CLR AC H"), not P2; R2 is now its own net, grounded by K05 F2. K05 is drawn as boxes with
+   an M916 (value M906) on CI3 (F2), STG (C1), CAR6 (N1, R1, D2) and ARS1 (B1, A1, F1, K1, S1, E2, H2, A2 +5V, C2 GND).
+   Hardware check if convenient: K05 F2 to H05 R2.
+7. (resolved 2026-12-15, owner) Flops drawn with 1/0 swapped vs the library (CI3 F19 INT REQ, CI1-2 B06 WC OVERFLOW)
+   are DEC using the flop "backwards"; wiring by contact as printed is the agreed practice.
+8. EXT AC BUS 00-11 L are driven on both CI2 (C05, maintenance read) and CI3 (E08/F05): open-collector M623 bus,
+   expected; will be approved in the merged ERC.
+9. CAR3 J08 (FAC 18 flop): printed "1" on E1 and "0" on F1; the corresponding flop on every other FAC/EXP module
+   (H09, H10, H11, J09, J10) is printed 1 = F1. Wired as printed; if the register is consistent, FAC 18 (1)/(0) are
+   swapped. Settles when a sheet that uses CAR2 FAC 18 (ALS/ARS shifts) is done, or by probing J08 E1/F1.
+10. CAR5 J17 R1 section: FPIR 09 input printed CAR7 FPIR 09 (1)H, while the bit-01/02 sections use FPIR 10/11 (0)H and
+    CAR4's matching section uses FPIR 09 (0)H. Kept as printed; a probe of J17 U1 against CAR7's FPIR 09 flop would settle it.
+11. CAR6 shift counter J18 / E21: J18 QC (H2) is unlabelled (named CAR6 SC QC L here) and goes to F20 U2 and E21 E2;
+    E21's A1/B1 are read as QB (CAR6 SIGN OR MSB (1)L) and SC 0 from closely spaced verticals, and SC 4 is not an E21
+    input (consistent with the name CAR6 SC EQ 1 OR 0). E21's output is lettered U2 on the print (J2 for the A1-H2 gate).
+12. CAR8: the command register flops and D32 are clocked by a signal printed "CI3 LOAD COM REG H"; CI3 drives
+    CI3 LOAD COM REG L (B31 U1) and CI1 LOAD COM REG H (E02 P1, "load upper 3 bits of ARS"). Kept as printed
+    (undriven); most likely CI1 LOAD COM REG H is meant. A continuity check from D29 H1 to CI3 E02 P1 would settle it.
+13. (AT1 part resolved 2026-12-15: D13 J2 is AT1 OREG EQ 0 L; AT1 has no Q-register test.) AST1 names: D21 F1's input "~AST1 MB-AMSW H" taken as D21 E1's output "AST1 -MB-AMSW L" (else the L1 gate
+    would feed itself); D13 J2 "~AT1 Q REG EQ 0 H" vs "AT1 OREG EQ 0" elsewhere on the sheet - to be checked
+    against AT1.
+14. AST2 K10 L2 (M126): second AND lettered M1/K1 on the print; K1 is already K10 J2's input on CAR6 (and the
+    library's L2 gate uses K2), so K2 is used. A continuity check of K10 K2 vs K1 against MQ 59 H would confirm.
+15. ARS2 B17 L2 printed "STG MINI STATE H" with the number missing; STG MINI STATE 3 H used (matches B17 H2).
+16. (EPM sheet, set aside) ADEN K20 A1/B1: printed "?G1 C CLOCK BLSW L" and "RO' STROBE B LEAST L" (partly legible); written RG1 C CLOCK
+    BLSW L and RG4 STROBE B LEAST L until the RG sheets show the drivers. ADEN also has two more M906 K05 EPM-disable
+    boxes (pins L1 and P1) - item 6.
+17. Scope: ADEN, ALS1, ALS2, ALS3 are EPM (FPP12-AE) sheets and were transcribed by mistake; moved to fpp/a/epm/
+    (not in the -AB set or its cross-sheet check). The -AB parts list has M906 x2, i.e. the "EPM DISABLE MODULE"
+    M906 in K05 is fitted on a machine without EPM; its dashed connections (CI3, ARS1, ADEN, AMLA) are real wiring
+    on the -AB (item 6).
+18. ALSW F24 V2 (O SERIAL of bits 20-23) is typed in as "AMLA MUXED EXT 00 L" on the A print (FPP12 print: EXT OUT 00 L).
+    RESOLVED (batch 15): K21 and K23 are fitted on an -AB (module chart, no delta). K23 J2 muxes EXT OUT 00 H
+    and ALS1 OUT 24 H under TMSC EPM EN; with TMSC EPM EN H grounded (K05 N1) it passes EXT OUT 00, so F24 V2 =
+    EXT OUT 00 L as on the FPP12 print. Drawn on the new AMLA -AB extract.
+19. AMSW E23 A INV (P1) is "RG1 INV A L"; every other M190 A INV is RG1 INV A H. Same on the FPP12 print. RG1 drives  [RESOLVED 2026-12-21: E23 P1 -> RG1 INV A H]
+    only RG1 INV A H (D23 S1), so nothing drives the L wire. Hardware: what is E23 P1 wired to (D23 S1, or open)?
+20. ATLS FAC LSWS EQ 0 H (AT1 F16 U2) and ATLS OREG LSWS EQ 0 H (AT1 J22 R1, AT2 F12 M1) come from the EPM sheet ATLS;
+    on the FPP12 print F16 U2 is CAR3 FAC 23 (0)H and there is no J22 gate. Not in the K05 M906 list. Hardware: on the
+    -AB, are AT1 F16 U2 / J22 R1 / AT2 F12 M1 wired to anything (FAC 23 (0)H?) or left open (open TTL input = high,
+    which makes the A print behave like the FPP12 except that FAC 23 drops out of the zero test)?
+    RESOLVED (batch 15): K10 and K26 are fitted. K10 D1 selects CAR3 FAC 23 (1)H when TMSC EPM EN is off, so
+    ATLS FAC LSWS EQ 0 H = FAC 23 (0) on an -AB (FPP12 behaviour); K26 V2 is held high by TMSC EPM EN (1)H being
+    low (K08 cleared). Drawn on the new ATLS -AB extract.
+21. AST2 C06 L2 uses "AT2 PROD-QUO POS H"; AT2 drives only AT2 PROD QUO NEG H and AT2 PROD QUO POS L (spelling
+    aligned to AT2, polarity left as printed on AST2). Check the AST2 print / hardware.
+22. K05 pins whose lines come from SSG / DBL / AMLA (MU list: SSG EXIT 0 TO MEM, SSG C-A TCP, SSG INIT DEC ACTIV,
+    SSG A PLUS A TO 0, DBL BRK REQ OP ADDR, DBL EPM IN BRK, AMLA FAC 24 TO BEXT) are boxed on -AB sheets not yet done
+    (DBC, EXT, ...); they will be added there. TMSC EPM EN L and TMSC EPM TMG ON L (K-row inverter outputs) have no K05
+    pin and are open (high) on an -AB.
+23. RG1: J25 M2 is unlabelled and "SPI3 LD SHFT CNTR L" is written under the gate with no line; taken as M2.
+    H12 C1 is typed in as "ADEN 0 TO A TOP L" (FPP12 print: AST0 FAC FRAC-A L). RESOLVED (batch 15): the K20/K21/
+    K26 ADEN gates are fitted and drawn on the ADEN -AB extract, so the ADEN inputs to RG1/RG6 are driven.
+24. RG2: the A print adds K14 (row K, an EPM slot) and H27 J1/K1 so that RG2 INC ACTIV L (H16 S2) is gated by
+    RG2 EN INC ACTIV H. With K14 empty on an -AB, H27 J1 is open (high), EN INC ACTIV H is low and RG2 INC ACTIV L can
+    never assert. Is K14 fitted on the -AB, or is INC ACTIV EPM-only? (K05 M1 terminates the K14 U2 line.)
+    RESOLVED: the user's photos show K14 M133 fitted (row K, left to right: K21 M611, K20 M135, K18 M611, K14 M133,
+    K10 M126, K08 M205, K05 M906), matching the non-delta slots on the module chart. K14 is now full (CAR6, RG2,
+    DRI, SSG, SGB).
+25. Print slips taken on trust, worth a continuity check: RG4 F18 printed H2 -> V2 (U2 used; H2/J2 is CAR6's
+    inverter); RG4 H17 output printed N2 (M2 used, the M135 J2-L2 gate); RG5 8-input gate labelled "M139 H23"
+    (H28 J2 used; H23 is an M133). RG4 F06 H2 "AST2 ENAB STROBE L": AST2 drives only ... STROBE A L / B L.
+    RG4 D1 "AST0 0-A REQ L" written as AST0's "AST0 0-A REG L"; RG5 B1 "AST2 SET SHFT OP FRAC L" written as AST0's
+    AST0 SET SHFT OP FRAC L (no AST2 driver).
+26. RG6-RG10 (batch 14):
+    - RG6 CARRY IN gate labelled "M139 F18": F18 is an M611; E18 J2 used (its spare input is +3V E18U1).
+    - AST3's D26 was entered as M139; its pull-up note reads M133 D26 (and RG8-RG10 draw D26 as M133): fixed to M133.
+    - Inputs with no driver on the finished sheets, kept as printed: RG6 E16 R1 "AST0 A PLUS B 1 L" (AST0 drives
+      AST0 A PLUS 1 L and A PLUS B-0 L), RG6 E15 H2 "FTH1 A PLUS B (ST2) L" (FTH1 drives only ... (ST2)-O L),
+      RG7 E20 N1 "AST0 MB-BLSW L" (AST0 drives EXP-BLSW and MB-BMSW).
+    - EPM-only inputs open on an -AB (as item 20): RG6 E12 A1 ADEN A PLUS A TO O L, RG7 E19 D1 SSG 0 TO A TOP L.
+    - RG8 E19 S1/J2 input order read from line crossings (N1/P1, F2/H2); worth a continuity check.
+27. Batch 15, extracting the fitted K/L-row and base-row gates from the EPM sheets (ADEN, AMLA, ATLS, TMSC, MQ/MQG,
+    DRI, SSG, SGB sheets 1-2; the -AB sheets carry only those gates, the full sheets wait for the EPM set):
+    - Hardware seen in the user's photos: two H740D supplies; backplane tag "FPP12-A, part no 07220, Feb 6 1974";
+      serial plate "FPP12 0272". The lower row has M133, M133, M126 on the left and M137 on the far right (L03?);
+      the chart's fitted L slots are L03 M137 and L15 M133, so one M133 is unexplained (L15 plus one more?).
+      Bus variant (-AB vs -AA) not yet confirmed: see the M623/M633, second M906, M101/M100 and cable-end checks.
+    - K21, K14, K26 and L15 are now completely used, and K18 has 12 of its 14 inverters drawn; this is consistent with
+      those slots being fitted.
+    - SGB sheet 1 is mostly base-row buffers (D16, D24, H04, K18) that are live on an -AB; several SGB inputs to
+      fitted gates come from EPM slots and are open: SGB MINI STATE 2/3 H (K06), SGB FETCH H (K22), SGB AST0 ENABLE H
+      (L11), DRI EXC1/EXC2 MIN ST 1 H (L07).
+    - SSG K14 P2 is printed "SGB ST 14 L"; SGB makes only SGB ST14 H (D16 V2). Written SGB ST14 L (no driver);
+      possibly STG ST14 L was meant. SSG K20 J1 third input is written over an erasure (H1, "SGB ST 1 H").
+    - SGB D24 T2 input "ARS1 IGNR TRAP L": ARS1 has only the IGNR TRAP flop outputs (1)H/(0)H and SET IGNR TRAP L.
+      Kept as printed (no driver). DRI K20 F2 printed "SGB MINI STATE" (cut off): taken as ... STATE 4 H.
+    - F05 S2/V2 (the second half of CAR8's F05 U2 AND-OR, common T2 grounded) added to CAR8 from TMSC: S2 = L05 K1
+      (EPM; K05 E2 terminator), V2 = EXT AC BUS 09 L. With T2 grounded it never drives the bus.
+    - AMLA: the "THESE PINS ARE GROUNDED" note lists K21 and K23 pins with illegible last characters; not drawn.
+28. Batch 16 (MLSW, MMSW, EXT):
+    - MLSW and MMSW sheet 1 each hold four M178 multiplexers. With all the data labels, one M178 needs most of an Eagle
+      sheet, so each printed sheet 1 became four Eagle sheets: MLSW-1A..1D (H29-H32, plus H23 on 1A) and MMSW-1A..1D
+      (E29-E32). Printed sheet 2 (the F28 / E28 inverters) is MLSW-2 / MMSW-2.
+    - MLSW H32 bit 12, select 7 (RG8 ENABLE MUL SHFT): printed "ALSW OUT 11 H". The LSW is bits 12-23, so it must be
+      the MSW bit 11; written AMSW OUT 11 H (H31 takes ALSW OUT 22-17 for bits 23-18 the same way). Check.
+    - MMSW select 7 is printed "RG9 SIGN EXT AMSW H"; RG9 D23 V2 (an M627, the same as RG10 D23 P2, which is labelled
+      ... BMSW H) is labelled RG9 SIGN EXT AMSW L. Driver spelling used to keep the wire joined; the L on RG9 is
+      probably the slip.
+    - MMSW E32 bit 00, select 6 (MUL SHFT): "AMSW CARRY OUT (1)H" has no driver; AMSW has AMSW CARRY OUT H/L
+      (C29 F2) and the CARRY FF (1)H/(0)H (E27 M1). Probably the carry flop; left as printed.
+    - MLSW H30 bit 17-13, select 7 (MLSW PLUS (4000)8 H): DEP3 0-B L drawn with inverting bubbles on the M178 data
+      inputs; taken as the plain wire. MLSW H23 C1: DEP2 LOAD A H has no driver yet (DEP2 drives DEP2 LOAD A L).
+    - EXT: F23 G$3 (EXT LD A0) data input H1 is grounded (DIV SHFT shifts a zero into bit 03); read from where the
+      ground line meets the pin column. The E22 outputs are printed EXT LD BIT B0-3 L and are distinct from
+      EXT LD B0-3 L (made on EXT sheet 2 from J22/K20 and buffered by H24). K05 J1 (terminator on
+      AMLA FAC 24 TO BEXT L, the third K20 S2 input) is now drawn on EXT-2.
+    - K05 pins now placed: A1 A2 B1 C1 C2 D2 E2 F1 F2 H2 J1 K1 L1 M1 N1 P1 R1 S1.
+    - H24 and K21 are now full; K20 has 7 of its 8 gates drawn.
+29. Batch 17 (MQR1, DEP1-3):
+    - MQR1 sheet 1 (24 M129 load gates) is split into MQR1-1A (bits 23-12) and MQR1-1B (bits 11-00 plus K23 U1);
+      printed sheet 2 is MQR1-2. The spare-input +3V bus is labelled D15U1, D15V1, D20U1 and D20V1 at different points
+      down the printed columns; each gate is given the label above it (electrically it is all +3V).
+    - MQR1-2 F09 D1 (MQR1 24-27, always loading): data inputs printed "MQR1 21 H" (DC) and "MQR4 26 H" (DB); read as
+      MQR1 27 H and MQR1 26 H (the register shifts 27->26->25->24 with AMSW CARRY OUT into 27).
+    - MQR1-2 F11 M1 DA printed "MQR1 LD 09 H": read as MQR1 LD 04 H. E09 D1 DS (K2) is a stub with no name: left open.
+    - MQR1-2 D11 V2 printed "MQR1 DIVIDE SHFT L" on the output of an inverter whose input is MQR1 DIVIDE SHFT L;
+      written MQR1 DIVIDE SHFT H (needed on sheet 1). D11 F2's slot printed "C11".
+    - DEP1 A32 S2 (DEP1 GO TO ST13 L) inputs printed "~DEP1 GO TO ST14 L", "STG ST 11 L" and
+      "DEP1 ARITH OVERFLOW (0)L". As a NAND gating ST13 these look inverted (one would expect GO TO ST14 L as-is,
+      STG ST11 H and OVERFLOW (0)H). Kept as printed; DEP1 GO TO ST14 H has no driver. Worth a continuity check.
+    - DEP3 B30 F1: the set input is read as DEP3 A PLUS B-0 L (B27 V1); B31 D1 (DEP3 A MINUS B-0 L) only runs to its
+      label. Check.
+    - AT1 0 GT 0 H (AT1) now has no user anywhere in the -AB set.
+30. Batch 18 (DBC1, DBC2, DBC3):
+    - Configuration notes applied for the FPP12-AB (PDP-12): DBC1 note 1 -> D04 D1 takes CI1 BREAK (0)H (F03 V2) instead
+      of CI1 ADD ACC (0)H; DBC2/DBC3 note 1 -> M623 (not M633) in D05, C03, C04, F05; DBC2 note 2 -> F07 M1 is the
+      ARS1 FB-TBL L jumper ("(K06 L1 - ?04 R1)", partly illegible) while the AE is absent. With the jumper, F04 K1
+      (driven from F07 P2, the ARS2 load terms) has no load; drawn on its own net DBC2 F04 K1 L. Check on the
+      backplane what F07 M1 and F04 K1 are wired to.
+    - Hardware checks that also settle the bus variant: D05/C03/C04/F05 M623 vs M633 (REVIEW 27).
+    - DBC1 A04: the M904 cable to the AIP (D32) "used in lieu of a DM04 data break multiplexer in systems with an
+      FPP and AIP". Drawn as an M916 with value M904 in a box (as for K05). Is there a cable in A04 on yours?
+    - DBC1 E27 J2 (REQ BRK CYCLE, M205) and D30 S1 (DONE, M216) are drawn backwards; wired by contact with the
+      print's (1)/(0) names (K2 = REQ BRK CYCLE (1)H, U1 = DONE (1)H). D04's EXT FPP request NAND is printed with
+      output "E1" (an input): F1 used.
+    - DBC1 F02 B1: +3V E13V1, with a struck-through label SEGA BFPP BRK GNTD H (rev B). SEGA BFPP BRK GNTD H
+      remains only on the A04 cable (D1). "EXT FPP SYRST L" (F03 S1, underlined/struck) vs "EXT FPP SVRST L" at the
+      cable: written EXT FPP SVRST L.
+    - M734 (H01, H02, H03): the address-code inputs AE2, AF2, AH2, AJ2, AK2 are not on the prints; left open.
+      Each M734 is drawn on its own Eagle sheet (DBC2, DBC3-1A, DBC3-1B); the DBC2 gating is on DBC2-1B and the
+      DBC3 gating on DBC3-1C. The K01-K02 "M734" in earlier notes does not appear on DBC3; the M734s are H01-H03.
+    - Bus names: DBC2 drives EXT EXT DATA ADD 00-02 L (as printed); CI1-2 uses EXT EXT DATA ADD 00-02 H. DBC2 prints
+      EXT BREAK RQST L and EXT BREAK REQST L on the same kind of M623 driver: written EXT BREAK RQST L for both.
+    - DBC3-1C: H05 N1 inputs faint (read SPI1 INC BRK H, FTH3 ENAB H); F05 F2 faint (read DBC1 REQ BRK CYCLE (1)L);
+      F05 J2 output printed "IOB DATA IN H" on an M623 bus driver. DBC2-1B: K05 D1 read as terminating
+      DBL BRK REQ OPADDR L (F06 T2).
+    - DBC3 note 3: TMSC SPECIAL ST (1)H and TMSC EXECUTE (1)H on the H02 state word read as 1s with no EPM.
+
+31. SPI1-SPI3 (batch 19)
+    - A28 slot: SPI1 labels it M133 at one gate and M137 at the SPI1 CLR 0 gate; SPI3 draws nine 2-input
+      M133 gates at A28 (C1, F1, F2, K1, K2, N1, N2, S1, S2). A28 is now an M133 (SPI1's V2 gate is the
+      M133 T2/U2 gate). The 4-input SPI1 CLR 0 gate (F1-K1 -> L1) is drawn as A20 L1, the free gate on the
+      M137 at A20, on the guess that "A28" is a misread "A20". Please check A20 L1 on the board.
+    - SPI2 A23 V2 U2 printed ~SPI2 XCT ALN+ATX L: wired to SPI2 XCT ALN+ATX H.
+    - SPI2 A25 K2 printed SPI2 SHFT 0 H, which nothing drives: wired to SPI2 SHFT 0 (1)H. A25 P2 (~SPI2 SHFT 0 H)
+      wired to SPI2 SHFT 0 L (B17 N1).
+    - SPI2 A23 K2 output printed "SPI CLASS 1 GET X L": named SPI2 CLASS1 GET X L (CAR7 and RG1 consumers).
+    - RG9 "SPI2 CAL X ADDRS L" and CI1-2 "SPI2 INC BRK H" have no SPI2 driver; connected to the SPI1 drivers.
+    - SPI3 A29 N1 output printed SPI3 XCTR STR L: taken as SPI3 XCT2 STR L.
+    - SPI3 A31 N1 M1 / A31 U1 P1 printed STG MINI STATE 1 BUF H (not BUF A); printed text kept.
+    - SPI3 D03 M202 CONTINUE: J inputs E2/F2/H2 to +3V D04 V1, K inputs B1/C1/D1 grounded, clock CI3 SYNC PLS H,
+      clear CI3 7-4 RSET L, set from D04 F2 (SPI3 DEC FPC H . CI3 CPU EXIT (0)H).
+    - A27 J2 (SPI3 DEC FPC) moved from RG2 to SPI3-1, where it is printed.
+    - SPI2 and SPI3 each take two Eagle sheets (SPI2-A/B, SPI3-1/2).
+
+32. Owner's board checks (2026-12-20)
+    - A20 holds an M137, so the SPI1 CLR 0 gate on A20 L1 fits (item 31). Resolved.
+    - All bus drivers are M623; no M633 fitted. M623 as drawn in D05, C03, C04, F05 (items 27, 30). Resolved.
+    - A04 M904 is not fitted on the owner's board, and A01-A03 are empty too. DBC1 still draws the A04 box,
+      showing the cable connections the slot would make (as for the K05 M906). Nothing reaches those nets on
+      this board. Owner to decide: keep the box as slot documentation, or remove it.
+    - (2026-12-20) Model the slot wiring, not the owner's particular configuration: the DBC1 A04 M904 box stays.
+    - EXT EXT DATA ADD 00-02: the only drivers are the DBC2 D05 M623 open-collector drivers, which can only pull the
+      line low, so the line is active low. CI1-2 B08 inputs renamed to EXT EXT DATA ADD 00-02 L. Resolved.
+    - DBC2 F07 M1 / F04 K1 jumper: not visible as a separate wire; if present it is factory wire wrap. Check with an
+      ohmmeter between F07 M1 and F04 K1 (and F07 M1 to K06 L1) on the backplane, modules out.
+    - (2026-12-20) Owner reads continuity F07 M1 - F04 K1. F07 M1 now takes DBC2 F04 K1 L (the ARS2 load terms via
+      F04), as the print draws it; the note-2 alternative wire to ARS1 FB-TBL L is not modelled. Resolved.
+      Optional confirmation: no continuity from F07 M1 to the ARS1 FB-TBL L driver (K06 L1 per the note).
+
+33. Unconnected inputs (ERC on the merged draft), reviewed 2026-12-20
+    - H01, H02, H03 M734 code inputs AE2, AF2, AH2, AJ2, AK2: owner reports the backplane pins are bare. Marked NC;
+      open TTL inputs float high, so the code AND is enabled by AD2 alone. Resolved.
+    - The rest are inputs the prints draw as unused (stub or missing pin), now all marked NC:
+      E09 M245 register-2 inputs R1/S1/V1/V2/U1/N1 and register-1 DS E1 and K2 (STG p.98,
+      MQR1-2 p.79), F05 N2 K2 (CI3 p.47, gate drawn with two inputs), H06 D2 and F2 (CAR1 p.35, unlabelled
+      stubs), J19 E1 and J24 E1 (CAR6 p.40, unlabelled stubs). Optional visual check: those backplane pins bare.
+
+34. I/O connectors (FPP12-A-IOC, PDF p.109), added 2026-12-20 as IOC-1 (A01-A03 / B01-B03) and IOC-2 (B04, B05, B10)
+    - M904 cables drawn as M903 (same pinout, implicit grounds) with value M904; each A0n/B0n pair bussed pin for pin.
+    - B04/B05 carry the data break bus; A04 stays the AIP cable of DBC1 (IOC does not draw A04).
+    - B05 S2/T2/V2 printed EXT EXT DATA ADD 1/2/3 L, kept as printed. The extension address bits elsewhere are
+      EXT EXT DATA ADD 00-02 L (DBC2, CI1-2, B10 W021). Question: same three lines, numbered 1-3 on this cable?
+    - B05 P2 printed IOO B WC OVERFLOW H; joined to CI1-2's IOO B WC OVERFLOW (0)H.
+    - B10 W021 is printed "used with PDP-8 or LINC-8 computers with no DM01"; drawn as slot wiring.
+    - batchcheck now counts a connector contact (PIN symbol: cable, M906/M916 box) as the source of its line, so
+      signals arriving on cables or held by K05 no longer show as undriven.
+
+35. Owner's review of the merged draft (2026-12-20)
+    - C22 P2 (STG): inputs were one pin off. Now F1 SPI3 XCT EXT, H1 DEP3 INTERRUPT, J1 ARS1 0-TBL, K1 SPI3 TRP INS,
+      K2 SPI1 NO JXN TRF, L2 AST1 INTERRUPT, M2 and N2 the C22 U1 pull-up. Applied to the source.
+    - 217 ERC approvals kept in merge/erc-approved.xml; rollup.sh puts them back into every rebuilt draft.
+    - The index sheet now places the -15V supply for the EMPTY slots (copied from supply2.lbr), as the owner did.

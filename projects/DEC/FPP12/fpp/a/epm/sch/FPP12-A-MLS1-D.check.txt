@@ -1,0 +1,71 @@
+# check report for FPP12-A-MLS1-D rev -
+gates: 6   parts: 1   nets: 37
+
+ERRORS (0)
+
+WARNINGS (18)
+  M24 M178 gate G$1: input AK1 unconnected (NC on print)
+  M24 M178 gate G$1: input AC1 unconnected (NC on print)
+  M24 M178 gate G$1: input AA1 unconnected (NC on print)
+  M24 M178 gate G$2: input AR1 unconnected (NC on print)
+  M24 M178 gate G$2: input AJ2 unconnected (NC on print)
+  M24 M178 gate G$2: input AL1 unconnected (NC on print)
+  M24 M178 gate G$3: input AV1 unconnected (NC on print)
+  M24 M178 gate G$3: input AR2 unconnected (NC on print)
+  M24 M178 gate G$3: input AP2 unconnected (NC on print)
+  M24 M178 gate G$4: input BF2 unconnected (NC on print)
+  M24 M178 gate G$4: input BB1 unconnected (NC on print)
+  M24 M178 gate G$4: input BA1 unconnected (NC on print)
+  M24 M178 gate G$5: input BN1 unconnected (NC on print)
+  M24 M178 gate G$5: input BH1 unconnected (NC on print)
+  M24 M178 gate G$5: input BH2 unconnected (NC on print)
+  M24 M178 gate G$6: input BV2 unconnected (NC on print)
+  M24 M178 gate G$6: input BN2 unconnected (NC on print)
+  M24 M178 gate G$6: input BM2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  "M178 in M/N24 (print pins M.. = library A.., N.. = library B..). Columns 1-3 have the select grounded and the data inputs open."
+  "MQ select printed MXEN MQ TO BMLS1 H; written MXEN MQ TO BLS1 H (MXEN driver)."
+
+SIGNALS COMING FROM OTHER SHEETS (30)
+  ALS1 OUT 24 H
+  ALS1 OUT 25 H
+  ALS1 OUT 26 H
+  ALS1 OUT 27 H
+  ALS1 OUT 28 H
+  ALS1 OUT 29 H
+  ALSW OUT 23 H
+  CI1 BMB 00 (1)H
+  CI1 BMB 01 (1)H
+  CI1 BMB 02 (1)H
+  CI1 BMB 03 (1)H
+  CI1 BMB 04 (1)H
+  CI1 BMB 05 (1)H
+  EAC1 FAC 24 (1)H
+  EAC1 FAC 25 (1)H
+  EAC1 FAC 26 (1)H
+  EAC1 FAC 27 (1)H
+  EAC1 FAC 28 (1)H
+  EAC1 FAC 29 (1)H
+  MQ 24 H
+  MQ 25 H
+  MQ 26 H
+  MQ 27 H
+  MQ 28 H
+  MQ 29 H
+  MXEN 0 SHFT TO BMLS1 H
+  MXEN 0 TO BMLS1 H
+  MXEN FAC TO BMLS1 H
+  MXEN MB TO BMLS1 H
+  MXEN MQ TO BLS1 H
+
+SIGNALS GENERATED HERE (6)
+  MLS1 B 24 L
+  MLS1 B 25 L
+  MLS1 B 26 L
+  MLS1 B 27 L
+  MLS1 B 28 L
+  MLS1 B 29 L
+

@@ -1,0 +1,16 @@
+# parts list for FPP12-A-SSG
+# slot module  gates used  |  spare gates
+B15  M135   V1                             | D1 J1 N1 U1 H2 M2 S2
+B30  M133   C1                             | F1 F2 K1 K2 N1 N2 S1 S2 V2
+K06  M611   R2                             | B1 E1 H1 K1 M1 S1 F2 J2 L2 T2 P1 U1 V2
+K14  M133   S2                             | C1 F1 F2 K1 K2 N1 N2 S1 V2
+K20  M135   N1 J1                          | D1 U1 H2 M2 S2 V1
+L06  M133   F1 C1 F2 K1                    | K2 N1 N2 S1 S2 V2
+L07  M611   E1 B1 H1 F2                    | K1 M1 S1 J2 L2 T2 P1 R2 U1 V2
+L08  M133   C1 F1 F2 K1 K2 N1 N2 S1 S2 V2  | 
+L09  M135   D1 J1 N1 U1 H2 M2 S2 V1        | 
+L10  M135   N1 D1 J1 U1 H2                 | M2 S2 V1
+L11  M611   K1 J2 M1 L2                    | B1 E1 H1 S1 F2 T2 P1 R2 U1 V2
+L12  M117   E1 L1                          | S1 J2 P2 V2
+L13  M133   C1 F2 K1 U1 K2                 | F1 N1 N2 S1 S2 V2
+L15  M133   N1                             | C1 F1 F2 K1 K2 N2 S1 S2 V2

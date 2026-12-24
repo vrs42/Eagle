@@ -1,0 +1,5 @@
+# parts list for FPP12-A-TMSC
+# slot module  gates used  |  spare gates
+K08  M205   J2 R2 U1                       | E1 M1 U2
+K21  M611   V2 T2                          | B1 E1 H1 K1 M1 S1 F2 J2 L2 P1 R2 U1
+H04  M611   U1                             | B1 E1 H1 K1 M1 S1 F2 J2 L2 T2 P1 R2 V2

@@ -1,0 +1,105 @@
+# check report for FPP12-A-MQ-1 rev -
+gates: 11   parts: 6   nets: 88
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  "M245 4-bit shift registers, MQ 24-59 (M08 D1 section, N08-N11 both sections; M08 M1 is the TMSC state register). Each section shifts up: its serial input DS takes the top bit of the section below (MQ 27-24 take MQR1 23 H)."
+  "Data inputs printed MQG LD nn H (from the MQG gating). Printed note: in locations M09 and M10, pins C1, M2 and N2 are grounded."
+
+SIGNALS COMING FROM OTHER SHEETS (41)
+  MQG LD 24 H
+  MQG LD 25 H
+  MQG LD 26 H
+  MQG LD 27 H
+  MQG LD 28 H
+  MQG LD 29 H
+  MQG LD 30 H
+  MQG LD 31 H
+  MQG LD 32 H
+  MQG LD 33 H
+  MQG LD 34 H
+  MQG LD 35 H
+  MQG LD 36 H
+  MQG LD 37 H
+  MQG LD 38 H
+  MQG LD 39 H
+  MQG LD 40 H
+  MQG LD 41 H
+  MQG LD 42 H
+  MQG LD 43 H
+  MQG LD 44 H
+  MQG LD 45 H
+  MQG LD 46 H
+  MQG LD 47 H
+  MQG LD 48 H
+  MQG LD 49 H
+  MQG LD 50 H
+  MQG LD 51 H
+  MQG LD 52 H
+  MQG LD 53 H
+  MQG LD 54 H
+  MQG LD 55 H
+  MQG LD 56 H
+  MQG LD 57 H
+  MQG LD 58 H
+  MQG LD 59 H
+  MQR1 23 H
+  RG4 CLOCK MQ H
+  RG4 LD MQ MSW L
+  RG4 MQ SHFT H
+  SGB FTH1 ENABLE H
+
+SIGNALS GENERATED HERE (47)
+  MQ 24 H
+  MQ 25 H
+  MQ 26 H
+  MQ 27 H
+  MQ 27 L
+  MQ 28 H
+  MQ 29 H
+  MQ 30 H
+  MQ 31 H
+  MQ 31 L
+  MQ 32 H
+  MQ 33 H
+  MQ 34 H
+  MQ 35 H
+  MQ 35 L
+  MQ 36 H
+  MQ 37 H
+  MQ 38 H
+  MQ 39 H
+  MQ 39 L
+  MQ 40 H
+  MQ 41 H
+  MQ 42 H
+  MQ 43 H
+  MQ 43 L
+  MQ 44 H
+  MQ 45 H
+  MQ 46 H
+  MQ 47 H
+  MQ 47 L
+  MQ 48 H
+  MQ 49 H
+  MQ 50 H
+  MQ 51 H
+  MQ 51 L
+  MQ 52 H
+  MQ 53 H
+  MQ 54 H
+  MQ 55 H
+  MQ 55 L
+  MQ 56 H
+  MQ 57 H
+  MQ 58 H
+  MQ 59 H
+  MQ 59 L
+  MQ LD MQLSWS H
+  MQ ZERO MQ L
+

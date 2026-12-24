@@ -1,0 +1,4 @@
+# learnt 12 symbol offsets from fpp/a/epm/merge/FPP12A-AE-eagle-saved.sch (0 approvals did not fit the rule)
+APPROVED 114 (0)
+
+NOT APPROVED (0)

@@ -1,0 +1,58 @@
+# check report for FPP12-A-STG2 rev -
+gates: 25   parts: 8   nets: 39
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (7)
+  Sheet 2 of 2 of D-BS-FPP12-A-STG; called FPP12-A-STG2 here so the two sheets have separate files.
+  "~STG 10MHZ CLOCK H" inputs (C19 L1, R1, F1) are written as the STG 10 MHZ CLOCK L wire (C16 E1).
+  E27 (M205 STEP flop, gate R2): set P2 STG STATE CHANGE L, D N2 CI2 MAINT STEP L, clock M2 STG 10 MHZ CLOCK L; reset L2 "+3V E07U1 (SETTING STEP PERMITS ACTUATION OF THE NEXT MAJOR TIME STATE)" - E07 is an M133 (slot chart), whose U1 is a +3V pull-up. The 1 (R2) and 0 (S2) outputs are drawn as stubs; named STG STEP (1)H / (0)H, as sheet 1 uses "STG STEP (0)L" (= STG STEP (1)H) on C24 M2.
+  H27 B1 input is printed "STG 10 M CLOCK" (no polarity), taken as STG 10 MHZ CLOCK H; the first H27 inverter is drawn faintly.
+  C15 (M401 clock): gate inputs K2, J2 grounded; E2 (low true) and D2 outputs to the C16 buffers; N2, R2, S2, T2, P2 drawn as stubs (frequency adjust), left NC. Printed note: adjust M401 frequency to 5 MHz, or 1 pulse every 200 ns (the clock is still called STG 10 MHZ CLOCK).
+  No revision letter is printed in the title block.
+  C19 N1 (STG 0 STATES L) is named from CI3, which uses it on E07 E1.
+
+SIGNALS COMING FROM OTHER SHEETS (11)
+  +3V E07U1 H
+  CI2 MAINT STEP L
+  STG D (0)H
+  STG D (1)H
+  STG INCREMENT (1)H
+  STG MINI STATE 1 L
+  STG MINI STATE 2 L
+  STG MINI STATE 3 L
+  STG MINI STATE 4 L
+  STG STROBE (1)H
+  STG ZERO (1)H
+
+SIGNALS GENERATED HERE (25)
+  +3V C30U1 H
+  STG 0 STATES H
+  STG 0 STATES L
+  STG 10 MHZ CLK DLYD H
+  STG 10 MHZ CLK DLYD L
+  STG 10 MHZ CLOCK H
+  STG 10 MHZ CLOCK L
+  STG 4 PULSES H
+  STG 4 PULSES L
+  STG INDEX L
+  STG LOAD STATE L
+  STG MINI STATE 1 BUF A H
+  STG MINI STATE 1 BUF H
+  STG MINI STATE 1 H
+  STG MINI STATE 2 BUF A H
+  STG MINI STATE 2 BUF H
+  STG MINI STATE 2 H
+  STG MINI STATE 3 BUF H
+  STG MINI STATE 3 H
+  STG MINI STATE 4 BUF H
+  STG MINI STATE 4 H
+  STG STATE CHANGE H
+  STG STATE CHANGE L
+  STG STEP (0)H
+  STG STEP (1)H
+

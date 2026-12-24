@@ -1,0 +1,98 @@
+# check report for FPP12-A-DBC2 rev B
+gates: 11   parts: 4   nets: 73
+
+ERRORS (0)
+
+WARNINGS (5)
+  H01 M734 gate M: input AE2 unconnected (NC on print)
+  H01 M734 gate M: input AF2 unconnected (NC on print)
+  H01 M734 gate M: input AH2 unconnected (NC on print)
+  H01 M734 gate M: input AJ2 unconnected (NC on print)
+  H01 M734 gate M: input AK2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 15: 'CAR8 CR2 (1)L' -> 'CAR8 CR2 (0)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  H01 (M734, H/J double slot; print pins H.. = pads A.., J.. = B..): three 12-input groups, enabled by DBC2 FPC ADD A H (HM2), DBC2 ACTIVE ADD H (HN2, written DBC2 ACTIV ADD H) and DBC2 OP ADD D H (HP2), common HD2 = DBC1 ENAB ADD1 H, drive DBC2 DATA ADD 00-11 L from CAR1 FPC 03-14, CAR1 ADRS 03-14 and CAR1 OP ADD 03-14 H. The break-request gating in the lower half of the printed page is on FPP12-A-DBC2-1B.
+  D05 (M623, open-collector; note 1: M633 on a negative bus) puts CAR1 FPC/ADRS/OP ADD 00-02 L (printed "CAR1 ARS 00/01 L" and "CAR1 02 L" for the ADRS bits) onto EXT EXT DATA ADD 00-02 L, and DBC1 REQUEST BREAK L onto EXT BREAK RQST L (printed "EXT BREAK REQST L" at V2; written EXT BREAK RQST L, the same bus). CI1-2 uses EXT EXT DATA ADD 00-02 H.
+  The M734 address-code inputs AE2, AF2, AH2, AJ2 and AK2 are not drawn on the print; left unconnected.
+  "M734 code inputs AE2, AF2, AH2, AJ2, AK2: owner reports the backplane pins are bare (2026-12-20); open TTL inputs float high, enabling the code AND with AD2 alone."
+
+SIGNALS COMING FROM OTHER SHEETS (53)
+  CAR1 ADRS 00 L
+  CAR1 ADRS 01 L
+  CAR1 ADRS 02 L
+  CAR1 ADRS 03 H
+  CAR1 ADRS 04 H
+  CAR1 ADRS 05 H
+  CAR1 ADRS 06 H
+  CAR1 ADRS 07 H
+  CAR1 ADRS 08 H
+  CAR1 ADRS 09 H
+  CAR1 ADRS 10 H
+  CAR1 ADRS 11 H
+  CAR1 ADRS 12 H
+  CAR1 ADRS 13 H
+  CAR1 ADRS 14 H
+  CAR1 FPC 00 L
+  CAR1 FPC 01 L
+  CAR1 FPC 02 L
+  CAR1 FPC 03 H
+  CAR1 FPC 04 H
+  CAR1 FPC 05 H
+  CAR1 FPC 06 H
+  CAR1 FPC 07 H
+  CAR1 FPC 08 H
+  CAR1 FPC 09 H
+  CAR1 FPC 10 H
+  CAR1 FPC 11 H
+  CAR1 FPC 12 H
+  CAR1 FPC 13 H
+  CAR1 FPC 14 H
+  CAR1 OP ADD 00 L
+  CAR1 OP ADD 01 L
+  CAR1 OP ADD 02 L
+  CAR1 OP ADD 03 H
+  CAR1 OP ADD 04 H
+  CAR1 OP ADD 05 H
+  CAR1 OP ADD 06 H
+  CAR1 OP ADD 07 H
+  CAR1 OP ADD 08 H
+  CAR1 OP ADD 09 H
+  CAR1 OP ADD 10 H
+  CAR1 OP ADD 11 H
+  CAR1 OP ADD 12 H
+  CAR1 OP ADD 13 H
+  CAR1 OP ADD 14 H
+  CAR8 CR2 (0)H
+  DBC1 ENAB ADD1 H
+  DBC1 REQ BRK CYCLE (1)H
+  DBC1 REQUEST BREAK L
+  DBC2 ACTIV ADD H
+  DBC2 ACTIV ADD L
+  DBC2 FPC ADD A H
+  DBC2 OP ADD D H
+
+SIGNALS GENERATED HERE (20)
+  DBC2 DATA ADD 00 L
+  DBC2 DATA ADD 01 L
+  DBC2 DATA ADD 02 L
+  DBC2 DATA ADD 03 L
+  DBC2 DATA ADD 04 L
+  DBC2 DATA ADD 05 L
+  DBC2 DATA ADD 06 L
+  DBC2 DATA ADD 07 L
+  DBC2 DATA ADD 08 L
+  DBC2 DATA ADD 09 L
+  DBC2 DATA ADD 10 L
+  DBC2 DATA ADD 11 L
+  DBC2 FPC ADD L
+  DBC2 MEM PROT H
+  DBC2 OP ADD L
+  DBC2 OP+FPC L
+  EXT BREAK RQST L
+  EXT EXT DATA ADD 00 L
+  EXT EXT DATA ADD 01 L
+  EXT EXT DATA ADD 02 L
+

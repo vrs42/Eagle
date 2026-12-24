@@ -1,0 +1,59 @@
+# check report for FPP12-A-CI1-2 rev A
+gates: 20   parts: 6   nets: 36
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (4)
+  line 21: 'CI1 BTS 2 (1)L' -> 'CI1 BTS 2 (0)H'
+  line 22: 'CI1 BTS 5 (1)L' -> 'CI1 BTS 5 (0)H'
+  line 26: 'CI1 ADD ACC (0)L' -> 'CI1 ADD ACC (1)H'
+  line 29: 'CI1 BREAK (0)L' -> 'CI1 BREAK (1)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  Receivers B08 (M101, common C1 on +3V C08U1) and inverters, as sheet 1. Outputs printed with "~": B08 U1 "~CI1 WC OVERFLOW L" = CI1 WC OVERFLOW H; B08 J2, L2, N2 "~CI1 DATA ADD 00/01/02 H" = CI1 DATA ADD 00/01/02 L.
+  B06 (M216, sixth flop, the WC OVERFLOW flop): D (T2) grounded, clock S2 CI1 WC OVERFLOW H, direct set U2 printed "~SPI2 INC BRK L" (= SPI2 INC BRK H), direct clear K2 CNR RESET STATES L (the second-set clear, already on CNR). The print puts V1 on the 1 output (CI1 WC OVERFLOW (1)H) and V2 on the 0 output (CI1 WC OVERFLOW (0)H); dec-m's M216 has 1 = V2, 0 = V1 for this flop. Wired as printed (contacts); library to be checked.
+  Printed notes: * replace M101 with M100 when using the negative bus; ** on the negative bus the complement is used, with a list of backplane wire changes for FPP12-AN. This is the -AB set: drawn as printed.
+  Revision A.
+  "B08 H2/K2/M2 printed EXT EXT DATA ADD 00-02 H; the only drivers are the DBC2 D05 M623 open-collector drivers, so the line is active low: named EXT EXT DATA ADD 00-02 L (driver spelling)."
+
+SIGNALS COMING FROM OTHER SHEETS (14)
+  +3V C08U1 H
+  EXT EXT DATA ADD 00 L
+  EXT EXT DATA ADD 01 L
+  EXT EXT DATA ADD 02 L
+  IOO B ADD ACCEPTED (0)H
+  IOO B BREAK (0)H
+  IOO B WC OVERFLOW (0)H
+  IOO BA INITIALIZE H
+  IOO BIOP 1 H
+  IOO BIOP 2 H
+  IOO BIOP 4 H
+  IOO BTS 2 (1)H
+  IOO BTS 5 (1)H
+  SPI1 INC BRK H
+
+SIGNALS GENERATED HERE (21)
+  CI1 ADD ACC (0)H
+  CI1 ADD ACC (1)H
+  CI1 BREAK (0)H
+  CI1 BREAK (1)H
+  CI1 BTS 2 (0)H
+  CI1 BTS 5 (0)H
+  CI1 BTS 5 (1)H
+  CI1 DATA ADD 00 L
+  CI1 DATA ADD 01 L
+  CI1 DATA ADD 02 L
+  CI1 INIT H
+  CI1 INIT L
+  CI1 IOP 1 H
+  CI1 IOP 1 L
+  CI1 IOP 2 H
+  CI1 IOP 2 L
+  CI1 IOP 4 H
+  CI1 IOP 4 L
+  CI1 WC OVERFLOW (0)H
+  CI1 WC OVERFLOW (1)H
+  CI1 WC OVERFLOW H
+

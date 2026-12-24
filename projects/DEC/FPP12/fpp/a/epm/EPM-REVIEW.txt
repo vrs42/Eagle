@@ -1,0 +1,62 @@
+FPP12A full (-AE, with EPM) transcription - review notes            2026-12-21
+
+All EPM pages are now transcribed: ADEN, ALS1-3, AMLA, ATLS-1/2, DBL-1/2, DRI, EAC1/2, MLS, MLS1-3 A-D, MQ-1/2,
+MQG-1/2, MXEN, SGB-1/2, SSG, TMSC-1/2. Full sheets replace the -AB extracts of the same drawing (AMLA, ATLS, MQ...).
+Check: sh fpp/a/aecheck.sh -> epm/batchcheck-AE.txt. Now: 0 slot conflicts, 0 pin conflicts, 0 gates drawn twice,
+17 used-but-undriven (most are the old -AB list), 28 multi-sheet drivers (the known DBC3 DATA / EXT AC BUS buses).
+
+Guesses and print slips to check (look at the PDF page given)
+ 1. MQG (p.77) uses a new PROVISIONAL library part M172 (nine 2-2 AND-NOR gates; SA = C1 and SB = E1 shared by the whole
+    module, drawn as a separate SEL gate). Contacts read off this print only; check against an M172 module print.
+    Print slips taken as the obvious reading: M13 K2 "-MLS2 B 47 L" and M12 J1 "-MLS1 B 35 L" (H elsewhere);
+    M11 J1 "-MLS1 B 28 H" for bit 26 (taken as MLS1 B 26); M12 E1 "-MQG DIVIDE SHFT 2 L" (taken as the same
+    MQG DIVIDE SHFT 2 L wire as the other E1s); M11 E2 "-MQLS1 B 32 H". N2 of M11-M14 grounded (printed note; not drawn).
+ 2. MQ (p.76): MQ column 5th pin printed MA1 on MN23/27/31; taken as MP1.
+ 3. AMLA (p.24): K09 M202 - the print puts L2/M2/N2 on the J gate and J1/K1/L1 on K; the library (from the module
+    schematic) has them the other way round. Wired by contact, so the netlist follows the print either way; worth a look
+    at which is right. K24 P3/G3/P2/G2 inputs bare on the print. "AMLA STF ROUND (0)L" into K12 U2 written
+    AMLA STF ROUND (1)H. "ASL2 PROP 5 L" read as ALS2.
+ 4. AMLA K23 C1/K2 printed "ALS1 GEN 8 H" / "ALS1 PROP 8 H"; written ALS1 GEN/PROP 8 L (what ALS1 drives; the other
+    input of each mux, EXT CGEN L / EXT PROP L, is low-true too). (2026-12-21)
+ 5. ATLS (p.34): K11 output printed F2 for the F1-N2 gate; the M139 has it on P2 - taken as P2. The -AB extract's
+    "ATLS M18 L1 L" is really M16 L1 (now a local net). Pull-ups for N12, M18, M19 (M139 U1) are drawn on ATLS.
+ 6. ALS3 L32 A1 printed "RG8 CARRY IN H"; taken as RG6 CARRY IN H (the AMLA carry in).
+ 7. TMSC (p.101): L03 J2 inverter printed "K08", drawn as K06 F2; SGB D L inverter drawn as L07 T2; K11 pull-up taken
+    as K11U1 (printed K21U1). Placeholder nets TMSC K19 V2 H, L04 M2 L, L07 R2 L, L05 K1 L.
+ 8. DBL (p.54): strobe pins KB1/KC1 may be swapped on the print.
+ 9. MXEN (p.80): "DBL REQ IN BRK" -> DBL EPM IN BRK L; "ACTIVADD" -> ACTIV.
+10. SGB (pp.91-92): L11 V1 input taken as SGB XTA L.
+11. Still undriven, EPM-related: SGB ST14 L (SSG; only SGB ST14 H is driven), (print clearly reads SGB ST 14 L into K14 P2; the
+    gate wants ST14 true -> SGB ST14 H, or STG ST14 L?). ADEN K20 B1 "RG4 STROBE B LEAST L" is now RG1 STROBE B LEAST L
+    (same three inputs as RG1 H13 P2 and RG4 H25 P2).
+
+MERGED -AE DRAFT (epm/merge/FPP12A-AE-draft.sch, built by sh fpp/a/epm/rollup-ae.sh)
+  114 sheets: index, 2 locator sheets, 111 logic sheets.  Our ERC (epm/merge/erc-report.txt): 0 multiple drivers,
+  0 unapproved unconnected inputs, 14 only-input nets (the open name questions: 13 old -AB ones + SGB ST14 L),
+  125 one-pin nets and 22 unused outputs (warnings, mostly the -AB set's spare outputs).
+  Approvals put in the file:
+   - your 217 -AB approvals, re-anchored by sheet name (approvals.py); 5 for SGB H04 dropped because the full SGB
+     places those gates now;
+   - 280 x 202 for inputs the sources mark NC (bare on the print): M178 D4-D7 behind grounded selects, M734 code pins,
+     M245 unused data inputs, etc. (epm/merge/approve-nc-report.txt);
+   - 191 x 114 for inputs of unplaced (unused) gate sections. Eagle anchors these at the part's first instance plus an
+     offset per symbol; the tool learns the offsets from your Eagle-saved -AB draft and reproduces 190 of its 192.
+     K24 N2 (the unused half of the AMLA M191, 9 pins) is not approved - its symbol was never in an -AB approval.
+  So in Eagle expect: the 14 only-input nets, K24 N2's 9 pins, and perhaps a few 114s whose last digit differs.
+  Once you save it from Eagle: python3 tools/approvals.py extract <saved.sch> fpp/a/epm/merge/approvals-AE.tsv
+  and later rollups carry your approvals instead of the -AB ones.
+
+ERC round 2 (2026-12-21, from the owner's Eagle-saved draft, now epm/merge/FPP12A-AE-eagle-saved.sch)
+  Your 576 approvals are in epm/merge/approvals-AE.tsv and carried by rollup-ae.sh (re-anchored if a gate moves).
+  Layout fixes for the Eagle warnings (gates moved; netlists unchanged):
+   - RG8: D27 B1 moved so its output reaches E19 M1 (was unrouted: "connected without any net wire").
+   - STG: the two C25 M238 halves spread apart, so C25 P2 -> F2 (V1, R2) are routed.
+   - CI3: top-left gates spread (7-4 RSET H, IOT 7-4 H, LOAD COM REG L), K05 box moved up right, C27 pull-up moved
+     off the E01 outputs (IOT 7-1 L "overlaps pin").
+   - CNR: flip-flop column staggered so the vertical S/R labels don't meet; buffers and B09 K1 / B07 R2 moved.
+   - STG2: H27 B1/E1 (10 MHZ CLK DLYD) moved to open space; C18 R2, C18 L2, C16 H1, C30 U1 spread.
+  The same five sheets are in the -AB draft; its rollup now carries approvals with approvals.py too.
+  Left: the 18 "only INPUT pins" errors (14 nets; the name questions in TODO-OWNER/UNDRIVEN-SORTED + SGB ST14 L)
+  and the one-pin / unused-output warnings you haven't approved.
+
+Next: slot-fitted filter to derive the -AB set from this one, and a merged -AE draft.

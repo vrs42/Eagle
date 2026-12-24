@@ -1,0 +1,42 @@
+# check report for FPP12-A-MLSW-2 rev -
+gates: 13   parts: 1   nets: 26
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (1)
+  F28 (M611) buffers MLSW B 12-23 and A 12 to the H wires.
+
+SIGNALS COMING FROM OTHER SHEETS (13)
+  MLSW A 12 L
+  MLSW B 12 L
+  MLSW B 13 L
+  MLSW B 14 L
+  MLSW B 15 L
+  MLSW B 16 L
+  MLSW B 17 L
+  MLSW B 18 L
+  MLSW B 19 L
+  MLSW B 20 L
+  MLSW B 21 L
+  MLSW B 22 L
+  MLSW B 23 L
+
+SIGNALS GENERATED HERE (13)
+  MLSW A 12 H
+  MLSW B 12 H
+  MLSW B 13 H
+  MLSW B 14 H
+  MLSW B 15 H
+  MLSW B 16 H
+  MLSW B 17 H
+  MLSW B 18 H
+  MLSW B 19 H
+  MLSW B 20 H
+  MLSW B 21 H
+  MLSW B 22 H
+  MLSW B 23 H
+

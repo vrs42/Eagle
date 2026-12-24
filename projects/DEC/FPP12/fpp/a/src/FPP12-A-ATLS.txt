@@ -1,0 +1,16 @@
+# -AB extract of D-BS-FPP12-A-ATLS  "ARITHMETIC TESTS LSWS (EXTENDED MODE)"
+# Source: FPP12A_schem_Sep73, PDF page 34. Only the gates in slots fitted on an FPP12-A without EPM:
+# K10 (M126) and K26 (M133). "-X H" is the complement (X L wire).
+
+SHEET FPP12-A-ATLS - "ARITHMETIC TESTS LSWS (EXTENDED MODE) - FITTED SLOTS"
+SCALE 1.0
+
+PART K10 M126
+PART K26 M133
+
+GATE K26 V2 @2500,800 T2="TMSC EPM EN (0)L" U2="ATLS LSWS EQ 0 L" V2="ATLS OREG LSWS EQ 0 H"
+GATE K10 D1 @2500,1800 H1="ATLS M18 L1 L" A1="TMSC EPM EN H" B1="TMSC EPM EN L" C1="CAR2 FAC 23 (1)H" D1="ATLS FAC LSWS EQ 0 H"
+
+NOTE K26 V2 (NAND drawn as OR of low inputs): "TMSC EPM EN (0)L" (the K08 TMSC EPM EN flop, cleared on an -AB: K05 grounds its D and clear lines) and ATLS LSWS EQ 0 L (K11 M139, an EPM slot; open). On an -AB ATLS OREG LSWS EQ 0 H is therefore always high, so AT1 J22 S1 / AT2 F12 M1 reduce to the FPP12 print's O-register zero test.
+NOTE K10 D1 (M126 AND-OR-invert): TMSC EPM EN H (grounded by K05 N1) with H1 from M18 L1 (EPM slot), "-TMSC EPM EN H" (= TMSC EPM EN L, open) with CAR3 FAC 23 (1)H (written CAR2 FAC 23 (1)H, as elsewhere). On an -AB ATLS FAC LSWS EQ 0 H = FAC 23 (0): AT1 F16 U2 gets the same FAC 23 term the FPP12 print has there.
+NOTE The rest of the sheet (M18-M20, N08-N19, K11, L11, M16) is EPM; to be transcribed with the EPM set. Printed note lists grounded spare pins (K10 L1, L11 N2, L11 C1, L11 N2, M19 E1 ...), not drawn here.

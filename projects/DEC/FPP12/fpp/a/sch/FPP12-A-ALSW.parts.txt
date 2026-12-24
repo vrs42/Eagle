@@ -1,0 +1,7 @@
+# parts list for FPP12-A-ALSW
+# slot module  gates used  |  spare gates
+F24  M190   U2                             | 
+F25  M190   U2                             | 
+F26  M190   U2                             | 
+F27  M611   B1 E1 H1 K1 M1 P1 S1 U1 F2 J2 L2 R2 | T2 V2
+H25  M139   V1                             | J2 P2 V2

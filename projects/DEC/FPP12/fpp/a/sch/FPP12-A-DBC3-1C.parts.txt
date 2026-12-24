@@ -1,0 +1,9 @@
+# parts list for FPP12-A-DBC3-1C
+# slot module  gates used  |  spare gates
+F04  M611   J2 L2 R2                       | B1 E1 H1 K1 M1 S1 F2 T2 P1 U1 V2
+F08  M139   P2 U1                          | J2 V2
+H05  M112   N1                             | C1 F1 F2 K1 K2 N2 S1 S2 V2
+E06  M611   V2                             | B1 E1 H1 K1 M1 S1 F2 J2 L2 T2 P1 R2 U1
+D04  M133   V2 N2                          | C1 F1 F2 K1 K2 N1 S1 S2
+F05  M623   H2 D1 K1 R1                    | 
+K05  M916   E1 H1                          | 

@@ -1,0 +1,23 @@
+import sys; sys.path.insert(0,'/tmp/fa/gen'); from m178 import block
+def rng(fmt,hi,lo): return [fmt%i for i in range(hi,lo-1,-1)]
+A=lambda hi:rng("ALSW OUT %02d H",hi,hi-5)
+# H29: MLSW A 23-18
+H29=([ "RG7 ENABLE SC-A H","RG7 ENAB IR 9-11 H","RG8 ENABLE MQ TO A H","RG9 ENABLE FAC EXP TO A H","RG7 ENABLE MB-ALSW H","RG9 ENABLE FAC TO A H","RG8 ENABLE DIV SHFT H","RG7 ENAB 0-A H"],
+ [["CAR6 SHIFT 4 H","CAR6 SHIFT 3 H","CAR6 SHIFT 2 H","CAR6 SHIFT 1 H","CAR6 SHIFT 0 H","CAR6 SIGN OR MSB H"],
+  ["CAR7 IR A H","CAR7 IR B H","CAR7 IR C H","CAR7 GATED IR 08 (1)H","CAR7 GATED IR 07 (1)H","CAR7 GATED IR 06 (1)H"],
+  rng("MQR1 %02d H",23,18), rng("CAR3 FAC EXP %02d (1)H",11,6), rng("CI1 BMB %02d (1)H",11,6),
+  rng("CAR2 FAC %02d (1)H",23,18), ["AMLA MUXED EXT 00 H"]+A(23)[:5], A(23)],
+ rng("MLSW A %02d L",23,18))
+H30=([ "MLSW PLUS (4000)8 H","RG8 ENABLE IR TO A H","RG8 ENABLE MQ TO A H","RG9 ENABLE FAC EXP TO A H","RG7 ENABLE MB-ALSW H","RG9 ENABLE FAC TO A H","RG8 ENABLE DIV SHFT H","RG7 ENAB 0-A H"],
+ [["DEP3 0-B L"]*5+["MLSW PLUS (4000)8 H"], ["CAR7 GATED IR 05 (1)H"]+["GND"]*5,
+  rng("MQR1 %02d H",17,12), rng("CAR3 FAC EXP %02d (1)H",5,0), rng("CI1 BMB %02d (1)H",5,0),
+  rng("CAR2 FAC %02d (1)H",17,12), A(18), A(17)],
+ rng("MLSW A %02d L",17,12))
+H31=([ "RG8 ENABLE MUL SHFT H","RG9 ENABLE P0 TO B H","RG9 ENABLE X0 TO B H","RG8 ENABLE MQ BLSW H","RG8 ENABLE 0 TO B H","RG7 ENABLE MB TO BLSW H","RG9 ENAB FAC EXP TO B H","RG8 ENABLE FAC TO B H"],
+ [A(22), rng("CAR5 P0 %02d (1)H",14,9), rng("CAR4 X0 %02d (1)H",14,9), rng("MQR1 %02d H",23,18), A(23),
+  rng("CI1 BMB %02d (1)H",11,6), rng("CAR3 FAC EXP %02d (1)H",11,6), rng("CAR2 FAC %02d (1)H",23,18)],
+ rng("MLSW B %02d L",23,18))
+H32=([ "RG8 ENABLE MUL SHFT H","RG9 ENABLE P0 TO B H","RG9 ENABLE X0 TO B H","RG8 ENABLE MQ BLSW H","RG8 ENABLE 0 TO B H","RG7 ENABLE MB TO BLSW H","RG9 ENAB FAC EXP TO B H","RG8 ENABLE FAC TO B H"],
+ [A(16), rng("CAR5 P0 %02d (1)H",8,3), rng("CAR4 X0 %02d (1)H",8,3), rng("MQR1 %02d H",17,12), A(17),
+  rng("CI1 BMB %02d (1)H",5,0), rng("CAR3 FAC EXP %02d (1)H",5,0), rng("CAR2 FAC %02d (1)H",17,12)],
+ rng("MLSW B %02d L",17,12))

@@ -1,0 +1,14 @@
+# parts list for FPP12-A-RG4
+# slot module  gates used  |  spare gates
+C20  M133   V2                             | C1 F1 F2 K1 K2 N1 N2 S1 S2
+H23  M133   K2 K1 S1                       | C1 F1 F2 N1 N2 S2 V2
+D11  M611   R2                             | B1 E1 H1 K1 M1 S1 F2 J2 L2 T2 P1 U1 V2
+H24  M611   B1 K1 P1 U1                    | E1 H1 M1 S1 F2 J2 L2 T2 R2 V2
+B07  M611   M1                             | B1 E1 H1 K1 S1 F2 J2 L2 T2 P1 R2 U1 V2
+F18  M611   V2                             | B1 E1 H1 K1 M1 S1 F2 J2 L2 T2 P1 R2 U1
+H25  M139   P2 J2 V2                       | 
+F06  M139   J2                             | P2 V2
+J25  M139   J2                             | P2 V2
+H15  M112   K2                             | C1 F1 F2 K1 N1 N2 S1 S2 V2
+H21  M627   V2                             | E1 L1 S1 J2 P2
+H17  M135   D1 M2                          | J1 N1 U1 H2 S2 V1

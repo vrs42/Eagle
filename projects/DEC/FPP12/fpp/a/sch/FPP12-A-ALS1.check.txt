@@ -1,0 +1,93 @@
+# check report for FPP12-A-ALS1 rev -
+gates: 15   parts: 4   nets: 75
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  Three M190 4-bit arithmetic elements (L22 bits 24-27, L23 28-31, L24 32-35): A inputs MLS1 A nn L, B inputs MLS1 B nn L (A3/B3 = the lowest-numbered bit of each group), F0-F3 = ALS1 OUT (group+3 .. group) L, G/P = ALS1 GEN/PROP 8, 7, 6 L. The B shift register chains B-LSB to the next element's B SER (ALS1 BREG LSB8 L, LSB7 L, LSB6 L); L22's B SER is ALSW BREG LSB 0 H, L24's B-LSB is ALS1 BREG LSB6 L. O-register serial inputs: L22 ALS1 OUT 28 L, L23 ALS1 OUT 32 L, L24 ALS2 OUT 36 L. Carry in: L22 AMLA CARRY 1 H, L23 AMLA C5 H, L24 AMLA C4 H. CN+4, A-MSB and COMP are not used on this sheet. A CLOCK on "+3 K26U1 H" (written +3V K26U1 H).
+  Select and control inputs as printed: "ADEN S3/S2/S1/S0 1 H" (written ADEN Sn 1 H until ADEN is done), ADEN INVERT A H (L22) / "ADEN INVERT A 1 H" (L23, L24). Printed note: in location L21, pins C1 and M2 are grounded (not drawn).
+  L21 (M611): ALS1 OUT 24-35 L inverted to ALS1 OUT 24-35 H. Title "ADDER-LSW1"; no revision letter printed.
+
+SIGNALS COMING FROM OTHER SHEETS (42)
+  +3V K26U1 H
+  ADEN CLOCK 0 LSWS H
+  ADEN CLOCK BLSW1 H
+  ADEN ENAB SHFT 0 L
+  ADEN ENAB SHFT B L
+  ADEN INH CARRY H
+  ADEN INVERT A 1 H
+  ADEN INVERT A H
+  ADEN S0 1 H
+  ADEN S1 1 H
+  ADEN S2 1 H
+  ADEN S3 1 H
+  ADEN STROBE ALSW1 L
+  ALS2 OUT 36 L
+  ALSW BREG LSB 0 H
+  AMLA C4 H
+  AMLA C5 H
+  AMLA CARRY 1 H
+  MLS1 A 24 L
+  MLS1 A 25 L
+  MLS1 A 26 L
+  MLS1 A 27 L
+  MLS1 A 28 L
+  MLS1 A 29 L
+  MLS1 A 30 L
+  MLS1 A 31 L
+  MLS1 A 32 L
+  MLS1 A 33 L
+  MLS1 A 34 L
+  MLS1 A 35 L
+  MLS1 B 24 L
+  MLS1 B 25 L
+  MLS1 B 26 L
+  MLS1 B 27 L
+  MLS1 B 28 L
+  MLS1 B 29 L
+  MLS1 B 30 L
+  MLS1 B 31 L
+  MLS1 B 32 L
+  MLS1 B 33 L
+  MLS1 B 34 L
+  MLS1 B 35 L
+
+SIGNALS GENERATED HERE (33)
+  ALS1 BREG LSB6 L
+  ALS1 BREG LSB7 L
+  ALS1 BREG LSB8 L
+  ALS1 GEN 6 L
+  ALS1 GEN 7 L
+  ALS1 GEN 8 L
+  ALS1 OUT 24 H
+  ALS1 OUT 24 L
+  ALS1 OUT 25 H
+  ALS1 OUT 25 L
+  ALS1 OUT 26 H
+  ALS1 OUT 26 L
+  ALS1 OUT 27 H
+  ALS1 OUT 27 L
+  ALS1 OUT 28 H
+  ALS1 OUT 28 L
+  ALS1 OUT 29 H
+  ALS1 OUT 29 L
+  ALS1 OUT 30 H
+  ALS1 OUT 30 L
+  ALS1 OUT 31 H
+  ALS1 OUT 31 L
+  ALS1 OUT 32 H
+  ALS1 OUT 32 L
+  ALS1 OUT 33 H
+  ALS1 OUT 33 L
+  ALS1 OUT 34 H
+  ALS1 OUT 34 L
+  ALS1 OUT 35 H
+  ALS1 OUT 35 L
+  ALS1 PROP 6 L
+  ALS1 PROP 7 L
+  ALS1 PROP 8 L
+

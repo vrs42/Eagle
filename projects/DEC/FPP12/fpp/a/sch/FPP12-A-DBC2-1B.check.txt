@@ -1,0 +1,82 @@
+# check report for FPP12-A-DBC2-1B rev B
+gates: 18   parts: 10   nets: 68
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  Note 2 on the print: the F07 M1 input ("see note 2", drawn from F04 K1) is wired to ARS1 FB-TBL L when the FPP12-AE (EPM) option is not installed, by a wire printed "(K06 L1 - ?04 R1)", deleted when the AE is added. Drawn for the -AB: F07 M1 = ARS1 FB TO TBL L (ARS1 spelling), and F04 K1 (from F07 P2, the ARS2 load terms) is left on its own net, DBC2 F04 K1 L. See REVIEW.
+  K05 D1 (EPM disable, note 3) terminates DBL BRK REQ OPADDR L (F06 T2); the line is drawn from the U2/T2 corner of F06, read as T2 (DBL is an EPM sheet). "ARS1 ENAB 0-MEM L" written ARS1 ENBL 0 TO MEM L and "ARS1 FPC-TBL L" written ARS1 FPC TO TBL L (ARS1 spellings).
+  "2026-12-20: owner reads continuity F07 M1 - F04 K1 on the backplane, so F07 M1 is drawn from F04 K1 as the print draws it (the note-2 wire to ARS1 FB-TBL L is not modelled)."
+
+SIGNALS COMING FROM OTHER SHEETS (51)
+  +3V C12U1 H
+  ARS1 ENBL 0 TO MEM L
+  ARS1 FAC EXP-TBL L
+  ARS1 FAC LSW-TBL L
+  ARS1 FAC MSW-TBL L
+  ARS1 FPC TO TBL L
+  ARS1 OP ADDRS-TBL L
+  ARS1 P0 ADDRS-TBL L
+  ARS1 X0 ADDRS-TBL L
+  ARS2 LD FAC EXP L
+  ARS2 LD FAC LSW L
+  ARS2 LD FAC MSW L
+  ARS2 LD FPC L
+  ARS2 LD P0 ADDRS L
+  ARS2 LD X0 ADDRS L
+  ARS2 START L
+  AST0 REQ OUT BRK L
+  AST1 ENABLE L
+  AST2 REQ OUT BRK L
+  AST3 REQ OUT BRK L
+  DBC1 REQ BRK CYCLE (1)H
+  DBC2 MEM PROT H
+  DBL BRK REQ ACTIV L
+  DBL BRK REQ OPADDR L
+  DEP2 REQ IN BRK L
+  DEP2 REQ IN BRK1 L
+  DEP3 REQ IN BRK L
+  FTH1 ENABLE L
+  FTH2 ENAB L
+  FTH2 REQ OUT BRK L
+  FTH3 ENAB L
+  FTH3 REQ BRK L
+  FTH3 REQ OUT BRK L
+  SPI1 INC BRK L
+  SPI1 JXN GET X L
+  SPI1 JXN TRF L
+  SPI1 SUB CALL 2 L
+  SPI1 SUB CALL 3 L
+  SPI1 SUB CALL 4 L
+  SPI1 TRANSFER L
+  SPI2 FAC TO X L
+  SPI2 RQST BRK L
+  SPI2 RQST OUT BRK L
+  SPI3 ADX GET INC L
+  SPI3 ADX STR L
+  SPI3 LDX STR L
+  SPI3 MUP XCT L
+  SPI3 TRP INS L
+  SPI3 XCT MUX L
+  SPI3 XCT3 LDA L
+  SPI3 XCT3 STR L
+
+SIGNALS GENERATED HERE (13)
+  DBC2 ACTIV ADD 1 L
+  DBC2 ACTIV ADD A L
+  DBC2 ACTIV ADD H
+  DBC2 ACTIV ADD L
+  DBC2 BRK REQ H
+  DBC2 F04 K1 L
+  DBC2 FPC ADD A H
+  DBC2 FPC ADD A L
+  DBC2 OP ADD A H
+  DBC2 OP ADD B H
+  DBC2 OP ADD C L
+  DBC2 OP ADD D H
+  DBC2 OP ADD D L
+

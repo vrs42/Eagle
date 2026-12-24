@@ -1,0 +1,7 @@
+# parts list for FPP12-A-DEP1
+# slot module  gates used  |  spare gates
+B26  M133   C1 K1 K2 F1 F2 N1 N2 S1 S2 V2  | 
+B27  M135   D1 J1 N1 U1                    | H2 M2 S2 V1
+B28  M117   E1                             | L1 S1 J2 P2 V2
+B31  M135   V1                             | D1 J1 N1 U1 H2 M2 S2
+A32  M135   S2                             | D1 J1 N1 U1 H2 M2 V1

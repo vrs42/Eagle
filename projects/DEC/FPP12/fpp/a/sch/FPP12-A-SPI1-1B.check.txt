@@ -1,0 +1,69 @@
+# check report for FPP12-A-SPI1-1B rev A
+gates: 31   parts: 10   nets: 53
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 44: 'CAR7 FPIR 05 (0)L' -> 'CAR7 FPIR 05 (1)H'
+
+NOTES FROM TRANSCRIPTION (1)
+  Printed comments: SPI1 SKP NXT ST L "(go to state 2)", SPI1 P0 ADDRS TO B L "(P0 -> BLSW + BMSW)", SPI1 B TO OUT L "(enable B -> 0)", SPI1 SET TRF ADDRS L "(enable 0 -> op address)", SPI1 BUMP OP ADDRS L "(enable inc op address)", SPI1 SUB CALL 2 L "(request out break using FPC)", SPI1 SUB CALL 3 L "(request in break using op address)", SPI1 INC OP ADDRS L "(+1 -> op addrs)", SPI1 SUB CALL 4 L "(request in break using op address + load FPC -> MB, reset process + set fetch)", SPI1 SET FPC L "(op address -> FPC)", SPI1 SET SUB ADDRS L "(0 -> op address)", SPI1 ADV L "(advance timing)", SPI1 CAL X ADDRS L "(FIR 6/8 -> ALSW, 0 -> AMSW + X0 addrs -> B)", SPI1 X TO OP ADDRS L "(0 -> op addrs)", SPI1 JXN GET X H "(request outbrk using op address)", SPI1 C(X) TO A L "(MB -> ALSW + 0 -> AMSW)", SPI1 C(X) TO 0 L "(A -> 0)". "~SPI1 GO TO SUB H" and "~STG ST1 H" (A22 E1/F1) written SPI1 GO TO SUB L and STG ST1 L. "CNR EXECUTE FLOP (1)H" written CNR EXECUTE (1)H.
+
+SIGNALS COMING FROM OTHER SHEETS (22)
+  CAR7 FPIR 05 (1)H
+  CNR EXECUTE (1)H
+  CNR FETCH (1)H
+  CNR PROCESS (1)H
+  ID1 JMK H
+  ID1 JSB H
+  SPI1 DP LD OR STR H
+  SPI1 ENABLE FPC L
+  SPI1 NO JXN TRF L
+  SPI1 SUB CALL H
+  SPI1 XCT JXN H
+  SPI2 ST1 ENABLE H
+  STG MINI STATE 1 H
+  STG MINI STATE 2 H
+  STG MINI STATE 3 H
+  STG MINI STATE 4 H
+  STG ST0 H
+  STG ST1 H
+  STG ST1 L
+  STG ST2 H
+  STG ST3 H
+  STG ST4 H
+
+SIGNALS GENERATED HERE (30)
+  SPI1 ADD A TO B L
+  SPI1 ADV H
+  SPI1 ADV L
+  SPI1 ADV TM L
+  SPI1 B TO OUT L
+  SPI1 BUMP OP ADDRS L
+  SPI1 C(X) TO 0 L
+  SPI1 C(X) TO A L
+  SPI1 CAL X ADDRS L
+  SPI1 GET BRK L
+  SPI1 GO TO SUB H
+  SPI1 GO TO SUB L
+  SPI1 INC OP ADDRS 1 L
+  SPI1 INC OP ADDRS L
+  SPI1 JXN GET X H
+  SPI1 JXN GET X L
+  SPI1 JXN SET FETCH L
+  SPI1 P0 ADDRS TO B L
+  SPI1 SET FPC L
+  SPI1 SET SUB ADDRS L
+  SPI1 SET TRF ADDRS L
+  SPI1 SKP NXT ST L
+  SPI1 SUB CALL 1 H
+  SPI1 SUB CALL 1 L
+  SPI1 SUB CALL 2 L
+  SPI1 SUB CALL 3 H
+  SPI1 SUB CALL 3 L
+  SPI1 SUB CALL 4 H
+  SPI1 SUB CALL 4 L
+  SPI1 X TO OP ADDRS L
+

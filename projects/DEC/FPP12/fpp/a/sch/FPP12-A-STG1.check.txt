@@ -1,0 +1,67 @@
+# check report for FPP12-A-STG1 rev -
+gates: 26   parts: 8   nets: 55
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (6)
+  Encoder: each jump line sets the bits of its state number in STG1 D/C/B/A BIT H (D = 8 .. A = 1; loaded into the C25 counter on STG sheet 1): GO4 = 0100, GO6 = 0110, GO7 = 0111, GO13 = 1101, GO14 = 1110, DEPOSIT (state 11) = 1011, SPI1 SKP NXT ST = 0010; STG1 ZERO SC gives 0000. All of them (and the unused pull-up) also feed C32 J2, STG1 STROBE ST H. The pin order follows the crossing wires as traced; the OR inputs are interchangeable in any case.
+  C27 E1 and J1 and the unused C31/C32 inputs are tied to the +3V C27U1 / C31U1 / C32U1 pull-ups as drawn.
+  Several input labels (C31 B1 "AST1 DOU P DEPOSIT L", D1 "AST2 OP EQ 0 DEPOSIT L", D2, E2; C30 B1 "SPI3 XCT XTA L", C1 "SPI3 XCT NRM L") have their wire drawn through the lettering on the scan; taken as ordinary connections, not deletions.
+  The strobe output is printed STG1 STROBE ST H; STG sheet 1 prints "STG1 STROBE STATE H" for the same wire and uses this (driver) spelling.
+  C29 here holds eight inverters (A1-V1 pairs); B28 S1 is the M137's fourth gate (ID1 uses B28 L1). B28 is an M137 placed as M117.
+  No revision letter is printed in the title block.
+
+SIGNALS COMING FROM OTHER SHEETS (29)
+  AST1 DOU P DEPOSIT L
+  AST1 NO SHFT DEPOSIT L
+  AST2 ADD B-0 L
+  AST2 DEPOSIT L
+  AST2 NO SHFT DEP L
+  AST2 OP EQ 0 DEPOSIT L
+  AST2 SUB A MINUS B L
+  AST3 ADD-SUB DEPOSIT L
+  AST3 MUL-DIV DEPOSIT L
+  DEP1 GO TO ST13 L
+  DEP1 GO TO ST14 L
+  DEP1 GO TO ST14A L
+  DEP2 ADV-NO DEP L
+  FTH1 GO TO ST4 L
+  FTH2 GO TO ST6 L
+  FTH2 GO TO ST7 L
+  FTH3 SKIP TO 7 L
+  SPI1 ADV TM L
+  SPI1 SKP NXT ST L
+  SPI1 SUB CALL 1 L
+  SPI2 FAC TO B L
+  SPI2 FIX ADV L
+  SPI2 SHFT DONE L
+  SPI2 XCT3 SHFT L
+  SPI3 PSK ADV L
+  SPI3 XCT NEG L
+  SPI3 XCT NRM L
+  SPI3 XCT RTN L
+  SPI3 XCT XTA L
+
+SIGNALS GENERATED HERE (17)
+  +3V C27U1 H
+  +3V C31U1 H
+  +3V C32U1 H
+  STG1 A BIT H
+  STG1 ADVANCE L
+  STG1 B BIT H
+  STG1 C BIT H
+  STG1 D BIT H
+  STG1 DEP H
+  STG1 DEPOSIT L
+  STG1 GO13 L
+  STG1 GO14 L
+  STG1 GO4 L
+  STG1 GO6 L
+  STG1 GO7 L
+  STG1 STROBE ST H
+  STG1 ZERO SC L
+

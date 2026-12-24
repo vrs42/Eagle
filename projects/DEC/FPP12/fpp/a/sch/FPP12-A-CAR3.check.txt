@@ -1,0 +1,79 @@
+# check report for FPP12-A-CAR3 rev -
+gates: 19   parts: 4   nets: 60
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  J08 (M216): FAC fraction bits 18-23 (continuing CAR2's H11), D from ALSW OUT 18-23 L, clock "~RG3 LOAD FAC FRAC LSW H" (= RG3 LOAD FAC FRAC LSW L), top direct inputs +3V J23V1, bottom RG3 CLEAR FAC FRAC L. Bits written CAR2 FAC 18-23 to continue the register name (the print labels them only "FAC 18".."FAC 23").
+  J09/J10 (M216): FAC exponent bits EXP 00-11 (written CAR3 FAC EXP nn), D from MLSW A 12-23 L, clock "~RG3 LOAD FAC EXP H" (= RG3 LOAD FAC EXP L), top on +3V H05U1, bottom RG3 CLEAR FAC EXP L.
+  Outputs are unlabelled stubs, named by the printed "1"/"0" marks. The J08 FAC 18 flop is printed 1 = E1, 0 = F1, while every other first flop on CAR2/CAR3 is printed 1 = F1 (REVIEW item 9); wired as printed.
+  H05 (M112) U1 used as a pull-up. No revision letter printed.
+
+SIGNALS COMING FROM OTHER SHEETS (23)
+  +3V J23V1 H
+  ALSW OUT 18 L
+  ALSW OUT 19 L
+  ALSW OUT 20 L
+  ALSW OUT 21 L
+  ALSW OUT 22 L
+  ALSW OUT 23 L
+  MLSW A 12 L
+  MLSW A 13 L
+  MLSW A 14 L
+  MLSW A 15 L
+  MLSW A 16 L
+  MLSW A 17 L
+  MLSW A 18 L
+  MLSW A 19 L
+  MLSW A 20 L
+  MLSW A 21 L
+  MLSW A 22 L
+  MLSW A 23 L
+  RG3 CLEAR FAC EXP L
+  RG3 CLEAR FAC FRAC L
+  RG3 LOAD FAC EXP L
+  RG3 LOAD FAC FRAC LSW L
+
+SIGNALS GENERATED HERE (37)
+  +3V H05U1 H
+  CAR2 FAC 18 (0)H
+  CAR2 FAC 18 (1)H
+  CAR2 FAC 19 (0)H
+  CAR2 FAC 19 (1)H
+  CAR2 FAC 20 (0)H
+  CAR2 FAC 20 (1)H
+  CAR2 FAC 21 (0)H
+  CAR2 FAC 21 (1)H
+  CAR2 FAC 22 (0)H
+  CAR2 FAC 22 (1)H
+  CAR2 FAC 23 (0)H
+  CAR2 FAC 23 (1)H
+  CAR3 FAC EXP 00 (0)H
+  CAR3 FAC EXP 00 (1)H
+  CAR3 FAC EXP 01 (0)H
+  CAR3 FAC EXP 01 (1)H
+  CAR3 FAC EXP 02 (0)H
+  CAR3 FAC EXP 02 (1)H
+  CAR3 FAC EXP 03 (0)H
+  CAR3 FAC EXP 03 (1)H
+  CAR3 FAC EXP 04 (0)H
+  CAR3 FAC EXP 04 (1)H
+  CAR3 FAC EXP 05 (0)H
+  CAR3 FAC EXP 05 (1)H
+  CAR3 FAC EXP 06 (0)H
+  CAR3 FAC EXP 06 (1)H
+  CAR3 FAC EXP 07 (0)H
+  CAR3 FAC EXP 07 (1)H
+  CAR3 FAC EXP 08 (0)H
+  CAR3 FAC EXP 08 (1)H
+  CAR3 FAC EXP 09 (0)H
+  CAR3 FAC EXP 09 (1)H
+  CAR3 FAC EXP 10 (0)H
+  CAR3 FAC EXP 10 (1)H
+  CAR3 FAC EXP 11 (0)H
+  CAR3 FAC EXP 11 (1)H
+

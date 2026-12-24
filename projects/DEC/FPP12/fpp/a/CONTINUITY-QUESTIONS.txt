@@ -1,0 +1,205 @@
+FPP12A: CONTINUITY QUESTIONS                                              (reorganised 2026-12-22)
+Pins are slot + pin (sheet in brackets). One beep to any listed pin answers a question. Modules out where
+practical, so you test wiring, not gates. "None" is a useful answer too.
+
+=== STILL TO DO ===================================================================================
+
+Q31. Spare-looking outputs still unchecked (epm/UNUSED-OUTPUTS.txt section E). Does the pin go anywhere at all?
+    AT1 D20 N2 (AT1 0 GT 0 H)
+    CNR B07 J2, L2, T2, V2, F2 (the five CNR ... BUF L buffers; you found no consumer on the prints)
+    CI2 F03 E1 (CI2 DEVICE ENABLE L)
+    Done 2026-12-22: pull-ups D04 U1, E19 V1, F08 U1 have no wires (approved as unloaded).
+    No need to check (explained): MQR1 D10 T2 (left over when the EPM mux K23 U1 took over bit 23's shift input),
+    B04 V2 (IOO BB INITIALIZE H, CPU line not used), A04 D1 (SEGA BFPP BRK GNTD H, disconnected by rev B).
+
+=== DONE / CLOSED =================================================================================
+  Q1   yes  E16 R1 - D12 S2 -> AST0 A PLUS 1 L (2026-12-20)
+  Q2   closed: same pin as Q26 (done)
+  Q3   yes  D17 P2 - C06 A1 -> AST2 MQ23 OR MQ59 L (2026-12-20)
+  Q4   closed: your Eagle edit, SPI1-1A A19 M1 = AT1 OREG EQ 0 L (2026-12-21)
+  Q5   closed by logic: AST2 C06 L2 joined to AT2 PROD QUO POS L (only driver) (2026-12-21)
+  Q6   yes  J17 U1 - F18 J2 -> CAR6 SC TO M L (2026-12-20)
+  Q7/8 closed by logic: CAR7 J28 selects joined to CAR7 SELECT 6-8 H / 9-11 H (only drivers) (2026-12-21)
+  Q9   yes  CI3 LOAD COM REG H (2026-12-20)
+  Q10  done as Q28
+  Q11  done as Q29
+  Q12  closed by logic (flow diagram): SPI1-1A A19 H1 = ID1 JMK L (2026-12-21)
+  Q13  closed: renamed to the RG1 driver spelling, RG1 C CLOCK B LSW L (2026-12-21)
+  Q14  closed: AMSW E23 P1 = RG1 INV A H (you spotted it; 2026-12-21)
+  Q15  closed: ADEN K20 B1 = RG1 STROBE B LEAST L (2026-12-21)
+  Q16-18, Q21, Q22  closed: -AB questions about EPM signals; the full EPM sheets now draw their drivers
+  Q19/27 yes  SSG K14 P2 -> SGB D16 V2: SGB ST14 H (2026-12-22)
+  Q20  yes  AST2 D19 R1 -> STG E09 P2: STG MINI STATE 2 L (2026-12-22)
+  Q23  C26 M2 = GND (M906 holds it low), B17 R1 not GND: TMSC EPM TMG ON H and _L are separate nets, as drawn (2026-12-22)
+  Q24  yes  STG C22 J1 -> ARS1 B18 N1: ARS1 FB TO TBL L (2026-12-22)
+  Q25  yes  STG C23 H2, K2 -> C23 U1 pull-up: spare inputs (2026-12-22)
+  Q26  yes  RG7 E20 N1 -> AST0 D22 V1: AST0 EXP-BLSW L (2026-12-22)
+  Q28  yes  DEP1 A32 N2/P2/R2 -> B27 U1, C18 P1, B26 N2: the flow-diagram reading (2026-12-22)
+  Q30  yes  KM11 A05 C1/T2/U2 -> CI1-2 B08 J2/L2/N2: CI1 DATA ADD 00/01/02 H (2026-12-22)
+  Q29  yes  RG6 E15 H2 -> E15 H1: FTH1 A PLUS B (ST2)-O L (2026-12-22)
+
+=== HISTORY (the original questions, for reference) ===============================================
+Q1. AST0_A_PLUS_B_1_L  (on RG6)
+    Start at: E16 R1 (RG6)
+    Continuous with AST0_A_PLUS_1_L?  test D12 S2 (AST0), or E18 A1 (RG6)
+    Continuous with AST0_A_PLUS_B-0_L?  test D13 J1 (AST0), or H26 E1 (RG6)
+
+Q2. AST0_MB-BLSW_L  (on RG7)
+    Start at: E20 N1 (RG7)
+    Continuous with AST2_MB-BLSW_L?  test C07 N1 (AST2), or E20 R1 (RG7), or H13 H1 (RG1)
+    Continuous with AST1_MB-BLSW_L?  test D13 V1 (AST1), or E20 P1 (RG7), or H13 N2 (RG1)
+
+Q3. AST2_MQ23_OR_MQ59_H  (on AST2)
+    Start at: D17 P2 (AST2)
+    Continuous with AST2_MQ23_OR_MQ59_L?  test C06 A1 (AST2), or K10 L2 (AST2)
+
+Q4. AT2_OREG_EQ_0_L  (on SPI1-1A)
+    Start at: A19 M1 (SPI1-1A)
+    Continuous with AT1_OREG_EQ_0_L?  test D13 J2 (AST1), or D17 R1 (AST1), or F13 D2 (AT1)
+
+Q5. AT2_PROD_QUO_POS_H  (on AST2)
+    Start at: C06 L2 (AST2)
+    Continuous with AT2_PROD_QUO_POS_L?  test F18 L2 (AT2)
+
+Q6. CAR6_SC_TO_M_H  (on CAR6)
+    Start at: J17 U1 (CAR6)   [same net also at J20 D2 (CAR6)]
+    Continuous with CAR6_SC_TO_M_L?  test F18 J2 (CAR6)
+
+Q7. CAR7_SELECT_6-8_L  (on CAR7)
+    Start at: J28 E2 (CAR7)
+    Continuous with CAR7_SELECT_6-8_H?  test H22 K2 (CAR7)
+
+Q8. CAR7_SELECT_9-11_L  (on CAR7)
+    Start at: J28 E1 (CAR7)
+    Continuous with CAR7_SELECT_9-11_H?  test B23 V1 (CAR7)
+
+Q9. CI3_LOAD_COM_REG_H  (on CAR8)
+    Start at: D29 D2 (CAR8)   [same net also at D30 B1 (CAR8)]
+    Continuous with CI3_LOAD_COM_REG_L?  test B31 U1 (CI3), or E02 N1 (CI3), or J05 D1 (CAR1)
+    Continuous with CI1_LOAD_COM_REG_H?  test E02 P1 (CI3)
+
+Q10. DEP1_GO_TO_ST14_H  (on DEP1)
+    Start at: A32 N2 (DEP1)
+    Continuous with DEP1_GO_TO_ST14_L?  test B27 U1 (DEP1), or C27 H2 (STG1)
+    Continuous with DEP1_GO_TO_ST14A_L?  test B26 S1 (DEP1), or C27 J2 (STG1)
+
+Q11. FTH1_A_PLUS_B_(ST2)L  (on RG6)
+    Start at: E15 H2 (RG6)
+    Continuous with FTH1_A_PLUS_B_(ST2)-O_L?  test B19 F1 (FTH1), or E15 H1 (RG6)
+
+Q12. ID1_JMR_L  (on SPI1-1A)
+    Start at: A19 H1 (SPI1-1A)
+    Continuous with ID1_JZR_L?  test A08 L1 (ID1), or A11 A1 (ID1)
+    Continuous with ID1_JMP_L?  test A08 P1 (ID1), or A15 M1 (SPI1-1A)
+
+Q13. RG1_C_CLOCK_BLSW_L  (on ADEN)
+    Start at: K20 A1 (ADEN)
+    Continuous with RG1_C_CLOCK_B_LSW_L?  test H13 F1 (RG1), or H15 F2 (RG1), or H25 F1 (RG4)
+    Continuous with RG1_CLOCK_B_LSW_L?  test A27 N1 (RG1), or A30 N2 (RG1)
+
+Q14. RG1_INV_A_L  (on AMSW)
+    Start at: E23 P1 (AMSW)
+    Continuous with RG1_INV_A_H?  test D23 S1 (RG1), or E24 P1 (AMSW), or E25 P1 (AMSW)
+
+Q15. RG4_STROBE_B_LEAST_L  (on ADEN)
+    Start at: K20 B1 (ADEN)
+    Continuous with RG1_STROBE_B_LEAST_L?  test H13 J1 (RG1), or H15 K1 (RG1), or H25 H1 (RG4)
+    Continuous with RG1_STROBE_B_LEAST_H?  test H14 J2 (RG1), or H15 H1 (RG1)
+
+Q16. SGB_10MHZ_CLOCK_H  (on ADEN)
+    Start at: K26 E1 (ADEN)
+    Continuous with STG_10_MHZ_CLOCK_H?  test A30 M1 (RG1), or B30 R2 (CAR6), or C16 B1 (STG2)
+
+Q17. SGB_MINI_STATE_2_H  (on SGB, SSG)
+    Start at: K14 R2 (SSG)   [same net also at K18 H2 (SGB)]
+    Continuous with STG_MINI_STATE_2_H?  test A16 J1 (SPI1-1A), or A17 B1 (SPI1-1B), or A18 E2 (SPI1-1B)
+    Continuous with SGB_MINI_STATE_4_H?  test H04 E1 (SGB), or K14 B1 (DRI), or K18 K2 (SGB)
+
+Q18. SGB_MINI_STATE_3_H  (on SGB)
+    Start at: K18 L1 (SGB)
+    Continuous with STG_MINI_STATE_3_H?  test A17 E1 (SPI1-1B), or A18 J1 (SPI1-1B), or A19 F1 (SPI1-1A)
+    Continuous with SGB_MINI_STATE_4_H?  test H04 E1 (SGB), or K14 B1 (DRI), or K18 K2 (SGB)
+
+Q19. SGB_ST14_L  (on SSG)   [see Q27, which replaces this one]
+    RESULT 2026-12-22: K14 P2 -> SGB D16 V2. Applied: SGB ST14 H.
+    Start at: K14 P2 (SSG)
+    Continuous with STG_ST14_L?  test C18 E2 (STG), or C26 E2 (STG), or D16 U2 (SGB)
+    Continuous with SGB_ST14_H?  test D16 V2 (SGB)
+
+Q20. STG_MINI_STATE_2_BUF_L  (on AST2)
+    RESULT 2026-12-22: D19 R1 -> STG E09 P2. Applied: STG MINI STATE 2 L.
+    Start at: D19 R1 (AST2)
+    FIRST CHOICE (2026-12-21): continuous with STG_MINI_STATE_2_L?  test E09 P2 (STG), or K06 S2 (SGB), or C16 S2 (STG2)
+      Why: D19 is an OR of two low-true inputs (output AST2 STG MINI ST1+ST2 H); its other input P1 is the unbuffered
+      STG MINI STATE 1 L from E09, and nothing makes a buffered low-true mini state 2. Not changed until you check.
+    Less likely (these are high-true):
+    Continuous with STG_MINI_STATE_2_BUF_H?  test B26 E2 (DEP1), or B27 K2 (DEP2), or C07 F2 (AST2)
+    Continuous with STG_MINI_STATE_2_BUF_A_H?  test A18 R1 (SPI3-1), or A28 E2 (SPI3-1), or A29 B1 (SPI3-2)
+
+Q21. TMSC_EPM_EN_H  (on ADEN, AMLA, ATLS, CAR6)
+    Start at: J20 F1 (CAR6)   [same net also at K05 N1 (CAR6)]
+    Continuous with TMSC_EPM_EN_(1)H?  test K05 S1 (ARS1), or K08 J2 (TMSC), or K26 T2 (ATLS)
+    Continuous with TMSC_EPM_EN_(0)H?  test K08 K2 (TMSC)
+
+Q22. TMSC_EPM_START_TMG_H  (on ARS1, TMSC)
+    Start at: K05 A1 (ARS1)   [same net also at K21 S2 (TMSC)]
+    Continuous with TMSC_EPM_START_TMG_L?  test C23 K1 (STG), or K21 T2 (TMSC)
+
+Q23. TMSC_EPM_TMG_ON_H  (on STG, TMSC)
+    RESULT 2026-12-22: C26 M2 reads GND (with the K05 M906 fitted, which holds this net low on a machine without EPM; the M155 enable is then always on). Does not show whether the L net joins it - only if B17 R1 does NOT also read GND.
+    Start at: C26 M2 (STG)   [same net also at K05 C1 (STG)]
+    Continuous with TMSC_EPM_TMG_ON_L?  test B17 R1 (STG), or K21 V2 (TMSC)
+
+Q24. ARS1_0-TBL_L  (on STG)   added 2026-12-21
+    RESULT 2026-12-22: C22 J1 -> ARS1 B18 N1. Applied: ARS1 FB TO TBL L.
+    Start at: C22 J1 (STG)
+    FIRST CHOICE: continuous with ARS1_FB_TO_TBL_L?  test B18 N1 (ARS1), or D28 F1 (CNR), or A11 J1 (RG10)
+      Why: C22 P2 is ORed into C22 J2 -> C20 K1/K2, which sets STG ZERO (go to state 0); the other inputs are all
+      end-of-sequence events. The ARS1 print annotates FB TO TBL L "also reset exit and go to ST0" (exit state 7,
+      the last step before "FPP stops in state 0"). The lettering is faint ("AK..-TBL L"). Not changed until checked.
+    Less likely: ARS1_0-MEM_DONE_L ("enable reset exit and set fetch")?  test B18 K1 (ARS1), or C23 P1 (CNR)
+
+Q25. ARS2_NOT_FAC_L and ARS2_NOT_P0_L  (on STG)   added 2026-12-21
+    RESULT 2026-12-22: C23 H2 and K2 both -> C23 U1 (the M139 pull-up). Applied: +3V C23U1 H (spare inputs).
+    Start at: C23 H2 (ARS2 NOT FAC L) and C23 K2 (ARS2 NOT P0 L), STG
+    For each, which of these?  (a) wired to its ARS1 twin on the same gate: C23 E2 (ARS1 NOT FAC L) for H2,
+      C23 F1 (ARS1 NOT P0 ADDRS L) for K2;  (b) wired to a +3V pull-up (e.g. C22 U1);  (c) nothing.
+      Why: the print pairs these ARS2 names with the ARS1 ones in the same gates, but ARS2 (INITIATE, p.27) makes no
+      NOT signals - it loads X0/P0 unconditionally (spare inputs on +3V B13U1 where a condition would be).
+      Both kept as printed (undriven) until checked.
+
+Q26. AST0_MB-BLSW_L  (on RG7)   added 2026-12-21
+    RESULT 2026-12-22: E20 N1 -> AST0 D22 V1. Applied: AST0 EXP-BLSW L.
+    Start at: E20 N1 (RG7)
+    FIRST CHOICE: continuous with AST0_EXP-BLSW_L?  test D22 V1 (AST0), or H13 M2 (RG1), or H25 N2 (RG4)
+      Why: E20 V2 is the MB -> BLSW enable. The flow diagram's only AST0 MB -> BLSW step is FP add/sub state 0-1
+      ("MB -> BLSW + MQLSW"), named AST0 EXP -> BLSW L; AST0 makes only EXP-BLSW L and MB-BMSW L. The B LSW clock
+      (RG1 H13 P2) uses AST0 EXP-BLSW L with the same AST1/AST2 MB-BLSW terms as E20. Not changed until checked.
+
+Q27. SGB_ST14_L  (on SSG)   added 2026-12-21  (supersedes Q19)
+    RESULT 2026-12-22 (reported as Q19): K14 P2 -> SGB D16 V2. Applied: SGB ST14 H.
+    Start at: K14 P2 (SSG)
+    FIRST CHOICE: continuous with SGB_ST14_H?  test D16 V2 (SGB), or L13 D1 (SGB-2), or K09 J1 (AMLA)
+    As printed would be: STG_ST14_L?  test C18 E2 (STG), or D16 U2 (SGB)
+      Why: K14 S2 = NAND(P2, SGB MINI STATE 2 H) -> SSG DEP CLR EPM EN L. Flow sheet 3 (p.9) puts
+      "0 -> EPM EN / SSG DEP CLR EPM EN L" at deposit step 14-2, i.e. state 14, mini state 2, which needs ST14 H.
+      With ST14 L the gate would fire in mini state 2 of every state except 14.
+
+Q28. DEP1 A32 S2 inputs  (on DEP1)   added 2026-12-21
+    RESULT 2026-12-22: N2 -> B27 U1, P2 -> C18 P1, R2 -> B26 N2. Applied: the flow-diagram reading.
+    A32 S2 = NAND(N2, P2, R2) -> DEP1 GO TO ST13 L. Flow sheet 2 (p.8): from state 11, go to 13 when there is no
+    overflow and the result goes to memory (otherwise GO TO ST14 L sends it to 14). That needs all three inputs
+    the other way round from the print:
+      N2  printed "~DEP1 GO TO ST14 L" (no driver)   flow says DEP1_GO_TO_ST14_L:  test B27 U1 (DEP1)
+      P2  printed STG ST11 L                          flow says STG_ST11_H:  test C18 P1 (STG)  [as printed: C18 N1]
+      R2  printed DEP1 ARITH OVERFLOW (0)L = (1)H     flow says DEP1_ARITH_OVERFLOW_(0)H:  test B26 N2 (DEP1)
+                                                      [as printed: B26 N1]
+      Not changed until checked (REVIEW item on A32 S2 already notes the inputs look inverted).
+
+Q29. FTH1_A_PLUS_B_(ST2)L  (on RG6)   added 2026-12-21   (low stakes: no logic change either way)
+    RESULT 2026-12-22: E15 H2 -> E15 H1. Applied: FTH1 A PLUS B (ST2)-O L.
+    Start at: E15 H2 (RG6)
+    FIRST CHOICE: continuous with FTH1_A_PLUS_B_(ST2)-O_L?  test E15 H1 (RG6, same module), or B19 F1 (FTH1)
+    Else: FTH1_ST2_L?  test B25 S2 (FTH1), or B20 F1 (FTH1)
+      Why: E15 J2 and E15 P2 are the two halves of the A PLUS B select OR (combined at E13 C1); the flow diagram
+      (p.7, fetch 2-2) has one state-2 A+B signal, FTH1 A PLUS B (ST2) -> O L. Not changed until checked.

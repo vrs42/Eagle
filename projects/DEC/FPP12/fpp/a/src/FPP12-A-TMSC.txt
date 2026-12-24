@@ -1,0 +1,21 @@
+# -AB extract of D-BS-FPP12-A-TMSC  "TIMING STATE CONTROL (EXTENDED MODE)"
+# Source: FPP12A_schem_Sep73, PDF page 101. Only the gates in slots fitted on an FPP12-A without EPM:
+# K08 (M205), K21 (M611) and base-row H04 (M611); F05 S2/V2 is on CAR8 (same gate as F05 U2).
+
+SHEET FPP12-A-TMSC - "TIMING STATE CONTROL (EXTENDED MODE) - FITTED SLOTS"
+SCALE 1.0
+
+PART K08 M205
+PART K21 M611
+PART H04 M611
+
+GATE K08 J2 @1800,700 F2="TMSC EPM (1)H" E2="TMSC K19 V2 H" H2="+3V K08U1 H" D2="TMSC CLR EPM EN L" J2="TMSC EPM EN (1)H" K2="TMSC EPM EN (0)H"
+GATE K08 R2 @1800,1500 N2="+3V K08V1 H" M2="TMSC CLK EPM L" P2="TMSC L04 M2 L" L2="TMSC L07 R2 L" R2="TMSC EPM (1)H" S2="TMSC EPM (0)H"
+GATE K08 U1 @1300,300 U1="+3V K08U1 H"
+GATE K21 V2 @3300,700 U2="TMSC EPM TMG ON H" V2="TMSC EPM TMG ON L"
+GATE K21 T2 @3300,1100 S2="TMSC EPM START TMG H" T2="TMSC EPM START TMG L"
+GATE H04 U1 @3300,1700 V1="CI3 ENABLE CLR+LD AC L" U1="TMSC ENABLE CLR+LD AC H"
+
+NOTE K08 EPM EN flop (gate J2): D TMSC EPM (1)H, clock from K19 V2 (EPM slot), preset H2 +3V K08U1, clear D2 = M07 P1 (TMSC CLR EPM EN L, grounded by K05 K1). K08 EPM flop (gate R2): D +3V K08V1 (placed on CI2-2), clock TMSC CLK EPM L, preset from L04 M2, clear L2 = L07 R2 (grounded by K05 F1). On an -AB both flops are held cleared: TMSC EPM EN (1)H and TMSC EPM (1)H low. The K06/K27/L11 buffers that make TMSC EPM EN H/L and TMSC EPM H/L are EPM slots; K05 N1/R1 ground TMSC EPM EN H / TMSC EPM H and D2 terminates TMSC EPM L (CAR6), and TMSC EPM EN L is open.
+NOTE K21 inverts TMSC EPM TMG ON H (L05 K2, grounded by K05 C1 on STG) and TMSC EPM START TMG H (L05 F2, grounded by K05 A1 on ARS1); both outputs are therefore high (inactive) on an -AB. H04 U1 gives TMSC ENABLE CLR+LD AC H (to L05, EPM). Nets to empty EPM slots are named after the slot pin.
+NOTE The rest of the sheet (K06, K11, K19, K27, L03-L12, M07, F05 S2/V2 on CAR8) is EPM; to be transcribed with the EPM set.

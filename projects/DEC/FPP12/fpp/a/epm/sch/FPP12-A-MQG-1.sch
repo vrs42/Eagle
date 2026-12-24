@@ -1,0 +1,878 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="6.6.0">
+  <drawing>
+    <settings>
+      <setting alwaysvectorfont="no" />
+      <setting verticaltext="up" />
+    </settings>
+    <grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch" />
+    <layers>
+      <layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes" />
+      <layer number="2" name="Route2" color="1" fill="3" visible="yes" active="yes" />
+      <layer number="3" name="Route3" color="4" fill="3" visible="yes" active="yes" />
+      <layer number="4" name="Route4" color="1" fill="4" visible="yes" active="yes" />
+      <layer number="5" name="Route5" color="4" fill="4" visible="yes" active="yes" />
+      <layer number="6" name="Route6" color="1" fill="8" visible="yes" active="yes" />
+      <layer number="7" name="Route7" color="4" fill="8" visible="yes" active="yes" />
+      <layer number="8" name="Route8" color="1" fill="2" visible="yes" active="yes" />
+      <layer number="9" name="Route9" color="4" fill="2" visible="yes" active="yes" />
+      <layer number="10" name="Route10" color="1" fill="7" visible="yes" active="yes" />
+      <layer number="11" name="Route11" color="4" fill="7" visible="yes" active="yes" />
+      <layer number="12" name="Route12" color="1" fill="5" visible="yes" active="yes" />
+      <layer number="13" name="Route13" color="4" fill="5" visible="yes" active="yes" />
+      <layer number="14" name="Route14" color="1" fill="6" visible="yes" active="yes" />
+      <layer number="15" name="Route15" color="4" fill="6" visible="yes" active="yes" />
+      <layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes" />
+      <layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes" />
+      <layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes" />
+      <layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes" />
+      <layer number="20" name="Dimension" color="15" fill="1" visible="yes" active="yes" />
+      <layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes" />
+      <layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes" />
+      <layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes" />
+      <layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes" />
+      <layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes" />
+      <layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes" />
+      <layer number="33" name="tFinish" color="6" fill="3" visible="yes" active="yes" />
+      <layer number="34" name="bFinish" color="6" fill="6" visible="yes" active="yes" />
+      <layer number="35" name="tGlue" color="7" fill="4" visible="yes" active="yes" />
+      <layer number="36" name="bGlue" color="7" fill="5" visible="yes" active="yes" />
+      <layer number="37" name="tTest" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="38" name="bTest" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="39" name="tKeepout" color="4" fill="11" visible="yes" active="yes" />
+      <layer number="40" name="bKeepout" color="1" fill="11" visible="yes" active="yes" />
+      <layer number="41" name="tRestrict" color="4" fill="10" visible="yes" active="yes" />
+      <layer number="42" name="bRestrict" color="1" fill="10" visible="yes" active="yes" />
+      <layer number="43" name="vRestrict" color="2" fill="10" visible="yes" active="yes" />
+      <layer number="44" name="Drills" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="45" name="Holes" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="46" name="Milling" color="3" fill="1" visible="yes" active="yes" />
+      <layer number="47" name="Measures" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="50" name="dxf" color="7" fill="1" visible="no" active="yes" />
+      <layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="53" name="tGND_GNDA" color="7" fill="1" visible="no" active="no" />
+      <layer number="54" name="bGND_GNDA" color="7" fill="1" visible="no" active="no" />
+      <layer number="56" name="wert" color="7" fill="1" visible="no" active="no" />
+      <layer number="91" name="Nets" color="2" fill="1" visible="yes" active="yes" />
+      <layer number="92" name="Busses" color="1" fill="1" visible="yes" active="yes" />
+      <layer number="93" name="Pins" color="2" fill="1" visible="yes" active="yes" />
+      <layer number="94" name="Symbols" color="4" fill="1" visible="yes" active="yes" />
+      <layer number="95" name="Names" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="96" name="Values" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="97" name="Info" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="98" name="Guide" color="6" fill="1" visible="yes" active="yes" />
+      <layer number="100" name="Muster" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="101" name="Patch_Top" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="102" name="Vscore" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="103" name="ATT_MISO" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="104" name="Name" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="105" name="Beschreib" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="106" name="BGA-Top" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="107" name="BD-Top" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="108" name="centerline" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="116" name="Patch_BOT" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="121" name="_tsilk" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="122" name="_bsilk" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="131" name="prix" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="132" name="test" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="151" name="HeatSink" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="200" name="200bmp" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="201" name="201bmp" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="202" name="202bmp" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="203" name="203bmp" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="204" name="204bmp" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="205" name="205bmp" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="206" name="206bmp" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="207" name="207bmp" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="208" name="208bmp" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="250" name="Descript" color="3" fill="1" visible="no" active="no" />
+      <layer number="251" name="SMDround" color="12" fill="11" visible="no" active="no" />
+      <layer number="254" name="cooling" color="7" fill="1" visible="yes" active="yes" />
+    </layers>
+    <schematic xreflabel="%F%N/%S.%C%R" xrefpart="/%S.%C%R">
+      <description>FPP12-A-MQG-1 rev - MULTIPLIER QUOTIENT GATING</description>
+      <libraries>
+        <library name="dec-m">
+          <packages>
+            <package name="H807">
+              <description>One-wide female edge connector</description>
+              <wire x1="-6.35" y1="-31.75" x2="-6.35" y2="-27.94" width="0.127" layer="21" />
+              <wire x1="-6.35" y1="-27.94" x2="-6.35" y2="-26.67" width="0.127" layer="21" />
+              <wire x1="-6.35" y1="-26.67" x2="-6.35" y2="34.925" width="0.127" layer="21" />
+              <wire x1="6.4135" y1="34.925" x2="6.4135" y2="-31.75" width="0.127" layer="21" />
+              <wire x1="6.4135" y1="-31.75" x2="4.7625" y2="-31.75" width="0.127" layer="21" />
+              <wire x1="4.7625" y1="-31.75" x2="1.5875" y2="-31.75" width="0.127" layer="21" />
+              <wire x1="-4.7625" y1="-31.75" x2="-6.35" y2="-31.75" width="0.127" layer="21" />
+              <wire x1="-4.7625" y1="34.925" x2="-6.35" y2="34.925" width="0.127" layer="21" />
+              <wire x1="-1.27" y1="30.48" x2="1.27" y2="30.48" width="0.3048" layer="21" />
+              <wire x1="1.27" y1="30.48" x2="1.27" y2="-26.67" width="0.3048" layer="21" />
+              <wire x1="1.27" y1="-26.67" x2="-1.27" y2="-26.67" width="0.3048" layer="21" />
+              <wire x1="-1.27" y1="-26.67" x2="-1.27" y2="30.48" width="0.3048" layer="21" />
+              <wire x1="1.5875" y1="34.925" x2="4.7625" y2="34.925" width="0.127" layer="21" />
+              <wire x1="4.7625" y1="34.925" x2="6.35" y2="34.925" width="0.127" layer="21" />
+              <wire x1="1.5875" y1="34.925" x2="-4.7625" y2="34.925" width="0.127" layer="21" curve="-126.869898" />
+              <wire x1="-4.7625" y1="-31.75" x2="1.5875" y2="-31.75" width="0.127" layer="21" curve="-126.869898" />
+              <wire x1="4.7625" y1="34.925" x2="-1.5875" y2="34.925" width="0.127" layer="21" curve="-126.869898" />
+              <wire x1="-1.5875" y1="34.925" x2="-4.7625" y2="34.925" width="0.127" layer="21" />
+              <wire x1="-1.5875" y1="-31.75" x2="4.7625" y2="-31.75" width="0.127" layer="21" curve="-126.869898" />
+              <wire x1="-1.5875" y1="-31.75" x2="-4.7625" y2="-31.75" width="0.127" layer="21" />
+              <pad name="U2" x="-1.5875" y="-22.225" drill="1.0922" shape="octagon" />
+              <pad name="V2" x="-4.7625" y="-25.4" drill="1.0922" shape="octagon" />
+              <pad name="U1" x="4.7625" y="-22.225" drill="1.0922" shape="octagon" />
+              <pad name="V1" x="1.5875" y="-25.4" drill="1.0922" shape="octagon" />
+              <pad name="T2" x="-4.7625" y="-19.05" drill="1.0922" shape="octagon" />
+              <pad name="R2" x="-4.7625" y="-12.7" drill="1.0922" shape="octagon" />
+              <pad name="N2" x="-4.7625" y="-6.35" drill="1.0922" shape="octagon" />
+              <pad name="T1" x="1.5875" y="-19.05" drill="1.0922" shape="octagon" />
+              <pad name="S1" x="4.7625" y="-15.875" drill="1.0922" shape="octagon" />
+              <pad name="S2" x="-1.5875" y="-15.875" drill="1.0922" shape="octagon" />
+              <pad name="R1" x="1.5875" y="-12.7" drill="1.0922" shape="octagon" />
+              <pad name="P1" x="4.7625" y="-9.525" drill="1.0922" shape="octagon" />
+              <pad name="P2" x="-1.5875" y="-9.525" drill="1.0922" shape="octagon" />
+              <pad name="N1" x="1.5875" y="-6.35" drill="1.0922" shape="octagon" />
+              <pad name="M1" x="4.7625" y="-3.175" drill="1.0922" shape="octagon" />
+              <pad name="K1" x="4.7625" y="3.175" drill="1.0922" shape="octagon" />
+              <pad name="H1" x="4.7625" y="9.525" drill="1.0922" shape="octagon" />
+              <pad name="E1" x="4.7625" y="15.875" drill="1.0922" shape="octagon" />
+              <pad name="C1" x="4.7625" y="22.225" drill="1.0922" shape="octagon" />
+              <pad name="A1" x="4.7625" y="28.575" drill="1.0922" shape="octagon" />
+              <pad name="A2" x="-1.5875" y="28.575" drill="1.0922" shape="octagon" />
+              <pad name="C2" x="-1.5875" y="22.225" drill="1.0922" shape="octagon" />
+              <pad name="E2" x="-1.5875" y="15.875" drill="1.0922" shape="octagon" />
+              <pad name="H2" x="-1.5875" y="9.525" drill="1.0922" shape="octagon" />
+              <pad name="K2" x="-1.5875" y="3.175" drill="1.0922" shape="octagon" />
+              <pad name="M2" x="-1.5875" y="-3.175" drill="1.0922" shape="octagon" />
+              <pad name="L2" x="-4.7625" y="0" drill="1.0922" shape="octagon" />
+              <pad name="J2" x="-4.7625" y="6.35" drill="1.0922" shape="octagon" />
+              <pad name="F2" x="-4.7625" y="12.7" drill="1.0922" shape="octagon" />
+              <pad name="D2" x="-4.7625" y="19.05" drill="1.0922" shape="octagon" />
+              <pad name="B2" x="-4.7625" y="25.4" drill="1.0922" shape="octagon" />
+              <pad name="B1" x="1.5875" y="25.4" drill="1.0922" shape="octagon" />
+              <pad name="D1" x="1.5875" y="19.05" drill="1.0922" shape="octagon" />
+              <pad name="F1" x="1.5875" y="12.7" drill="1.0922" shape="octagon" />
+              <pad name="J1" x="1.5875" y="6.35" drill="1.0922" shape="octagon" />
+              <pad name="L1" x="1.5875" y="0" drill="1.0922" shape="octagon" />
+              <text x="-0.635" y="-25.4" size="1.27" layer="22" rot="MR0">V</text>
+              <text x="2.54" y="-22.225" size="1.27" layer="22" rot="MR0">U</text>
+              <text x="-0.635" y="-19.05" size="1.27" layer="22" rot="MR0">T</text>
+              <text x="2.54" y="-15.875" size="1.27" layer="22" rot="MR0">S</text>
+              <text x="-0.635" y="-12.7" size="1.27" layer="22" rot="MR0">R</text>
+              <text x="2.54" y="-9.525" size="1.27" layer="22" rot="MR0">P</text>
+              <text x="-0.635" y="-6.35" size="1.27" layer="22" rot="MR0">N</text>
+              <text x="2.54" y="-3.175" size="1.27" layer="22" rot="MR0">M</text>
+              <text x="-0.635" y="0" size="1.27" layer="22" rot="MR0">L</text>
+              <text x="2.54" y="3.175" size="1.27" layer="22" rot="MR0">K</text>
+              <text x="-0.635" y="6.35" size="1.27" layer="22" rot="MR0">J</text>
+              <text x="2.54" y="9.525" size="1.27" layer="22" rot="MR0">H</text>
+              <text x="-0.635" y="12.7" size="1.27" layer="22" rot="MR0">F</text>
+              <text x="2.54" y="15.875" size="1.27" layer="22" rot="MR0">E</text>
+              <text x="-0.635" y="19.05" size="1.27" layer="22" rot="MR0">D</text>
+              <text x="2.54" y="22.225" size="1.27" layer="22" rot="MR0">C</text>
+              <text x="-0.635" y="25.4" size="1.27" layer="22" rot="MR0">B</text>
+              <text x="2.54" y="28.575" size="1.27" layer="22" rot="MR0">A</text>
+              <text x="3.175" y="30.48" size="1.27" layer="22" rot="MR0">1</text>
+              <text x="-3.175" y="30.48" size="1.27" layer="22" rot="MR0">2</text>
+              <text x="-3.175" y="-27.94" size="1.27" layer="22" rot="MR0">2</text>
+              <text x="3.175" y="-27.94" size="1.27" layer="22" rot="MR0">1</text>
+              <text x="-3.81" y="31.75" size="1.27" layer="21">&gt;Name</text>
+              <text x="-3.81" y="-29.21" size="1.27" layer="21">&gt;Name</text>
+              <rectangle x1="-6.35" y1="-29.21" x2="6.2865" y2="33.02" layer="39" />
+              <wire x1="6.35" y1="-27.94" x2="-6.35" y2="-27.94" width="0.3048" layer="21" />
+              <wire x1="6.35" y1="-26.67" x2="-6.35" y2="-26.67" width="0.3048" layer="21" />
+            </package>
+          </packages>
+          <symbols>
+            <symbol name="POWER">
+              <text x="-2.54" y="7.62" size="1.27" layer="94">&gt;Part</text>
+              <text x="1.524" y="10.668" size="1.27" layer="95" rot="R90">VCC</text>
+              <text x="1.524" y="1.27" size="1.27" layer="95" rot="R90">GND</text>
+              <pin name="VCC" x="0" y="15.24" visible="pad" length="middle" direction="pwr" rot="R270" />
+              <pin name="GND" x="0" y="0" visible="pad" length="middle" direction="pwr" rot="R90" />
+            </symbol>
+            <symbol name="T1GND">
+              <text x="1.524" y="1.27" size="1.27" layer="95" ratio="7" rot="R90">GND</text>
+              <text x="-2.54" y="5.08" size="1.27" layer="94">&gt;Part</text>
+              <pin name="GND" x="0" y="0" visible="pad" length="middle" direction="pwr" rot="R90" />
+            </symbol>
+            <symbol name="AND-NOR-2-2-SHSEL">
+              <description>2-2 AND-NOR gate whose two select inputs (upper inputs of each AND) are shared module-wide and drawn on the separate select gate</description>
+              <wire x1="-12.7" y1="7.62" x2="-12.7" y2="2.54" width="0.254" layer="94" />
+              <wire x1="-12.7" y1="2.54" x2="-10.16" y2="2.54" width="0.254" layer="94" />
+              <wire x1="-12.7" y1="7.62" x2="-10.16" y2="7.62" width="0.254" layer="94" />
+              <wire x1="-10.16" y1="7.62" x2="-7.62" y2="5.08" width="0.254" layer="94" curve="-90" />
+              <wire x1="-7.62" y1="5.08" x2="-10.16" y2="2.54" width="0.254" layer="94" curve="-90" />
+              <wire x1="-12.7" y1="-2.54" x2="-12.7" y2="-7.62" width="0.254" layer="94" />
+              <wire x1="-12.7" y1="-2.54" x2="-10.16" y2="-2.54" width="0.254" layer="94" />
+              <wire x1="-12.7" y1="-7.62" x2="-10.16" y2="-7.62" width="0.254" layer="94" />
+              <wire x1="-10.16" y1="-2.54" x2="-7.62" y2="-5.08" width="0.254" layer="94" curve="-90" />
+              <wire x1="-7.62" y1="-5.08" x2="-10.16" y2="-7.62" width="0.254" layer="94" curve="-90" />
+              <wire x1="-7.62" y1="5.08" x2="-7.62" y2="-5.08" width="0.254" layer="94" curve="-112.619344" />
+              <wire x1="-7.62" y1="-5.08" x2="0" y2="-5.08" width="0.254" layer="94" />
+              <wire x1="-7.62" y1="5.08" x2="0" y2="5.08" width="0.254" layer="94" />
+              <wire x1="0" y1="5.08" x2="7.62" y2="0" width="0.254" layer="94" curve="-61.927513" />
+              <wire x1="0" y1="-5.08" x2="7.62" y2="0" width="0.254" layer="94" curve="61.928309" />
+              <text x="-2.54" y="0" size="1.778" layer="94">&gt;Part</text>
+              <text x="-2.54" y="-2.54" size="1.778" layer="94">&gt;Value</text>
+              <wire x1="-15.24" y1="7.62" x2="-12.7" y2="7.62" width="0.1524" layer="94" />
+              <text x="-17.78" y="7.62" size="1.27" layer="94" align="center-right">SA</text>
+              <pin name="DA" x="-17.78" y="2.54" visible="pad" length="middle" direction="in" swaplevel="1" />
+              <wire x1="-15.24" y1="-2.54" x2="-12.7" y2="-2.54" width="0.1524" layer="94" />
+              <text x="-17.78" y="-2.54" size="1.27" layer="94" align="center-right">SB</text>
+              <pin name="DB" x="-17.78" y="-7.62" visible="pad" length="middle" direction="in" swaplevel="2" />
+              <pin name="OUT" x="12.7" y="0" visible="pad" length="middle" direction="out" function="dot" rot="R180" />
+            </symbol>
+            <symbol name="SEL-2">
+              <description>Two shared select inputs of a multi-gate module (SA, SB), drawn apart from the gates that use them.</description>
+              <wire x1="-2.54" y1="5.08" x2="5.08" y2="5.08" width="0.254" layer="94" />
+              <wire x1="5.08" y1="5.08" x2="5.08" y2="-5.08" width="0.254" layer="94" />
+              <wire x1="5.08" y1="-5.08" x2="-2.54" y2="-5.08" width="0.254" layer="94" />
+              <wire x1="-2.54" y1="-5.08" x2="-2.54" y2="5.08" width="0.254" layer="94" />
+              <text x="-2.54" y="6.35" size="1.778" layer="94">&gt;Part</text>
+              <text x="-2.54" y="-7.62" size="1.778" layer="94">&gt;Value</text>
+              <text x="0" y="2.54" size="1.27" layer="94" align="center-left">SA</text>
+              <text x="0" y="-2.54" size="1.27" layer="94" align="center-left">SB</text>
+              <pin name="SA" x="-7.62" y="2.54" visible="pad" length="middle" direction="in" />
+              <pin name="SB" x="-7.62" y="-2.54" visible="pad" length="middle" direction="in" />
+            </symbol>
+          </symbols>
+          <devicesets>
+            <deviceset name="M172" prefix="M172_">
+              <description>PROVISIONAL. M172 nine 2-2 AND-NOR gates sharing two select lines: each output = NOT(SA.DA + SB.DB), SA on C1 and SB on E1 for the whole module. Gates named after their output contact. Contacts read from the FPP12A MQG print (D-BS-FPP12-A-MQG, PDF p.77): F2(D1,E2) A1(B1,D2) M1(N1,M2) K2(L1,L2) S1(V1,U1) T2(R1,S2) J1(K1,J2) F1(H1,H2) P2(P1,R2); N2 grounded on the print. No module schematic seen; check against an M172 print. Power assumed standard (A2 +5V, C2/T1 GND).</description>
+              <gates>
+                <gate name="F2" symbol="AND-NOR-2-2-SHSEL" x="0.0" y="0.0" />
+                <gate name="A1" symbol="AND-NOR-2-2-SHSEL" x="30.48" y="0.0" />
+                <gate name="M1" symbol="AND-NOR-2-2-SHSEL" x="60.96" y="0.0" />
+                <gate name="K2" symbol="AND-NOR-2-2-SHSEL" x="0.0" y="-20.32" />
+                <gate name="S1" symbol="AND-NOR-2-2-SHSEL" x="30.48" y="-20.32" />
+                <gate name="T2" symbol="AND-NOR-2-2-SHSEL" x="60.96" y="-20.32" />
+                <gate name="J1" symbol="AND-NOR-2-2-SHSEL" x="0.0" y="-40.64" />
+                <gate name="F1" symbol="AND-NOR-2-2-SHSEL" x="30.48" y="-40.64" />
+                <gate name="P2" symbol="AND-NOR-2-2-SHSEL" x="60.96" y="-40.64" />
+                <gate name="SEL" symbol="SEL-2" x="96.52" y="0" addlevel="request" />
+                <gate name="G$P1" symbol="POWER" x="96.52" y="-20.32" addlevel="request" />
+                <gate name="G$T1" symbol="T1GND" x="106.68" y="-20.32" addlevel="request" />
+              </gates>
+              <devices>
+                <device name="" package="H807">
+                  <connects>
+                    <connect gate="F2" pin="DA" pad="D1" />
+                    <connect gate="F2" pin="DB" pad="E2" />
+                    <connect gate="F2" pin="OUT" pad="F2" />
+                    <connect gate="A1" pin="DA" pad="B1" />
+                    <connect gate="A1" pin="DB" pad="D2" />
+                    <connect gate="A1" pin="OUT" pad="A1" />
+                    <connect gate="M1" pin="DA" pad="N1" />
+                    <connect gate="M1" pin="DB" pad="M2" />
+                    <connect gate="M1" pin="OUT" pad="M1" />
+                    <connect gate="K2" pin="DA" pad="L1" />
+                    <connect gate="K2" pin="DB" pad="L2" />
+                    <connect gate="K2" pin="OUT" pad="K2" />
+                    <connect gate="S1" pin="DA" pad="V1" />
+                    <connect gate="S1" pin="DB" pad="U1" />
+                    <connect gate="S1" pin="OUT" pad="S1" />
+                    <connect gate="T2" pin="DA" pad="R1" />
+                    <connect gate="T2" pin="DB" pad="S2" />
+                    <connect gate="T2" pin="OUT" pad="T2" />
+                    <connect gate="J1" pin="DA" pad="K1" />
+                    <connect gate="J1" pin="DB" pad="J2" />
+                    <connect gate="J1" pin="OUT" pad="J1" />
+                    <connect gate="F1" pin="DA" pad="H1" />
+                    <connect gate="F1" pin="DB" pad="H2" />
+                    <connect gate="F1" pin="OUT" pad="F1" />
+                    <connect gate="P2" pin="DA" pad="P1" />
+                    <connect gate="P2" pin="DB" pad="R2" />
+                    <connect gate="P2" pin="OUT" pad="P2" />
+                    <connect gate="SEL" pin="SA" pad="C1" />
+                    <connect gate="SEL" pin="SB" pad="E1" />
+                    <connect gate="G$P1" pin="GND" pad="C2" />
+                    <connect gate="G$P1" pin="VCC" pad="A2" />
+                    <connect gate="G$T1" pin="GND" pad="T1" />
+                  </connects>
+                  <technologies>
+                    <technology name="" />
+                  </technologies>
+                </device>
+              </devices>
+            </deviceset>
+          </devicesets>
+        </library>
+        <library name="supply2">
+          <description>&lt;b&gt;Supply Symbols&lt;/b&gt;&lt;p&gt;
+GND, VCC, 0V, +5V, -5V, etc.&lt;p&gt;
+Please keep in mind, that these devices are necessary for the
+automatic wiring of the supply signals.&lt;p&gt;
+The pin name defined in the symbol is identical to the net which is to be wired automatically.&lt;p&gt;
+In this library the device names are the same as the pin names of the symbols, therefore the correct signal names appear next to the supply symbols in the schematic.&lt;p&gt;
+&lt;author&gt;Created by librarian@cadsoft.de&lt;/author&gt;</description>
+          <packages />
+          <symbols>
+            <symbol name="VCC">
+              <circle x="0" y="1.27" radius="1.27" width="0.254" layer="94" />
+              <text x="-1.905" y="3.175" size="1.778" layer="96">&gt;VALUE</text>
+              <pin name="VCC" x="0" y="-2.54" visible="off" length="short" direction="sup" rot="R90" />
+            </symbol>
+            <symbol name="GND">
+              <wire x1="-1.27" y1="0" x2="1.27" y2="0" width="0.254" layer="94" />
+              <wire x1="1.27" y1="0" x2="0" y2="-1.27" width="0.254" layer="94" />
+              <wire x1="0" y1="-1.27" x2="-1.27" y2="0" width="0.254" layer="94" />
+              <text x="-1.905" y="-3.175" size="1.778" layer="96">&gt;VALUE</text>
+              <pin name="GND" x="0" y="2.54" visible="off" length="short" direction="sup" rot="R270" />
+            </symbol>
+          </symbols>
+          <devicesets>
+            <deviceset name="VCC" prefix="SUPPLY">
+              <description>&lt;b&gt;SUPPLY SYMBOL&lt;/b&gt;</description>
+              <gates>
+                <gate name="G$1" symbol="VCC" x="0" y="0" />
+              </gates>
+              <devices>
+                <device name="">
+                  <technologies>
+                    <technology name="" />
+                  </technologies>
+                </device>
+              </devices>
+            </deviceset>
+            <deviceset name="GND" prefix="SUPPLY">
+              <description>&lt;b&gt;SUPPLY SYMBOL&lt;/b&gt;</description>
+              <gates>
+                <gate name="GND" symbol="GND" x="0" y="0" />
+              </gates>
+              <devices>
+                <device name="">
+                  <technologies>
+                    <technology name="" />
+                  </technologies>
+                </device>
+              </devices>
+            </deviceset>
+          </devicesets>
+        </library>
+      </libraries>
+      <attributes />
+      <variantdefs />
+      <classes>
+        <class number="0" name="default" width="0" drill="0" />
+      </classes>
+      <parts>
+        <part name="M13" library="dec-m" deviceset="M172" device="" value="M172" />
+        <part name="M14" library="dec-m" deviceset="M172" device="" value="M172" />
+        <part name="SUPPLY_1_1" library="supply2" deviceset="VCC" device="" value="VCC" />
+        <part name="SUPPLY_1_2" library="supply2" deviceset="GND" device="" value="GND" />
+      </parts>
+      <sheets>
+        <sheet>
+          <description>MQG-1 MULTIPLIER QUOTIENT GATING (FPP12-A-MQG-1 rev -)</description>
+          <plain>
+            <wire x1="0" y1="0" x2="431.8" y2="0" width="0.8" layer="94" />
+            <wire x1="431.8" y1="0" x2="431.8" y2="279.4" width="0.8" layer="94" />
+            <wire x1="431.8" y1="279.4" x2="0" y2="279.4" width="0.8" layer="94" />
+            <wire x1="0" y1="279.4" x2="0" y2="0" width="0.8" layer="94" />
+            <wire x1="6.35" y1="6.35" x2="425.45" y2="6.35" width="0.4064" layer="94" />
+            <wire x1="425.45" y1="6.35" x2="425.45" y2="273.05" width="0.4064" layer="94" />
+            <wire x1="425.45" y1="273.05" x2="6.35" y2="273.05" width="0.4064" layer="94" />
+            <wire x1="6.35" y1="273.05" x2="6.35" y2="6.35" width="0.4064" layer="94" />
+            <text x="32.5437" y="276.225" size="3.81" layer="94" align="center">8</text>
+            <text x="32.5437" y="3.175" size="3.81" layer="94" align="center">8</text>
+            <wire x1="58.7375" y1="0" x2="58.7375" y2="6.35" width="0.4064" layer="94" />
+            <wire x1="58.7375" y1="273.05" x2="58.7375" y2="279.4" width="0.4064" layer="94" />
+            <text x="84.9312" y="276.225" size="3.81" layer="94" align="center">7</text>
+            <text x="84.9312" y="3.175" size="3.81" layer="94" align="center">7</text>
+            <wire x1="111.125" y1="0" x2="111.125" y2="6.35" width="0.4064" layer="94" />
+            <wire x1="111.125" y1="273.05" x2="111.125" y2="279.4" width="0.4064" layer="94" />
+            <text x="137.3187" y="276.225" size="3.81" layer="94" align="center">6</text>
+            <text x="137.3187" y="3.175" size="3.81" layer="94" align="center">6</text>
+            <wire x1="163.5125" y1="0" x2="163.5125" y2="6.35" width="0.4064" layer="94" />
+            <wire x1="163.5125" y1="273.05" x2="163.5125" y2="279.4" width="0.4064" layer="94" />
+            <text x="189.7062" y="276.225" size="3.81" layer="94" align="center">5</text>
+            <text x="189.7062" y="3.175" size="3.81" layer="94" align="center">5</text>
+            <wire x1="215.9" y1="0" x2="215.9" y2="6.35" width="0.4064" layer="94" />
+            <wire x1="215.9" y1="273.05" x2="215.9" y2="279.4" width="0.4064" layer="94" />
+            <text x="242.0937" y="276.225" size="3.81" layer="94" align="center">4</text>
+            <text x="242.0937" y="3.175" size="3.81" layer="94" align="center">4</text>
+            <wire x1="268.2875" y1="0" x2="268.2875" y2="6.35" width="0.4064" layer="94" />
+            <wire x1="268.2875" y1="273.05" x2="268.2875" y2="279.4" width="0.4064" layer="94" />
+            <text x="294.4813" y="276.225" size="3.81" layer="94" align="center">3</text>
+            <text x="294.4813" y="3.175" size="3.81" layer="94" align="center">3</text>
+            <wire x1="320.675" y1="0" x2="320.675" y2="6.35" width="0.4064" layer="94" />
+            <wire x1="320.675" y1="273.05" x2="320.675" y2="279.4" width="0.4064" layer="94" />
+            <text x="346.8688" y="276.225" size="3.81" layer="94" align="center">2</text>
+            <text x="346.8688" y="3.175" size="3.81" layer="94" align="center">2</text>
+            <wire x1="373.0625" y1="0" x2="373.0625" y2="6.35" width="0.4064" layer="94" />
+            <wire x1="373.0625" y1="273.05" x2="373.0625" y2="279.4" width="0.4064" layer="94" />
+            <text x="399.2563" y="276.225" size="3.81" layer="94" align="center">1</text>
+            <text x="399.2563" y="3.175" size="3.81" layer="94" align="center">1</text>
+            <text x="3.175" y="39.6875" size="3.81" layer="94" align="center">A</text>
+            <text x="428.625" y="39.6875" size="3.81" layer="94" align="center">A</text>
+            <wire x1="0" y1="73.025" x2="6.35" y2="73.025" width="0.4064" layer="94" />
+            <wire x1="425.45" y1="73.025" x2="431.8" y2="73.025" width="0.4064" layer="94" />
+            <text x="3.175" y="106.3625" size="3.81" layer="94" align="center">B</text>
+            <text x="428.625" y="106.3625" size="3.81" layer="94" align="center">B</text>
+            <wire x1="0" y1="139.7" x2="6.35" y2="139.7" width="0.4064" layer="94" />
+            <wire x1="425.45" y1="139.7" x2="431.8" y2="139.7" width="0.4064" layer="94" />
+            <text x="3.175" y="173.0375" size="3.81" layer="94" align="center">C</text>
+            <text x="428.625" y="173.0375" size="3.81" layer="94" align="center">C</text>
+            <wire x1="0" y1="206.375" x2="6.35" y2="206.375" width="0.4064" layer="94" />
+            <wire x1="425.45" y1="206.375" x2="431.8" y2="206.375" width="0.4064" layer="94" />
+            <text x="3.175" y="239.7125" size="3.81" layer="94" align="center">D</text>
+            <text x="428.625" y="239.7125" size="3.81" layer="94" align="center">D</text>
+            <text x="308.61" y="35.56" size="2.54" layer="94">MULTIPLIER QUOTIENT GATING</text>
+            <text x="308.61" y="26.67" size="2.54" layer="94">D-BS-FPP12-A-MQG-1  REV -</text>
+            <text x="308.61" y="17.78" size="1.778" layer="94">Transcribed from FPP12A drawings (FPP12-A set, Sep 73)</text>
+          </plain>
+          <instances>
+            <instance part="M14" gate="SEL" x="63.5" y="256.54" />
+            <instance part="M14" gate="F2" x="63.5" y="236.22" />
+            <instance part="M14" gate="A1" x="63.5" y="215.9" />
+            <instance part="M14" gate="M1" x="63.5" y="198.12" />
+            <instance part="M14" gate="K2" x="63.5" y="177.8" />
+            <instance part="M14" gate="S1" x="63.5" y="157.48" />
+            <instance part="M14" gate="T2" x="63.5" y="139.7" />
+            <instance part="M14" gate="J1" x="63.5" y="119.38" />
+            <instance part="M14" gate="F1" x="63.5" y="99.06" />
+            <instance part="M14" gate="P2" x="63.5" y="81.28" />
+            <instance part="M13" gate="SEL" x="63.5" y="60.96" />
+            <instance part="M13" gate="F2" x="63.5" y="40.64" />
+            <instance part="M13" gate="A1" x="63.5" y="22.86" />
+            <instance part="M13" gate="M1" x="160.02" y="256.54" />
+            <instance part="M13" gate="K2" x="160.02" y="236.22" />
+            <instance part="M13" gate="S1" x="160.02" y="215.9" />
+            <instance part="M13" gate="T2" x="160.02" y="198.12" />
+            <instance part="M13" gate="J1" x="160.02" y="177.8" />
+            <instance part="M13" gate="F1" x="160.02" y="157.48" />
+            <instance part="M13" gate="P2" x="160.02" y="139.7" />
+            <instance part="SUPPLY_1_1" gate="G$1" x="15.24" y="22.86" />
+            <instance part="SUPPLY_1_2" gate="GND" x="27.94" y="12.7" />
+          </instances>
+          <busses />
+          <nets>
+            <net name="VCC" class="0">
+              <segment>
+                <pinref part="SUPPLY_1_1" gate="G$1" pin="VCC" />
+                <wire x1="15.24" y1="20.32" x2="15.24" y2="17.78" width="0.1524" layer="91" />
+              </segment>
+            </net>
+            <net name="GND" class="0">
+              <segment>
+                <pinref part="SUPPLY_1_2" gate="GND" pin="GND" />
+                <wire x1="27.94" y1="15.24" x2="27.94" y2="17.78" width="0.1524" layer="91" />
+              </segment>
+            </net>
+            <net name="MQG_DIVIDE_SHFT_1_H" class="0">
+              <segment>
+                <pinref part="M14" gate="SEL" pin="SA" />
+                <wire x1="48.26" y1="259.08" x2="55.88" y2="259.08" width="0.1524" layer="91" />
+                <label x="48.26" y="259.08" size="1.778" layer="95" rot="R180" />
+              </segment>
+              <segment>
+                <pinref part="M13" gate="SEL" pin="SA" />
+                <wire x1="48.26" y1="63.5" x2="55.88" y2="63.5" width="0.1524" layer="91" />
+                <label x="48.26" y="63.5" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_DIVIDE_SHFT_1_L" class="0">
+              <segment>
+                <pinref part="M14" gate="SEL" pin="SB" />
+                <wire x1="48.26" y1="254" x2="55.88" y2="254" width="0.1524" layer="91" />
+                <label x="48.26" y="254" size="1.778" layer="95" rot="R180" />
+              </segment>
+              <segment>
+                <pinref part="M13" gate="SEL" pin="SB" />
+                <wire x1="48.26" y1="58.42" x2="55.88" y2="58.42" width="0.1524" layer="91" />
+                <label x="48.26" y="58.42" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="AMSW_CARRY_OUT_L" class="0">
+              <segment>
+                <pinref part="M14" gate="F2" pin="DA" />
+                <wire x1="38.1" y1="238.76" x2="45.72" y2="238.76" width="0.1524" layer="91" />
+                <label x="38.1" y="238.76" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS3_B_59_L" class="0">
+              <segment>
+                <pinref part="M14" gate="F2" pin="DB" />
+                <wire x1="38.1" y1="228.6" x2="45.72" y2="228.6" width="0.1524" layer="91" />
+                <label x="38.1" y="228.6" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_59_H" class="0">
+              <segment>
+                <pinref part="M14" gate="F2" pin="OUT" />
+                <wire x1="76.2" y1="236.22" x2="83.82" y2="236.22" width="0.1524" layer="91" />
+                <label x="83.82" y="236.22" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_59_L" class="0">
+              <segment>
+                <pinref part="M14" gate="A1" pin="DA" />
+                <wire x1="38.1" y1="218.44" x2="45.72" y2="218.44" width="0.1524" layer="91" />
+                <label x="38.1" y="218.44" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS3_B_58_L" class="0">
+              <segment>
+                <pinref part="M14" gate="A1" pin="DB" />
+                <wire x1="38.1" y1="208.28" x2="45.72" y2="208.28" width="0.1524" layer="91" />
+                <label x="38.1" y="208.28" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_58_H" class="0">
+              <segment>
+                <pinref part="M14" gate="A1" pin="OUT" />
+                <wire x1="76.2" y1="215.9" x2="83.82" y2="215.9" width="0.1524" layer="91" />
+                <label x="83.82" y="215.9" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_58_L" class="0">
+              <segment>
+                <pinref part="M14" gate="M1" pin="DA" />
+                <wire x1="38.1" y1="200.66" x2="45.72" y2="200.66" width="0.1524" layer="91" />
+                <label x="38.1" y="200.66" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS3_B_57_L" class="0">
+              <segment>
+                <pinref part="M14" gate="M1" pin="DB" />
+                <wire x1="38.1" y1="190.5" x2="45.72" y2="190.5" width="0.1524" layer="91" />
+                <label x="38.1" y="190.5" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_57_H" class="0">
+              <segment>
+                <pinref part="M14" gate="M1" pin="OUT" />
+                <wire x1="76.2" y1="198.12" x2="83.82" y2="198.12" width="0.1524" layer="91" />
+                <label x="83.82" y="198.12" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_57_L" class="0">
+              <segment>
+                <pinref part="M14" gate="K2" pin="DA" />
+                <wire x1="38.1" y1="180.34" x2="45.72" y2="180.34" width="0.1524" layer="91" />
+                <label x="38.1" y="180.34" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS3_B_56_L" class="0">
+              <segment>
+                <pinref part="M14" gate="K2" pin="DB" />
+                <wire x1="38.1" y1="170.18" x2="45.72" y2="170.18" width="0.1524" layer="91" />
+                <label x="38.1" y="170.18" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_56_H" class="0">
+              <segment>
+                <pinref part="M14" gate="K2" pin="OUT" />
+                <wire x1="76.2" y1="177.8" x2="83.82" y2="177.8" width="0.1524" layer="91" />
+                <label x="83.82" y="177.8" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_56_L" class="0">
+              <segment>
+                <pinref part="M14" gate="S1" pin="DA" />
+                <wire x1="38.1" y1="160.02" x2="45.72" y2="160.02" width="0.1524" layer="91" />
+                <label x="38.1" y="160.02" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS3_B_55_L" class="0">
+              <segment>
+                <pinref part="M14" gate="S1" pin="DB" />
+                <wire x1="38.1" y1="149.86" x2="45.72" y2="149.86" width="0.1524" layer="91" />
+                <label x="38.1" y="149.86" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_55_H" class="0">
+              <segment>
+                <pinref part="M14" gate="S1" pin="OUT" />
+                <wire x1="76.2" y1="157.48" x2="83.82" y2="157.48" width="0.1524" layer="91" />
+                <label x="83.82" y="157.48" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_55_L" class="0">
+              <segment>
+                <pinref part="M14" gate="T2" pin="DA" />
+                <wire x1="38.1" y1="142.24" x2="45.72" y2="142.24" width="0.1524" layer="91" />
+                <label x="38.1" y="142.24" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS3_B_54_L" class="0">
+              <segment>
+                <pinref part="M14" gate="T2" pin="DB" />
+                <wire x1="38.1" y1="132.08" x2="45.72" y2="132.08" width="0.1524" layer="91" />
+                <label x="38.1" y="132.08" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_54_H" class="0">
+              <segment>
+                <pinref part="M14" gate="T2" pin="OUT" />
+                <wire x1="76.2" y1="139.7" x2="83.82" y2="139.7" width="0.1524" layer="91" />
+                <label x="83.82" y="139.7" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_54_L" class="0">
+              <segment>
+                <pinref part="M14" gate="J1" pin="DA" />
+                <wire x1="38.1" y1="121.92" x2="45.72" y2="121.92" width="0.1524" layer="91" />
+                <label x="38.1" y="121.92" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS3_B_53_L" class="0">
+              <segment>
+                <pinref part="M14" gate="J1" pin="DB" />
+                <wire x1="38.1" y1="111.76" x2="45.72" y2="111.76" width="0.1524" layer="91" />
+                <label x="38.1" y="111.76" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_53_H" class="0">
+              <segment>
+                <pinref part="M14" gate="J1" pin="OUT" />
+                <wire x1="76.2" y1="119.38" x2="83.82" y2="119.38" width="0.1524" layer="91" />
+                <label x="83.82" y="119.38" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_53_L" class="0">
+              <segment>
+                <pinref part="M14" gate="F1" pin="DA" />
+                <wire x1="38.1" y1="101.6" x2="45.72" y2="101.6" width="0.1524" layer="91" />
+                <label x="38.1" y="101.6" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS3_B_52_L" class="0">
+              <segment>
+                <pinref part="M14" gate="F1" pin="DB" />
+                <wire x1="38.1" y1="91.44" x2="45.72" y2="91.44" width="0.1524" layer="91" />
+                <label x="38.1" y="91.44" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_52_H" class="0">
+              <segment>
+                <pinref part="M14" gate="F1" pin="OUT" />
+                <wire x1="76.2" y1="99.06" x2="83.82" y2="99.06" width="0.1524" layer="91" />
+                <label x="83.82" y="99.06" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_52_L" class="0">
+              <segment>
+                <pinref part="M14" gate="P2" pin="DA" />
+                <wire x1="38.1" y1="83.82" x2="45.72" y2="83.82" width="0.1524" layer="91" />
+                <label x="38.1" y="83.82" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS3_B_51_L" class="0">
+              <segment>
+                <pinref part="M14" gate="P2" pin="DB" />
+                <wire x1="38.1" y1="73.66" x2="45.72" y2="73.66" width="0.1524" layer="91" />
+                <label x="38.1" y="73.66" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_51_H" class="0">
+              <segment>
+                <pinref part="M14" gate="P2" pin="OUT" />
+                <wire x1="76.2" y1="81.28" x2="83.82" y2="81.28" width="0.1524" layer="91" />
+                <label x="83.82" y="81.28" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_51_L" class="0">
+              <segment>
+                <pinref part="M13" gate="F2" pin="DA" />
+                <wire x1="38.1" y1="43.18" x2="45.72" y2="43.18" width="0.1524" layer="91" />
+                <label x="38.1" y="43.18" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS3_B_50_L" class="0">
+              <segment>
+                <pinref part="M13" gate="F2" pin="DB" />
+                <wire x1="38.1" y1="33.02" x2="45.72" y2="33.02" width="0.1524" layer="91" />
+                <label x="38.1" y="33.02" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_50_H" class="0">
+              <segment>
+                <pinref part="M13" gate="F2" pin="OUT" />
+                <wire x1="76.2" y1="40.64" x2="83.82" y2="40.64" width="0.1524" layer="91" />
+                <label x="83.82" y="40.64" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_50_L" class="0">
+              <segment>
+                <pinref part="M13" gate="A1" pin="DA" />
+                <wire x1="38.1" y1="25.4" x2="45.72" y2="25.4" width="0.1524" layer="91" />
+                <label x="38.1" y="25.4" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS3_B_49_L" class="0">
+              <segment>
+                <pinref part="M13" gate="A1" pin="DB" />
+                <wire x1="38.1" y1="15.24" x2="45.72" y2="15.24" width="0.1524" layer="91" />
+                <label x="38.1" y="15.24" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_49_H" class="0">
+              <segment>
+                <pinref part="M13" gate="A1" pin="OUT" />
+                <wire x1="76.2" y1="22.86" x2="83.82" y2="22.86" width="0.1524" layer="91" />
+                <label x="83.82" y="22.86" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_49_L" class="0">
+              <segment>
+                <pinref part="M13" gate="M1" pin="DA" />
+                <wire x1="134.62" y1="259.08" x2="142.24" y2="259.08" width="0.1524" layer="91" />
+                <label x="134.62" y="259.08" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS3_B_48_L" class="0">
+              <segment>
+                <pinref part="M13" gate="M1" pin="DB" />
+                <wire x1="134.62" y1="248.92" x2="142.24" y2="248.92" width="0.1524" layer="91" />
+                <label x="134.62" y="248.92" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_48_H" class="0">
+              <segment>
+                <pinref part="M13" gate="M1" pin="OUT" />
+                <wire x1="172.72" y1="256.54" x2="180.34" y2="256.54" width="0.1524" layer="91" />
+                <label x="180.34" y="256.54" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_48_L" class="0">
+              <segment>
+                <pinref part="M13" gate="K2" pin="DA" />
+                <wire x1="134.62" y1="238.76" x2="142.24" y2="238.76" width="0.1524" layer="91" />
+                <label x="134.62" y="238.76" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS2_B_47_L" class="0">
+              <segment>
+                <pinref part="M13" gate="K2" pin="DB" />
+                <wire x1="134.62" y1="228.6" x2="142.24" y2="228.6" width="0.1524" layer="91" />
+                <label x="134.62" y="228.6" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_47_H" class="0">
+              <segment>
+                <pinref part="M13" gate="K2" pin="OUT" />
+                <wire x1="172.72" y1="236.22" x2="180.34" y2="236.22" width="0.1524" layer="91" />
+                <label x="180.34" y="236.22" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_47_L" class="0">
+              <segment>
+                <pinref part="M13" gate="S1" pin="DA" />
+                <wire x1="134.62" y1="218.44" x2="142.24" y2="218.44" width="0.1524" layer="91" />
+                <label x="134.62" y="218.44" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS2_B_46_L" class="0">
+              <segment>
+                <pinref part="M13" gate="S1" pin="DB" />
+                <wire x1="134.62" y1="208.28" x2="142.24" y2="208.28" width="0.1524" layer="91" />
+                <label x="134.62" y="208.28" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_46_H" class="0">
+              <segment>
+                <pinref part="M13" gate="S1" pin="OUT" />
+                <wire x1="172.72" y1="215.9" x2="180.34" y2="215.9" width="0.1524" layer="91" />
+                <label x="180.34" y="215.9" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_46_L" class="0">
+              <segment>
+                <pinref part="M13" gate="T2" pin="DA" />
+                <wire x1="134.62" y1="200.66" x2="142.24" y2="200.66" width="0.1524" layer="91" />
+                <label x="134.62" y="200.66" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS2_B_45_L" class="0">
+              <segment>
+                <pinref part="M13" gate="T2" pin="DB" />
+                <wire x1="134.62" y1="190.5" x2="142.24" y2="190.5" width="0.1524" layer="91" />
+                <label x="134.62" y="190.5" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_45_H" class="0">
+              <segment>
+                <pinref part="M13" gate="T2" pin="OUT" />
+                <wire x1="172.72" y1="198.12" x2="180.34" y2="198.12" width="0.1524" layer="91" />
+                <label x="180.34" y="198.12" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_45_L" class="0">
+              <segment>
+                <pinref part="M13" gate="J1" pin="DA" />
+                <wire x1="134.62" y1="180.34" x2="142.24" y2="180.34" width="0.1524" layer="91" />
+                <label x="134.62" y="180.34" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS2_B_44_L" class="0">
+              <segment>
+                <pinref part="M13" gate="J1" pin="DB" />
+                <wire x1="134.62" y1="170.18" x2="142.24" y2="170.18" width="0.1524" layer="91" />
+                <label x="134.62" y="170.18" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_44_H" class="0">
+              <segment>
+                <pinref part="M13" gate="J1" pin="OUT" />
+                <wire x1="172.72" y1="177.8" x2="180.34" y2="177.8" width="0.1524" layer="91" />
+                <label x="180.34" y="177.8" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_44_L" class="0">
+              <segment>
+                <pinref part="M13" gate="F1" pin="DA" />
+                <wire x1="134.62" y1="160.02" x2="142.24" y2="160.02" width="0.1524" layer="91" />
+                <label x="134.62" y="160.02" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS2_B_43_L" class="0">
+              <segment>
+                <pinref part="M13" gate="F1" pin="DB" />
+                <wire x1="134.62" y1="149.86" x2="142.24" y2="149.86" width="0.1524" layer="91" />
+                <label x="134.62" y="149.86" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_43_H" class="0">
+              <segment>
+                <pinref part="M13" gate="F1" pin="OUT" />
+                <wire x1="172.72" y1="157.48" x2="180.34" y2="157.48" width="0.1524" layer="91" />
+                <label x="180.34" y="157.48" size="1.778" layer="95" />
+              </segment>
+            </net>
+            <net name="MQ_43_L" class="0">
+              <segment>
+                <pinref part="M13" gate="P2" pin="DA" />
+                <wire x1="134.62" y1="142.24" x2="142.24" y2="142.24" width="0.1524" layer="91" />
+                <label x="134.62" y="142.24" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MLS2_B_42_L" class="0">
+              <segment>
+                <pinref part="M13" gate="P2" pin="DB" />
+                <wire x1="134.62" y1="132.08" x2="142.24" y2="132.08" width="0.1524" layer="91" />
+                <label x="134.62" y="132.08" size="1.778" layer="95" rot="R180" />
+              </segment>
+            </net>
+            <net name="MQG_LD_42_H" class="0">
+              <segment>
+                <pinref part="M13" gate="P2" pin="OUT" />
+                <wire x1="172.72" y1="139.7" x2="180.34" y2="139.7" width="0.1524" layer="91" />
+                <label x="180.34" y="139.7" size="1.778" layer="95" />
+              </segment>
+            </net>
+          </nets>
+        </sheet>
+      </sheets>
+    </schematic>
+  </drawing>
+</eagle>

@@ -1,0 +1,10 @@
+# netlist for FPP12-A-ATLS rev - ARITHMETIC TESTS LSWS (EXTENDED MODE) - FITTED SLOTS
+# net : slot-pin(direction) ...
+ATLS FAC LSWS EQ 0 H : K10-D1(out)
+ATLS LSWS EQ 0 L : K26-U2(in)
+ATLS M18 L1 L : K10-H1(in)
+ATLS OREG LSWS EQ 0 H : K26-V2(out)
+CAR2 FAC 23 (1)H : K10-C1(in)
+TMSC EPM EN (1)H : K26-T2(in)
+TMSC EPM EN H : K10-A1(in)
+TMSC EPM EN L : K10-B1(in)

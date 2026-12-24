@@ -1,0 +1,40 @@
+# check report for FPP12-A-DBC2-2 rev B
+gates: 18   parts: 2   nets: 25
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (1)
+  C03 (M623 open-collector bus drivers; M633 on a negative bus, DBC2 note 1) drive EXT DATA ADD 00-11 L from DBC2 DATA ADD 00-11 L; the shared C input of each pair is grounded. C10 (M002, drawn dashed) holds the terminating resistors on DBC2 DATA ADD 00-11 L (contacts D2-S2).
+
+SIGNALS COMING FROM OTHER SHEETS (0)
+
+SIGNALS GENERATED HERE (24)
+  DBC2 DATA ADD 00 L
+  DBC2 DATA ADD 01 L
+  DBC2 DATA ADD 02 L
+  DBC2 DATA ADD 03 L
+  DBC2 DATA ADD 04 L
+  DBC2 DATA ADD 05 L
+  DBC2 DATA ADD 06 L
+  DBC2 DATA ADD 07 L
+  DBC2 DATA ADD 08 L
+  DBC2 DATA ADD 09 L
+  DBC2 DATA ADD 10 L
+  DBC2 DATA ADD 11 L
+  EXT DATA ADD 00 L
+  EXT DATA ADD 01 L
+  EXT DATA ADD 02 L
+  EXT DATA ADD 03 L
+  EXT DATA ADD 04 L
+  EXT DATA ADD 05 L
+  EXT DATA ADD 06 L
+  EXT DATA ADD 07 L
+  EXT DATA ADD 08 L
+  EXT DATA ADD 09 L
+  EXT DATA ADD 10 L
+  EXT DATA ADD 11 L
+

@@ -1,0 +1,114 @@
+# check report for FPP12-A-AMSW rev -
+gates: 25   parts: 10   nets: 93
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 37: 'AMSW AREG MSB (1)L' -> 'AMSW AREG MSB (0)H'
+
+NOTES FROM TRANSCRIPTION (6)
+  Three M190s: E23 bits 08-11, E24 04-07, E25 00-03 (A3/B3 = lowest-numbered bit; F0-F3 = AMSW OUT (group+3 .. group) L). G/P = AMSW GEN/PROP 3, 4, 5 L. B chain: E25 B SER = AMSW B SIGN (0)H, B-LSB LSB5 -> E24 B SER, E24 B-LSB LSB4 -> E23 B SER, E23 B-LSB = AMSW BREG LSB3 H (to ALSW F26). A-MSB: E23 AMSW AREG MSB3 H, E24 MSB4 H, E25 "AMSW AREG MSB (0)H" (its inverse AMSW AREG MSB (1)L feeds E28 S2). O serial: E23 from ALSW OUT 12 L, E24 AMSW OUT 08 L, E25 AMSW OUT 04 L. E25 CN+4 = AMSW CARRY OUT H. Carry in EXT C3/C4/C5 H.
+  E23 A INV (P1) is printed "RG1 INV A L"; E24/E25 (and the ALSW elements) use RG1 INV A H. The FPP12 print has the same, so kept as printed (REVIEW item 19).
+  B clock "RG4 CLOCK B MSW H" (H22 J1 printed "RG4 CLOCK B MSW H", same net). H22 K1 (NAND of "~RG1 ENAB SHFT B H" = RG1 ENAB SHFT B L and RG4 CLOCK B-MSW H) clocks the B SIGN flop.
+  E27 B SIGN flop (M205, pins P1 S1 R1 T2 U2 V2, library gate U2): D S1 MMSW B00 L, set/reset P1 +3V D28V1 at the top and T2 AST2 B-0 (DIV) L at the bottom; the print marks V2 as the 1 side and U2 as the 0 side (dec-m has 1 = U2); wired by contact as printed. Both outputs drawn as stubs; U2 named AMSW B SIGN (0)H (the E25 B SER label), V2 AMSW B SIGN (1)H.
+  E27 CARRY OUT flop (gate M1): D K1 AMSW CARRY OUT H, clock J1 "~RG1 CLOCK 0 H" = RG1 CLOCK 0 L, L1 and H1 on +3V E07U1. Outputs M1/N1 drawn as stubs; named AMSW CARRY FF (1)H/(0)H until a user is found.
+  F27 T2 output labelled "AMSW OUT 00 BUF H (NEGATIVE)". Pull-ups: +3V H25V1 (drawn on this sheet, placed on ALSW where first used), +3V E07U1 (placed on STG2), +3V D28V1 (placed here). Title "ADDER - MSW"; no revision letter printed.
+
+SIGNALS COMING FROM OTHER SHEETS (44)
+  +3V E07U1 H
+  +3V H25V1 H
+  ALSW OUT 12 L
+  AST2 B-0 (DIV)L
+  EXT C3 H
+  EXT C4 H
+  EXT C5 H
+  MMSW A 00 L
+  MMSW A 01 L
+  MMSW A 02 L
+  MMSW A 03 L
+  MMSW A 04 L
+  MMSW A 05 L
+  MMSW A 06 L
+  MMSW A 07 L
+  MMSW A 08 L
+  MMSW A 09 L
+  MMSW A 10 L
+  MMSW A 11 L
+  MMSW B 00 L
+  MMSW B 01 L
+  MMSW B 02 L
+  MMSW B 03 L
+  MMSW B 04 L
+  MMSW B 05 L
+  MMSW B 06 L
+  MMSW B 07 L
+  MMSW B 08 L
+  MMSW B 09 L
+  MMSW B 10 L
+  MMSW B 11 L
+  RG1 CLOCK 0 H
+  RG1 CLOCK 0 L
+  RG1 ENAB SHFT 0 L
+  RG1 ENAB SHFT B L
+  RG1 INV A H
+  RG1 INV A L
+  RG4 CLOCK B MSW H
+  RG4 STROBE A MSW L
+  RG6 INH CARRY H
+  RG6 S0 H
+  RG6 S1 H
+  RG6 S2 H
+  RG6 S3 H
+
+SIGNALS GENERATED HERE (48)
+  +3V D28V1 H
+  AMSW AREG MSB (0)H
+  AMSW AREG MSB (1)H
+  AMSW AREG MSB3 H
+  AMSW AREG MSB4 H
+  AMSW B SIGN (0)H
+  AMSW B SIGN (1)H
+  AMSW BREG LSB3 H
+  AMSW BREG LSB4 H
+  AMSW BREG LSB5 H
+  AMSW CARRY FF (0)H
+  AMSW CARRY FF (1)H
+  AMSW CARRY OUT H
+  AMSW CARRY OUT L
+  AMSW GEN 3 L
+  AMSW GEN 4 L
+  AMSW GEN 5 L
+  AMSW OUT 00 BUF H
+  AMSW OUT 00 BUF L
+  AMSW OUT 00 H
+  AMSW OUT 00 L
+  AMSW OUT 01 BUF H
+  AMSW OUT 01 BUF L
+  AMSW OUT 01 H
+  AMSW OUT 01 L
+  AMSW OUT 02 H
+  AMSW OUT 02 L
+  AMSW OUT 03 H
+  AMSW OUT 03 L
+  AMSW OUT 04 H
+  AMSW OUT 04 L
+  AMSW OUT 05 H
+  AMSW OUT 05 L
+  AMSW OUT 06 H
+  AMSW OUT 06 L
+  AMSW OUT 07 H
+  AMSW OUT 07 L
+  AMSW OUT 08 H
+  AMSW OUT 08 L
+  AMSW OUT 09 H
+  AMSW OUT 09 L
+  AMSW OUT 10 H
+  AMSW OUT 10 L
+  AMSW OUT 11 H
+  AMSW OUT 11 L
+  AMSW PROP 3 L
+  AMSW PROP 4 L
+  AMSW PROP 5 L
+

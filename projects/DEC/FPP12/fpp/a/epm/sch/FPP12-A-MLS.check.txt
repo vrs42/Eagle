@@ -1,0 +1,88 @@
+# check report for FPP12-A-MLS rev -
+gates: 36   parts: 3   nets: 72
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (1)
+  "Printed note: in locations N19, N20 and M20, pins C1, M2 and N2 are grounded."
+
+SIGNALS COMING FROM OTHER SHEETS (36)
+  MLS1 B 24 L
+  MLS1 B 25 L
+  MLS1 B 26 L
+  MLS1 B 27 L
+  MLS1 B 28 L
+  MLS1 B 29 L
+  MLS1 B 30 L
+  MLS1 B 31 L
+  MLS1 B 32 L
+  MLS1 B 33 L
+  MLS1 B 34 L
+  MLS1 B 35 L
+  MLS2 B 36 L
+  MLS2 B 37 L
+  MLS2 B 38 L
+  MLS2 B 39 L
+  MLS2 B 40 L
+  MLS2 B 41 L
+  MLS2 B 42 L
+  MLS2 B 43 L
+  MLS2 B 44 L
+  MLS2 B 45 L
+  MLS2 B 46 L
+  MLS2 B 47 L
+  MLS3 B 48 L
+  MLS3 B 49 L
+  MLS3 B 50 L
+  MLS3 B 51 L
+  MLS3 B 52 L
+  MLS3 B 53 L
+  MLS3 B 54 L
+  MLS3 B 55 L
+  MLS3 B 56 L
+  MLS3 B 57 L
+  MLS3 B 58 L
+  MLS3 B 59 L
+
+SIGNALS GENERATED HERE (36)
+  MLS1 B 24 H
+  MLS1 B 25 H
+  MLS1 B 26 H
+  MLS1 B 27 H
+  MLS1 B 28 H
+  MLS1 B 29 H
+  MLS1 B 30 H
+  MLS1 B 31 H
+  MLS1 B 32 H
+  MLS1 B 33 H
+  MLS1 B 34 H
+  MLS1 B 35 H
+  MLS2 B 36 H
+  MLS2 B 37 H
+  MLS2 B 38 H
+  MLS2 B 39 H
+  MLS2 B 40 H
+  MLS2 B 41 H
+  MLS2 B 42 H
+  MLS2 B 43 H
+  MLS2 B 44 H
+  MLS2 B 45 H
+  MLS2 B 46 H
+  MLS2 B 47 H
+  MLS3 B 48 H
+  MLS3 B 49 H
+  MLS3 B 50 H
+  MLS3 B 51 H
+  MLS3 B 52 H
+  MLS3 B 53 H
+  MLS3 B 54 H
+  MLS3 B 55 H
+  MLS3 B 56 H
+  MLS3 B 57 H
+  MLS3 B 58 H
+  MLS3 B 59 H
+

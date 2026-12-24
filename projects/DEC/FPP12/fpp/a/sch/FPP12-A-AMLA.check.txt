@@ -1,0 +1,41 @@
+# check report for FPP12-A-AMLA rev -
+gates: 12   parts: 5   nets: 26
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (4)
+  Muxes (K23, M126 AND-OR-invert): each selects the base signal when "-TMSC EPM EN H" (= TMSC EPM EN L) is high and the extended (EPM) signal when TMSC EPM EN H is high. On an -AB TMSC EPM EN H is grounded by K05 N1 and TMSC EPM EN L (L11, an EPM slot) is open, so: AMLA MUXED EXT CARRY H = RG6 CARRY IN H, AMLA MUXED EXT GEN L = EXT CGEN L ("-EXT CGEN H"), AMLA MUXED EXT PROP L = EXT PROP L ("-EXT PROP H"), AMLA MUXED EXT 00 L = EXT OUT 00 L (cf. the FPP12 print at ALSW F24 V2). Outputs "-AMLA MUXED EXT GEN/PROP H" written as the L wires.
+  AMLA CARRY 1 H (K24), ALS1 GEN/PROP 8 H and ALS1 OUT 24 H (L22) come from EPM slots: open on an -AB. Printed note: K21 M?, K21 N?, K21 C1 and K23 L? are grounded (spare inputs; last characters illegible).
+  H27 M1 (from ID1 STF L) feeds the K09 STF ROUND flop (M202, EPM slot); named AMLA H27 M1 H. AMLA STF ROUND (0)H (K09 H1) is held by K05 H2 (terminator, drawn on ARS1), so D14 C1 / D16 L2 give AMLA GATED IR11 H = CAR7 FPIR 11 (1)H on an -AB. H27 L2 gives AMLA NRM LD B H from SPI3 NRM LD B L (to K12, EPM, and elsewhere).
+  The full sheet (K24/K25 M191 look-ahead, K09, K12, L04) is EPM; to be transcribed with the EPM set.
+
+SIGNALS COMING FROM OTHER SHEETS (14)
+  ALS1 GEN 8 H
+  ALS1 OUT 24 H
+  ALS1 PROP 8 H
+  AMLA CARRY 1 H
+  AMLA STF ROUND (0)H
+  CAR7 FPIR 11 (1)H
+  EXT CGEN L
+  EXT OUT 00 H
+  EXT PROP L
+  ID1 STF L
+  RG6 CARRY IN H
+  SPI3 NRM LD B L
+  TMSC EPM EN H
+  TMSC EPM EN L
+
+SIGNALS GENERATED HERE (8)
+  AMLA GATED IR11 H
+  AMLA H27 M1 H
+  AMLA MUXED EXT 00 H
+  AMLA MUXED EXT 00 L
+  AMLA MUXED EXT CARRY H
+  AMLA MUXED EXT GEN L
+  AMLA MUXED EXT PROP L
+  AMLA NRM LD B H
+

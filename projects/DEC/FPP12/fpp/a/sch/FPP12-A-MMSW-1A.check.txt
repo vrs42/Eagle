@@ -1,0 +1,67 @@
+# check report for FPP12-A-MMSW-1A rev -
+gates: 6   parts: 1   nets: 50
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  M178 (8-input multiplexer, E/F double slot; pads A.. = print E.., B.. = print F..). Select lines on gate G$1; print columns, left to right, are SEL7..SEL0.
+  SEL7 is printed "RG9 SIGN EXT AMSW H"; RG9 (D23 V2, an M627 like RG10's D23 P2 which is labelled H) labels it RG9 SIGN EXT AMSW L. Driver spelling used, see REVIEW. Data: MLSW A 12 H (from F28 B1, MLSW-2) on all six bits (sign extension).
+  SEL4 "RG7 E IR 9-11 H" = RG7 EIR 9-11 H (RG7 D25 V2; distinct from RG7 ENAB IR 9-11 H on MLSW). Its data are CAR7 FPIR 11/10/09 (1)H into bits 11/10/09, grounded into 08-06. "RG7 ENAB O TO A H" -> RG7 ENAB 0-A H.
+
+SIGNALS COMING FROM OTHER SHEETS (43)
+  ALSW OUT 12 H
+  AMSW OUT 06 H
+  AMSW OUT 07 H
+  AMSW OUT 08 H
+  AMSW OUT 09 H
+  AMSW OUT 10 H
+  AMSW OUT 11 H
+  CAR1 FPC 09 H
+  CAR1 FPC 10 H
+  CAR1 FPC 11 H
+  CAR1 FPC 12 H
+  CAR1 FPC 13 H
+  CAR1 FPC 14 H
+  CAR2 FAC 06 (1)H
+  CAR2 FAC 07 (1)H
+  CAR2 FAC 08 (1)H
+  CAR2 FAC 09 (1)H
+  CAR2 FAC 10 (1)H
+  CAR2 FAC 11 (1)H
+  CAR7 FPIR 09 (1)H
+  CAR7 FPIR 10 (1)H
+  CAR7 FPIR 11 (1)H
+  CI1 BMB 06 (1)H
+  CI1 BMB 07 (1)H
+  CI1 BMB 08 (1)H
+  CI1 BMB 09 (1)H
+  CI1 BMB 10 (1)H
+  CI1 BMB 11 (1)H
+  MLSW A 12 H
+  MQR1 06 H
+  MQR1 07 H
+  MQR1 08 H
+  MQR1 09 H
+  MQR1 10 H
+  MQR1 11 H
+  RG10 FPC TO A-MSW H
+  RG7 EIR 9-11 H
+  RG7 ENAB 0-A H
+  RG7 ENABLE MB TO AMSW H
+  RG8 ENABLE DIV SHFT H
+  RG8 ENABLE MQ TO A H
+  RG9 ENABLE FAC TO A H
+  RG9 SIGN EXT AMSW L
+
+SIGNALS GENERATED HERE (6)
+  MMSW A 06 L
+  MMSW A 07 L
+  MMSW A 08 L
+  MMSW A 09 L
+  MMSW A 10 L
+  MMSW A 11 L
+

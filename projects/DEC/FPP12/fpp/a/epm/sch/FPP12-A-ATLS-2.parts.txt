@@ -1,0 +1,10 @@
+# parts list for FPP12-A-ATLS-2
+# slot module  gates used  |  spare gates
+K10  M126   D1                             | F1 L2 J2 U1 S1
+K11  M139   J2                             | P2 V2
+L11  M611   F2                             | B1 E1 H1 K1 M1 S1 J2 L2 T2 P1 R2 U1 V2
+M16  M117   L1                             | E1 S1 J2 P2 V2
+M18  M139   P2                             | J2 V2
+N12  M139   J2 P2 V2 U1                    | 
+N19  M611   T2 V2                          | B1 E1 H1 K1 M1 S1 F2 J2 L2 P1 R2 U1
+N20  M611   T2 V2                          | B1 E1 H1 K1 M1 S1 F2 J2 L2 P1 R2 U1

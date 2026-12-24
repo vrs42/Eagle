@@ -1,0 +1,65 @@
+# check report for FPP12-A-CI2-2 rev -
+gates: 36   parts: 3   nets: 44
+
+ERRORS (0)
+
+WARNINGS (1)
+  net '+8V': name does not end in H or L
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (5)
+  A05 is a W130/W131 cable (maintenance connector); placed as dec-m's provisional M905 (one passive gate per contact, same contacts), value W130. The printed bus names in parentheses (TRAPS, BSR3, TST1, ISR0, ... T) are kept in this note only: B1 +8V, C1 TRAPS, H1 BSR3, N1 TST1, S1 ISR0, V1 TST2, D2 BSR14, E2 BSR1, H2 BSR12, J2 BSR8, K2 R/W, L2 BSR7, M2 ISR1, N2 BSR15, P2 ISR2, R2 BSR0, T2 MSYN, U2 SSYN, F2 ISR3, E1 ISR7, R1 ISR15, K1 ISR14, S2 ISR12, M1 ISR8, P1 N, L1 Z, F1 V, D1 C, J1 T.
+  The connector labels "CNR EXECUTE/EXIT/FETCH/PROCESS/DEPOSIT/INITIATE FLOP (1)H" are the CNR flop outputs, which CNR draws as unlabelled stubs; written CNR EXECUTE (1)H etc. to match FTH1-3's CNR FETCH (1)H (fpp/a/NAMES.txt). "STG CT 0..3 H" written STG CT0..3 H as on STG.
+  K08 (M205) OLSW1/2/3 EN flops: D from CI1 BAC 03/04/05 (1)H, clocked by CI2 LD SC/RD OLSWS L; the direct set and clear lines are drawn dashed and faint and are taken to the +3V K08V1 pull-up (as the visible P1). Outputs: 1 = U2/E1/M1, 0 = V2/F1/N1 (drawn upwards).
+  L15 P2 and T2 are joined to the CI2 READ OLSWS H line (P1).
+  Sheet 2 of 2. No revision letter printed.
+
+SIGNALS COMING FROM OTHER SHEETS (5)
+  CI1 BAC 03 (1)H
+  CI1 BAC 04 (1)H
+  CI1 BAC 05 (1)H
+  CI2 LD SC/RD OLSWS L
+  CI2 READ OLSWS H
+
+SIGNALS GENERATED HERE (39)
+  +3V K08V1 H
+  +8V
+  CAR7 FPIR 00 (1)H
+  CAR7 FPIR 01 (1)H
+  CAR7 FPIR 02 (1)H
+  CAR7 FPIR 03 (1)H
+  CAR7 FPIR 04 (1)H
+  CAR7 FPIR 05 (1)H
+  CAR7 FPIR 06 (1)H
+  CAR7 FPIR 07 (1)H
+  CAR7 FPIR 08 (1)H
+  CAR7 FPIR 09 (1)H
+  CAR7 FPIR 10 (1)H
+  CAR7 FPIR 11 (1)H
+  CAR8 SR0 (1)H
+  CI2 OLSW1 EN (0)H
+  CI2 OLSW1 EN (1)H
+  CI2 OLSW2 EN (0)H
+  CI2 OLSW2 EN (1)H
+  CI2 OLSW3 EN (0)H
+  CI2 OLSW3 EN (1)H
+  CI2 READ OLSW1 L
+  CI2 READ OLSW2 L
+  CI2 READ OLSW3 L
+  CI3 INT REQ (1)H
+  CNR DEPOSIT (1)H
+  CNR EXECUTE (1)H
+  CNR EXIT (1)H
+  CNR FETCH (1)H
+  CNR INITIATE (1)H
+  CNR PROCESS (1)H
+  DBC1 REQ BRK CYCLE (1)H
+  DBC2 DATA ADD 00 L
+  DBC2 DATA ADD 01 H
+  DBC2 DATA ADD 02 H
+  STG CT0 H
+  STG CT1 H
+  STG CT2 H
+  STG CT3 H
+

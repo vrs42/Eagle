@@ -1,0 +1,40 @@
+# check report for FPP12-A-DBC3-2 rev A
+gates: 18   parts: 2   nets: 25
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (1)
+  C04 (M623 open-collector bus drivers; M633 on a negative bus, DBC3 note 1) drive EXT DATA 00-11 L from DBC3 DATA 00-11 L; the shared C input of each pair is grounded. C11 (M002, drawn dashed) terminates DBC3 DATA 00-11 L. EXT DATA 02 and 07-11 L are also driven by F05 (DBC3-1C).
+
+SIGNALS COMING FROM OTHER SHEETS (0)
+
+SIGNALS GENERATED HERE (24)
+  DBC3 DATA 00 L
+  DBC3 DATA 01 L
+  DBC3 DATA 02 L
+  DBC3 DATA 03 L
+  DBC3 DATA 04 L
+  DBC3 DATA 05 L
+  DBC3 DATA 06 L
+  DBC3 DATA 07 L
+  DBC3 DATA 08 L
+  DBC3 DATA 09 L
+  DBC3 DATA 10 L
+  DBC3 DATA 11 L
+  EXT DATA 00 L
+  EXT DATA 01 L
+  EXT DATA 02 L
+  EXT DATA 03 L
+  EXT DATA 04 L
+  EXT DATA 05 L
+  EXT DATA 06 L
+  EXT DATA 07 L
+  EXT DATA 08 L
+  EXT DATA 09 L
+  EXT DATA 10 L
+  EXT DATA 11 L
+

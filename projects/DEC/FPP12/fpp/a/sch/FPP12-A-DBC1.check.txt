@@ -1,0 +1,46 @@
+# check report for FPP12-A-DBC1 rev B
+gates: 26   parts: 9   nets: 30
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 24: 'CI1 ADD ACC (1)L' -> 'CI1 ADD ACC (0)H'
+
+NOTES FROM TRANSCRIPTION (5)
+  M904 cable in A04 (printed note: used in lieu of a data break multiplexer (DM04) in systems with an FPP and AIP; goes to slot D32 in the AIP). Drawn as an M916 with value M904 in a box, as for K05. Grounded contacts: A1 C1 F1 K1 N1 R1 T1. The FPP12-AB may not have this cable fitted.
+  F02 B1 is tied to +3V E13V1; the line also runs to a struck-through label "SEGA BFPP BRK GNTD H" (deleted by rev B). The cable carries SEGA BFPP BRK GNTD H on D1 with no other connection on this sheet. "EXT FPP SYRST L" at F03 S1 (struck/underlined) and "EXT FPP SVRST L" at the cable: written EXT FPP SVRST L.
+  E27 J2 (M205 REQ BRK CYCLE) and D30 S1 (M216 DONE) are drawn backwards on the print: the contact the print marks "1" is K2 (E27) and U1 (D30). Wired by contact with the print's names: K2 = DBC1 REQ BRK CYCLE (1)H, J2 = (0)H; U1 = DBC1 DONE (1)H, S1 = (0)H. D30 K2 (+3V C30V1) is the shared clear drawn with D30 P2 on CI3.
+  Rev B (FPP12A-00011/00002) changes are drawn as shown. Pull-ups: +3V D28V1 (drawn on AMSW), +3V C30V1 (drawn on STG2). "DBC1 ENAB ADD I H" read as DBC1 ENAB ADD1 H; "DBC1 ENAB INC ME H" read as DBC1 ENAB INC MB H.
+  D04 F1: the output is printed "E1" (E1 is also an input); the M133 gate with inputs D1/E1 outputs on F1.
+
+SIGNALS COMING FROM OTHER SHEETS (11)
+  +3V D28V1 H
+  CAR8 SR0 (1)H
+  CI1 ADD ACC (0)H
+  CI1 BREAK (0)H
+  CI1 BREAK (1)H
+  CI2 MAINT READ L
+  CI3 7-4 RSET H
+  DBC2 BRK REQ H
+  SEGA BFPP BRK GNTD H
+  STG 10 MHZ CLOCK H
+  STG PULSE 4 H
+
+SIGNALS GENERATED HERE (14)
+  +3V D04U1 H
+  +3V E13V1 H
+  DBC1 DONE (0)H
+  DBC1 DONE (1)H
+  DBC1 ENAB ADD1 H
+  DBC1 ENAB DATA H
+  DBC1 ENAB DATA L
+  DBC1 ENAB INC MB H
+  DBC1 REQ BRK CYCLE (0)H
+  DBC1 REQ BRK CYCLE (1)H
+  DBC1 REQUEST BREAK L
+  DBC1 SET BRK REQ FLOP L
+  EXT FPP DONE L
+  EXT FPP SVRST L
+

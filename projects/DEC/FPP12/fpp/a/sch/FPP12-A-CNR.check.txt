@@ -1,0 +1,85 @@
+# check report for FPP12-A-CNR rev -
+gates: 35   parts: 12   nets: 77
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 32: 'AST2 INTERRUPT (1)L' -> 'AST2 INTERRUPT (0)H'
+
+NOTES FROM TRANSCRIPTION (9)
+  Unnamed wires given names: C23 V2 (the OR of the go-to-fetch requests, which also drives C18 U2 -> CNR SET 0 L and B09 D1/E2) is called CNR GO TO FETCH H. The flop outputs drawn as stubs are named CNR DEPOSIT (1)H/(0)H, CNR FETCH (1)H (FTH1-3 use it), CNR EXECUTE (1)H, CNR EXIT (1)H/(0)H, CNR INITIATE (1)H.
+  B06 (M216) flops: DEPOSIT (D STG1 DEP H), FETCH (D from B09 F1 via B07 R1/S1), EXECUTE (D from B09 C1: FTH1 GO TO EXECUTE or FTH3 ENAB B), EXIT (D from CNR ENAB SET EXIT L via B07 V1/U1), PROCESS (D from SPI1 ENABLE PROCESS L via B07 N1/P1); all clocked by CNR CLOCK H, direct sets on +3V B09U1, clears A1 (first set) and K2 (second set) on CNR RESET STATES L. F19 (M205) INITIATE flop: D grounded, clock CNR CLOCK H, set CI3 RESET STG L, clear CI3 7-4 RSET L.
+  CNR CLOCK H = STG PULSE 4 H AND CNR ENABLE H (B09 K1 through B07 P2/R2).
+  J23 N1 is printed "AST1 INTERRUPT L" on a separate input line; R1 printed "SPI3 TR PINS L" is taken as SPI3 TRP INS L (as on STG). C12 S2 printed "ARS2 LD FAC LSW L".
+  C12 and J23 are M137s (same contacts as M117).
+  No revision letter is printed in the title block.
+  The five B07 buffered outputs are printed CNR FETCH (0)L, CNR EXECUTE (0)L, CNR INITIATE (0)L, CNR PROCESS (1)L, CNR PROCESS (0)L. They are separate wires from the flop outputs (the (1)L = (0)H naming rule would merge them with the flops' own outputs), so they are written "CNR FETCH (0) BUF L" etc.; other sheets' uses of the printed names are mapped to these (fpp/a/NAMES.txt).
+  "ARS1 FB-TBL L" written ARS1 FB TO TBL L (the ARS1 driver spelling).
+  "ARS2 ZD FAC LSW L" (as read) written ARS2 LD FAC LSW L, the ARS2 B14 N2 output ("... and set fetch").
+
+SIGNALS COMING FROM OTHER SHEETS (35)
+  ARS1 0-MEM DONE L
+  ARS1 FB TO TBL L
+  ARS1 ZRO FAC L
+  ARS2 LD FAC LSW L
+  AST1 DETECT DIV BY 0 L
+  AST1 INTERRUPT L
+  AST2 INTERRUPT (0)H
+  CI3 7-4 RSET L
+  CI3 CPU EXIT (0)H
+  CI3 CPU EXIT (1)H
+  CI3 RESET STG L
+  DEP1 FIXED PT FRAC FLOW L
+  DEP2 GO TO FETCH L
+  DEP3 GO TO FETCH L
+  DEP3 INTERRUPT L
+  FTH1 GO TO EXECUTE L
+  FTH3 ENAB B L
+  SPI1 ENBL PROCESS L
+  SPI1 JXN SET FETCH L
+  SPI1 NO JMP L
+  SPI1 SUB CALL 4 L
+  SPI1 TRANSFER L
+  SPI2 ALN DONE L
+  SPI2 FAC TO X L
+  SPI3 ADX STR L
+  SPI3 ENABLE FETCH L
+  SPI3 LDX STR L
+  SPI3 MUP XCT L
+  SPI3 PSK ADV L
+  SPI3 TRP INS L
+  SPI3 XCT EXT L
+  SPI3 XCT MUX L
+  SPI3 XCT3 STR L
+  STG PULSE 4 H
+  STG1 DEP H
+
+SIGNALS GENERATED HERE (25)
+  +3V B09U1 H
+  +3V D28U1 H
+  CNR CLOCK H
+  CNR DEPOSIT (0)H
+  CNR DEPOSIT (1)H
+  CNR ENAB SET EXIT L
+  CNR ENABLE H
+  CNR EXECUTE (0) BUF L
+  CNR EXECUTE (0)H
+  CNR EXECUTE (1)H
+  CNR EXIT (0)H
+  CNR EXIT (1)H
+  CNR FETCH (0) BUF L
+  CNR FETCH (0)H
+  CNR FETCH (1)H
+  CNR GO TO FETCH H
+  CNR INITIATE (0) BUF L
+  CNR INITIATE (0)H
+  CNR INITIATE (1)H
+  CNR PROCESS (0) BUF L
+  CNR PROCESS (0)H
+  CNR PROCESS (1) BUF L
+  CNR PROCESS (1)H
+  CNR RESET STATES L
+  CNR SET 0 L
+

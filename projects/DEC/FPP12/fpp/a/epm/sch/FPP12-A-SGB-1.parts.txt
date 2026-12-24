@@ -1,0 +1,9 @@
+# parts list for FPP12-A-SGB-1
+# slot module  gates used  |  spare gates
+D16  M611   V2                             | B1 E1 H1 K1 M1 S1 F2 J2 L2 T2 P1 R2 U1
+D24  M611   B1 E1 H1 F2 K1 J2 M1 L2 V2     | S1 T2 P1 R2 U1
+H04  M611   B1 E1 J2 M1 L2 P1 H1 F2 K1     | S1 T2 R2 U1 V2
+K06  M611   U1 T2 V2                       | B1 E1 H1 K1 M1 S1 F2 J2 L2 P1 R2
+K18  M611   F2 K1 J2 M1 L2 P1 S1           | B1 E1 H1 T2 R2 U1 V2
+K22  M611   B1 E1 P1 F2 K1 J2 R2 U1 H1     | M1 S1 L2 T2 V2
+L11  M611   P1                             | B1 E1 H1 K1 M1 S1 F2 J2 L2 T2 R2 U1 V2

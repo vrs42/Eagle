@@ -1,0 +1,70 @@
+# check report for FPP12-A-IOC-1 rev -
+gates: 132   parts: 6   nets: 66
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  "A01-A03 / B01-B03: the PDP-12 I/O bus cable in and out (positive bus). The lines drawn unlabelled (U1, V1, A2, B2, and B03 T2) are carried straight through each pair; named here A0n_<pin>."
+  "Print spellings: EXT AC 00 BUS L written EXT AC BUS 00 L (CI2/CI3 driver spelling). EXT ENAB INT PAUSE H marked on the print (handwritten) as the CAR8 page."
+
+SIGNALS COMING FROM OTHER SHEETS (53)
+  EXT AC BUS 00 L
+  EXT AC BUS 01 L
+  EXT AC BUS 02 L
+  EXT AC BUS 03 L
+  EXT AC BUS 04 L
+  EXT AC BUS 05 L
+  EXT AC BUS 06 L
+  EXT AC BUS 07 L
+  EXT AC BUS 08 L
+  EXT AC BUS 09 L
+  EXT AC BUS 10 L
+  EXT AC BUS 11 L
+  EXT AC CLEAR CONT BUS L
+  EXT B RUN (0)H
+  EXT ENAB INT PAUSE H
+  EXT INT RQST BUS L
+  EXT SKIP BUS L
+  IOO BA INITIALIZE H
+  IOO BAC 00 (1)H
+  IOO BAC 01 (1)H
+  IOO BAC 02 (1)H
+  IOO BAC 03 (1)H
+  IOO BAC 04 (1)H
+  IOO BAC 05 (1)H
+  IOO BAC 06 (1)H
+  IOO BAC 07 (1)H
+  IOO BAC 08 (1)H
+  IOO BAC 09 (1)H
+  IOO BAC 10 (1)H
+  IOO BAC 11 (1)H
+  IOO BIOP 1 H
+  IOO BIOP 2 H
+  IOO BIOP 4 H
+  IOO BMB 00 (1)H
+  IOO BMB 01 (1)H
+  IOO BMB 02 (1)H
+  IOO BMB 03 (0)H
+  IOO BMB 03 (1)H
+  IOO BMB 04 (0)H
+  IOO BMB 04 (1)H
+  IOO BMB 05 (0)H
+  IOO BMB 05 (1)H
+  IOO BMB 06 (0)H
+  IOO BMB 06 (1)H
+  IOO BMB 07 (0)H
+  IOO BMB 07 (1)H
+  IOO BMB 08 (0)H
+  IOO BMB 08 (1)H
+  IOO BMB 09 (1)H
+  IOO BMB 10 (1)H
+  IOO BMB 11 (1)H
+  IOO BTS 2 (1)H
+  IOO BTS 5 (1)H
+
+SIGNALS GENERATED HERE (0)
+

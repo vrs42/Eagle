@@ -1,0 +1,6 @@
+# parts list for FPP12-A-ALS1
+# slot module  gates used  |  spare gates
+L21  M611   B1 E1 H1 F2 K1 J2 M1 L2 P1 S1 R2 U1 | T2 V2
+L22  M190   U2                             | 
+L23  M190   U2                             | 
+L24  M190   U2                             | 

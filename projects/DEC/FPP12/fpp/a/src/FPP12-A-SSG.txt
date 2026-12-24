@@ -1,0 +1,24 @@
+# -AB extract of D-BS-FPP12-A-SSG  "SPECIAL STATE GATING (EXTENDED MODE)"
+# Source: FPP12A_schem_Sep73, PDF page 97. Only the gates in slots fitted on an FPP12-A without EPM:
+# K14 (M133), K20 (M135), L15 (M133) and base-row B15 (M135) and B30 (M133). "-X H" is the X L wire.
+
+SHEET FPP12-A-SSG - "SPECIAL STATE GATING (EXTENDED MODE) - FITTED SLOTS"
+SCALE 1.0
+
+PART K14 M133
+PART K20 M135
+PART L15 M133
+PART B15 M135
+PART B30 M133
+
+GATE L15 N1 @1500,500 L1="SGB FETCH H" M1="SSG ENABLE 0 H" N1="SSG FETCH START TMG L"
+GATE K14 S2 @1500,950 P2="SGB ST14 H" R2="SGB MINI STATE 2 H" S2="SSG DEP CLR EPM EN L"
+GATE K20 J1 @1500,1450 E1="SGB ENBL 0 TO MEM H" F1="SGB MINI STATE 4 H" H1="SGB ST1 H" J1="SSG EXIT TRAPPED L"
+GATE K20 N1 @1500,2000 K1="SGB ENAB SET EXIT H" L1="CAR8 CR7 (0)H" M1="ARS1 SET IGNR TRAP L" N1="SSG EXIT SET SPECIAL L"
+GATE B15 V1 @3000,500 T2="SPI2 ALN ON X H" U2="SPI2 LD SHFT CNTR H" V2="ID1 ATX H" V1="SSG ALN SET EPM EN 1 L"
+GATE B30 C1 @3000,1000 A1="SPI2 XCT2 SHFT H" B1="STG MINI STATE 4 BUF H" C1="SSG ALN CLR EPM EN L"
+
+NOTE Some inputs are live on an -AB (SGB MINI STATE 4 H, SGB ST1 H, SGB ENBL 0 TO MEM H, SGB ENAB SET EXIT H from fitted SGB buffers; CAR8 CR7 (0)H, ARS1 SET IGNR TRAP L), but SGB FETCH H (K22), SGB MINI STATE 2 H (K06), SGB ST14 L (printed "SGB ST 14 L"; no driver: the SGB sheet makes only SGB ST14 H, see REVIEW) and the SSG ENABLE signals (L06/L07) are EPM. The loads (TMSC L05 via K05 A1, TMSC K19, SGB M18, L12) are EPM.
+NOTE K20 J1: third input printed H1 over an erasure ("SGB ST1 H"). B15 V1 and B30 C1 (ALIGN) are base-row gates that feed TMSC K19 (EPM); the SPI2 inputs are from SPI sheets not yet transcribed. B30 is printed "B3 0" (B30).
+NOTE The rest of the sheet is EPM; to be transcribed with the EPM set. Printed note: in L07, pins C1, M2 and N2 are grounded.
+NOTE "K14 P2 printed SGB ST 14 L; owner continuity 2026-12-22: goes to SGB D16 V2, so SGB ST14 H."

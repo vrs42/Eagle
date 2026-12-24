@@ -1,0 +1,155 @@
+# check report for FPP12-A-STG rev -
+gates: 58   parts: 18   nets: 136
+
+ERRORS (0)
+
+WARNINGS (5)
+  E09 M245 gate M1: input R1 unconnected (NC on print)
+  E09 M245 gate M1: input S1 unconnected (NC on print)
+  E09 M245 gate M1: input V1 unconnected (NC on print)
+  E09 M245 gate M1: input V2 unconnected (NC on print)
+  E09 M245 gate M1: input U1 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (5)
+  line 31: 'CI3 RESET (1)L' -> 'CI3 RESET (0)H'
+  line 31: 'AST2 INTERRUPT (1)L' -> 'AST2 INTERRUPT (0)H'
+  line 40: 'STG D (0)L' -> 'STG D (1)H'
+  line 41: 'DBC1 DONE (1)L' -> 'DBC1 DONE (0)H'
+  line 48: 'STG STEP (0)L' -> 'STG STEP (1)H'
+
+NOTES FROM TRANSCRIPTION (15)
+  The upper-left C22 P2 inputs are faint on the FPP12A print and were read from the FPP12 set's STG rev B (same drawing): H1 SPI3 XCT EXT L, J1 DEP3 INTERRUPT L, K1 "ARS1 0-TBL L" (uncertain: printed "AK..-TBL L" / "ARS1 0-TBL L"), K2 SPI3 TRP INS L, L2 SPI1 NO JXN TRF L, M2 AST1 INTERRUPT L. Its eighth input (F1) has no line or label on either print: left NC.
+  "~X" inputs written as the complement wire: E13 P2 "~STG STATE CHANGE L" = STG STATE CHANGE H; B17 R1 "~TMSC EPM TMG ON H" = TMSC EPM TMG ON L; C26 M2 "~TMSC EPM TMG ON L" = TMSC EPM TMG ON H.
+  C26 enables: L2 G1 is fed by C24 D2 (STG D (1)H); the "~TMSC EPM TMG ON L" line comes down to the corner where M2 G2 is drawn, and is taken as M2 only (the FPP12 print, which has no EPM, ties M2 to L2). Check on the FPP12A EPM sheets/hardware.
+  The two counters at C25 are printed "M238" (one M238, both halves): P2 half loads STG1 A-D BIT H on C21 F2 (CLR grounded, UP/DN tied to +3V C21U1); F2 half loads that from P2 half on STG LOAD STATE L, clears on STG 0 STATES H, counts up on STG INDEX L; CO/BO outputs (N1 P1 E1 F1) are drawn as stubs only.
+  Counter to decoder: QD F2 -> K1 and STG CT0 H; QC H2 -> J1, STG CT1 H; QB L1 -> H1, STG CT2 H; QA L2 -> F1, STG CT3 H (DEC bit 0 is the MSB). The print labels the decoder inputs K1 "2^0 A" .. F1 "2^4 D", reversed from the M155 weights; the wires are as drawn.
+  The state counter outputs are printed "STG CT 1 H" etc. and the states "STG ST 0 H" etc.; written without the space (STG CT1 H, STG ST0 H) to match FTH1-3 ("STG ST0 H").
+  C24 (M204, the D flop): K inputs U2 V1 tied to +3V C20U1 and S1 STG MINI STATE 4 BUF H; clock P2 STG 10 MHZ CLOCK L; J inputs P1 R1 A1 (printed as a bracket, the letters read F1/E1 on the scan) from the C21 S2/V2 step latch; PRE M2 "STG STEP (0)L"; common clear B1 +3V C20U1. "1" D2 = STG D (1)H (disables the decoder), "0" N2 drawn as a stub, named STG D (0)H.
+  D20 H2 is printed "STG ZERO H", taken as STG ZERO (1)H (the C20 K2 output). The pull-up note at lower left reads "M135 C21 U1 +3VC21U1" though C21 is an M133 (its U1 is a pull-up).
+  E09 (M245, second register; the slot reads "E07"/"E09" on the scan, and E07 is an M133 on the slot chart, while MQR1 uses register 1 of the E09 M245): LOAD N2 grounded, parallel inputs R1 S1 V1 V2 drawn without signals, RD U1 drawn without signal (left NC), SHIFT P1 +3V E12U1; D-out-not N1 is a stub. The +3V E12U1 pull-up is on another sheet (none drawn here).
+  C29 is drawn with input label read "J2"; the M611 inverter driving V2 has input U2.
+  Sheet 1 of 2. No revision letter is printed in the title block.
+  "STG1 STROBE STATE H" (C21 E2, C20 M2) written STG1 STROBE ST H, the driver spelling on STG1.
+  "ARS2 NOT FAC L" written ARS1 NOT FAC L (driven on ARS1, B12 H2; "start timing and go to state 3").
+  K05 (M906 EPM DISABLE MODULE, -AB only; box with an M916 of value M906): C1 grounds TMSC EPM TMG ON H (TMSC L05 K2, an EPM module). Shown on the EPM sheet TMSC; placed here, where it is used (C26 M2). TMSC EPM TMG ON L (K21 V2) has no K05 pin and is open on an -AB.
+  "C22 P2 inputs corrected by the owner (2026-12-20): F1-L2 carry the six signals, M2 and N2 tied to the C22 U1 pull-up."
+
+SIGNALS COMING FROM OTHER SHEETS (54)
+  +3V E12U1 H
+  ARS1 0-TBL L
+  ARS1 NOT FAC L
+  ARS1 NOT OP ADDRS L
+  ARS1 NOT P0 ADDRS L
+  ARS1 NOT X0 ADDRS L
+  ARS1 ZRO FAC L
+  ARS2 NOT P0 L
+  AST1 DETECT DIV BY 0 L
+  AST1 INTERRUPT L
+  AST2 INTERRUPT (0)H
+  AST2 START CHG (MUL+DIV)L
+  CI2 MAINT STEP L
+  CI3 7-4 RSET L
+  CI3 RESET (0)H
+  CNR SET 0 L
+  DBC1 DONE (0)H
+  DEP1 ADVANCE L
+  DEP1 FIXED PT FRAC FLOW L
+  DEP1 NORMALIZE DONE L
+  DEP3 ADV NO DEP L
+  DEP3 INTERRUPT L
+  FTH1 ENAB L
+  FTH1 GO TO EXECUTE L
+  FTH1 ST2 L
+  FTH2 ADV L
+  FTH3 ADV L
+  FTH3 ENAB B L
+  SPI1 ADV L
+  SPI1 NO JXN TRF L
+  SPI2 TM ADV L
+  SPI3 TRP INS L
+  SPI3 XCT EXT L
+  STG 0 STATES H
+  STG 10 MHZ CLK DLYD H
+  STG 10 MHZ CLOCK H
+  STG 10 MHZ CLOCK L
+  STG INDEX L
+  STG LOAD STATE L
+  STG MINI STATE 1 BUF A H
+  STG MINI STATE 2 BUF A H
+  STG MINI STATE 3 BUF H
+  STG MINI STATE 4 BUF H
+  STG STATE CHANGE H
+  STG STEP (1)H
+  STG1 A BIT H
+  STG1 ADVANCE L
+  STG1 B BIT H
+  STG1 C BIT H
+  STG1 D BIT H
+  STG1 STROBE ST H
+  TMSC EPM START TMG L
+  TMSC EPM TMG ON H
+  TMSC EPM TMG ON L
+
+SIGNALS GENERATED HERE (61)
+  +3V C20U1 H
+  +3V C21U1 H
+  +3V C22U1 H
+  STG CT0 H
+  STG CT1 H
+  STG CT2 H
+  STG CT3 H
+  STG D (0)H
+  STG D (1)H
+  STG FLOP B (1)H
+  STG INCREMENT (0)H
+  STG INCREMENT (1)H
+  STG MINI STATE 1 L
+  STG MINI STATE 2 L
+  STG MINI STATE 3 L
+  STG MINI STATE 4 L
+  STG PULSE 1 H
+  STG PULSE 1 L
+  STG PULSE 2 H
+  STG PULSE 2 L
+  STG PULSE 3 H
+  STG PULSE 3 L
+  STG PULSE 4 H
+  STG PULSE 4 L
+  STG RSET CHANGE L
+  STG ST0 H
+  STG ST0 L
+  STG ST1 H
+  STG ST1 L
+  STG ST10 H
+  STG ST10 L
+  STG ST11 H
+  STG ST11 L
+  STG ST12 H
+  STG ST12 L
+  STG ST13 H
+  STG ST13 L
+  STG ST14 H
+  STG ST14 L
+  STG ST15 H
+  STG ST15 L
+  STG ST2 H
+  STG ST2 L
+  STG ST3 H
+  STG ST3 L
+  STG ST4 H
+  STG ST4 L
+  STG ST5 H
+  STG ST5 L
+  STG ST6 H
+  STG ST6 L
+  STG ST7 H
+  STG ST7 L
+  STG ST8 H
+  STG ST8 L
+  STG ST9 H
+  STG ST9 L
+  STG STROBE (0)H
+  STG STROBE (1)H
+  STG ZERO (0)H
+  STG ZERO (1)H
+

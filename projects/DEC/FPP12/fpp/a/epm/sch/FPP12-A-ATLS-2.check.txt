@@ -1,0 +1,60 @@
+# check report for FPP12-A-ATLS-2 rev -
+gates: 13   parts: 8   nets: 54
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  "EAC1/EAC2 FAC 24-59 (0)H zero detect: N12 J2/P2/V2, M18 P2 and K11 J2 (FAC 55-59 plus CAR3 FAC 23 (0)H, written CAR2 FAC 23 (0)H as elsewhere; F2/H2 on +3V K11U1) through N19/N20/L11 inverters into M16 L1, then the K10 D1 mux (EPM: M16 L1; base: CAR2 FAC 23 (1)H)."
+  "The -AB name ATLS M18 L1 L for the K10 H1 input is now the local net from M16 L1 (the -AB extract read the slot as M18). Pull-up +3V N12U1 (used on EAC1) drawn here."
+
+SIGNALS COMING FROM OTHER SHEETS (41)
+  +3V K11U1 H
+  CAR2 FAC 23 (0)H
+  CAR2 FAC 23 (1)H
+  EAC1 FAC 24 (0)H
+  EAC1 FAC 25 (0)H
+  EAC1 FAC 26 (0)H
+  EAC1 FAC 27 (0)H
+  EAC1 FAC 28 (0)H
+  EAC1 FAC 29 (0)H
+  EAC1 FAC 30 (0)H
+  EAC1 FAC 31 (0)H
+  EAC1 FAC 32 (0)H
+  EAC1 FAC 33 (0)H
+  EAC1 FAC 34 (0)H
+  EAC1 FAC 35 (0)H
+  EAC1 FAC 36 (0)H
+  EAC1 FAC 37 (0)H
+  EAC1 FAC 38 (0)H
+  EAC1 FAC 39 (0)H
+  EAC1 FAC 40 (0)H
+  EAC1 FAC 41 (0)H
+  EAC2 FAC 42 (0)H
+  EAC2 FAC 43 (0)H
+  EAC2 FAC 44 (0)H
+  EAC2 FAC 45 (0)H
+  EAC2 FAC 46 (0)H
+  EAC2 FAC 47 (0)H
+  EAC2 FAC 48 (0)H
+  EAC2 FAC 49 (0)H
+  EAC2 FAC 50 (0)H
+  EAC2 FAC 51 (0)H
+  EAC2 FAC 52 (0)H
+  EAC2 FAC 53 (0)H
+  EAC2 FAC 54 (0)H
+  EAC2 FAC 55 (0)H
+  EAC2 FAC 56 (0)H
+  EAC2 FAC 57 (0)H
+  EAC2 FAC 58 (0)H
+  EAC2 FAC 59 (0)H
+  TMSC EPM EN H
+  TMSC EPM EN L
+
+SIGNALS GENERATED HERE (2)
+  +3V N12U1 H
+  ATLS FAC LSWS EQ 0 H
+

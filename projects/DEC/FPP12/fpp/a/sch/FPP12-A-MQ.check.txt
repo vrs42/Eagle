@@ -1,0 +1,26 @@
+# check report for FPP12-A-MQ rev -
+gates: 6   parts: 1   nets: 9
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  MQ (p.76): K21 L2 and P1 make MQ ZERO MQ L and MQ LD MQLSWS H for the M245 shift registers M08-N11 (MQ 24-59), which are EPM. MQG (p.77): K21 makes MQG DIVIDE SHFT 1/2 H for the M172 gating M11-M14 (EPM). On an -AB these K21 outputs have no load.
+  The rest of both sheets is EPM; to be transcribed with the EPM set.
+
+SIGNALS COMING FROM OTHER SHEETS (3)
+  AST2 ENAB MSB SHFT H
+  RG4 LD MQ MSW L
+  SGB FTH1 ENABLE H
+
+SIGNALS GENERATED HERE (6)
+  MQ LD MQLSWS H
+  MQ ZERO MQ L
+  MQG DIVIDE SHFT 1 H
+  MQG DIVIDE SHFT 1 L
+  MQG DIVIDE SHFT 2 H
+  MQG DIVIDE SHFT 2 L
+

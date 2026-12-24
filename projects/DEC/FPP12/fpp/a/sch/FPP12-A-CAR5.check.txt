@@ -1,0 +1,86 @@
+# check report for FPP12-A-CAR5 rev A
+gates: 20   parts: 6   nets: 55
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (12)
+  line 17: 'CI1 BMB 00 (1)L' -> 'CI1 BMB 00 (0)H'
+  line 18: 'CI1 BMB 01 (1)L' -> 'CI1 BMB 01 (0)H'
+  line 19: 'CI1 BMB 02 (1)L' -> 'CI1 BMB 02 (0)H'
+  line 20: 'CI1 BMB 03 (1)L' -> 'CI1 BMB 03 (0)H'
+  line 21: 'CI1 BMB 04 (1)L' -> 'CI1 BMB 04 (0)H'
+  line 22: 'CI1 BMB 05 (1)L' -> 'CI1 BMB 05 (0)H'
+  line 23: 'CI1 BMB 06 (1)L' -> 'CI1 BMB 06 (0)H'
+  line 24: 'CI1 BMB 07 (1)L' -> 'CI1 BMB 07 (0)H'
+  line 25: 'CI1 BMB 08 (1)L' -> 'CI1 BMB 08 (0)H'
+  line 26: 'CI1 BMB 09 (1)L' -> 'CI1 BMB 09 (0)H'
+  line 27: 'CI1 BMB 10 (1)L' -> 'CI1 BMB 10 (0)H'
+  line 28: 'CI1 BMB 11 (1)L' -> 'CI1 BMB 11 (0)H'
+
+NOTES FROM TRANSCRIPTION (4)
+  P0 (base page address) bits 00-14, the same arrangement as X0 on CAR4: J15 (00-05), J16 (06-11), J13 second half (12-14; J13's first half holds X0 12-14 on CAR4). Bits 00-02 from CAR5 00-02 H on "~RG3 LOAD P0-ADD TOP H", bits 03-14 from CI1 BMB 00-11 (1)L on "~RG3 LOAD P0-ADD LSW H" (both written as the L wire). The bit-05 input is printed "CI1 BMB 02 H"; written CI1 BMB 02 (1)L like its neighbours. Bits written CAR5 P0 nn.
+  Direct set/clear: J15 on +3V F17U1, J16 and J13 on +3V F17V1. Outputs named by the printed 1/0 marks (J15 first half 1 = E1, H2, L1; J16 first half 1 = F1, J2, M1; all second halves 1 = R2, U1, V1).
+  J14 R1 and J17 B2/C1 (M129) select P0 bits 00-02: CAR4 NORM H with CAR7 FPIR 09 (1)H / 10 (0)H / 11 (0)H, or CAR4 SELECT H (= CAR4 SEL H, CAR4 J06 R2) with CI1 BMB 03/04/05 (0)H; spare inputs and the common X on +3V F16V1. FPIR 09 is printed (1) while 10 and 11 are (0) (CAR4 uses FPIR 09 (0)); kept as printed (REVIEW item 10). The top section is lettered J14 on the print and is J14's spare section R1 (CAR4 uses J14's other three; CAR6 uses J17 R1); the bit-01/02 sections are J17 B2 and C1. Outputs "~CAR5 00/01 L" and "~CAR 02 L" = CAR5 00-02 H.
+  Revision A.
+
+SIGNALS COMING FROM OTHER SHEETS (20)
+  +3V F16V1 H
+  CAR4 NORM H
+  CAR4 SEL H
+  CAR7 FPIR 09 (1)H
+  CAR7 FPIR 10 (0)H
+  CAR7 FPIR 11 (0)H
+  CI1 BMB 00 (0)H
+  CI1 BMB 01 (0)H
+  CI1 BMB 02 (0)H
+  CI1 BMB 03 (0)H
+  CI1 BMB 04 (0)H
+  CI1 BMB 05 (0)H
+  CI1 BMB 06 (0)H
+  CI1 BMB 07 (0)H
+  CI1 BMB 08 (0)H
+  CI1 BMB 09 (0)H
+  CI1 BMB 10 (0)H
+  CI1 BMB 11 (0)H
+  RG3 LOAD P0-ADD LSW L
+  RG3 LOAD P0-ADD TOP L
+
+SIGNALS GENERATED HERE (35)
+  +3V F17U1 H
+  +3V F17V1 H
+  CAR5 00 H
+  CAR5 01 H
+  CAR5 02 H
+  CAR5 P0 00 (0)H
+  CAR5 P0 00 (1)H
+  CAR5 P0 01 (0)H
+  CAR5 P0 01 (1)H
+  CAR5 P0 02 (0)H
+  CAR5 P0 02 (1)H
+  CAR5 P0 03 (0)H
+  CAR5 P0 03 (1)H
+  CAR5 P0 04 (0)H
+  CAR5 P0 04 (1)H
+  CAR5 P0 05 (0)H
+  CAR5 P0 05 (1)H
+  CAR5 P0 06 (0)H
+  CAR5 P0 06 (1)H
+  CAR5 P0 07 (0)H
+  CAR5 P0 07 (1)H
+  CAR5 P0 08 (0)H
+  CAR5 P0 08 (1)H
+  CAR5 P0 09 (0)H
+  CAR5 P0 09 (1)H
+  CAR5 P0 10 (0)H
+  CAR5 P0 10 (1)H
+  CAR5 P0 11 (0)H
+  CAR5 P0 11 (1)H
+  CAR5 P0 12 (0)H
+  CAR5 P0 12 (1)H
+  CAR5 P0 13 (0)H
+  CAR5 P0 13 (1)H
+  CAR5 P0 14 (0)H
+  CAR5 P0 14 (1)H
+

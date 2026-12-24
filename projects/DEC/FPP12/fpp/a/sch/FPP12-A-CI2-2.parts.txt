@@ -1,0 +1,5 @@
+# parts list for FPP12-A-CI2-2
+# slot module  gates used  |  spare gates
+A05  M905   B1 C1 H1 N1 S1 V1 D2 E2 H2 J2 K2 L2 M2 N2 P2 R2 T2 U2 F2 E1 R1 K1 S2 M1 P1 L1 F1 D1 J1 | 
+K08  M205   U2 E1 M1 V1                    | J2 R2
+L15  M133   S1 S2 V2                       | C1 F1 F2 K1 K2 N1 N2

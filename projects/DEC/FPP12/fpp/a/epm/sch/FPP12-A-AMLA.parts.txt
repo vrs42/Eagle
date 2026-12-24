@@ -1,0 +1,14 @@
+# parts list for FPP12-A-AMLA
+# slot module  gates used  |  spare gates
+D14  M133   C1                             | F1 F2 K1 K2 N1 N2 S1 S2 V2
+D16  M611   L2                             | B1 E1 H1 K1 M1 S1 F2 J2 T2 P1 R2 U1 V2
+H27  M611   J2 M1 L2                       | B1 E1 H1 K1 S1 F2 T2 P1 R2 U1 V2
+K09  M202   H1                             | A1 P1
+K12  M133   S2 V2 S1                       | C1 F1 F2 K1 K2 N1 N2
+K21  M611   B1 E1 H1                       | K1 M1 S1 F2 J2 L2 T2 P1 R2 U1 V2
+K23  M126   F1 D1 L2 J2                    | U1 S1
+K24  M191   E2                             | N2
+K25  M191   E2 N2                          | 
+L03  M117   U1                             | E1 L1 S1 J2 P2 V2
+L04  M135   V1                             | D1 J1 N1 U1 H2 M2 S2
+L08  M133   U1                             | C1 F1 F2 K1 K2 N1 N2 S1 S2 V2

@@ -1,0 +1,11 @@
+# parts list for FPP12-A-RG9
+# slot module  gates used  |  spare gates
+D23  M627   J2 V2 E1 L1 V1 U1              | S1 P2
+E19  M627   P2 V2                          | E1 L1 S1 J2
+D26  M133   F2 K1 N1 N2 K2 S1              | C1 F1 S2 V2
+H26  M135   V1                             | D1 J1 N1 U1 H2 M2 S2
+D22  M135   D1                             | J1 N1 U1 H2 M2 S2 V1
+D27  M611   V2                             | B1 E1 H1 K1 M1 S1 F2 J2 L2 T2 P1 R2 U1
+A27  M611   V2 T2                          | B1 E1 H1 K1 M1 S1 F2 J2 L2 P1 R2 U1
+C29  M611   J2                             | B1 E1 H1 K1 M1 S1 F2 L2 T2 P1 R2 U1 V2
+B32  M611   B1                             | E1 H1 K1 M1 S1 F2 J2 L2 T2 P1 R2 U1 V2

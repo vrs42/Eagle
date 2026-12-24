@@ -1,0 +1,50 @@
+# check report for FPP12-A-FTH2 rev -
+gates: 19   parts: 6   nets: 31
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (5)
+  Two enables, as on FTH1: B19 K2 (STG ST3 and FETCH) gives FTH2 ENAB L/H (REQ BRK USING OP ADD); B19 S2 (STG ST4 and FETCH) gives FTH2 ENABLE L/H.
+  B23 F1 and B19 U2 are printed "~FTH2 ADV H" (not FTH2 ADV H), taken as the FTH2 ADV L wire from B22 V1.
+  B22 J2 and N2 are printed "CAR7 FPIR 05 0 H" (no parentheses), written CAR7 FPIR 05 (0)H; L2 and R2 are joined to FTH2 ENABLE H.
+  Printed comment under B19 S1: overbar of (FTH1 ENAB H)(MINI ST4)+(FTH2 ADV H)(FTH2 ENAB). Output comments: B19 V2 "(USE OP ADD)", B23 J1 "(FPIR 9-11 -> AMSW)", B20 M1 "(0+AMSW) (X0 ADD-B)".
+  No revision letter is printed in the title block.
+
+SIGNALS COMING FROM OTHER SHEETS (12)
+  CAR7 FPIR 03 (1)H
+  CAR7 FPIR 04 (0)H
+  CAR7 FPIR 05 (0)H
+  CAR7 FPIR 6-8 EQ 0 H
+  CAR7 FPIR 6-8 NEQ 0 H
+  CNR FETCH (1)H
+  STG MINI STATE 1 H
+  STG MINI STATE 2 H
+  STG MINI STATE 3 H
+  STG MINI STATE 4 H
+  STG ST3 H
+  STG ST4 H
+
+SIGNALS GENERATED HERE (18)
+  FTH2 0-O L
+  FTH2 0-OP ADD L
+  FTH2 A PLUS B TO O L
+  FTH2 ADV H
+  FTH2 ADV L
+  FTH2 ENAB H
+  FTH2 ENAB L
+  FTH2 ENABLE H
+  FTH2 ENABLE L
+  FTH2 FPIR 6-8-ALSW L
+  FTH2 GO TO ST6 L
+  FTH2 GO TO ST7 L
+  FTH2 INC OP ADD L
+  FTH2 MB TO MQLSW L
+  FTH2 MB TO MQMSW L
+  FTH2 REQ OUT BRK L
+  FTH2 USE IR 1 L
+  FTH2 USE IR 2 L
+

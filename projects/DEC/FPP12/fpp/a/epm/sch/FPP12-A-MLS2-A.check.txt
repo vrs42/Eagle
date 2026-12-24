@@ -1,0 +1,70 @@
+# check report for FPP12-A-MLS2-A rev -
+gates: 6   parts: 1   nets: 30
+
+ERRORS (0)
+
+WARNINGS (24)
+  M25 M178 gate G$1: input AJ1 unconnected (NC on print)
+  M25 M178 gate G$1: input AK1 unconnected (NC on print)
+  M25 M178 gate G$1: input AC1 unconnected (NC on print)
+  M25 M178 gate G$1: input AA1 unconnected (NC on print)
+  M25 M178 gate G$2: input AP1 unconnected (NC on print)
+  M25 M178 gate G$2: input AR1 unconnected (NC on print)
+  M25 M178 gate G$2: input AJ2 unconnected (NC on print)
+  M25 M178 gate G$2: input AL1 unconnected (NC on print)
+  M25 M178 gate G$3: input AU1 unconnected (NC on print)
+  M25 M178 gate G$3: input AV1 unconnected (NC on print)
+  M25 M178 gate G$3: input AR2 unconnected (NC on print)
+  M25 M178 gate G$3: input AP2 unconnected (NC on print)
+  M25 M178 gate G$4: input BE2 unconnected (NC on print)
+  M25 M178 gate G$4: input BF2 unconnected (NC on print)
+  M25 M178 gate G$4: input BB1 unconnected (NC on print)
+  M25 M178 gate G$4: input BA1 unconnected (NC on print)
+  M25 M178 gate G$5: input BM1 unconnected (NC on print)
+  M25 M178 gate G$5: input BN1 unconnected (NC on print)
+  M25 M178 gate G$5: input BH1 unconnected (NC on print)
+  M25 M178 gate G$5: input BH2 unconnected (NC on print)
+  M25 M178 gate G$6: input BT2 unconnected (NC on print)
+  M25 M178 gate G$6: input BV2 unconnected (NC on print)
+  M25 M178 gate G$6: input BN2 unconnected (NC on print)
+  M25 M178 gate G$6: input BM2 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (2)
+  "M178 in M/N25 (print pins M.. = library A.., N.. = library B..). Columns 1-4 have the select grounded and the data inputs open."
+  "ALS2 OUT 48 H printed for bit 48; written ALS3 OUT 48 H"
+
+SIGNALS COMING FROM OTHER SHEETS (23)
+  ALS2 OUT 42 H
+  ALS2 OUT 43 H
+  ALS2 OUT 44 H
+  ALS2 OUT 45 H
+  ALS2 OUT 46 H
+  ALS2 OUT 47 H
+  ALS3 OUT 48 H
+  CI1 BMB 06 (1)H
+  CI1 BMB 07 (1)H
+  CI1 BMB 08 (1)H
+  CI1 BMB 09 (1)H
+  CI1 BMB 10 (1)H
+  CI1 BMB 11 (1)H
+  EAC2 FAC 42 (1)H
+  EAC2 FAC 43 (1)H
+  EAC2 FAC 44 (1)H
+  EAC2 FAC 45 (1)H
+  EAC2 FAC 46 (1)H
+  EAC2 FAC 47 (1)H
+  MXEN 0 SHFT TO AMLS2 H
+  MXEN 0 TO AMLS2 H
+  MXEN FAC TO AMLS2 H
+  MXEN MB TO AMLS2 H
+
+SIGNALS GENERATED HERE (6)
+  MLS2 A 42 L
+  MLS2 A 43 L
+  MLS2 A 44 L
+  MLS2 A 45 L
+  MLS2 A 46 L
+  MLS2 A 47 L
+

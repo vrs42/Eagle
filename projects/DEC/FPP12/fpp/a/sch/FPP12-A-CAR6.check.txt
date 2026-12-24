@@ -1,0 +1,115 @@
+# check report for FPP12-A-CAR6 rev -
+gates: 42   parts: 25   nets: 88
+
+ERRORS (0)
+
+WARNINGS (2)
+  J19 M127 gate J2: input E1 unconnected (NC on print)
+  J24 M127 gate J2: input E1 unconnected (NC on print)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (7)
+  line 49: 'CAR6 SIGN OR MSB (1)L' -> 'CAR6 SIGN OR MSB (0)H'
+  line 49: 'CAR6 SC 0 (1)L' -> 'CAR6 SC 0 (0)H'
+  line 50: 'CAR6 SC 1 (1)L' -> 'CAR6 SC 1 (0)H'
+  line 50: 'CAR6 SC 2 (1)L' -> 'CAR6 SC 2 (0)H'
+  line 50: 'CAR6 SC 3 (1)L' -> 'CAR6 SC 3 (0)H'
+  line 50: 'CAR6 SC 4 (1)L' -> 'CAR6 SC 4 (0)H'
+  line 54: 'CAR6 STATE DONE (0)L' -> 'CAR6 STATE DONE (1)H'
+
+NOTES FROM TRANSCRIPTION (10)
+  J18 (M238) is the shift counter, in inverted sense ("counter 0 = 11111"). Low half (P2) loads CAR6 20-23 L, high half (F2) loads CAR6 0-17 TO SC L, CAR6 18 L, CAR6 19 L with D grounded; both load on RG5 LOAD SHIFT C L, CLEAR grounded; the low half counts on RG5 DEC SHIFT C L (UP, S2) and RG5 INC SHIFT C L (DOWN, U2), its carry/borrow into the high half (the high half's UP is lettered U2 on the print, J2 meant). Outputs printed CAR6 SC 0 (1)L (QA, L2) and SC 1-4 (1)L; QB (L1) is labelled CAR6 SIGN OR MSB (1)L; QC (H2) goes unlabelled to F20 U2 and E21, named CAR6 SC QC L here as a placeholder (REVIEW item 11); QD (F2) and the high half's carry/borrow are stubs.
+  E21 (M139, the 8-input gate on A1-H2; its output is lettered U2 on the print, J2 used): drawn with inputs A1 SIGN OR MSB (QB), B1 SC 0, C1 SC 1, D1 SC 2, D2 SC 3, E2 QC, F2/H2 +3V E21V1; SC 4 is not an input, which fits its output name CAR6 SC EQ 1 OR 0 L (H17 then adds SC 4 (0) for CAR6 SC EQ 0 L). Which vertical feeds A1 vs B1 is read from closely spaced lines (REVIEW item 11).
+  K14 N2 (ID1 MUL H nand ~TMSC EPM H) feeds only J19 M1 (bit 21's +23 term). K10 U1 bit 18: EN AC TO SC with BAC 06, or +23 TO SC with TMSC EPM H. J19 H1 is printed "CAR6 23 TO SC H" (+23 meant). J19 J2 E1 and J24 J2 E1 are drawn as unlabelled stubs (NC). J24 P2's F1 is printed "~ALSW OUT 22 H" (= ALSW OUT 22 L).
+  Two different zero-shift signals are printed: "CAR6 0-SC H" (D16 R2, from H17 J1) and "CAR6 -0-SC H" (B20 V2, from AST0 SET SHFT OP FRAC L); kept as two nets as printed. F20 V2 is printed CAR6 SC-0 H, a third spelling, also kept.
+  E07 N2/S1 (M133, printed "M139" on one) is the CAR6 STATE DONE latch; per the printed note, CAR6 STATE DONE (0)L keeps CAR6 DONE H for 1/2 clock after STG STATE CHANGE L goes away. H22 T2 is printed CAR6 STATE DONE (0)L (= the (1)H output).
+  K10 S1 R1 printed "~TSMC EPM EN H" (TMSC EPM EN L meant). F18 J2 is printed CAR6 SC TO M L (from CAR6 +23 TO M H); the decoders use CAR6 SC TO M H, not driven on this sheet.
+  J17 R1 and J20 (M129) decode CAR6 SHIFT 0-4 (printed "~CAR6 SHIFT n L" = CAR6 SHIFT n H): SC n (1)L with CAR6 SC TO M H, or (for SHIFT 1, 2) TMSC EPM EN H with CAR6 +23 TO M H; the other bits' second AND is grounded. Spare inputs on +3V H20V1.
+  No revision letter printed.
+  K05 (M906 EPM DISABLE MODULE, fitted on the -AB only; drawn as a box with an M916 of value M906): N1 grounds TMSC EPM EN H, R1 grounds TMSC EPM H, D2 terminates TMSC EPM L (their drivers K06/K27 are EPM modules). Shown on the EPM sheet TMSC; placed here, where all three are used. TMSC EPM EN L (L11 V2) has no K05 pin and is open on an -AB.
+  "Owner continuity 2026-12-20: J17 U1 - F18 J2, so the decoder enable is CAR6 SC TO M L (one net with F18 J2)."
+
+SIGNALS COMING FROM OTHER SHEETS (41)
+  ALSW OUT 17 H
+  ALSW OUT 17 L
+  ALSW OUT 18 H
+  ALSW OUT 18 L
+  ALSW OUT 19 H
+  ALSW OUT 19 L
+  ALSW OUT 20 H
+  ALSW OUT 20 L
+  ALSW OUT 21 H
+  ALSW OUT 21 L
+  ALSW OUT 22 H
+  ALSW OUT 22 L
+  ALSW OUT 23 H
+  ALSW OUT 23 L
+  AST0 SET SHFT L
+  AST0 SET SHFT OP FRAC L
+  AST0 ZERO-A L
+  AST0+23-A L
+  CI1 BAC 06 (1)H
+  CI1 BAC 07 (1)H
+  CI1 BAC 08 (1)H
+  CI1 BAC 09 (1)H
+  CI1 BAC 10 (1)H
+  CI1 BAC 11 (1)H
+  CI2 EN AC TO SC (0)H
+  CI2 EN AC TO SC (1)H
+  FTH1 MB-FPIR L
+  ID1 MUL H
+  RG5 DEC SHIFT C L
+  RG5 INC SHIFT C L
+  RG5 LOAD SHIFT C L
+  RG5 ZERO SC L
+  SPI2+23-A L
+  SPI3 XTA LD B L
+  STG 10 MHZ CLOCK H
+  STG D (1)H
+  STG STATE CHANGE L
+  TMSC EPM EN H
+  TMSC EPM EN L
+  TMSC EPM H
+  TMSC EPM L
+
+SIGNALS GENERATED HERE (40)
+  +3V C32U1 H
+  +3V E21V1 H
+  +3V H20V1 H
+  +3V J19V1 H
+  CAR6 -0-SC H
+  CAR6 0-17 TO SC L
+  CAR6 0-18 TO SC L
+  CAR6 0-SC H
+  CAR6 18 H
+  CAR6 18 L
+  CAR6 19 L
+  CAR6 20 L
+  CAR6 21 L
+  CAR6 22 L
+  CAR6 23 L
+  CAR6 DONE H
+  CAR6 DONE L
+  CAR6 PULSE D L
+  CAR6 SC 0 (0)H
+  CAR6 SC 1 (0)H
+  CAR6 SC 2 (0)H
+  CAR6 SC 3 (0)H
+  CAR6 SC 4 (0)H
+  CAR6 SC EQ 0 L
+  CAR6 SC EQ 1 OR 0 H
+  CAR6 SC EQ 1 OR 0 L
+  CAR6 SC QC L
+  CAR6 SC TO M L
+  CAR6 SC-0 H
+  CAR6 SHIFT 0 H
+  CAR6 SHIFT 1 H
+  CAR6 SHIFT 2 H
+  CAR6 SHIFT 3 H
+  CAR6 SHIFT 4 H
+  CAR6 SIGN OR MSB (0)H
+  CAR6 SIGN OR MSB H
+  CAR6 STATE DONE (0)H
+  CAR6 STATE DONE (1)H
+  CAR6+23 TO M H
+  CAR6+23 TO SC H
+

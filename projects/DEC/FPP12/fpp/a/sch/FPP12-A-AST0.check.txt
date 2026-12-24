@@ -1,0 +1,67 @@
+# check report for FPP12-A-AST0 rev -
+gates: 27   parts: 11   nets: 47
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (1)
+  line 43: 'CNR EXECUTE (0)L' -> 'CNR EXECUTE (1)H'
+
+NOTES FROM TRANSCRIPTION (6)
+  Printed comments: AST0 REQ OUT BRK L "use op add (MB -> B-MSW)"; AST0 EXP-BLSW L "sign extend, also MQ-LSW"; AST0 FAC EXP-ALSW L "sign extend, determine sign of operand"; AST0 ZERO-A L "+23 -> SC"; AST0 +23-A L "sign extend, 0 -> B"; AST0 SET SHFT FAC FRAC L "0 -> shift counter"; AST0 SET SHFT OP FRAC L "0-bar -> SHFTC"; AST0 A MINUS B-0/ADD SUB L "inc shift counter".
+  C19 L2 printed "~SPI1 DP LD OR STR H" and D22 R2 "~ID1 FADD SUB H" (written as the L wires). H15 M2 printed "CAR8 CR0 BUF (0) L", the complement of CAR8's "CAR8 CR0 BUF (0) H", i.e. CAR8 CR0 (1) BUF H. D15 B1 "CAR2 FAC 00 BUF (1) L (FAC NEG L)" and D14 E2 "CAR2 FAC 00 BUF (0) H (FAC POS H)" are the same wire by the naming rule (CAR2's J06 buffer), written CAR2 FAC 00 (1) BUF L.
+  D22 U2 is drawn joined to a vertical from the R2/P2 inputs above; taken as STG MINI STATE 1 BUF A H (joining it to ~ID1 FADD SUB H would make V1 never true with V2 = ID1 FADD SUB H).
+  D14 K2/N1 is the AST0 SHFT FAC FRAC latch (set by AST0 SET SHFT FAC FRAC L, cleared by CNR EXECUTE (0)L, printed so = CNR EXECUTE (1)H); C29 T2 buffers the (0) side as AST0 SHFT FAC FRAC H (printed). Printed "[DIV POS] + DOUPA" written (DIV POS)+DOUPA.
+  No revision letter printed.
+  "ID1 F ADD SUB" written ID1 FADD SUB (the ID1 driver spelling).
+
+SIGNALS COMING FROM OTHER SHEETS (20)
+  AMSW OUT 00 BUF H
+  CAR2 FAC 00 (1) BUF L
+  CAR8 CR0 (1) BUF H
+  CNR EXECUTE (1)H
+  ID1 DIV H
+  ID1 DIV L
+  ID1 DOU P ADD SUB L
+  ID1 FADD SUB H
+  ID1 FADD SUB L
+  ID1 LDA H
+  ID1 MUL H
+  ID1 MUL-DIV L
+  ID1 STR H
+  SPI1 DP LD OR STR L
+  STG MINI STATE 1 BUF A H
+  STG MINI STATE 1 BUF H
+  STG MINI STATE 2 BUF H
+  STG MINI STATE 3 BUF H
+  STG MINI STATE 4 BUF H
+  STG ST0 H
+
+SIGNALS GENERATED HERE (25)
+  AST0 (DIV POS)+DOUPA H
+  AST0 (DIV)(FAC NEG)H
+  AST0 0-A REG L
+  AST0 A MINUS B-0 L
+  AST0 A MINUS B-0/ADD SUB L
+  AST0 A PLUS 1 L
+  AST0 A PLUS B-0 L
+  AST0 ENAB (FP)H
+  AST0 ENABLE H
+  AST0 EXP-BLSW L
+  AST0 FAC EXP-ALSW L
+  AST0 FAC FRAC-A L
+  AST0 INC OP ADD L
+  AST0 MB-BMSW L
+  AST0 REQ OUT BRK L
+  AST0 SET SHFT FAC FRAC L
+  AST0 SET SHFT L
+  AST0 SET SHFT OP FRAC L
+  AST0 SHFT FAC FRAC (0)H
+  AST0 SHFT FAC FRAC (1)H
+  AST0 SHFT FAC FRAC H
+  AST0 ST0 FADDSUB H
+  AST0 ZERO-A L
+  AST0+23-A L
+  AST0-FAC FRAC TO A L
+

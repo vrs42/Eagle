@@ -1,0 +1,87 @@
+# check report for FPP12-A-TMSC-1 rev -
+gates: 24   parts: 13   nets: 63
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (2)
+  line 23: 'TMSC EPM (0)L' -> 'TMSC EPM (1)H'
+  line 38: 'AMLA STF ROUND (1)L' -> 'AMLA STF ROUND (0)H'
+
+NOTES FROM TRANSCRIPTION (10)
+  "L03 J2 feeds an inverter printed "M611 K08", but K08 is the M205; drawn as K06 F2 (free M611 gate). Check."
+  "K19 U2 printed SSG AMP SET EPM EN L; taken as SSG JMP SET EPM EN L (SSG L12 E1)."
+  "The SGB D L inverter (TMSC D H) has no pins printed; drawn as L07 T2 (S2), the only L07 gate not used elsewhere. Check."
+  "M08 M245 RD (U1) printed TMSC CLR STATE H with an inverting input; the driver is K12 N1, TMSC CLR STATE L. Parallel inputs R1 S1 V1 V2 unconnected, LD (N2) grounded."
+  "K09 (M202): K inputs S1/U1 and C1/D1 and the set inputs R2/D2 printed +3 K08U1 H. Printed J and K and the 1/0 sides follow the print, not the library pin names."
+  "K12 N1 L1 printed ~TMSC EPM TMG ON H, taken as TMSC EPM TMG ON L (K21 V2). SGB ENABLE STROBE L written SGB ENAB STROBE L (SGB driver). CI2 CLR AC H written CI2 CLA AC H."
+  "L03 M2/N2 printed DRI STR INC OP ADDR L and DRI ADD ADSUB OPAD L; written DRI STR INC OP ADDRS L and DRI ADSUB INC OPAD L (DRI drivers)."
+  "Unnamed nets that reach base sheets keep the -AB placeholder names: TMSC K19 V2 H, TMSC L04 M2 L, TMSC L07 R2 L, TMSC L05 K1 L."
+  "K11 N1/P1 printed +3VK21U1; K21 U1 is an inverter output (ADEN), so taken as the K11 M139 pull-up, +3V K11U1 H."
+  "Printed note: pins K19 E1, L1, S1 grounded on the EPM disable module (K05 M906)."
+
+SIGNALS COMING FROM OTHER SHEETS (35)
+  +3V K08V1 H
+  AMLA STF ROUND (0)H
+  AST0+23-A L
+  AST1 ENABLE L
+  CAR8 SR0 (0)H
+  CI1 BAC 00 (1)H
+  CI2 CLA AC H
+  CI3 ENABLE CLR+LD AC L
+  CI3 LOAD COM REG L
+  DRI ADSUB INC OPAD L
+  DRI AST0 CLR EPM EN L
+  DRI LDA INC OPAD L
+  DRI MULDIV INC OPAD L
+  DRI SET EPM EN L
+  DRI STR INC OP ADDRS L
+  FTH1 INC FPC L
+  FTH1 MB-FPIR L
+  FTH3 A PLUS B-O 1 L
+  SGB ENAB STROBE L
+  SGB EPM RESET L
+  SGB PULSE 4 H
+  SGB STE H
+  SPI3 NEG TO 0 L
+  SPI3 NRM SET 0 L
+  SSG ALN CLR EPM EN L
+  SSG ALN SET EPM EN 1 L
+  SSG ALN SET EPM EN L
+  SSG DEP CLR EPM EN L
+  SSG DEP SET EPM EN L
+  SSG DEP SET SPECIAL L
+  SSG EXIT SET SPECIAL L
+  SSG EXIT TRAPPED L
+  SSG INIT INC ACTIV L
+  SSG JMP SET EPM EN L
+  TMSC DISABLE STATES H
+
+SIGNALS GENERATED HERE (25)
+  +3V K08U1 H
+  +3V K19U1 H
+  TMSC CLK EPM L
+  TMSC CLR EPM EN H
+  TMSC CLR EPM EN L
+  TMSC ENABLE CLR+LD AC H
+  TMSC EPM (0)H
+  TMSC EPM (1)H
+  TMSC EPM EN (0)H
+  TMSC EPM EN (1)H
+  TMSC EPM EN H
+  TMSC EPM EN L
+  TMSC EPM H
+  TMSC EPM L
+  TMSC EXECUTE (0)H
+  TMSC EXECUTE (1)H
+  TMSC INC FPC H
+  TMSC K19 V2 H
+  TMSC L04 M2 L
+  TMSC L05 K1 L
+  TMSC L07 R2 L
+  TMSC SET EXECUTE H
+  TMSC SET SPECIAL H
+  TMSC SPECIAL ST (0)H
+  TMSC SPECIAL ST (1)H
+

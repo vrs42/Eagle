@@ -1,0 +1,246 @@
+# batch check over 111 sheets: FPP12-A-ADEN FPP12-A-ALS1 FPP12-A-ALS2 FPP12-A-ALS3 FPP12-A-ALSW FPP12-A-AMLA FPP12-A-AMSW FPP12-A-ARS1 FPP12-A-ARS2 FPP12-A-AST0 FPP12-A-AST1 FPP12-A-AST2 FPP12-A-AST3 FPP12-A-AT1 FPP12-A-AT2 FPP12-A-ATLS-1 FPP12-A-ATLS-2 FPP12-A-CAR1 FPP12-A-CAR2 FPP12-A-CAR3 FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CAR6 FPP12-A-CAR7 FPP12-A-CAR8 FPP12-A-CI1 FPP12-A-CI1-2 FPP12-A-CI2 FPP12-A-CI2-2 FPP12-A-CI3 FPP12-A-CNR FPP12-A-DBC1 FPP12-A-DBC2 FPP12-A-DBC2-1B FPP12-A-DBC2-2 FPP12-A-DBC3-1A FPP12-A-DBC3-1B FPP12-A-DBC3-1C FPP12-A-DBC3-2 FPP12-A-DBL-1 FPP12-A-DBL-2 FPP12-A-DEP1 FPP12-A-DEP2 FPP12-A-DEP3 FPP12-A-DRI FPP12-A-EAC1 FPP12-A-EAC2 FPP12-A-EXT FPP12-A-EXT-2 FPP12-A-FTH1 FPP12-A-FTH2 FPP12-A-FTH3 FPP12-A-ID1 FPP12-A-ID2 FPP12-A-IOC-1 FPP12-A-IOC-2 FPP12-A-MLS FPP12-A-MLS1-A FPP12-A-MLS1-B FPP12-A-MLS1-C FPP12-A-MLS1-D FPP12-A-MLS2-A FPP12-A-MLS2-B FPP12-A-MLS2-C FPP12-A-MLS2-D FPP12-A-MLS3-A FPP12-A-MLS3-B FPP12-A-MLS3-C FPP12-A-MLS3-D FPP12-A-MLSW-1A FPP12-A-MLSW-1B FPP12-A-MLSW-1C FPP12-A-MLSW-1D FPP12-A-MLSW-2 FPP12-A-MMSW-1A FPP12-A-MMSW-1B FPP12-A-MMSW-1C FPP12-A-MMSW-1D FPP12-A-MMSW-2 FPP12-A-MQG-1 FPP12-A-MQG-2 FPP12-A-MQR1-1A FPP12-A-MQR1-1B FPP12-A-MQR1-2 FPP12-A-MQ-1 FPP12-A-MQ-2 FPP12-A-MXEN FPP12-A-RG1 FPP12-A-RG10 FPP12-A-RG2 FPP12-A-RG3 FPP12-A-RG4 FPP12-A-RG5 FPP12-A-RG6 FPP12-A-RG7 FPP12-A-RG8 FPP12-A-RG9 FPP12-A-SGB-1 FPP12-A-SGB-2 FPP12-A-SPI1-1A FPP12-A-SPI1-1B FPP12-A-SPI2-A FPP12-A-SPI2-B FPP12-A-SPI3-1 FPP12-A-SPI3-2 FPP12-A-SSG FPP12-A-STG FPP12-A-STG1 FPP12-A-STG2 FPP12-A-TMSC-1 FPP12-A-TMSC-2
+
+SLOT TYPE CONFLICTS (0)
+
+PINS USED FOR DIFFERENT SIGNALS (0)
+
+GATES DRAWN MORE THAN ONCE (0)
+
+SIGNALS DRIVEN ON MORE THAN ONE SHEET (28)
+  'DBC3 DATA 00 L': FPP12-A-DBC3-1A H03-BA1, FPP12-A-DBC3-1B H02-BA1, FPP12-A-DBL-2 K02-BA1
+  'DBC3 DATA 01 L': FPP12-A-DBC3-1A H03-BB1, FPP12-A-DBC3-1B H02-BB1, FPP12-A-DBL-2 K02-BB1
+  'DBC3 DATA 02 L': FPP12-A-DBC3-1A H03-BC1, FPP12-A-DBC3-1B H02-BC1, FPP12-A-DBL-2 K02-BC1
+  'DBC3 DATA 03 L': FPP12-A-DBC3-1A H03-BD1, FPP12-A-DBC3-1B H02-BD1, FPP12-A-DBL-2 K02-BD1
+  'DBC3 DATA 04 L': FPP12-A-DBC3-1A H03-BE1, FPP12-A-DBC3-1B H02-BE1, FPP12-A-DBL-2 K02-BE1
+  'DBC3 DATA 05 L': FPP12-A-DBC3-1A H03-BF1, FPP12-A-DBC3-1B H02-BF1, FPP12-A-DBL-2 K02-BF1
+  'DBC3 DATA 06 L': FPP12-A-DBC3-1A H03-BH1, FPP12-A-DBC3-1B H02-BH1, FPP12-A-DBL-2 K02-BH1
+  'DBC3 DATA 07 L': FPP12-A-DBC3-1A H03-BJ1, FPP12-A-DBC3-1B H02-BJ1, FPP12-A-DBL-2 K02-BJ1
+  'DBC3 DATA 08 L': FPP12-A-DBC3-1A H03-BK1, FPP12-A-DBC3-1B H02-BK1, FPP12-A-DBL-2 K02-BK1
+  'DBC3 DATA 09 L': FPP12-A-DBC3-1A H03-BL1, FPP12-A-DBC3-1B H02-BL1, FPP12-A-DBL-2 K02-BL1
+  'DBC3 DATA 10 L': FPP12-A-DBC3-1A H03-BM1, FPP12-A-DBC3-1B H02-BM1, FPP12-A-DBL-2 K02-BM1
+  'DBC3 DATA 11 L': FPP12-A-DBC3-1A H03-BN1, FPP12-A-DBC3-1B H02-BN1, FPP12-A-DBL-2 K02-BN1
+  'EXT AC BUS 00 L': FPP12-A-CI2 C05-D1, FPP12-A-CI3 E08-K1
+  'EXT AC BUS 01 L': FPP12-A-CI2 C05-E1, FPP12-A-CI3 E08-L1
+  'EXT AC BUS 02 L': FPP12-A-CI2 C05-K1, FPP12-A-CI3 E08-R1
+  'EXT AC BUS 03 L': FPP12-A-CI2 C05-L1, FPP12-A-CI3 E08-S1
+  'EXT AC BUS 04 L': FPP12-A-CI2 C05-R1, FPP12-A-CI3 E08-H2
+  'EXT AC BUS 05 L': FPP12-A-CI2 C05-S1, FPP12-A-CI3 E08-J2
+  'EXT AC BUS 06 L': FPP12-A-CI2 C05-H2, FPP12-A-CI3 E08-N2
+  'EXT AC BUS 09 L': FPP12-A-CAR8 F05-V2, FPP12-A-CI2 C05-P2
+  'EXT AC BUS 10 L': FPP12-A-CI2 C05-U2, FPP12-A-CI3 F05-P2
+  'EXT AC BUS 11 L': FPP12-A-CI2 C05-V2, FPP12-A-CI3 E08-P2
+  'EXT DATA 02 L': FPP12-A-DBC3-1C F05-D1, FPP12-A-DBC3-2 C04-K1
+  'EXT DATA 07 L': FPP12-A-DBC3-1C F05-E1, FPP12-A-DBC3-2 C04-J2
+  'EXT DATA 08 L': FPP12-A-DBC3-1C F05-K1, FPP12-A-DBC3-2 C04-N2
+  'EXT DATA 09 L': FPP12-A-DBC3-1C F05-L1, FPP12-A-DBC3-2 C04-P2
+  'EXT DATA 10 L': FPP12-A-DBC3-1C F05-R1, FPP12-A-DBC3-2 C04-U2
+  'EXT DATA 11 L': FPP12-A-DBC3-1C F05-S1, FPP12-A-DBC3-2 C04-V2
+
+SIGNALS JOINED BY THE (1)L = (0)H CONVENTION (0)
+
+SIGNALS USED BUT NOT DRIVEN IN THIS SET (10)
+  (expected for signals from sheets not yet done; a "~" suggests a near-miss spelling)
+  ARS1 0-TBL L                             used on FPP12-A-STG
+  ARS2 NOT P0 L                            used on FPP12-A-STG
+  AST0 MB-BLSW L                           used on FPP12-A-RG7   ~ AST2 MB-BLSW L | AST1 MB-BLSW L
+  AT2 OREG EQ 0 L                          used on FPP12-A-SPI1-1A   ~ AT1 OREG EQ 0 L
+  DEP1 GO TO ST14 H                        used on FPP12-A-DEP1   ~ DEP1 GO TO ST14 L | DEP1 GO TO ST14A L
+  FTH1 A PLUS B (ST2)L                     used on FPP12-A-RG6   ~ FTH1 A PLUS B (ST2)-O L
+  ID1 JMR L                                used on FPP12-A-SPI1-1A   ~ ID1 JZR L | ID1 JMP L
+  RG1 INV A L                              used on FPP12-A-AMSW   ~ RG1 INV A H
+  SGB ST14 L                               used on FPP12-A-SSG   ~ STG ST14 L | SGB ST14 H
+  STG MINI STATE 2 BUF L                   used on FPP12-A-AST2   ~ STG MINI STATE 2 BUF H | STG MINI STATE 2 BUF A H
+
+SIGNALS DRIVEN BUT NOT USED IN THIS SET (101)
+  (normal for outputs going to sheets not yet done)
+  +3V D04U1 H  (FPP12-A-DBC1)
+  +3V E19V1 H  (FPP12-A-RG7)
+  +3V F08U1 H  (FPP12-A-DBC3-1C)
+  +8V  (FPP12-A-CI2-2)
+  ALS3 BREG LSB0 L  (FPP12-A-ALS3)
+  ALSW AREG MSB 0 H  (FPP12-A-ALSW)
+  ALSW AREG MSB 1 H  (FPP12-A-ALSW)
+  ALSW AREG MSB 2 H  (FPP12-A-ALSW)
+  AMSW AREG MSB3 H  (FPP12-A-AMSW)
+  AMSW AREG MSB4 H  (FPP12-A-AMSW)
+  AMSW CARRY FF (0)H  (FPP12-A-AMSW)
+  AMSW CARRY FF (1)H  (FPP12-A-AMSW)
+  AST2 DELAY (0)H  (FPP12-A-AST2)
+  AST3 OVERFLOW (0)H  (FPP12-A-AST3)
+  AT1 0 GT 0 H  (FPP12-A-AT1)
+  CAR3 FAC EXP 00 (0)H  (FPP12-A-CAR3)
+  CAR3 FAC EXP 01 (0)H  (FPP12-A-CAR3)
+  CAR3 FAC EXP 02 (0)H  (FPP12-A-CAR3)
+  CAR3 FAC EXP 03 (0)H  (FPP12-A-CAR3)
+  CAR3 FAC EXP 04 (0)H  (FPP12-A-CAR3)
+  CAR3 FAC EXP 05 (0)H  (FPP12-A-CAR3)
+  CAR3 FAC EXP 06 (0)H  (FPP12-A-CAR3)
+  CAR3 FAC EXP 07 (0)H  (FPP12-A-CAR3)
+  CAR3 FAC EXP 08 (0)H  (FPP12-A-CAR3)
+  CAR3 FAC EXP 09 (0)H  (FPP12-A-CAR3)
+  CAR3 FAC EXP 10 (0)H  (FPP12-A-CAR3)
+  CAR3 FAC EXP 11 (0)H  (FPP12-A-CAR3)
+  CAR4 X0 00 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 01 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 02 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 03 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 04 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 05 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 06 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 07 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 08 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 09 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 10 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 11 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 12 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 13 (0)H  (FPP12-A-CAR4)
+  CAR4 X0 14 (0)H  (FPP12-A-CAR4)
+  CAR5 P0 00 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 01 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 02 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 03 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 04 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 05 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 06 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 07 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 08 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 09 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 10 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 11 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 12 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 13 (0)H  (FPP12-A-CAR5)
+  CAR5 P0 14 (0)H  (FPP12-A-CAR5)
+  CAR7 FPIR 00 (0)H  (FPP12-A-CAR7)
+  CAR7 FPIR 01 (0)H  (FPP12-A-CAR7)
+  CAR7 FPIR 02 (0)H  (FPP12-A-CAR7)
+  CAR8 CR1 (1)H  (FPP12-A-CAR8)
+  CAR8 CR2 (1)H  (FPP12-A-CAR8)
+  CAR8 CR3 (0)H  (FPP12-A-CAR8)
+  CAR8 CR8 (0)H  (FPP12-A-CAR8)
+  CAR8 SR1 (1)H  (FPP12-A-CAR8)
+  CAR8 SR2 (1)H  (FPP12-A-CAR8)
+  CAR8 SR3 (1)H  (FPP12-A-CAR8)
+  CAR8 SR4 (1)H  (FPP12-A-CAR8)
+  CAR8 SR5 (1)H  (FPP12-A-CAR8)
+  CAR8 SR6 (1)H  (FPP12-A-CAR8)
+  CI1 BTS 2 (0)H  (FPP12-A-CI1-2)
+  CI1 BTS 5 (1)H  (FPP12-A-CI1-2)
+  CI1 DATA ADD 00 L  (FPP12-A-CI1-2)
+  CI1 DATA ADD 01 L  (FPP12-A-CI1-2)
+  CI1 DATA ADD 02 L  (FPP12-A-CI1-2)
+  CI1 INIT H  (FPP12-A-CI1-2)
+  CI1 WC OVERFLOW (0)H  (FPP12-A-CI1-2)
+  CI2 DEVICE ENABLE L  (FPP12-A-CI2)
+  CI2 OLSW1 EN (0)H  (FPP12-A-CI2-2)
+  CI2 OLSW2 EN (0)H  (FPP12-A-CI2-2)
+  CI2 OLSW3 EN (0)H  (FPP12-A-CI2-2)
+  CI3 IOT 3-2 L  (FPP12-A-CI3)
+  CI3 IOT 6-2 L  (FPP12-A-CI3)
+  CI3 SKIP ACTUATED (0)H  (FPP12-A-CI3)
+  CNR EXECUTE (0) BUF L  (FPP12-A-CNR)
+  CNR FETCH (0) BUF L  (FPP12-A-CNR)
+  CNR INITIATE (0) BUF L  (FPP12-A-CNR)
+  CNR PROCESS (0) BUF L  (FPP12-A-CNR)
+  CNR PROCESS (1) BUF L  (FPP12-A-CNR)
+  DBC2 DATA ADD 01 H  (FPP12-A-CI2-2)
+  DBC2 DATA ADD 02 H  (FPP12-A-CI2-2)
+  DBL STROBE 1 H  (FPP12-A-DBL-2)
+  DBL STROBE 2 H  (FPP12-A-DBL-2)
+  DBL STROBE 3 H  (FPP12-A-DBL-2)
+  EXT A MSB H  (FPP12-A-EXT)
+  EXT BLSB H  (FPP12-A-EXT)
+  MQR1 24 L  (FPP12-A-MQR1-2)
+  STG ST10 H  (FPP12-A-STG)
+  STG ST8 H  (FPP12-A-STG)
+  STG ST9 H  (FPP12-A-STG)
+  STG STEP (0)H  (FPP12-A-STG2)
+
+RENAMED "-X H" -> "X L", "-X L" -> "X H", "X (1)L" -> "X (0)H", "X (0)L" -> "X (1)H" (88)
+  AMLA STF ROUND (1)L                      -> AMLA STF ROUND (0)H                      on FPP12-A-TMSC-1
+  AMSW AREG MSB (1)L                       -> AMSW AREG MSB (0)H                       on FPP12-A-AMSW
+  AMSW AREG MSB (0)L                       -> AMSW AREG MSB (1)H                       on FPP12-A-AT1
+  AMSW B SIGN (1)L                         -> AMSW B SIGN (0)H                         on FPP12-A-AT1
+  AMSW B SIGN (0)L                         -> AMSW B SIGN (1)H                         on FPP12-A-AT1
+  -ARS1 SET IGNR TRAP H                    -> ARS1 SET IGNR TRAP L                     on FPP12-A-SSG
+  AST2 INTERRUPT (1)L                      -> AST2 INTERRUPT (0)H                      on FPP12-A-CAR8 FPP12-A-CNR FPP12-A-STG
+  CAR6 SC 0 (1)L                           -> CAR6 SC 0 (0)H                           on FPP12-A-CAR6
+  CAR6 SC 1 (1)L                           -> CAR6 SC 1 (0)H                           on FPP12-A-CAR6
+  CAR6 SC 2 (1)L                           -> CAR6 SC 2 (0)H                           on FPP12-A-CAR6
+  CAR6 SC 3 (1)L                           -> CAR6 SC 3 (0)H                           on FPP12-A-CAR6
+  CAR6 SC 4 (1)L                           -> CAR6 SC 4 (0)H                           on FPP12-A-CAR6
+  CAR6 SIGN OR MSB (1)L                    -> CAR6 SIGN OR MSB (0)H                    on FPP12-A-CAR6
+  CAR6 STATE DONE (0)L                     -> CAR6 STATE DONE (1)H                     on FPP12-A-CAR6
+  CAR7 FPIR 03 (1)L                        -> CAR7 FPIR 03 (0)H                        on FPP12-A-FTH1
+  CAR7 FPIR 03 (0)L                        -> CAR7 FPIR 03 (1)H                        on FPP12-A-ID1
+  CAR7 FPIR 04 (0)L                        -> CAR7 FPIR 04 (1)H                        on FPP12-A-ID1
+  CAR7 FPIR 05 (1)L                        -> CAR7 FPIR 05 (0)H                        on FPP12-A-CAR7 FPP12-A-SPI1-1A
+  CAR7 FPIR 05 (0)L                        -> CAR7 FPIR 05 (1)H                        on FPP12-A-ID2 FPP12-A-SPI1-1B
+  CAR7 FPIR 06 (1)L                        -> CAR7 FPIR 06 (0)H                        on FPP12-A-CAR7
+  CAR7 FPIR 07 (1)L                        -> CAR7 FPIR 07 (0)H                        on FPP12-A-CAR7
+  CAR7 FPIR 08 (1)L                        -> CAR7 FPIR 08 (0)H                        on FPP12-A-CAR7
+  CAR7 FPIR 09 (1)L                        -> CAR7 FPIR 09 (0)H                        on FPP12-A-CAR7
+  CAR7 FPIR 10 (1)L                        -> CAR7 FPIR 10 (0)H                        on FPP12-A-CAR7
+  CAR7 FPIR 11 (1)L                        -> CAR7 FPIR 11 (0)H                        on FPP12-A-CAR7
+  CAR8 CR0 (1)L                            -> CAR8 CR0 (0)H                            on FPP12-A-FTH1
+  CAR8 CR2 (1)L                            -> CAR8 CR2 (0)H                            on FPP12-A-DBC2
+  CAR8 SR0 (1)L                            -> CAR8 SR0 (0)H                            on FPP12-A-CI3
+  CAR8 SR0 (0)L                            -> CAR8 SR0 (1)H                            on FPP12-A-CI3
+  CAR8 SR1 (1)L                            -> CAR8 SR1 (0)H                            on FPP12-A-CI3
+  CAR8 SR2 (1)L                            -> CAR8 SR2 (0)H                            on FPP12-A-CI3
+  CAR8 SR3 (1)L                            -> CAR8 SR3 (0)H                            on FPP12-A-CI3
+  CAR8 SR4 (1)L                            -> CAR8 SR4 (0)H                            on FPP12-A-CI3
+  CAR8 SR5 (1)L                            -> CAR8 SR5 (0)H                            on FPP12-A-CI3
+  CAR8 SR6 (1)L                            -> CAR8 SR6 (0)H                            on FPP12-A-CI3
+  CI1 ADD ACC (1)L                         -> CI1 ADD ACC (0)H                         on FPP12-A-DBC1
+  CI1 ADD ACC (0)L                         -> CI1 ADD ACC (1)H                         on FPP12-A-CI1-2
+  CI1 BAC 00 (1)L                          -> CI1 BAC 00 (0)H                          on FPP12-A-CI1
+  CI1 BAC 01 (1)L                          -> CI1 BAC 01 (0)H                          on FPP12-A-CI1
+  CI1 BAC 02 (1)L                          -> CI1 BAC 02 (0)H                          on FPP12-A-CI1
+  CI1 BAC 03 (1)L                          -> CI1 BAC 03 (0)H                          on FPP12-A-CI1
+  CI1 BAC 04 (1)L                          -> CI1 BAC 04 (0)H                          on FPP12-A-CI1
+  CI1 BAC 05 (1)L                          -> CI1 BAC 05 (0)H                          on FPP12-A-CI1
+  CI1 BAC 06 (1)L                          -> CI1 BAC 06 (0)H                          on FPP12-A-CI1
+  CI1 BAC 07 (1)L                          -> CI1 BAC 07 (0)H                          on FPP12-A-CI1
+  CI1 BAC 08 (1)L                          -> CI1 BAC 08 (0)H                          on FPP12-A-CAR8 FPP12-A-CI1
+  CI1 BAC 09 (1)L                          -> CI1 BAC 09 (0)H                          on FPP12-A-CI1
+  CI1 BAC 10 (1)L                          -> CI1 BAC 10 (0)H                          on FPP12-A-CI1
+  CI1 BAC 11 (1)L                          -> CI1 BAC 11 (0)H                          on FPP12-A-CI1
+  CI1 BMB 00 (1)L                          -> CI1 BMB 00 (0)H                          on FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CI1
+  CI1 BMB 01 (1)L                          -> CI1 BMB 01 (0)H                          on FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CI1
+  CI1 BMB 02 (1)L                          -> CI1 BMB 02 (0)H                          on FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CI1
+  CI1 BMB 03 (1)L                          -> CI1 BMB 03 (0)H                          on FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CI1
+  CI1 BMB 04 (1)L                          -> CI1 BMB 04 (0)H                          on FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CI1
+  CI1 BMB 05 (1)L                          -> CI1 BMB 05 (0)H                          on FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CI1
+  CI1 BMB 06 (1)L                          -> CI1 BMB 06 (0)H                          on FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CI1
+  CI1 BMB 07 (1)L                          -> CI1 BMB 07 (0)H                          on FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CI1
+  CI1 BMB 08 (1)L                          -> CI1 BMB 08 (0)H                          on FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CI1
+  CI1 BMB 09 (1)L                          -> CI1 BMB 09 (0)H                          on FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CI1
+  CI1 BMB 10 (1)L                          -> CI1 BMB 10 (0)H                          on FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CI1
+  CI1 BMB 11 (1)L                          -> CI1 BMB 11 (0)H                          on FPP12-A-CAR4 FPP12-A-CAR5 FPP12-A-CI1
+  CI1 BREAK (0)L                           -> CI1 BREAK (1)H                           on FPP12-A-CI1-2
+  CI1 BTS 2 (1)L                           -> CI1 BTS 2 (0)H                           on FPP12-A-CI1-2
+  CI1 BTS 5 (1)L                           -> CI1 BTS 5 (0)H                           on FPP12-A-CI1-2
+  CI3 RESET (1)L                           -> CI3 RESET (0)H                           on FPP12-A-STG
+  CNR DEPOSIT (1)L                         -> CNR DEPOSIT (0)H                         on FPP12-A-SGB-1
+  CNR EXECUTE (0)L                         -> CNR EXECUTE (1)H                         on FPP12-A-AST0 FPP12-A-AST1
+  CNR EXIT (1)L                            -> CNR EXIT (0)H                            on FPP12-A-SGB-1
+  CNR FETCH (1)L                           -> CNR FETCH (0)H                           on FPP12-A-SGB-1 FPP12-A-SPI3-2
+  CNR INITIATE (1)L                        -> CNR INITIATE (0)H                        on FPP12-A-CI3 FPP12-A-SGB-1
+  CNR PROCESS (1)L                         -> CNR PROCESS (0)H                         on FPP12-A-SPI1-1A FPP12-A-SPI2-A FPP12-A-SPI3-2
+  DBC1 DONE (1)L                           -> DBC1 DONE (0)H                           on FPP12-A-STG
+  DBC1 REQ BRK CYCLE (1)L                  -> DBC1 REQ BRK CYCLE (0)H                  on FPP12-A-DBC3-1C
+  DEP1 ARITH OVERFLOW (0)L                 -> DEP1 ARITH OVERFLOW (1)H                 on FPP12-A-DEP1
+  -SGB D H                                 -> SGB D L                                  on FPP12-A-TMSC-2
+  -SGB FADD SUB H                          -> SGB FADD SUB L                           on FPP12-A-DRI
+  -SGB MINI STATE 3 H                      -> SGB MINI STATE 3 L                       on FPP12-A-SSG
+  -SGB SHFT FAC FRAC H                     -> SGB SHFT FAC FRAC L                      on FPP12-A-DRI
+  -SGB XTA H                               -> SGB XTA L                                on FPP12-A-SSG
+  SPI3 CONTINUE (0)L                       -> SPI3 CONTINUE (1)H                       on FPP12-A-CI3
+  STG D (1)L                               -> STG D (0)H                               on FPP12-A-SGB-1
+  STG D (0)L                               -> STG D (1)H                               on FPP12-A-STG
+  STG STEP (0)L                            -> STG STEP (1)H                            on FPP12-A-STG
+  TMSC EPM (0)L                            -> TMSC EPM (1)H                            on FPP12-A-TMSC-1
+  TMSC EPM EN (0)L                         -> TMSC EPM EN (1)H                         on FPP12-A-ATLS-1
+  TMSC EXECUTE (1)L                        -> TMSC EXECUTE (0)H                        on FPP12-A-TMSC-2
+  TMSC SPECIAL ST (1)L                     -> TMSC SPECIAL ST (0)H                     on FPP12-A-TMSC-2
+  -TMSC ST 2 H                             -> TMSC ST 2 L                              on FPP12-A-SSG

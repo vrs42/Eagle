@@ -1,0 +1,33 @@
+# check report for FPP12-A-DRI rev -
+gates: 6   parts: 3   nets: 15
+
+ERRORS (0)
+
+WARNINGS (0)
+
+RENAMED (-X H -> X L, -X L -> X H, X (1)L -> X (0)H, X (0)L -> X (1)H) (0)
+
+NOTES FROM TRANSCRIPTION (3)
+  SGB MINI STATE 4 H and SGB MUL-DIV H are driven by fitted buffers (SGB sheet: H04 E1, D24 M1), but SGB AST0 ENABLE H (L11) and DRI EXC1/EXC2 MIN ST 1 H (L07) are EPM, open on an -AB. The loads of these outputs (SGB M18, TMSC K19, BLSW gating, L18 N2) are all EPM.
+  K20 F2 is printed "SGB MINI STATE" (cut off); taken as SGB MINI STATE 4 H as on the other ADD/SUB and MUL/DIV gates. K20 H2 carries the remark "(SET EPM EXECUTE)". K18 H1 feeds L18 M2 (DRI STR INC OP ADDRS L, EPM); named after its pin.
+  The rest of the sheet is EPM; to be transcribed with the EPM set.
+
+SIGNALS COMING FROM OTHER SHEETS (9)
+  AST0 ST0 FADDSUB H
+  AST1 FADD SUB H
+  AST1 NO SHFT DEPOSIT L
+  DRI EXC1 MIN ST 1 H
+  DRI EXC2 MIN ST 1 H
+  SGB AST0 ENABLE H
+  SGB MINI STATE 4 H
+  SGB MUL-DIV H
+  SPI3 XCT3 STR L
+
+SIGNALS GENERATED HERE (6)
+  DRI ADSUB INC OPAD L
+  DRI AST0 CLR EPM EN L
+  DRI K18 H1 H
+  DRI MULDIV INC OPAD L
+  DRI MULDIV MB TO BLSW2 L
+  DRI MULDIV MB TO BLSW3 L
+
