@@ -1,0 +1,16 @@
+# Transcription of D-BS-KP12-0-PWF  "POWER FAILURE / RESTART"  (KP12 power fail option)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 210
+
+SHEET KP12-0-PWF - "POWER FAILURE / RESTART"
+SCALE 1.2
+
+PART F03 M703
+PART A35 M111
+PART J25 M113
+
+GATE A35 L2 @700,2100  K2="IOC IOP 2 L" L2=$A35_L2
+GATE F03 G$1 @2400,1500  U2="-MCT SHUTDOWN H" S2="-CST IO PRESET H" T2="PWF PWR LOW (1)H" R2="PWF PWR LOW (0)H" P2="PWF STOP OK H" N2="PWF RESTART H" U1="PWF RESTART L" D2="PRB MB 03 (0)H" E2="PRC MB 04 (0)H" F2="PRC MB 05 (1)H" H2="PRD MB 06 (0)H" J2="PRD MB 07 (0)H" K2="PRE MB 08 (0)H" M2=$A35_L2 L2="PWF PWR SKIP L"
+GATE J25 U1 @3800,2400  U1="PWF PWR SKIP L"
+
+NOTE The M703 (F03) is drawn as its internal logic: PWR LOW flip-flop (set by -MCT SHUTDOWN H on U2, cleared by -CST IO PRESET H on S2), 1 ms delays, a 200 ms delay with an enable/disable switch on the module, and the device-code skip gate (MB 03-08, IOP 2 through M111 A35 L2, and PWR LOW (1)). It is placed as dec-m's M703 by contact.
+NOTE The PWR LOW (0)H output is drawn with a pull-up "M113 B16 U1"; B16 U1 is used on TC12-0-LTRA/LTRB as the +3V B16U1 H source, so that pull-up is not placed (the two prints disagree on that contact). PWF PWR SKIP L is pulled up by M113 J25 U1. No revision letter is printed.

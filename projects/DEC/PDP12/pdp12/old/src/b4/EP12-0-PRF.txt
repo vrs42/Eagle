@@ -1,0 +1,35 @@
+# Transcription of D-BS-EP12-0-PRF rev C  "PROCESSOR REG. BITS 10 & 11"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 73
+# Uses dec-m M221 (checked against the module schematic) (pads: print H.. = A.., J.. = B..).
+
+SHEET EP12-0-PRF C "PROCESSOR REG. BITS 10 & 11"
+SCALE 1.2
+
+PART H20 M221
+PART K28 M113
+
+# ---- bit 10 ----
+GATE H20 HD1 @600,470 BL2="RCD EN DATA ADD H" AN1="IOA DATA ADD 10 H" AV1="RCB EN MEM 6-11 H" AL1="MCS MEM 10 H" AK1="RCC EN PC 2-11 H" AD2="RCD EN RSW 6-11 H" AE2="CSI RSW 10 H" AR1="RCB EN MA 5-11 H" AP1="RCB EN MB 5-11 H" AF2="PMB BMSC 10 H" AJ1="RCA SET AC H" BT2="PRF PARTIAL SUM 10 L" BD1="RCC EN BCL H" AT2="RCA EN AC 6-11 H" BH1="RCC EN -AC H" AS2="RCC EN MQ H" AR2="MQR MQ 10 (1)H" AU1="PMB TMSC 10 H" BE1="RCC EN BSE H" AH2="PRF ADDER 10 L" AH1="PRF CARRY 10 L" AE1="RCS EN SHIFT RIGHT H" AB1="-PRE ADDER 09 H" AJ2="RCS EN NO SHIFT H" AF1="RCS EN SHIFT LEFT H" AC1="RCC EN LSW H" AN2="CSI LSW 10 H" AD1="PRF REG BUS 10 H"
+GATE H20 HV2 @600,1680 BP1="IOA DATA ADD 11 H" BL1="MCS MEM 11 H" BM1="CSI RSW 11 H" BM2="RCB EN MA 5-11 H" BP2="RCB EN MB 5-11 H" BN1="PMB BMSC 11 H" BV2="PRF PARTIAL SUM 11 L" BJ1="MQR MQ 11 (1)H" BK1="PMB TMSC 11 H" AK2="PRF ADDER 11 L" AM1="CYI CARRY INSERT L" AM2="CSI LSW 11 H" AL2="FLE LOW END SHIFT IN H" AV2="PRF REG BUS 11 H"
+GATE H20 HA1 @2420,1230 AA1="PRF ADDRESS MATCH 10-11 H"
+GATE H20 HS1 @3350,330 BF2="RCL LOAD MA H" AS1="PRF MA 10 (1)H" BV1="PRF MA 10 (0)H"
+GATE H20 JB1 @3350,600 BA1="RCL LOAD PC H" BB1="PRF PC 10 (0)H"
+GATE H20 JF1 @3350,870 BC1="RCL LOAD MB H" BF1="PRF MB 10 (1)H" BS1="PRF MB 10 (0)H"
+GATE H20 HB2 @3350,1140 AU2="RCL LOAD AC H" AB2="PRF AC 10 (1)H" BU1="PRF AC 10 (0)H"
+GATE H20 JN2 @3350,1420 BN2="PRF MA 11 (1)H" BK2="PRF MA 11 (0)H"
+GATE H20 JE2 @3350,1660 BE2="PRF PC 11 (0)H"
+GATE H20 JR2 @3350,1900 BR2="PRF MB 11 (1)H" BR1="PRF MB 11 (0)H"
+GATE H20 JJ2 @3350,2140 BJ2="PRF AC 11 (1)H" BD2="PRF AC 11 (0)H"
+GATE H20 JU2 @4250,1000 BU2="PRF CARRY OK 10-11 L"
+GATE H20 JS2 @4250,1650 BS2="PRF AC-EQ MB 10-11 L"
+# ---- bit 11 ----
+# ---- pair outputs ----
+# ---- other modules ----
+GATE K28 F1 @4250,2200 D1="PRF ADDER 11 L" E1="PRF ADDER 11 L" F1="PRF ADDER 11 H"
+WIRED "PRF ADDER 11 L" : K28.D1 K28.E1
+
+NOTE The M221 (H20/J20) is drawn with its internals: the source-select, function-select, adder, shift-mux, flip-flop, carry-OK and AC=MB logic. Only lettered pins are module pins; unlettered gate inputs are internal.
+NOTE Pins shared by both bits (JL2 HV1 HK1 HD2 HJ1, JD1 HT2 JH1 HS2 JE1, HE1 HJ2 HF1 HC1, flop clocks JF2 JA1 JC1 HU2) are drawn on both bits on the print; here they are on the bit-10 gates only.
+NOTE HP2 and JH2 (function-select outputs) feed the adders internally and are left unconnected outside.
+NOTE Bit 11 adder carry input HM1 is "CYI CARRY INSERT L"; bit 11 shift-left input HL2 is "FLE LOW END SHIFT IN H".
+NOTE ERC pass: printed "RCC EN-AC H" -> RCC EN -AC H (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).

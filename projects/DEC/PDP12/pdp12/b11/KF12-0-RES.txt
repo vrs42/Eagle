@@ -1,0 +1,44 @@
+# Transcription of D-BS-KF12-0-RES rev B  "RESTORE GATING"  (KF12 automatic priority interrupt)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 176
+
+SHEET KF12-0-RES B "RESTORE GATING"
+SCALE 1.2
+
+PART P04 M611
+PART P06 M135
+PART P30 M133
+PART P34 M611
+PART P08 M611
+PART P38 M133
+PART R30 M133
+PART R31 M627
+PART R40 M135
+
+# ---- set 8 mode / L mode, preset link and flow (restore of the mode, link and field bits) ----
+GATE P30 N2 @780,370    L2="PUSH MQ TO MB H" M2="IO1 PJUMP (0)H" N2=$P30_N2
+GATE P38 N1 @1050,560   L1="PRA MB 00 (0)H" M1="PRG CLK MD FL LK MQ H" N1=$P38_N1
+GATE P06 S2 @1500,510   N2="MCT POWER CLEAR L" P2=$P30_N2 R2=$P38_N1 S2=$P06_S2
+GATE P04 T2 @1900,510   S2=$P06_S2 T2="RES SET 8 MODE L"
+GATE P38 N2 @1050,820   L2="IOO BMB 00 (1)H" M2="PRG CLK MD FL LK MQ H" N2="RES SET L MODE L"
+GATE P38 S1 @1050,1100  P1="IOO BMB 02 (1)H" R1="PRG CLK MD FL LK MQ H" S1="RES PRESET LINK L"
+GATE P38 S2 @1050,1370  P2="IOO BMB 01 (1)H" R2="PRG CLK MD FL LK MQ H" S2="RES PRESET FLOW L"
+GATE P38 V2 @1050,1700  T2="IO1 IO PRESET L" U2="RES MB TO IB DF UF L" V2=$P38_V2
+GATE P04 U1 @1500,1700  V1=$P38_V2 U1="RES CLEAR LK FL L"
+
+# ---- restore enables (CON RESTORE with the enable level) ----
+GATE R30 N2 @3350,530   L2="CON RESTORE (1)H" M2="CON ENAB 0 H" N2="RES DEC PT 0 L"
+GATE P34 E1 @4050,530   D1="RES DEC PT 0 L" E1="RES DEC PT 0 H"
+GATE R31 V2 @2300,940   R2="CON RESTORE (1)H" S2="CON ENAB 1 H" T2="CON ADV (1)H" U2="+3V R31U1 H" V2="RES MB TO IB DF UF L"
+GATE P08 V2 @3050,950   U2="RES MB TO IB DF UF L" V2="RES MB TO IB DF UF H"
+GATE R30 S2 @2550,1380  P2="CON RESTORE (1)H" R2="CON ENAB 2 H" S2="RES MB TO AC L"
+GATE R40 N1 @3650,1230  K1="CON RESTORE (1)H" L1="CON ENAB 3 H" M1="CON ADV (1)H" N1="RES MB TO AC MD FL LK L"
+GATE P30 C1 @2350,1900  A1="CON RESTORE (1)H" B1="CON ENAB 4 H" C1="RES MB TO PC L"
+GATE P30 F1 @3550,1750  D1="CON RESTORE (1)H" E1="CON ENAB 5 H" F1="RES MB TO AC1 L"
+GATE R30 F1 @3550,2000  D1="RES MB TO IB DF UF H" E1="PRA MB 01 (1)H" F1="RES UF L"
+
+NOTE P38 L1 is faint on the scan; read as PRA MB 00 (0)H (its neighbour R30 E1 is PRA MB 01 (1)H).
+NOTE P38 N2 output RES SET L MODE L carries the print note "(K12 J1 CPR)".
+NOTE The M611 driving RES MB TO IB DF UF H has an illegible slot label; the module utilization drawing lists RES in P08 (and P34 V2 / P37 V2 are used on MUX / IOB), so it is P08 V2.
+NOTE P38 U2 is printed RES MB TO IF DB UF L and R30 D1 RES MB TO IF DF UF H; spelled as the driver (R31 V2, P08 V2) prints them, RES MB TO IB DF UF L/H.
+NOTE R40 N1 output is printed RES MF TO AC MD FL LK L; the processor sheets use RES MB TO AC MD FL LK L (used). P30 F1 output is faint (RES M? TO AC? L); read as RES MB TO AC1 L, the name the processor sheets use.
+NOTE ERC pass: printed "MCT PWR CLR L" -> MCT POWER CLEAR L (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).

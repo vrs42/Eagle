@@ -1,0 +1,30 @@
+# Transcription of D-BS-VC12-0-DSC rev F  "DSC DISPLAY CONTROL"  (VC12 scope display)
+# Source: PDP-12 Maint. Manual Vol III (Mar 69), PDF page 148 (rev D); edited from the Jun 72 rev F transcription
+
+SHEET VC12-0-DSC D "DSC DISPLAY CONTROL"
+SCALE 1.2
+
+PART CD37 M711
+PART C29 M115
+PART E22 M121
+PART N27 W512
+PART M03 W681
+
+# ---- M711 display control, drawn on the print as its internal logic; here one block by contact ----
+GATE CD37 DSC @1900,500  BK2="DSI IN 00 (0)H" BL1="DSI IN 01 (0)H" BL2="DSI IN 02 (0)H" BJ2="DSI IN 03 (0)H" BH2="DSI IN 04 (0)H" BK1="DSI IN 05 (0)H" BH1="DSI IN 06 (0)H" BF2="DSI IN 07 (0)H" BJ1="DSI IN 08 (0)H" BE1="DSI IN 09 (0)H" BD2="DSI IN 10 (0)H" BP1="DSI IN 11 (0)H" AF1="DSI IN 11 (1)H" AD2=NC AE2=NC AV2="CPT TS5 B (1)H" AT2="DSC START DSC H" AP2="CPT TS5 B (1)H" AE1="CPT (DSC+DIS) H" AH1="CPS EXECUTE B (1)H" AR2="CST IO PRESET L" BD1="PRC AC 04 (1)H" AV1="RCL LOAD MSC 4 H" BM1="DSX HA 9 (1)H" BV2="DSX HA 9 (1)L" BP2="DSY VA 10 (0)H" AJ1="DSY VA 9 (0)H" AS1="DSY V8 (1)H" AS2="DSY V7 (1)H" AL2="-INS DIS H" AL1="-INS DSC H" AH2="DSC LD MB5 L" BM2="DSC BUSY L" BN2="DSC BUSY H" BN1="DSC SHFT H" BU1="DSC INTEN H" BT2="DSC INTEN L" BV1="DSC Z DRIVER H" BS2="DSC LD HORZ H" AK2="DSC LD VERT H" AM2="DSC LD IN H" AF2="DSC SET IN 11 L" AJ2="DSC INITIALIZE L" AD1="DSC CLR V8-11 L" AU2="DSC CLR V7 L" BU2="DSC SIZE (0)H" BE2="DSC HA 10 H" BR2="DSC VA 9 H" BF1="DSC VA 10 H" AU1="DSC 8 L" AN2="DSC 7 L"
+
+# ---- MB 5 load gate ----
+GATE C29 D1 @700,420  A1="PRC MB 05 (1)H" B1="DSC LD IN H" C1="DSC LD IN H" D1="DSC LD MB5 L"
+
+# ---- start ----
+GATE E22 V2 @3500,1550  R2="SLA (DSC*EXECUTE 2) L" S2="SLA (DSC*EXECUTE 2) L" T2="-DSC BUSY L" U2="-DSC BUSY L" V2="DSC START DSC H"
+
+# ---- intensify to the 503 (VC12-N option) ----
+GATE N27 F @3500,800  H2="DSC Z DRIVER H" F2=$N27_F2
+GATE M03 N2 @4100,800  J2=$N27_F2 K2=$N27_F2 L2=$N27_F2 N2="DSC 503 INTEN L"
+
+NOTE M711 (C/D37) has no module print; the print draws its logic. It is placed as one provisional block, contacts labelled by function. Contacts on the C row are the A side (AX), on the D row the B side (BX). CD2/CE2 are optional CLK 2 inputs, clamped at +3V on the module.
+NOTE DT2 (DSC INTEN L) and DU1 (DSC INTEN H) are drawn as test terminals. The Z-axis switch selects which one feeds the DV1 driver (DSC Z DRIVER H); the switch is not drawn.
+NOTE The start gate is printed "M127 E22". E22 is the M121 used on other sheets, and its V2 section (R2*S2 + T2*U2, inverted) is the function drawn, so it is placed as M121 E22 V2.
+NOTE W681 M03 inputs J2/K2/L2 are tied together; its A2 supply is +10V (VCC on the part), B2 -15V.
+NOTE rev D: W512 N27 H2 is driven from the Z driver output DV1 (DSC Z DRIVER H), not DSC INTEN H; the W681 is not boxed as a VC12-N option. The pencilled 'see page 144' note is not transcribed.

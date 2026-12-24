@@ -1,0 +1,40 @@
+DEC PRINT NOTES ON THE PDP-12 DRAWINGS
+======================================
+
+The notes printed on the DEC drawings are now on the Eagle sheets. They are on layer 97 (Info), in the fixed font, at
+the print's position where that is clear, otherwise at the nearest clear spot. They are text only: no nets changed
+(netlist diff empty, ERC report identical before and after, for both trees).
+
+Generators (they rewrite the "# DEC print notes" / "# DEC print markers" blocks at the end of each source):
+  tools/gen-decnotes-pdp12.py    current tree, Jun 72 Vol III       33 sources, 42 note blocks, 12 markers
+  tools/gen-decnotes-pdp12a.py   PDP-12A tree, Mar 69 Vol III       23 sources (reuses the Jun 72 text, minus what
+                                                                     the Mar 69 pages don't print)
+  tools/decnotes_lib.py          shared by these and fpp/a/gen-decnotes.py
+Rebuild: current tree, rebuild the changed sheets into all24/ then sh tools/rollup.sh; PDP-12A tree, sh tools/rollup-old.sh.
+
+New bs2eagle keywords: DECNOTES x,y + DECNOTE "line"; MARK slot pad "text"; MARKAT x,y "text"; SUPPLYAT k X,Y.
+
+READINGS AND UNCERTAINTIES (Jun 72)
+  EP12-0-CPS   DM01 change list: the last line's slot digits are illegible ("K04K1-J??D2 ADD"). Owner's reading,
+               from the pins carrying CPTP TP5/TP5S/TP3: J21D2, so it is drawn "K04K1-J21D2 ADD". Markers: "**" at
+               J10 P1 (CPTP TP5S H, replaced by CPTP TP3 H); "***" at J21 D2 (CPTP TP5S L) and K04 K1 (CPTP TP5 L),
+               replaced by CPTP TP3 L. Not on the Mar 69 sheet, which has no DM01 list.
+  TC12-0-LTD   The tolerance column's "±" is written as "+-".
+  EM12-0-MCS   The note is placed three lines below the part-name texts, for legibility (owner's request);
+               the same on the Mar 69 sheet.
+  Markers: 12 placed (CPS, PA1, PA2, DSX, YADA, YADB, YADC). Many "*" on the prints point at parts that
+  aren't drawn on our sheets (e.g. the M906 terminators on PRG, SRF, CON, MUX), so those have the note but no marker.
+
+MAR 69 DIFFERENCES (checked page by page)
+  CIN (p41)      no note on the Mar 69 print.
+  CPS (p43)      only the "SKH CLR SKIPS" note; the DM01 change list is a later addition.
+  ICB (p51)      only the FPP12 ground-wire note; no M906 note.
+  DSX (p149)     no "** USED WITH VC12-S" line.
+  YAD, YADC      no notes (the YADC marker is dropped with them).
+  DTTI/DTTO      the boxed "STOP BIT SELECTOR SWITCH" text is hand-lettered on the copy, so it is treated as a pen
+                 note and left out.
+  Old sheets that still come from Jun 72 (not re-read) get the Jun 72 notes.
+
+FPP12A
+  bs2eagle now also keeps notes clear of symbol pin lines. On the FPP12A rebuild, notes on 9 sheets moved by 1-3 mm.
+  Nothing else changed: the netlist matches FPP12A-AE-eagle-saved.sch and no gates moved.

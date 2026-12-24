@@ -1,0 +1,45 @@
+# Transcription of D-BS-VC12-0-DSI rev 00  "DISPLAY INT REG"  (VC12 scope display)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 155
+
+SHEET VC12-0-DSI 00 "DISPLAY INT REG"
+SCALE 1.2
+
+PART B35 M117
+PART C38 M101
+PART D38 M216
+PART E38 M216
+
+GATE B35 U1 @300,2900  U1="+3V B35U1 H"
+GATE B35 V1 @700,2900  V1="+3V B35V1 H"
+
+# ---- DSI IN 06-11 (M216 E38), loaded from MB by DSC LD IN H, shifted by DSC SHFT H ----
+GATE C38 B1 @900,570  A1="PRE MB 09 (1)H" C1="DSC LD IN H" B1=$C38_B1
+GATE E38 E1 @900,900  B1="DSC SHFT H" C1="DSI IN 05 (1)H" D1=$C38_B1 E1="DSI IN 06 (1)H" F1="DSI IN 06 (0)H" A1="+3V B35V1 H"
+GATE C38 E1 @1620,570  D1="PRB MB 03 (1)H" E1=$C38_E1
+GATE E38 H2 @1620,900  D2="DSC SHFT H" E2="DSI IN 06 (1)H" F2=$C38_E1 H2="DSI IN 07 (1)H" J2="DSI IN 07 (0)H"
+GATE C38 H1 @2340,570  F1="PRF MB 10 (1)H" H1=$C38_H1
+GATE E38 L1 @2340,900  H1="DSC SHFT H" J1="DSI IN 07 (1)H" K1=$C38_H1 L1="DSI IN 08 (1)H" M1="DSI IN 08 (0)H"
+GATE C38 K1 @3060,570  J1="PRC MB 04 (1)H" K1=$C38_K1
+GATE E38 P2 @3060,900  L2="DSC SHFT H" M2="DSI IN 08 (1)H" N2=$C38_K1 P2="DSI IN 09 (1)H" R2="DSI IN 09 (0)H" K2="+3V B35V1 H"
+GATE C38 M1 @3780,570  L1="PRF MB 11 (1)H" M1=$C38_M1
+GATE E38 S1 @3780,900  N1="DSC SHFT H" P1="DSI IN 09 (1)H" R1=$C38_M1 S1="DSI IN 10 (1)H" U1="DSI IN 10 (0)H"
+GATE E38 V2 @4500,900  S2="DSC SHFT H" T2="DSI IN 10 (1)H" U2="DSC SET IN 11 L" V2="DSI IN 11 (1)H" V1="DSI IN 11 (0)H"
+
+# ---- DSI IN 00-05 (M216 D38) ----
+GATE C38 P1 @900,1570  N1="PRD MB 06 (1)H" P1=$C38_P1
+GATE D38 E1 @900,1900  B1="DSC SHFT H" C1=GND D1=$C38_P1 E1="DSI IN 00 (1)H" F1="DSI IN 00 (0)H" A1="+3V B35U1 H"
+GATE C38 S1 @1620,1570  R1="PRA MB 00 (1)H" S1=$C38_S1
+GATE D38 H2 @1620,1900  D2="DSC SHFT H" E2="DSI IN 00 (1)H" F2=$C38_S1 H2="DSI IN 01 (1)H" J2="DSI IN 01 (0)H"
+GATE C38 U1 @2340,1570  V1="PRD MB 07 (1)H" U1=$C38_U1
+GATE D38 L1 @2340,1900  H1="DSC SHFT H" J1="DSI IN 01 (1)H" K1=$C38_U1 L1="DSI IN 02 (1)H" M1="DSI IN 02 (0)H"
+GATE C38 F2 @3060,1570  E2="PRA MB 01 (1)H" F2=$C38_F2
+GATE D38 P2 @3060,1900  L2="DSC SHFT H" M2="DSI IN 02 (1)H" N2=$C38_F2 P2="DSI IN 03 (1)H" R2="DSI IN 03 (0)H" K2="+3V B35U1 H"
+GATE C38 J2 @3780,1570  H2="PRE MB 08 (1)H" J2=$C38_J2
+GATE D38 S1 @3780,1900  N1="DSC SHFT H" P1="DSI IN 03 (1)H" R1=$C38_J2 S1="DSI IN 04 (1)H" U1="DSI IN 04 (0)H"
+GATE C38 L2 @4500,1570  K2="PRB MB 02 (1)H" L2=$C38_L2
+GATE D38 V2 @4500,1900  S2="DSC SHFT H" T2="DSI IN 04 (1)H" U2=$C38_L2 V2="DSI IN 05 (1)H" V1="DSI IN 05 (0)H"
+
+NOTE C38 (M101): the shared enable C1 (DSC LD IN H) is drawn on every gate; it is a pin of gate B1 only. All eleven gates are labelled C38 except two printed C39; one M101 holds them all.
+NOTE The print (a later CAD redraw) labels the flops of each row with mixed slots: top row E38/E39, bottom row D38/D39. Each row uses all six flops of one M216, placed as E38 (DSI IN 06-11) and D38 (DSI IN 00-05), the majority labels.
+NOTE The 1 outputs are printed E1 for IN 06 (labelled F1 on the print, which is its 0 contact). DSI IN 00 D (C1) is grounded. The resets (A1, K2) are tied to +3V B35V1 H (top) and +3V B35U1 H (bottom).
+NOTE The MB bits are loaded interleaved (IN 00..05 = MB 06, 00, 07, 01, 08, 02; IN 06..10 = MB 09, 03, 10, 04, 11; IN 11 from DSC SET IN 11 L), as printed.

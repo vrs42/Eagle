@@ -1,0 +1,29 @@
+# Transcription of D-BS-MC12-0-MXY rev B  "MXY Y AXIS SELECTION"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 115
+# MC12 field 1: the same circuit as EM12 MCY, enabled by MCT B FIELD (1)H.
+# G221 memory selectors driving the Y lines of the core stack through its two connectors: G610 (C11/D11, part CD11)
+# and G611 (C13/D13, part CD13). The 8x8 diode/winding matrix belongs to the stack and is not drawn (as on the PDP-8/I set).
+
+SHEET MC12-0-MXY B "Y AXIS SELECTION"
+SCALE 1.2
+
+PART C09 G221
+PART C10 G221
+PART D14 G221
+PART D15 G221
+PART CD13 G610 G611
+PART CD11 G610
+
+# ---- Y source switches (MA 06-08) ----
+GATE C10 G$1 @900,600  D2="MCT B FIELD (1)H" E2="PRD MA 06 (1)H" F2="PRE MA 08 (1)H" H2="PRD MA 07 (1)H" T2="MCT Y R/W SOURCE" V2="-30V" R2=$C10_R2 S2=$C10_S2 N2=$C10_N2 P2=$C10_P2 L2=$C10_L2 M2=$C10_M2 J2=$C10_J2 K2=$C10_K2
+GATE C09 G$1 @900,1350  D2="MCT B FIELD (1)H" E2="PRD MA 06 (0)H" F2="PRE MA 08 (1)H" H2="PRD MA 07 (1)H" T2="MCT Y R/W SOURCE" V2="-30V" R2=$C09_R2 S2=$C09_S2 N2=$C09_N2 P2=$C09_P2 L2=$C09_L2 M2=$C09_M2 J2=$C09_J2 K2=$C09_K2
+GATE CD11 G$1 @1750,1030  AV2=$C10_R2 AU2=$C10_S2 AT2=$C10_N2 AS2=$C10_P2 AR2=$C10_L2 AP2=$C10_M2 AN2=$C10_J2 AM2=$C10_K2 AL2=$C09_R2 AK2=$C09_S2 AJ2=$C09_N2 AH2=$C09_P2 AF2=$C09_L2 AE2=$C09_M2 AD2=$C09_J2 AC2=$C09_K2
+
+# ---- Y return switches (MA 09-11) ----
+GATE D14 G$1 @1880,2450 MR90  D2="MCT B FIELD (1)H" E2="PRE MA 09 (0)H" F2="PRF MA 11 (1)H" H2="PRF MA 10 (1)H" T2="MCT Y R/W RETURN" V2="-30V" K2=$D14_K2 J2=$D14_J2 M2=$D14_M2 L2=$D14_L2 P2=$D14_P2 N2=$D14_N2 S2=$D14_S2 R2=$D14_R2
+GATE D15 G$1 @2560,2450 MR90  D2="MCT B FIELD (1)H" E2="PRE MA 09 (1)H" F2="PRF MA 11 (1)H" H2="PRF MA 10 (1)H" T2="MCT Y R/W RETURN" V2="-30V" K2=$D15_K2 J2=$D15_J2 M2=$D15_M2 L2=$D15_L2 P2=$D15_P2 N2=$D15_N2 S2=$D15_S2 R2=$D15_R2
+GATE CD13 G$2 @2220,1880  BC2=$D14_K2 BD2=$D14_J2 BE2=$D14_M2 BF2=$D14_L2 BH2=$D14_P2 BJ2=$D14_N2 BK2=$D14_S2 BL2=$D14_R2 BM2=$D15_K2 BN2=$D15_J2 BP2=$D15_M2 BR2=$D15_L2 BS2=$D15_P2 BT2=$D15_N2 BU2=$D15_S2 BV2=$D15_R2
+
+NOTE Core memory stack: the 64 Y crosspoints (diode pairs and windings 00-77) between CD11 and CD13 are in the stack and are not transcribed.
+NOTE Two-slot parts are named after both rows (CD11, CD13), as on MXX; here the G610 takes the source side and the G611 the return side. Print contacts CC2..CV2 are the A-prefixed pads, DC2..DV2 the B-prefixed ones.
+NOTE G228 V2 is printed MCT NEG CLAMP H, which is the G805 AE2 tap of the -30V bus (see EM12-0-MCT), so it is -30V (2026-12-13).

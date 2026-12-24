@@ -1,0 +1,50 @@
+# Transcription of D-BS-EP12-0-RCS rev B  "REG SHIFT & MQ INPUTS"
+# Source: PDP-12 Maint. Manual Vol III (Mar 69), PDF page 76 (rev 00); edited from the Jun 72 rev A transcription
+
+SHEET EP12-0-RCS 00 "REG SHIFT & MQ INPUTS"
+
+PART H25 M115
+PART H28 M119
+PART J23 M617
+PART J24 M121
+PART K22 M113
+PART K23 M617
+
+# ---- left ----
+GATE J24 S1 @2070,945  M1="PRC MB 05 (1)H" N1="SLA OPR SHIFT EN H" P1="INS ROL H" R1="CPT TS5 B (1)H" S1="RCS (OPR+ROL) SH L L"
+GATE J23 E1 @2580,905  A1="EAEC SH L EN L" B1="RCS (OPR+ROL) SH L L" C1="RCS (OPR+ROL) SH L L" D1="RCS (OPR+ROL) SH L L" E1="RCS EN SHIFT LEFT H"
+GATE K23 L1 @2050,1380 F1="EAES EA MQ SH L 1 L" H1="EAES EA MQ SH L 1 L" J1="EAES EA MQ SH L 1 L" K1="EAES EA MQ SH L 2 L" L1="RCS EN MQ SH LEFT H"
+GATE H25 M2 @1650,1850 J2="INS MUL H" K2="SLA EX TS4 H" L2="PRA AC 00 (1)H" M2="RCS MUL COM AC TO MQ L"
+GATE K23 S1 @2320,1810 M1="RCS MUL COM AC TO MQ L" N1="RCS MUL COM AC TO MQ L" P1="RCS MUL COM AC TO MQ L" R1="RCS MUL COM AC TO MQ L" S1="RCS EN -AC TO MQ H"
+GATE H25 H2 @1650,2180 D2="INS MUL H" E2="SLA EX TS4 H" F2="PRA AC 00 (0)H" H2="RCS MUL AC TO MQ L"
+GATE K23 J2 @2320,2165 D2="RCS MUL AC TO MQ L" E2="RCS MUL AC TO MQ L" F2="RCS MUL AC TO MQ L" H2="EAEC AC TO MQ EN L" J2="RCS EN AC TO MQ H"
+
+# ---- right ----
+GATE J24 J2 @3750,900  D2="SLA (ROR+SCR) H" E2="CPT TS5 B (1)H" F2="SLA MUL ADD H" H2="SLA MUL ADD H" J2="RCS SET SH R L"
+GATE J23 L1 @4200,915  F1="EAEC R SH EN L" H1="RCS SET SH R L" J1="EAEC R SH EN L" K1="EAEC R SH EN L" L1="RCS EN MQ SH RIGHT H"
+GATE K22 F2 @3600,1280 D2="CPR L MODE H" E2="RCC EN MQ H" F2="RCS L SH RIGHT L"
+GATE J23 S1 @4200,1180 M1="EAEC R SH EN L" N1="RCS L SH RIGHT L" P1="RCS (SRO+OPR) SHIFT R L" R1="EAEC R SH EN L" S1="RCS EN SHIFT RIGHT H"
+GATE J24 P2 @3750,1450 K2="PRE MB 08 (1)H" L2="SLA OPR SHIFT EN H" M2="INS SRO H" N2="SLA EX TS3 H" P2="RCS (SRO+OPR) SHIFT R L"
+GATE H28 V2 @3660,1730 M1="-RCC EN LSW H" N1="-RCC EN LSW H" P1="-RCS L SH RIGHT H" R1="-EAEC R SH EN H" R2="RCS (SRO+OPR) SHIFT R L" S2="-RCS SET SH R H" T2="-RCS (OPR+ROL) SH L H" U2="-EAEC SH L EN H" V2=$H28_V2
+GATE J23 J2 @4200,1690 D2=$H28_V2 E2=$H28_V2 F2=$H28_V2 H2=$H28_V2 J2="RCS EN NO SHIFT H"
+
+WIRED "RCS (OPR+ROL) SH L L"   : J24.S1 J23.B1 J23.C1 J23.D1
+WIRED "EAES EA MQ SH L 1 L"       : K23.F1 K23.H1 K23.J1
+WIRED "RCS MUL COM AC TO MQ L" : H25.M2 K23.M1 K23.N1 K23.P1 K23.R1
+WIRED "RCS MUL AC TO MQ L"     : H25.H2 K23.D2 K23.E2 K23.F2
+WIRED "EAEC R SH EN L"         : J23.F1 J23.J1 J23.K1 J23.M1
+WIRED "RCS SET SH R L"         : J24.J2 J23.H1
+WIRED "RCS (SRO+OPR) SHIFT R L" : J24.P2 J23.P1
+WIRED "SLA MUL ADD H"          : J24.F2 J24.H2
+WIRED "-RCC EN LSW H"          : H28.M1 H28.N1
+
+NOTE Faint print; several lines are broken or dotted on the scan.
+NOTE J23 R1 has its own short vertical down to "EAEC R SH EN L", separate from the long vertical "EAEC R SH EN L" that feeds F1 J1 K1 M1. Kept as two names as printed; they may be the same signal.
+NOTE J23 P1: the line from J24 P2 ("RCS (SRO+OPR) SHIFT R L") fades out just short of P1; taken as connected (the shift-right OR needs it).
+NOTE J24 S1 output printed "RCS (OPR+RDL) SH L L"; transcribed as (OPR+ROL) - the gate decodes INS ROL H, and H28 T2 reads "-RCS (OPR+ROL) SH L H".
+NOTE K23 L1 output printed "RCS EN MQ SH LEFT" with no polarity; transcribed as H (like the other enables on this sheet).
+NOTE K23 F1/H1/J1 tied to "EAES EA MQ SH L 1 L"; K1 is "EAES EA MQ SH L 2 L" - the first is probably "EAES EA MQ SH L 1 L" misprinted.
+NOTE Printed "EAEC R SHIFT EN L", "EAES AC TO MQ EN L" and "EAES EA MQ L 1 L" are the KE12 driver spellings EAEC R SH EN L (KE12-0-EAEC L30 S1), EAEC AC TO MQ EN L (EAEC L36 S2) and EAES EA MQ SH L 1 L (KE12-0-EAES L29 D1).
+NOTE ERC pass: printed "PRE MB 05 (1)H" -> PRC MB 05 (1)H (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).
+NOTE ERC pass: printed "-RCS (SRO+OPR) SH R H" -> RCS (SRO+OPR) SHIFT R L (driver spelling).
+NOTE rev 00: K23 D2 is tied with E2/F2 to RCS MUL AC TO MQ L (rev A: PRG EN AC TO MQ L); J23 N1 and H28 P1 take RCS L SH RIGHT L from K22 F2 (rev A: PRG L SH RIGHT).

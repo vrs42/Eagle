@@ -1,0 +1,28 @@
+# Transcription of D-BS-EM12-0-MCY rev B  "MCY Y AXIS SELECTION"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 108
+# G221 memory selectors driving the Y lines of the core stack through its two connectors: G610 (C04/D04, part CD04)
+# and G611 (C06/D06, part CD06). The 8x8 diode/winding matrix belongs to the stack and is not drawn (as on the PDP-8/I set).
+
+SHEET EM12-0-MCY B "MCY Y AXIS SELECTION"
+SCALE 1.2
+
+PART C02 G221
+PART C03 G221
+PART D07 G221
+PART D08 G221
+PART CD06 G610 G611
+PART CD04 G610
+
+# ---- Y source switches (MA 06-08) ----
+GATE C03 G$1 @900,600  D2="MCT B FIELD (0)H" E2="PRD MA 06 (1)H" F2="PRE MA 08 (1)H" H2="PRD MA 07 (1)H" T2="MCT Y R/W SOURCE" V2="-30V" R2=$C03_R2 S2=$C03_S2 N2=$C03_N2 P2=$C03_P2 L2=$C03_L2 M2=$C03_M2 J2=$C03_J2 K2=$C03_K2
+GATE C02 G$1 @900,1350  D2="MCT B FIELD (0)H" E2="PRD MA 06 (0)H" F2="PRE MA 08 (1)H" H2="PRD MA 07 (1)H" T2="MCT Y R/W SOURCE" V2="-30V" R2=$C02_R2 S2=$C02_S2 N2=$C02_N2 P2=$C02_P2 L2=$C02_L2 M2=$C02_M2 J2=$C02_J2 K2=$C02_K2
+GATE CD04 G$1 @1750,1030  AV2=$C03_R2 AU2=$C03_S2 AT2=$C03_N2 AS2=$C03_P2 AR2=$C03_L2 AP2=$C03_M2 AN2=$C03_J2 AM2=$C03_K2 AL2=$C02_R2 AK2=$C02_S2 AJ2=$C02_N2 AH2=$C02_P2 AF2=$C02_L2 AE2=$C02_M2 AD2=$C02_J2 AC2=$C02_K2
+
+# ---- Y return switches (MA 09-11) ----
+GATE D07 G$1 @1880,2450 MR90  D2="MCT B FIELD (0)H" E2="PRE MA 09 (0)H" F2="PRF MA 11 (1)H" H2="PRF MA 10 (1)H" T2="MCT Y R/W RETURN" V2="-30V" K2=$D07_K2 J2=$D07_J2 M2=$D07_M2 L2=$D07_L2 P2=$D07_P2 N2=$D07_N2 S2=$D07_S2 R2=$D07_R2
+GATE D08 G$1 @2560,2450 MR90  D2="MCT B FIELD (0)H" E2="PRE MA 09 (1)H" F2="PRF MA 11 (1)H" H2="PRF MA 10 (1)H" T2="MCT Y R/W RETURN" V2="-30V" K2=$D08_K2 J2=$D08_J2 M2=$D08_M2 L2=$D08_L2 P2=$D08_P2 N2=$D08_N2 S2=$D08_S2 R2=$D08_R2
+GATE CD06 G$2 @2220,1880  BC2=$D07_K2 BD2=$D07_J2 BE2=$D07_M2 BF2=$D07_L2 BH2=$D07_P2 BJ2=$D07_N2 BK2=$D07_S2 BL2=$D07_R2 BM2=$D08_K2 BN2=$D08_J2 BP2=$D08_M2 BR2=$D08_L2 BS2=$D08_P2 BT2=$D08_N2 BU2=$D08_S2 BV2=$D08_R2
+
+NOTE Core memory stack: the 64 Y crosspoints (diode pairs and windings 00-77) between CD04 and CD06 are in the stack and are not transcribed.
+NOTE Two-slot parts are named after both rows (CD04, CD06), as on MCX; here the G610 takes the source side and the G611 the return side. Print contacts CC2..CV2 are the A-prefixed pads, DC2..DV2 the B-prefixed ones.
+NOTE G228 V2 is printed MCT NEG CLAMP H, which is the G805 AE2 tap of the -30V bus (see EM12-0-MCT), so it is -30V (2026-12-13).

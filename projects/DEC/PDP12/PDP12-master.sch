@@ -69,7 +69,7 @@
 <layer number="94" name="Symbols" color="4" fill="1" visible="yes" active="yes"/>
 <layer number="95" name="Names" color="7" fill="1" visible="yes" active="yes"/>
 <layer number="96" name="Values" color="7" fill="1" visible="yes" active="yes"/>
-<layer number="97" name="Info" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="97" name="Info" color="12" fill="1" visible="yes" active="yes"/>
 <layer number="98" name="Guide" color="6" fill="1" visible="yes" active="yes"/>
 <layer number="100" name="Muster" color="7" fill="1" visible="yes" active="yes"/>
 <layer number="101" name="Patch_Top" color="7" fill="1" visible="yes" active="yes"/>
@@ -12989,615 +12989,615 @@ In this library the device names are the same as the pin names of the symbols, t
 <wire x1="554.99" y1="269.24" x2="561.34" y2="269.24" width="0.4064" layer="94"/>
 <text x="3.175" y="313.055" size="3.81" layer="94" align="center">D</text>
 <text x="558.165" y="313.055" size="3.81" layer="94" align="center">D</text>
-<text x="12" y="348" size="4" layer="94" ratio="12">PDP-12 LOGIC  —  SHEET INDEX</text>
-<text x="12" y="342.5" size="2.2" layer="94">Sheets 2-3: module locator.  Sheets 4-122: logic, transcribed from DEC-12-HR1B-D Maintenance Manual Vol III (Jun 72).  PG = Vol III PDF page.</text>
-<text x="12" y="337.18" size="2.1" layer="94" ratio="12">SHEET</text>
-<text x="24" y="337.18" size="2.1" layer="94" ratio="12">DRAWING</text>
-<text x="72" y="337.18" size="2.1" layer="94" ratio="12">REV</text>
-<text x="84" y="337.18" size="2.1" layer="94" ratio="12">TITLE</text>
-<text x="248" y="337.18" size="2.1" layer="94" ratio="12">PG</text>
-<text x="12" y="334" size="2.1" layer="94">4</text>
-<text x="24" y="334" size="2.1" layer="94">EP12-0-CIN</text>
-<text x="72" y="334" size="2.1" layer="94">D</text>
-<text x="84" y="334" size="2.1" layer="94">CONSOLE INDICATORS</text>
-<text x="248" y="334" size="2.1" layer="94">44</text>
-<text x="12" y="330.82" size="2.1" layer="94">5</text>
-<text x="24" y="330.82" size="2.1" layer="94">EP12-0-CPR</text>
-<text x="72" y="330.82" size="2.1" layer="94">H</text>
-<text x="84" y="330.82" size="2.1" layer="94">CENTRAL PROCESSOR RUN</text>
-<text x="248" y="330.82" size="2.1" layer="94">45</text>
-<text x="12" y="327.65" size="2.1" layer="94">6</text>
-<text x="24" y="327.65" size="2.1" layer="94">EP12-0-CPS</text>
-<text x="72" y="327.65" size="2.1" layer="94">R</text>
-<text x="84" y="327.65" size="2.1" layer="94">CENTRAL PROCESSOR STATES</text>
-<text x="248" y="327.65" size="2.1" layer="94">46</text>
-<text x="12" y="324.48" size="2.1" layer="94">7</text>
-<text x="24" y="324.48" size="2.1" layer="94">EP12-0-CPT</text>
-<text x="72" y="324.48" size="2.1" layer="94">E</text>
-<text x="84" y="324.48" size="2.1" layer="94">CP TIME STATES</text>
-<text x="248" y="324.48" size="2.1" layer="94">47</text>
-<text x="12" y="321.3" size="2.1" layer="94">8</text>
-<text x="24" y="321.3" size="2.1" layer="94">EP12-0-CPTP</text>
-<text x="72" y="321.3" size="2.1" layer="94">F</text>
-<text x="84" y="321.3" size="2.1" layer="94">CENTRAL PROCESSOR TIME PULSES</text>
-<text x="248" y="321.3" size="2.1" layer="94">48</text>
-<text x="12" y="318.12" size="2.1" layer="94">9</text>
-<text x="24" y="318.12" size="2.1" layer="94">EP12-0-CSI</text>
-<text x="72" y="318.12" size="2.1" layer="94">C</text>
-<text x="84" y="318.12" size="2.1" layer="94">CONSOLE SWITCH INPUTS</text>
-<text x="248" y="318.12" size="2.1" layer="94">49</text>
-<text x="12" y="314.95" size="2.1" layer="94">10</text>
-<text x="24" y="314.95" size="2.1" layer="94">EP12-0-CST</text>
-<text x="72" y="314.95" size="2.1" layer="94">K</text>
-<text x="84" y="314.95" size="2.1" layer="94">CONSOLE STARTS</text>
-<text x="248" y="314.95" size="2.1" layer="94">50</text>
-<text x="12" y="311.77" size="2.1" layer="94">11</text>
-<text x="24" y="311.77" size="2.1" layer="94">EP12-0-CYI</text>
-<text x="72" y="311.77" size="2.1" layer="94">B</text>
-<text x="84" y="311.77" size="2.1" layer="94">CARRY INSERT</text>
-<text x="248" y="311.77" size="2.1" layer="94">51</text>
-<text x="12" y="308.6" size="2.1" layer="94">12</text>
-<text x="24" y="308.6" size="2.1" layer="94">EP12-0-FLE</text>
-<text x="72" y="308.6" size="2.1" layer="94">C</text>
-<text x="84" y="308.6" size="2.1" layer="94">FLOW &amp; END SHIFT</text>
-<text x="248" y="308.6" size="2.1" layer="94">52</text>
-<text x="12" y="305.43" size="2.1" layer="94">13</text>
-<text x="24" y="305.43" size="2.1" layer="94">EP12-0-FLK</text>
-<text x="72" y="305.43" size="2.1" layer="94">D</text>
-<text x="84" y="305.43" size="2.1" layer="94">LINK LOGIC</text>
-<text x="248" y="305.43" size="2.1" layer="94">53</text>
-<text x="12" y="302.25" size="2.1" layer="94">14</text>
-<text x="24" y="302.25" size="2.1" layer="94">EP12-0-ICB</text>
-<text x="72" y="302.25" size="2.1" layer="94">H</text>
-<text x="84" y="302.25" size="2.1" layer="94">IO &amp; EXT MEM CABLES</text>
-<text x="248" y="302.25" size="2.1" layer="94">54</text>
-<text x="12" y="299.07" size="2.1" layer="94">15</text>
-<text x="24" y="299.07" size="2.1" layer="94">EP12-0-INR</text>
-<text x="72" y="299.07" size="2.1" layer="94">C</text>
-<text x="84" y="299.07" size="2.1" layer="94">INSTRUCTION REGISTER</text>
-<text x="248" y="299.07" size="2.1" layer="94">55</text>
-<text x="12" y="295.9" size="2.1" layer="94">16</text>
-<text x="24" y="295.9" size="2.1" layer="94">EP12-0-INS</text>
-<text x="72" y="295.9" size="2.1" layer="94">H</text>
-<text x="84" y="295.9" size="2.1" layer="94">INSTRUCTIONS</text>
-<text x="248" y="295.9" size="2.1" layer="94">56</text>
-<text x="12" y="292.73" size="2.1" layer="94">17</text>
-<text x="24" y="292.73" size="2.1" layer="94">EP12-0-IOA</text>
-<text x="72" y="292.73" size="2.1" layer="94">A</text>
-<text x="84" y="292.73" size="2.1" layer="94">IO INPUT PART A</text>
-<text x="248" y="292.73" size="2.1" layer="94">57</text>
-<text x="12" y="289.55" size="2.1" layer="94">18</text>
-<text x="24" y="289.55" size="2.1" layer="94">EP12-0-IOB</text>
-<text x="72" y="289.55" size="2.1" layer="94">F</text>
-<text x="84" y="289.55" size="2.1" layer="94">IO INPUT PART B</text>
-<text x="248" y="289.55" size="2.1" layer="94">58</text>
-<text x="12" y="286.38" size="2.1" layer="94">19</text>
-<text x="24" y="286.38" size="2.1" layer="94">EP12-0-IOC</text>
-<text x="72" y="286.38" size="2.1" layer="94">H</text>
-<text x="84" y="286.38" size="2.1" layer="94">IO CONTROL &amp; TIMING</text>
-<text x="248" y="286.38" size="2.1" layer="94">59</text>
-<text x="12" y="283.2" size="2.1" layer="94">20</text>
-<text x="24" y="283.2" size="2.1" layer="94">EP12-0-IOO</text>
-<text x="72" y="283.2" size="2.1" layer="94">A</text>
-<text x="84" y="283.2" size="2.1" layer="94">IO OUTPUT BUFFERS</text>
-<text x="248" y="283.2" size="2.1" layer="94">60</text>
-<text x="12" y="280.02" size="2.1" layer="94">21</text>
-<text x="24" y="280.02" size="2.1" layer="94">EP12-0-IOR</text>
-<text x="72" y="280.02" size="2.1" layer="94">B</text>
-<text x="84" y="280.02" size="2.1" layer="94">RELAY BUFFER</text>
-<text x="248" y="280.02" size="2.1" layer="94">61</text>
-<text x="12" y="276.85" size="2.1" layer="94">22</text>
-<text x="24" y="276.85" size="2.1" layer="94">EP12-0-IPC</text>
-<text x="72" y="276.85" size="2.1" layer="94">K</text>
-<text x="84" y="276.85" size="2.1" layer="94">INTER PROC CABLES</text>
-<text x="248" y="276.85" size="2.1" layer="94">62</text>
-<text x="12" y="273.68" size="2.1" layer="94">23</text>
-<text x="24" y="273.68" size="2.1" layer="94">EP12-0-MEA</text>
-<text x="72" y="273.68" size="2.1" layer="94">H</text>
-<text x="84" y="273.68" size="2.1" layer="94">MEM EXTN AC INPUTS</text>
-<text x="248" y="273.68" size="2.1" layer="94">63</text>
-<text x="12" y="270.5" size="2.1" layer="94">24</text>
-<text x="24" y="270.5" size="2.1" layer="94">EP12-0-MPG</text>
-<text x="72" y="270.5" size="2.1" layer="94">L</text>
-<text x="84" y="270.5" size="2.1" layer="94">MEM PAGE EXTN CONTROL</text>
-<text x="248" y="270.5" size="2.1" layer="94">64</text>
-<text x="12" y="267.32" size="2.1" layer="94">25</text>
-<text x="24" y="267.32" size="2.1" layer="94">EP12-0-MQR</text>
-<text x="72" y="267.32" size="2.1" layer="94">B</text>
-<text x="84" y="267.32" size="2.1" layer="94">MUL QUOTIENT</text>
-<text x="248" y="267.32" size="2.1" layer="94">65</text>
-<text x="12" y="264.15" size="2.1" layer="94">26</text>
-<text x="24" y="264.15" size="2.1" layer="94">EP12-0-PMA</text>
-<text x="72" y="264.15" size="2.1" layer="94">B</text>
-<text x="84" y="264.15" size="2.1" layer="94">PROCESSOR MISCELLANEOUS A</text>
-<text x="248" y="264.15" size="2.1" layer="94">66</text>
-<text x="12" y="260.98" size="2.1" layer="94">27</text>
-<text x="24" y="260.98" size="2.1" layer="94">EP12-0-PMB</text>
-<text x="72" y="260.98" size="2.1" layer="94">A</text>
-<text x="84" y="260.98" size="2.1" layer="94">PROCESSOR MISCELLANEOUS B</text>
-<text x="248" y="260.98" size="2.1" layer="94">67</text>
-<text x="12" y="257.8" size="2.1" layer="94">28</text>
-<text x="24" y="257.8" size="2.1" layer="94">EP12-0-PRA</text>
-<text x="72" y="257.8" size="2.1" layer="94">D</text>
-<text x="84" y="257.8" size="2.1" layer="94">PROCESSOR REG. BITS 0 &amp; 1</text>
-<text x="248" y="257.8" size="2.1" layer="94">68</text>
-<text x="12" y="254.62" size="2.1" layer="94">29</text>
-<text x="24" y="254.62" size="2.1" layer="94">EP12-0-PRB</text>
-<text x="72" y="254.62" size="2.1" layer="94">C</text>
-<text x="84" y="254.62" size="2.1" layer="94">PROCESSOR REG. BITS 2 &amp; 3</text>
-<text x="248" y="254.62" size="2.1" layer="94">69</text>
-<text x="12" y="251.45" size="2.1" layer="94">30</text>
-<text x="24" y="251.45" size="2.1" layer="94">EP12-0-PRC</text>
-<text x="72" y="251.45" size="2.1" layer="94">C</text>
-<text x="84" y="251.45" size="2.1" layer="94">PROCESSOR REG. BITS 4 &amp; 5</text>
-<text x="248" y="251.45" size="2.1" layer="94">70</text>
-<text x="12" y="248.28" size="2.1" layer="94">31</text>
-<text x="24" y="248.28" size="2.1" layer="94">EP12-0-PRD</text>
-<text x="72" y="248.28" size="2.1" layer="94">C</text>
-<text x="84" y="248.28" size="2.1" layer="94">PROCESSOR REG. BITS 6 &amp; 7</text>
-<text x="248" y="248.28" size="2.1" layer="94">71</text>
-<text x="12" y="245.1" size="2.1" layer="94">32</text>
-<text x="24" y="245.1" size="2.1" layer="94">EP12-0-PRE</text>
-<text x="72" y="245.1" size="2.1" layer="94">C</text>
-<text x="84" y="245.1" size="2.1" layer="94">PROCESSOR REG. BITS 8 &amp; 9</text>
-<text x="248" y="245.1" size="2.1" layer="94">72</text>
-<text x="12" y="241.93" size="2.1" layer="94">33</text>
-<text x="24" y="241.93" size="2.1" layer="94">EP12-0-PRF</text>
-<text x="72" y="241.93" size="2.1" layer="94">C</text>
-<text x="84" y="241.93" size="2.1" layer="94">PROCESSOR REG. BITS 10 &amp; 11</text>
-<text x="248" y="241.93" size="2.1" layer="94">73</text>
-<text x="12" y="238.75" size="2.1" layer="94">34</text>
-<text x="24" y="238.75" size="2.1" layer="94">EP12-0-PRG</text>
-<text x="72" y="238.75" size="2.1" layer="94">B</text>
-<text x="84" y="238.75" size="2.1" layer="94">PROCESSOR REGISTER GATING</text>
-<text x="248" y="238.75" size="2.1" layer="94">74</text>
-<text x="12" y="235.57" size="2.1" layer="94">35</text>
-<text x="24" y="235.57" size="2.1" layer="94">EP12-0-RCA</text>
-<text x="72" y="235.57" size="2.1" layer="94">A</text>
-<text x="84" y="235.57" size="2.1" layer="94">REGISTER CONTROL A</text>
-<text x="248" y="235.57" size="2.1" layer="94">75</text>
-<text x="12" y="232.4" size="2.1" layer="94">36</text>
-<text x="24" y="232.4" size="2.1" layer="94">EP12-0-RCB</text>
-<text x="72" y="232.4" size="2.1" layer="94">D</text>
-<text x="84" y="232.4" size="2.1" layer="94">REGISTER CONTROL B</text>
-<text x="248" y="232.4" size="2.1" layer="94">76</text>
-<text x="12" y="229.23" size="2.1" layer="94">37</text>
-<text x="24" y="229.23" size="2.1" layer="94">EP12-0-RCC</text>
-<text x="72" y="229.23" size="2.1" layer="94">B</text>
-<text x="84" y="229.23" size="2.1" layer="94">REGISTER CONTROL C</text>
-<text x="248" y="229.23" size="2.1" layer="94">77</text>
-<text x="12" y="226.05" size="2.1" layer="94">38</text>
-<text x="24" y="226.05" size="2.1" layer="94">EP12-0-RCD</text>
-<text x="72" y="226.05" size="2.1" layer="94">D</text>
-<text x="84" y="226.05" size="2.1" layer="94">REGISTER CONTROL D</text>
-<text x="248" y="226.05" size="2.1" layer="94">78</text>
-<text x="12" y="222.88" size="2.1" layer="94">39</text>
-<text x="24" y="222.88" size="2.1" layer="94">EP12-0-RCL</text>
-<text x="72" y="222.88" size="2.1" layer="94">H</text>
-<text x="84" y="222.88" size="2.1" layer="94">PROCESSOR REGISTER LOAD CONTROL</text>
-<text x="248" y="222.88" size="2.1" layer="94">79</text>
-<text x="12" y="219.7" size="2.1" layer="94">40</text>
-<text x="24" y="219.7" size="2.1" layer="94">EP12-0-RCS</text>
-<text x="72" y="219.7" size="2.1" layer="94">B</text>
-<text x="84" y="219.7" size="2.1" layer="94">REG SHIFT &amp; MQ INPUTS</text>
-<text x="248" y="219.7" size="2.1" layer="94">80</text>
-<text x="12" y="216.53" size="2.1" layer="94">41</text>
-<text x="24" y="216.53" size="2.1" layer="94">EP12-0-SKH</text>
-<text x="72" y="216.53" size="2.1" layer="94">D</text>
-<text x="84" y="216.53" size="2.1" layer="94">SKIP FF &amp; H BIT</text>
-<text x="248" y="216.53" size="2.1" layer="94">81</text>
-<text x="12" y="213.35" size="2.1" layer="94">42</text>
-<text x="24" y="213.35" size="2.1" layer="94">EP12-0-SKL</text>
-<text x="72" y="213.35" size="2.1" layer="94">C</text>
-<text x="84" y="213.35" size="2.1" layer="94">EP12 SKIPS</text>
-<text x="248" y="213.35" size="2.1" layer="94">82</text>
-<text x="12" y="210.18" size="2.1" layer="94">43</text>
-<text x="24" y="210.18" size="2.1" layer="94">EP12-0-SLA</text>
-<text x="72" y="210.18" size="2.1" layer="94">A</text>
-<text x="84" y="210.18" size="2.1" layer="94">SPECIAL LEVELS 1</text>
-<text x="248" y="210.18" size="2.1" layer="94">83</text>
-<text x="12" y="207" size="2.1" layer="94">44</text>
-<text x="24" y="207" size="2.1" layer="94">EP12-0-SRF</text>
-<text x="72" y="207" size="2.1" layer="94">A</text>
-<text x="84" y="207" size="2.1" layer="94">SET &amp; RESTORE FIELDS</text>
-<text x="248" y="207" size="2.1" layer="94">84</text>
-<text x="12" y="203.83" size="2.1" layer="94">45</text>
-<text x="24" y="203.83" size="2.1" layer="94">EP12-0-TTI</text>
-<text x="72" y="203.83" size="2.1" layer="94">B</text>
-<text x="84" y="203.83" size="2.1" layer="94">TTI TELETYPE RECEIVER</text>
-<text x="248" y="203.83" size="2.1" layer="94">85</text>
-<text x="12" y="200.65" size="2.1" layer="94">46</text>
-<text x="24" y="200.65" size="2.1" layer="94">EP12-0-TTO</text>
-<text x="72" y="200.65" size="2.1" layer="94">-</text>
-<text x="84" y="200.65" size="2.1" layer="94">TTO TELETYPE TRANSMITTER</text>
-<text x="248" y="200.65" size="2.1" layer="94">86</text>
-<text x="12" y="197.47" size="2.1" layer="94">47</text>
-<text x="24" y="197.47" size="2.1" layer="94">EM12-0-IPCM</text>
-<text x="72" y="197.47" size="2.1" layer="94">J</text>
-<text x="84" y="197.47" size="2.1" layer="94">INTER PROC CABLES</text>
-<text x="248" y="197.47" size="2.1" layer="94">104</text>
-<text x="12" y="194.3" size="2.1" layer="94">48</text>
-<text x="24" y="194.3" size="2.1" layer="94">EM12-0-MCS</text>
-<text x="72" y="194.3" size="2.1" layer="94">A</text>
-<text x="84" y="194.3" size="2.1" layer="94">MCS SENSE AMPS &amp; INHIBIT DRIVERS</text>
-<text x="248" y="194.3" size="2.1" layer="94">105</text>
-<text x="12" y="191.12" size="2.1" layer="94">49</text>
-<text x="24" y="191.12" size="2.1" layer="94">EM12-0-MCT</text>
-<text x="72" y="191.12" size="2.1" layer="94">C</text>
-<text x="84" y="191.12" size="2.1" layer="94">MCT MEMORY CONTROL</text>
-<text x="248" y="191.12" size="2.1" layer="94">106</text>
-<text x="12" y="187.95" size="2.1" layer="94">50</text>
-<text x="24" y="187.95" size="2.1" layer="94">EM12-0-MCX</text>
-<text x="72" y="187.95" size="2.1" layer="94">B</text>
-<text x="84" y="187.95" size="2.1" layer="94">MCX X AXIS SELECTION</text>
-<text x="248" y="187.95" size="2.1" layer="94">107</text>
-<text x="12" y="184.78" size="2.1" layer="94">51</text>
-<text x="24" y="184.78" size="2.1" layer="94">EM12-0-MCY</text>
-<text x="72" y="184.78" size="2.1" layer="94">B</text>
-<text x="84" y="184.78" size="2.1" layer="94">MCY Y AXIS SELECTION</text>
-<text x="248" y="184.78" size="2.1" layer="94">108</text>
-<text x="12" y="181.6" size="2.1" layer="94">52</text>
-<text x="24" y="181.6" size="2.1" layer="94">MC12-0-MXB</text>
-<text x="72" y="181.6" size="2.1" layer="94">D</text>
-<text x="84" y="181.6" size="2.1" layer="94">MEM EXTN BUFFER</text>
-<text x="248" y="181.6" size="2.1" layer="94">110</text>
-<text x="12" y="178.43" size="2.1" layer="94">53</text>
-<text x="24" y="178.43" size="2.1" layer="94">MC12-0-MXF</text>
-<text x="72" y="178.43" size="2.1" layer="94">L</text>
-<text x="84" y="178.43" size="2.1" layer="94">MEM EXTN FIELD</text>
-<text x="248" y="178.43" size="2.1" layer="94">111</text>
-<text x="12" y="175.25" size="2.1" layer="94">54</text>
-<text x="24" y="175.25" size="2.1" layer="94">MC12-0-MXI</text>
-<text x="72" y="175.25" size="2.1" layer="94">A</text>
-<text x="84" y="175.25" size="2.1" layer="94">INHIBIT DRIVERS</text>
-<text x="248" y="175.25" size="2.1" layer="94">112</text>
-<text x="12" y="172.08" size="2.1" layer="94">55</text>
-<text x="24" y="172.08" size="2.1" layer="94">MC12-0-MXR</text>
-<text x="72" y="172.08" size="2.1" layer="94">F</text>
-<text x="84" y="172.08" size="2.1" layer="94">MEM EXTN REGISTER</text>
-<text x="248" y="172.08" size="2.1" layer="94">113</text>
-<text x="12" y="168.9" size="2.1" layer="94">56</text>
-<text x="24" y="168.9" size="2.1" layer="94">MC12-0-MXX</text>
-<text x="72" y="168.9" size="2.1" layer="94">B</text>
-<text x="84" y="168.9" size="2.1" layer="94">X AXIS SELECTION</text>
-<text x="248" y="168.9" size="2.1" layer="94">114</text>
-<text x="12" y="165.73" size="2.1" layer="94">57</text>
-<text x="24" y="165.73" size="2.1" layer="94">MC12-0-MXY</text>
-<text x="72" y="165.73" size="2.1" layer="94">B</text>
-<text x="84" y="165.73" size="2.1" layer="94">Y AXIS SELECTION</text>
-<text x="248" y="165.73" size="2.1" layer="94">115</text>
-<text x="12" y="162.55" size="2.1" layer="94">58</text>
-<text x="24" y="162.55" size="2.1" layer="94">TC12-0-LCS</text>
-<text x="72" y="162.55" size="2.1" layer="94">E</text>
-<text x="84" y="162.55" size="2.1" layer="94">TAPE CONT STATES + INST</text>
-<text x="248" y="162.55" size="2.1" layer="94">125</text>
-<text x="12" y="159.38" size="2.1" layer="94">59</text>
-<text x="24" y="159.38" size="2.1" layer="94">TC12-0-LCX</text>
-<text x="72" y="159.38" size="2.1" layer="94">B</text>
-<text x="84" y="159.38" size="2.1" layer="94">TAPE EXTENDED OPERATIONS</text>
-<text x="248" y="159.38" size="2.1" layer="94">126</text>
-<text x="12" y="156.2" size="2.1" layer="94">60</text>
-<text x="24" y="156.2" size="2.1" layer="94">TC12-0-LCXF</text>
-<text x="72" y="156.2" size="2.1" layer="94">A</text>
-<text x="84" y="156.2" size="2.1" layer="94">TAPE EXTENDED FIELDS</text>
-<text x="248" y="156.2" size="2.1" layer="94">127</text>
-<text x="12" y="153.03" size="2.1" layer="94">61</text>
-<text x="24" y="153.03" size="2.1" layer="94">TC12-0-LGP</text>
-<text x="72" y="153.03" size="2.1" layer="94">C</text>
-<text x="84" y="153.03" size="2.1" layer="94">TAPE GROUP COUNTER</text>
-<text x="248" y="153.03" size="2.1" layer="94">128</text>
-<text x="12" y="149.85" size="2.1" layer="94">62</text>
-<text x="24" y="149.85" size="2.1" layer="94">TC12-0-LIN</text>
-<text x="72" y="149.85" size="2.1" layer="94">00</text>
-<text x="84" y="149.85" size="2.1" layer="94">TAPE INSTR</text>
-<text x="248" y="149.85" size="2.1" layer="94">129</text>
-<text x="12" y="146.68" size="2.1" layer="94">63</text>
-<text x="24" y="146.68" size="2.1" layer="94">TC12-0-LIP</text>
-<text x="72" y="146.68" size="2.1" layer="94">E</text>
-<text x="84" y="146.68" size="2.1" layer="94">INTERPROCESSOR SIGNALS</text>
-<text x="248" y="146.68" size="2.1" layer="94">130</text>
-<text x="12" y="143.5" size="2.1" layer="94">64</text>
-<text x="24" y="143.5" size="2.1" layer="94">TC12-0-LMU</text>
-<text x="72" y="143.5" size="2.1" layer="94">B</text>
-<text x="84" y="143.5" size="2.1" layer="94">TAPE UNIT AND MOTION</text>
-<text x="248" y="143.5" size="2.1" layer="94">131</text>
-<text x="12" y="140.33" size="2.1" layer="94">65</text>
-<text x="24" y="140.33" size="2.1" layer="94">TC12-0-LRE</text>
-<text x="72" y="140.33" size="2.1" layer="94">C</text>
-<text x="84" y="140.33" size="2.1" layer="94">TAPE REG ENABLE CTRL</text>
-<text x="248" y="140.33" size="2.1" layer="94">132</text>
-<text x="12" y="137.15" size="2.1" layer="94">66</text>
-<text x="24" y="137.15" size="2.1" layer="94">TC12-0-LRL</text>
-<text x="72" y="137.15" size="2.1" layer="94">A</text>
-<text x="84" y="137.15" size="2.1" layer="94">TAPE REG LOAD CONTROL</text>
-<text x="248" y="137.15" size="2.1" layer="94">133</text>
-<text x="12" y="133.98" size="2.1" layer="94">67</text>
-<text x="24" y="133.98" size="2.1" layer="94">TC12-0-LTC</text>
-<text x="72" y="133.98" size="2.1" layer="94">C</text>
-<text x="84" y="133.98" size="2.1" layer="94">TRANSPORT CONTROL</text>
-<text x="248" y="133.98" size="2.1" layer="94">134</text>
-<text x="12" y="130.8" size="2.1" layer="94">68</text>
-<text x="24" y="130.8" size="2.1" layer="94">TC12-0-LTD</text>
-<text x="72" y="130.8" size="2.1" layer="94">H</text>
-<text x="84" y="130.8" size="2.1" layer="94">TAPE DELAYS</text>
-<text x="248" y="130.8" size="2.1" layer="94">135</text>
-<text x="12" y="127.62" size="2.1" layer="94">69</text>
-<text x="24" y="127.62" size="2.1" layer="94">TC12-0-LTM</text>
-<text x="72" y="127.62" size="2.1" layer="94">A</text>
-<text x="84" y="127.62" size="2.1" layer="94">TAPE MAINT SIGNALS</text>
-<text x="248" y="127.62" size="2.1" layer="94">136</text>
-<text x="12" y="124.45" size="2.1" layer="94">70</text>
-<text x="24" y="124.45" size="2.1" layer="94">TC12-0-LTMR</text>
-<text x="72" y="124.45" size="2.1" layer="94">A</text>
-<text x="84" y="124.45" size="2.1" layer="94">TAPE MAINT REG</text>
-<text x="248" y="124.45" size="2.1" layer="94">137</text>
-<text x="12" y="121.28" size="2.1" layer="94">71</text>
-<text x="24" y="121.28" size="2.1" layer="94">TC12-0-LTR</text>
-<text x="72" y="121.28" size="2.1" layer="94">B</text>
-<text x="84" y="121.28" size="2.1" layer="94">LTR TAPE READER-WRITERS</text>
-<text x="248" y="121.28" size="2.1" layer="94">138</text>
-<text x="12" y="118.1" size="2.1" layer="94">72</text>
-<text x="24" y="118.1" size="2.1" layer="94">TC12-0-LTRA</text>
-<text x="72" y="118.1" size="2.1" layer="94">E</text>
-<text x="84" y="118.1" size="2.1" layer="94">LTRA BITS 0 &amp; 1</text>
-<text x="248" y="118.1" size="2.1" layer="94">139</text>
-<text x="12" y="114.93" size="2.1" layer="94">73</text>
-<text x="24" y="114.93" size="2.1" layer="94">TC12-0-LTRB</text>
-<text x="72" y="114.93" size="2.1" layer="94">D</text>
-<text x="84" y="114.93" size="2.1" layer="94">LTRB BITS 2 &amp; 3</text>
-<text x="248" y="114.93" size="2.1" layer="94">140</text>
-<text x="12" y="111.75" size="2.1" layer="94">74</text>
-<text x="24" y="111.75" size="2.1" layer="94">TC12-0-LTRC</text>
-<text x="72" y="111.75" size="2.1" layer="94">C</text>
-<text x="84" y="111.75" size="2.1" layer="94">LTRC BITS 4 &amp; 5</text>
-<text x="248" y="111.75" size="2.1" layer="94">141</text>
-<text x="12" y="108.58" size="2.1" layer="94">75</text>
-<text x="24" y="108.58" size="2.1" layer="94">TC12-0-LTRD</text>
-<text x="72" y="108.58" size="2.1" layer="94">B</text>
-<text x="84" y="108.58" size="2.1" layer="94">LTRD BITS 6 &amp; 7</text>
-<text x="248" y="108.58" size="2.1" layer="94">142</text>
-<text x="12" y="105.4" size="2.1" layer="94">76</text>
-<text x="24" y="105.4" size="2.1" layer="94">TC12-0-LTRE</text>
-<text x="72" y="105.4" size="2.1" layer="94">B</text>
-<text x="84" y="105.4" size="2.1" layer="94">LTRE BITS 8 &amp; 9</text>
-<text x="248" y="105.4" size="2.1" layer="94">143</text>
-<text x="12" y="102.23" size="2.1" layer="94">77</text>
-<text x="24" y="102.23" size="2.1" layer="94">TC12-0-LTRF</text>
-<text x="72" y="102.23" size="2.1" layer="94">E</text>
-<text x="84" y="102.23" size="2.1" layer="94">LTRF BITS 10 &amp; 11</text>
-<text x="248" y="102.23" size="2.1" layer="94">144</text>
-<text x="12" y="99.05" size="2.1" layer="94">78</text>
-<text x="24" y="99.05" size="2.1" layer="94">TC12-0-LTS</text>
-<text x="72" y="99.05" size="2.1" layer="94">D</text>
-<text x="84" y="99.05" size="2.1" layer="94">TAPE STATES</text>
-<text x="248" y="99.05" size="2.1" layer="94">145</text>
-<text x="12" y="95.88" size="2.1" layer="94">79</text>
-<text x="24" y="95.88" size="2.1" layer="94">TC12-0-LTT</text>
-<text x="72" y="95.88" size="2.1" layer="94">C</text>
-<text x="84" y="95.88" size="2.1" layer="94">TAPE TIME PULSES</text>
-<text x="248" y="95.88" size="2.1" layer="94">146</text>
-<text x="12" y="92.7" size="2.1" layer="94">80</text>
-<text x="24" y="92.7" size="2.1" layer="94">TC12-0-LWN</text>
-<text x="72" y="92.7" size="2.1" layer="94">D</text>
-<text x="84" y="92.7" size="2.1" layer="94">TAPE MARK WINDOW</text>
-<text x="248" y="92.7" size="2.1" layer="94">147</text>
-<text x="12" y="89.53" size="2.1" layer="94">81</text>
-<text x="24" y="89.53" size="2.1" layer="94">VC12-0-DSC</text>
-<text x="72" y="89.53" size="2.1" layer="94">F</text>
-<text x="84" y="89.53" size="2.1" layer="94">DSC DISPLAY CONTROL</text>
-<text x="248" y="89.53" size="2.1" layer="94">152</text>
-<text x="12" y="86.35" size="2.1" layer="94">82</text>
-<text x="24" y="86.35" size="2.1" layer="94">VC12-0-DSX</text>
-<text x="72" y="86.35" size="2.1" layer="94">F</text>
-<text x="84" y="86.35" size="2.1" layer="94">DSX HORIZONTAL D-A</text>
-<text x="248" y="86.35" size="2.1" layer="94">153</text>
-<text x="12" y="83.18" size="2.1" layer="94">83</text>
-<text x="24" y="83.18" size="2.1" layer="94">VC12-0-DSY</text>
-<text x="72" y="83.18" size="2.1" layer="94">B</text>
-<text x="84" y="83.18" size="2.1" layer="94">DSY VERTICAL D-A</text>
-<text x="248" y="83.18" size="2.1" layer="94">154</text>
-<text x="12" y="80" size="2.1" layer="94">84</text>
-<text x="24" y="80" size="2.1" layer="94">VC12-0-DSI</text>
-<text x="72" y="80" size="2.1" layer="94">00</text>
-<text x="84" y="80" size="2.1" layer="94">DISPLAY INT REG</text>
-<text x="248" y="80" size="2.1" layer="94">155</text>
-<text x="12" y="76.82" size="2.1" layer="94">85</text>
-<text x="24" y="76.82" size="2.1" layer="94">VC12-C-COL</text>
-<text x="72" y="76.82" size="2.1" layer="94">A</text>
-<text x="84" y="76.82" size="2.1" layer="94">COLOR SCOPE CONTROL</text>
-<text x="248" y="76.82" size="2.1" layer="94">156</text>
-<text x="12" y="73.65" size="2.1" layer="94">86</text>
-<text x="24" y="73.65" size="2.1" layer="94">KF12-0-CON</text>
-<text x="72" y="73.65" size="2.1" layer="94">B</text>
-<text x="84" y="73.65" size="2.1" layer="94">CONTROL GATING</text>
-<text x="248" y="73.65" size="2.1" layer="94">166</text>
-<text x="12" y="70.48" size="2.1" layer="94">87</text>
-<text x="24" y="70.48" size="2.1" layer="94">KF12-0-IO1</text>
-<text x="72" y="70.48" size="2.1" layer="94">B</text>
-<text x="84" y="70.48" size="2.1" layer="94">IOT GENERATOR</text>
-<text x="248" y="70.48" size="2.1" layer="94">167</text>
-<text x="12" y="67.3" size="2.1" layer="94">88</text>
-<text x="24" y="67.3" size="2.1" layer="94">KF12-0-MAIN</text>
-<text x="72" y="67.3" size="2.1" layer="94">-</text>
-<text x="84" y="67.3" size="2.1" layer="94">MAINTENANCE</text>
-<text x="248" y="67.3" size="2.1" layer="94">168</text>
-<text x="12" y="64.12" size="2.1" layer="94">89</text>
-<text x="24" y="64.12" size="2.1" layer="94">KF12-0-MUX</text>
-<text x="72" y="64.12" size="2.1" layer="94">D</text>
-<text x="84" y="64.12" size="2.1" layer="94">MULTIPLEXER CONTROL</text>
-<text x="248" y="64.12" size="2.1" layer="94">169</text>
-<text x="12" y="60.95" size="2.1" layer="94">90</text>
-<text x="24" y="60.95" size="2.1" layer="94">KF12-0-MUX1</text>
-<text x="72" y="60.95" size="2.1" layer="94">-</text>
-<text x="84" y="60.95" size="2.1" layer="94">CHANNEL-MULTIPLEXER MUX-API</text>
-<text x="248" y="60.95" size="2.1" layer="94">170</text>
-<text x="12" y="57.78" size="2.1" layer="94">91</text>
-<text x="24" y="57.78" size="2.1" layer="94">KF12-0-MUX2</text>
-<text x="72" y="57.78" size="2.1" layer="94">-</text>
-<text x="84" y="57.78" size="2.1" layer="94">CHANNEL-MULTIPLEXER</text>
-<text x="248" y="57.78" size="2.1" layer="94">171</text>
-<text x="285" y="337.18" size="2.1" layer="94" ratio="12">SHEET</text>
-<text x="297" y="337.18" size="2.1" layer="94" ratio="12">DRAWING</text>
-<text x="345" y="337.18" size="2.1" layer="94" ratio="12">REV</text>
-<text x="357" y="337.18" size="2.1" layer="94" ratio="12">TITLE</text>
-<text x="521" y="337.18" size="2.1" layer="94" ratio="12">PG</text>
-<text x="285" y="334" size="2.1" layer="94">92</text>
-<text x="297" y="334" size="2.1" layer="94">KF12-0-PA1</text>
-<text x="345" y="334" size="2.1" layer="94">A</text>
-<text x="357" y="334" size="2.1" layer="94">PRIORITY LEVELS IN</text>
-<text x="521" y="334" size="2.1" layer="94">172</text>
-<text x="285" y="330.82" size="2.1" layer="94">93</text>
-<text x="297" y="330.82" size="2.1" layer="94">KF12-0-PA2</text>
-<text x="345" y="330.82" size="2.1" layer="94">-</text>
-<text x="357" y="330.82" size="2.1" layer="94">PRIORITY DECODING</text>
-<text x="521" y="330.82" size="2.1" layer="94">173</text>
-<text x="285" y="327.65" size="2.1" layer="94">94</text>
-<text x="297" y="327.65" size="2.1" layer="94">KF12-0-PTRS</text>
-<text x="345" y="327.65" size="2.1" layer="94">-</text>
-<text x="357" y="327.65" size="2.1" layer="94">STACK &amp; VECTOR POINTERS</text>
-<text x="521" y="327.65" size="2.1" layer="94">174</text>
-<text x="285" y="324.48" size="2.1" layer="94">95</text>
-<text x="297" y="324.48" size="2.1" layer="94">KF12-0-PUSH</text>
-<text x="345" y="324.48" size="2.1" layer="94">-</text>
-<text x="357" y="324.48" size="2.1" layer="94">PUSH GATING</text>
-<text x="521" y="324.48" size="2.1" layer="94">175</text>
-<text x="285" y="321.3" size="2.1" layer="94">96</text>
-<text x="297" y="321.3" size="2.1" layer="94">KF12-0-RES</text>
-<text x="345" y="321.3" size="2.1" layer="94">B</text>
-<text x="357" y="321.3" size="2.1" layer="94">RESTORE GATING</text>
-<text x="521" y="321.3" size="2.1" layer="94">176</text>
-<text x="285" y="318.12" size="2.1" layer="94">97</text>
-<text x="297" y="318.12" size="2.1" layer="94">KF12-0-SSB</text>
-<text x="345" y="318.12" size="2.1" layer="94">-</text>
-<text x="357" y="318.12" size="2.1" layer="94">SAVE STATUS BITS</text>
-<text x="521" y="318.12" size="2.1" layer="94">177</text>
-<text x="285" y="314.95" size="2.1" layer="94">98</text>
-<text x="297" y="314.95" size="2.1" layer="94">DM12-0-MUX3</text>
-<text x="345" y="314.95" size="2.1" layer="94">-</text>
-<text x="357" y="314.95" size="2.1" layer="94">MUX DEVICE 2</text>
-<text x="521" y="314.95" size="2.1" layer="94">184</text>
-<text x="285" y="311.77" size="2.1" layer="94">99</text>
-<text x="297" y="311.77" size="2.1" layer="94">DM12-0-MUX4</text>
-<text x="345" y="311.77" size="2.1" layer="94">-</text>
-<text x="357" y="311.77" size="2.1" layer="94">MUX DEVICE 3</text>
-<text x="521" y="311.77" size="2.1" layer="94">185</text>
-<text x="285" y="308.6" size="2.1" layer="94">100</text>
-<text x="297" y="308.6" size="2.1" layer="94">KE12-0-EAEC</text>
-<text x="345" y="308.6" size="2.1" layer="94">B</text>
-<text x="357" y="308.6" size="2.1" layer="94">EAE CONTROL</text>
-<text x="521" y="308.6" size="2.1" layer="94">191</text>
-<text x="285" y="305.43" size="2.1" layer="94">101</text>
-<text x="297" y="305.43" size="2.1" layer="94">KE12-0-EAES</text>
-<text x="345" y="305.43" size="2.1" layer="94">00</text>
-<text x="357" y="305.43" size="2.1" layer="94">EAE STEP COUNTER &amp; MQ CONTROL</text>
-<text x="521" y="305.43" size="2.1" layer="94">193</text>
-<text x="285" y="302.25" size="2.1" layer="94">102</text>
-<text x="297" y="302.25" size="2.1" layer="94">KE12-0-EAET</text>
-<text x="345" y="302.25" size="2.1" layer="94">00</text>
-<text x="357" y="302.25" size="2.1" layer="94">EAE TIMING</text>
-<text x="521" y="302.25" size="2.1" layer="94">194</text>
-<text x="285" y="299.07" size="2.1" layer="94">103</text>
-<text x="297" y="299.07" size="2.1" layer="94">XY12-0-PCL</text>
-<text x="345" y="299.07" size="2.1" layer="94">A</text>
-<text x="357" y="299.07" size="2.1" layer="94">PCL PLOTTER CONTROL</text>
-<text x="521" y="299.07" size="2.1" layer="94">196</text>
-<text x="285" y="295.9" size="2.1" layer="94">104</text>
-<text x="297" y="295.9" size="2.1" layer="94">KT12-0-TSS</text>
-<text x="345" y="295.9" size="2.1" layer="94">D</text>
-<text x="357" y="295.9" size="2.1" layer="94">PDP-12 TIME SHARING OPTION</text>
-<text x="521" y="295.9" size="2.1" layer="94">200</text>
-<text x="285" y="292.73" size="2.1" layer="94">105</text>
-<text x="297" y="292.73" size="2.1" layer="94">DP12-0-DTTC</text>
-<text x="345" y="292.73" size="2.1" layer="94">B</text>
-<text x="357" y="292.73" size="2.1" layer="94">DTTC DATAPHONE CLOCK</text>
-<text x="521" y="292.73" size="2.1" layer="94">202</text>
-<text x="285" y="289.55" size="2.1" layer="94">106</text>
-<text x="297" y="289.55" size="2.1" layer="94">DP12-0-DTTI</text>
-<text x="345" y="289.55" size="2.1" layer="94">B</text>
-<text x="357" y="289.55" size="2.1" layer="94">DTTI TELETYPE RECEIVER</text>
-<text x="521" y="289.55" size="2.1" layer="94">203</text>
-<text x="285" y="286.38" size="2.1" layer="94">107</text>
-<text x="297" y="286.38" size="2.1" layer="94">DP12-0-DTTO</text>
-<text x="345" y="286.38" size="2.1" layer="94">C</text>
-<text x="357" y="286.38" size="2.1" layer="94">DTTO TELETYPE TRANSMITTER</text>
-<text x="521" y="286.38" size="2.1" layer="94">204</text>
-<text x="285" y="283.2" size="2.1" layer="94">108</text>
-<text x="297" y="283.2" size="2.1" layer="94">KP12-0-PWF</text>
-<text x="345" y="283.2" size="2.1" layer="94">-</text>
-<text x="357" y="283.2" size="2.1" layer="94">POWER FAILURE / RESTART</text>
-<text x="521" y="283.2" size="2.1" layer="94">210</text>
-<text x="285" y="280.02" size="2.1" layer="94">109</text>
-<text x="297" y="280.02" size="2.1" layer="94">KW12-0-CLC</text>
-<text x="345" y="280.02" size="2.1" layer="94">E</text>
-<text x="357" y="280.02" size="2.1" layer="94">CLC CLOCK IO CONTROL</text>
-<text x="521" y="280.02" size="2.1" layer="94">213</text>
-<text x="285" y="276.85" size="2.1" layer="94">110</text>
-<text x="297" y="276.85" size="2.1" layer="94">KW12-0-CLEA</text>
-<text x="345" y="276.85" size="2.1" layer="94">E</text>
-<text x="357" y="276.85" size="2.1" layer="94">CLEA INPUT CHAN 1</text>
-<text x="521" y="276.85" size="2.1" layer="94">214</text>
-<text x="285" y="273.68" size="2.1" layer="94">111</text>
-<text x="297" y="273.68" size="2.1" layer="94">KW12-0-CLEB</text>
-<text x="345" y="273.68" size="2.1" layer="94">D</text>
-<text x="357" y="273.68" size="2.1" layer="94">CLEB INPUT CHAN 2</text>
-<text x="521" y="273.68" size="2.1" layer="94">215</text>
-<text x="285" y="270.5" size="2.1" layer="94">112</text>
-<text x="297" y="270.5" size="2.1" layer="94">KW12-0-CLEC</text>
-<text x="345" y="270.5" size="2.1" layer="94">D</text>
-<text x="357" y="270.5" size="2.1" layer="94">CLEC INPUT CHAN 3</text>
-<text x="521" y="270.5" size="2.1" layer="94">216</text>
-<text x="285" y="267.32" size="2.1" layer="94">113</text>
-<text x="297" y="267.32" size="2.1" layer="94">KW12-0-CLIO</text>
-<text x="345" y="267.32" size="2.1" layer="94">B</text>
-<text x="357" y="267.32" size="2.1" layer="94">CLIO CLOCK IO INPUT</text>
-<text x="521" y="267.32" size="2.1" layer="94">217</text>
-<text x="285" y="264.15" size="2.1" layer="94">114</text>
-<text x="297" y="264.15" size="2.1" layer="94">KW12-0-CLKA</text>
-<text x="345" y="264.15" size="2.1" layer="94">-</text>
-<text x="357" y="264.15" size="2.1" layer="94">CLKA CLOCK &amp; BUFFER 00-05</text>
-<text x="521" y="264.15" size="2.1" layer="94">218</text>
-<text x="285" y="260.98" size="2.1" layer="94">115</text>
-<text x="297" y="260.98" size="2.1" layer="94">KW12-0-CLKB</text>
-<text x="345" y="260.98" size="2.1" layer="94">-</text>
-<text x="357" y="260.98" size="2.1" layer="94">CLKB CLOCK &amp; BUFFER 06-11</text>
-<text x="521" y="260.98" size="2.1" layer="94">219</text>
-<text x="285" y="257.8" size="2.1" layer="94">116</text>
-<text x="297" y="257.8" size="2.1" layer="94">KW12-0-CLR</text>
-<text x="345" y="257.8" size="2.1" layer="94">E</text>
-<text x="357" y="257.8" size="2.1" layer="94">CLR CLOCK RATE</text>
-<text x="521" y="257.8" size="2.1" layer="94">220</text>
-<text x="285" y="254.62" size="2.1" layer="94">117</text>
-<text x="297" y="254.62" size="2.1" layer="94">KW12-0-CLTB</text>
-<text x="345" y="254.62" size="2.1" layer="94">A</text>
-<text x="357" y="254.62" size="2.1" layer="94">CLTB CLOCK TIME BASE</text>
-<text x="521" y="254.62" size="2.1" layer="94">221</text>
-<text x="285" y="251.45" size="2.1" layer="94">118</text>
-<text x="297" y="251.45" size="2.1" layer="94">TC12-F-LTP8</text>
-<text x="345" y="251.45" size="2.1" layer="94">D</text>
-<text x="357" y="251.45" size="2.1" layer="94">LTP8 8 TAPE CONTROL</text>
-<text x="521" y="251.45" size="2.1" layer="94">232</text>
-<text x="285" y="248.28" size="2.1" layer="94">119</text>
-<text x="297" y="248.28" size="2.1" layer="94">AD12-0-YAD</text>
-<text x="345" y="248.28" size="2.1" layer="94">D</text>
-<text x="357" y="248.28" size="2.1" layer="94">A-D CONVERTER YAD</text>
-<text x="521" y="248.28" size="2.1" layer="94">234</text>
-<text x="285" y="245.1" size="2.1" layer="94">120</text>
-<text x="297" y="245.1" size="2.1" layer="94">AD12-0-YADA</text>
-<text x="345" y="245.1" size="2.1" layer="94">A</text>
-<text x="357" y="245.1" size="2.1" layer="94">YAD A CHAN 10-17</text>
-<text x="521" y="245.1" size="2.1" layer="94">235</text>
-<text x="285" y="241.93" size="2.1" layer="94">121</text>
-<text x="297" y="241.93" size="2.1" layer="94">AD12-0-YADB</text>
-<text x="345" y="241.93" size="2.1" layer="94">A</text>
-<text x="357" y="241.93" size="2.1" layer="94">YAD B CHAN 20-37</text>
-<text x="521" y="241.93" size="2.1" layer="94">236</text>
-<text x="285" y="238.75" size="2.1" layer="94">122</text>
-<text x="297" y="238.75" size="2.1" layer="94">AD12-0-YADC</text>
-<text x="345" y="238.75" size="2.1" layer="94">E</text>
-<text x="357" y="238.75" size="2.1" layer="94">YADC A-D CONTROL</text>
-<text x="521" y="238.75" size="2.1" layer="94">237</text>
-<text x="438.15" y="35.56" size="2.54" layer="94">SHEET INDEX</text>
-<text x="438.15" y="26.67" size="2.54" layer="94">PDP-12 MASTER  SHEET 1</text>
+<text x="12" y="351.62" size="4" layer="94" ratio="12">PDP-12 LOGIC  —  SHEET INDEX</text>
+<text x="12" y="347.12" size="2.2" layer="94">Sheets 2-3: module locator.  Sheets 4-122: logic, transcribed from DEC-12-HR1B-D Maintenance Manual Vol III (Jun 72).  PG = Vol III PDF page.</text>
+<text x="12" y="342.8" size="2.1" layer="94" ratio="12">SHEET</text>
+<text x="24" y="342.8" size="2.1" layer="94" ratio="12">DRAWING</text>
+<text x="72" y="342.8" size="2.1" layer="94" ratio="12">REV</text>
+<text x="84" y="342.8" size="2.1" layer="94" ratio="12">TITLE</text>
+<text x="248" y="342.8" size="2.1" layer="94" ratio="12">PG</text>
+<text x="12" y="339.62" size="2.1" layer="94">4</text>
+<text x="24" y="339.62" size="2.1" layer="94">EP12-0-CIN</text>
+<text x="72" y="339.62" size="2.1" layer="94">D</text>
+<text x="84" y="339.62" size="2.1" layer="94">CONSOLE INDICATORS</text>
+<text x="248" y="339.62" size="2.1" layer="94">44</text>
+<text x="12" y="336.44" size="2.1" layer="94">5</text>
+<text x="24" y="336.44" size="2.1" layer="94">EP12-0-CPR</text>
+<text x="72" y="336.44" size="2.1" layer="94">H</text>
+<text x="84" y="336.44" size="2.1" layer="94">CENTRAL PROCESSOR RUN</text>
+<text x="248" y="336.44" size="2.1" layer="94">45</text>
+<text x="12" y="333.27" size="2.1" layer="94">6</text>
+<text x="24" y="333.27" size="2.1" layer="94">EP12-0-CPS</text>
+<text x="72" y="333.27" size="2.1" layer="94">R</text>
+<text x="84" y="333.27" size="2.1" layer="94">CENTRAL PROCESSOR STATES</text>
+<text x="248" y="333.27" size="2.1" layer="94">46</text>
+<text x="12" y="330.1" size="2.1" layer="94">7</text>
+<text x="24" y="330.1" size="2.1" layer="94">EP12-0-CPT</text>
+<text x="72" y="330.1" size="2.1" layer="94">E</text>
+<text x="84" y="330.1" size="2.1" layer="94">CP TIME STATES</text>
+<text x="248" y="330.1" size="2.1" layer="94">47</text>
+<text x="12" y="326.92" size="2.1" layer="94">8</text>
+<text x="24" y="326.92" size="2.1" layer="94">EP12-0-CPTP</text>
+<text x="72" y="326.92" size="2.1" layer="94">F</text>
+<text x="84" y="326.92" size="2.1" layer="94">CENTRAL PROCESSOR TIME PULSES</text>
+<text x="248" y="326.92" size="2.1" layer="94">48</text>
+<text x="12" y="323.75" size="2.1" layer="94">9</text>
+<text x="24" y="323.75" size="2.1" layer="94">EP12-0-CSI</text>
+<text x="72" y="323.75" size="2.1" layer="94">C</text>
+<text x="84" y="323.75" size="2.1" layer="94">CONSOLE SWITCH INPUTS</text>
+<text x="248" y="323.75" size="2.1" layer="94">49</text>
+<text x="12" y="320.57" size="2.1" layer="94">10</text>
+<text x="24" y="320.57" size="2.1" layer="94">EP12-0-CST</text>
+<text x="72" y="320.57" size="2.1" layer="94">K</text>
+<text x="84" y="320.57" size="2.1" layer="94">CONSOLE STARTS</text>
+<text x="248" y="320.57" size="2.1" layer="94">50</text>
+<text x="12" y="317.39" size="2.1" layer="94">11</text>
+<text x="24" y="317.39" size="2.1" layer="94">EP12-0-CYI</text>
+<text x="72" y="317.39" size="2.1" layer="94">B</text>
+<text x="84" y="317.39" size="2.1" layer="94">CARRY INSERT</text>
+<text x="248" y="317.39" size="2.1" layer="94">51</text>
+<text x="12" y="314.22" size="2.1" layer="94">12</text>
+<text x="24" y="314.22" size="2.1" layer="94">EP12-0-FLE</text>
+<text x="72" y="314.22" size="2.1" layer="94">C</text>
+<text x="84" y="314.22" size="2.1" layer="94">FLOW &amp; END SHIFT</text>
+<text x="248" y="314.22" size="2.1" layer="94">52</text>
+<text x="12" y="311.05" size="2.1" layer="94">13</text>
+<text x="24" y="311.05" size="2.1" layer="94">EP12-0-FLK</text>
+<text x="72" y="311.05" size="2.1" layer="94">D</text>
+<text x="84" y="311.05" size="2.1" layer="94">LINK LOGIC</text>
+<text x="248" y="311.05" size="2.1" layer="94">53</text>
+<text x="12" y="307.87" size="2.1" layer="94">14</text>
+<text x="24" y="307.87" size="2.1" layer="94">EP12-0-ICB</text>
+<text x="72" y="307.87" size="2.1" layer="94">H</text>
+<text x="84" y="307.87" size="2.1" layer="94">IO &amp; EXT MEM CABLES</text>
+<text x="248" y="307.87" size="2.1" layer="94">54</text>
+<text x="12" y="304.69" size="2.1" layer="94">15</text>
+<text x="24" y="304.69" size="2.1" layer="94">EP12-0-INR</text>
+<text x="72" y="304.69" size="2.1" layer="94">C</text>
+<text x="84" y="304.69" size="2.1" layer="94">INSTRUCTION REGISTER</text>
+<text x="248" y="304.69" size="2.1" layer="94">55</text>
+<text x="12" y="301.52" size="2.1" layer="94">16</text>
+<text x="24" y="301.52" size="2.1" layer="94">EP12-0-INS</text>
+<text x="72" y="301.52" size="2.1" layer="94">H</text>
+<text x="84" y="301.52" size="2.1" layer="94">INSTRUCTIONS</text>
+<text x="248" y="301.52" size="2.1" layer="94">56</text>
+<text x="12" y="298.35" size="2.1" layer="94">17</text>
+<text x="24" y="298.35" size="2.1" layer="94">EP12-0-IOA</text>
+<text x="72" y="298.35" size="2.1" layer="94">A</text>
+<text x="84" y="298.35" size="2.1" layer="94">IO INPUT PART A</text>
+<text x="248" y="298.35" size="2.1" layer="94">57</text>
+<text x="12" y="295.17" size="2.1" layer="94">18</text>
+<text x="24" y="295.17" size="2.1" layer="94">EP12-0-IOB</text>
+<text x="72" y="295.17" size="2.1" layer="94">F</text>
+<text x="84" y="295.17" size="2.1" layer="94">IO INPUT PART B</text>
+<text x="248" y="295.17" size="2.1" layer="94">58</text>
+<text x="12" y="292" size="2.1" layer="94">19</text>
+<text x="24" y="292" size="2.1" layer="94">EP12-0-IOC</text>
+<text x="72" y="292" size="2.1" layer="94">H</text>
+<text x="84" y="292" size="2.1" layer="94">IO CONTROL &amp; TIMING</text>
+<text x="248" y="292" size="2.1" layer="94">59</text>
+<text x="12" y="288.82" size="2.1" layer="94">20</text>
+<text x="24" y="288.82" size="2.1" layer="94">EP12-0-IOO</text>
+<text x="72" y="288.82" size="2.1" layer="94">A</text>
+<text x="84" y="288.82" size="2.1" layer="94">IO OUTPUT BUFFERS</text>
+<text x="248" y="288.82" size="2.1" layer="94">60</text>
+<text x="12" y="285.64" size="2.1" layer="94">21</text>
+<text x="24" y="285.64" size="2.1" layer="94">EP12-0-IOR</text>
+<text x="72" y="285.64" size="2.1" layer="94">B</text>
+<text x="84" y="285.64" size="2.1" layer="94">RELAY BUFFER</text>
+<text x="248" y="285.64" size="2.1" layer="94">61</text>
+<text x="12" y="282.47" size="2.1" layer="94">22</text>
+<text x="24" y="282.47" size="2.1" layer="94">EP12-0-IPC</text>
+<text x="72" y="282.47" size="2.1" layer="94">K</text>
+<text x="84" y="282.47" size="2.1" layer="94">INTER PROC CABLES</text>
+<text x="248" y="282.47" size="2.1" layer="94">62</text>
+<text x="12" y="279.3" size="2.1" layer="94">23</text>
+<text x="24" y="279.3" size="2.1" layer="94">EP12-0-MEA</text>
+<text x="72" y="279.3" size="2.1" layer="94">H</text>
+<text x="84" y="279.3" size="2.1" layer="94">MEM EXTN AC INPUTS</text>
+<text x="248" y="279.3" size="2.1" layer="94">63</text>
+<text x="12" y="276.12" size="2.1" layer="94">24</text>
+<text x="24" y="276.12" size="2.1" layer="94">EP12-0-MPG</text>
+<text x="72" y="276.12" size="2.1" layer="94">L</text>
+<text x="84" y="276.12" size="2.1" layer="94">MEM PAGE EXTN CONTROL</text>
+<text x="248" y="276.12" size="2.1" layer="94">64</text>
+<text x="12" y="272.94" size="2.1" layer="94">25</text>
+<text x="24" y="272.94" size="2.1" layer="94">EP12-0-MQR</text>
+<text x="72" y="272.94" size="2.1" layer="94">B</text>
+<text x="84" y="272.94" size="2.1" layer="94">MUL QUOTIENT</text>
+<text x="248" y="272.94" size="2.1" layer="94">65</text>
+<text x="12" y="269.77" size="2.1" layer="94">26</text>
+<text x="24" y="269.77" size="2.1" layer="94">EP12-0-PMA</text>
+<text x="72" y="269.77" size="2.1" layer="94">B</text>
+<text x="84" y="269.77" size="2.1" layer="94">PROCESSOR MISCELLANEOUS A</text>
+<text x="248" y="269.77" size="2.1" layer="94">66</text>
+<text x="12" y="266.6" size="2.1" layer="94">27</text>
+<text x="24" y="266.6" size="2.1" layer="94">EP12-0-PMB</text>
+<text x="72" y="266.6" size="2.1" layer="94">A</text>
+<text x="84" y="266.6" size="2.1" layer="94">PROCESSOR MISCELLANEOUS B</text>
+<text x="248" y="266.6" size="2.1" layer="94">67</text>
+<text x="12" y="263.42" size="2.1" layer="94">28</text>
+<text x="24" y="263.42" size="2.1" layer="94">EP12-0-PRA</text>
+<text x="72" y="263.42" size="2.1" layer="94">D</text>
+<text x="84" y="263.42" size="2.1" layer="94">PROCESSOR REG. BITS 0 &amp; 1</text>
+<text x="248" y="263.42" size="2.1" layer="94">68</text>
+<text x="12" y="260.25" size="2.1" layer="94">29</text>
+<text x="24" y="260.25" size="2.1" layer="94">EP12-0-PRB</text>
+<text x="72" y="260.25" size="2.1" layer="94">C</text>
+<text x="84" y="260.25" size="2.1" layer="94">PROCESSOR REG. BITS 2 &amp; 3</text>
+<text x="248" y="260.25" size="2.1" layer="94">69</text>
+<text x="12" y="257.07" size="2.1" layer="94">30</text>
+<text x="24" y="257.07" size="2.1" layer="94">EP12-0-PRC</text>
+<text x="72" y="257.07" size="2.1" layer="94">C</text>
+<text x="84" y="257.07" size="2.1" layer="94">PROCESSOR REG. BITS 4 &amp; 5</text>
+<text x="248" y="257.07" size="2.1" layer="94">70</text>
+<text x="12" y="253.9" size="2.1" layer="94">31</text>
+<text x="24" y="253.9" size="2.1" layer="94">EP12-0-PRD</text>
+<text x="72" y="253.9" size="2.1" layer="94">C</text>
+<text x="84" y="253.9" size="2.1" layer="94">PROCESSOR REG. BITS 6 &amp; 7</text>
+<text x="248" y="253.9" size="2.1" layer="94">71</text>
+<text x="12" y="250.72" size="2.1" layer="94">32</text>
+<text x="24" y="250.72" size="2.1" layer="94">EP12-0-PRE</text>
+<text x="72" y="250.72" size="2.1" layer="94">C</text>
+<text x="84" y="250.72" size="2.1" layer="94">PROCESSOR REG. BITS 8 &amp; 9</text>
+<text x="248" y="250.72" size="2.1" layer="94">72</text>
+<text x="12" y="247.55" size="2.1" layer="94">33</text>
+<text x="24" y="247.55" size="2.1" layer="94">EP12-0-PRF</text>
+<text x="72" y="247.55" size="2.1" layer="94">C</text>
+<text x="84" y="247.55" size="2.1" layer="94">PROCESSOR REG. BITS 10 &amp; 11</text>
+<text x="248" y="247.55" size="2.1" layer="94">73</text>
+<text x="12" y="244.37" size="2.1" layer="94">34</text>
+<text x="24" y="244.37" size="2.1" layer="94">EP12-0-PRG</text>
+<text x="72" y="244.37" size="2.1" layer="94">B</text>
+<text x="84" y="244.37" size="2.1" layer="94">PROCESSOR REGISTER GATING</text>
+<text x="248" y="244.37" size="2.1" layer="94">74</text>
+<text x="12" y="241.19" size="2.1" layer="94">35</text>
+<text x="24" y="241.19" size="2.1" layer="94">EP12-0-RCA</text>
+<text x="72" y="241.19" size="2.1" layer="94">A</text>
+<text x="84" y="241.19" size="2.1" layer="94">REGISTER CONTROL A</text>
+<text x="248" y="241.19" size="2.1" layer="94">75</text>
+<text x="12" y="238.02" size="2.1" layer="94">36</text>
+<text x="24" y="238.02" size="2.1" layer="94">EP12-0-RCB</text>
+<text x="72" y="238.02" size="2.1" layer="94">D</text>
+<text x="84" y="238.02" size="2.1" layer="94">REGISTER CONTROL B</text>
+<text x="248" y="238.02" size="2.1" layer="94">76</text>
+<text x="12" y="234.85" size="2.1" layer="94">37</text>
+<text x="24" y="234.85" size="2.1" layer="94">EP12-0-RCC</text>
+<text x="72" y="234.85" size="2.1" layer="94">B</text>
+<text x="84" y="234.85" size="2.1" layer="94">REGISTER CONTROL C</text>
+<text x="248" y="234.85" size="2.1" layer="94">77</text>
+<text x="12" y="231.67" size="2.1" layer="94">38</text>
+<text x="24" y="231.67" size="2.1" layer="94">EP12-0-RCD</text>
+<text x="72" y="231.67" size="2.1" layer="94">D</text>
+<text x="84" y="231.67" size="2.1" layer="94">REGISTER CONTROL D</text>
+<text x="248" y="231.67" size="2.1" layer="94">78</text>
+<text x="12" y="228.5" size="2.1" layer="94">39</text>
+<text x="24" y="228.5" size="2.1" layer="94">EP12-0-RCL</text>
+<text x="72" y="228.5" size="2.1" layer="94">H</text>
+<text x="84" y="228.5" size="2.1" layer="94">PROCESSOR REGISTER LOAD CONTROL</text>
+<text x="248" y="228.5" size="2.1" layer="94">79</text>
+<text x="12" y="225.32" size="2.1" layer="94">40</text>
+<text x="24" y="225.32" size="2.1" layer="94">EP12-0-RCS</text>
+<text x="72" y="225.32" size="2.1" layer="94">B</text>
+<text x="84" y="225.32" size="2.1" layer="94">REG SHIFT &amp; MQ INPUTS</text>
+<text x="248" y="225.32" size="2.1" layer="94">80</text>
+<text x="12" y="222.15" size="2.1" layer="94">41</text>
+<text x="24" y="222.15" size="2.1" layer="94">EP12-0-SKH</text>
+<text x="72" y="222.15" size="2.1" layer="94">D</text>
+<text x="84" y="222.15" size="2.1" layer="94">SKIP FF &amp; H BIT</text>
+<text x="248" y="222.15" size="2.1" layer="94">81</text>
+<text x="12" y="218.97" size="2.1" layer="94">42</text>
+<text x="24" y="218.97" size="2.1" layer="94">EP12-0-SKL</text>
+<text x="72" y="218.97" size="2.1" layer="94">C</text>
+<text x="84" y="218.97" size="2.1" layer="94">EP12 SKIPS</text>
+<text x="248" y="218.97" size="2.1" layer="94">82</text>
+<text x="12" y="215.8" size="2.1" layer="94">43</text>
+<text x="24" y="215.8" size="2.1" layer="94">EP12-0-SLA</text>
+<text x="72" y="215.8" size="2.1" layer="94">A</text>
+<text x="84" y="215.8" size="2.1" layer="94">SPECIAL LEVELS 1</text>
+<text x="248" y="215.8" size="2.1" layer="94">83</text>
+<text x="12" y="212.62" size="2.1" layer="94">44</text>
+<text x="24" y="212.62" size="2.1" layer="94">EP12-0-SRF</text>
+<text x="72" y="212.62" size="2.1" layer="94">A</text>
+<text x="84" y="212.62" size="2.1" layer="94">SET &amp; RESTORE FIELDS</text>
+<text x="248" y="212.62" size="2.1" layer="94">84</text>
+<text x="12" y="209.45" size="2.1" layer="94">45</text>
+<text x="24" y="209.45" size="2.1" layer="94">EP12-0-TTI</text>
+<text x="72" y="209.45" size="2.1" layer="94">B</text>
+<text x="84" y="209.45" size="2.1" layer="94">TTI TELETYPE RECEIVER</text>
+<text x="248" y="209.45" size="2.1" layer="94">85</text>
+<text x="12" y="206.27" size="2.1" layer="94">46</text>
+<text x="24" y="206.27" size="2.1" layer="94">EP12-0-TTO</text>
+<text x="72" y="206.27" size="2.1" layer="94">-</text>
+<text x="84" y="206.27" size="2.1" layer="94">TTO TELETYPE TRANSMITTER</text>
+<text x="248" y="206.27" size="2.1" layer="94">86</text>
+<text x="12" y="203.09" size="2.1" layer="94">47</text>
+<text x="24" y="203.09" size="2.1" layer="94">EM12-0-IPCM</text>
+<text x="72" y="203.09" size="2.1" layer="94">J</text>
+<text x="84" y="203.09" size="2.1" layer="94">INTER PROC CABLES</text>
+<text x="248" y="203.09" size="2.1" layer="94">104</text>
+<text x="12" y="199.92" size="2.1" layer="94">48</text>
+<text x="24" y="199.92" size="2.1" layer="94">EM12-0-MCS</text>
+<text x="72" y="199.92" size="2.1" layer="94">A</text>
+<text x="84" y="199.92" size="2.1" layer="94">MCS SENSE AMPS &amp; INHIBIT DRIVERS</text>
+<text x="248" y="199.92" size="2.1" layer="94">105</text>
+<text x="12" y="196.75" size="2.1" layer="94">49</text>
+<text x="24" y="196.75" size="2.1" layer="94">EM12-0-MCT</text>
+<text x="72" y="196.75" size="2.1" layer="94">C</text>
+<text x="84" y="196.75" size="2.1" layer="94">MCT MEMORY CONTROL</text>
+<text x="248" y="196.75" size="2.1" layer="94">106</text>
+<text x="12" y="193.57" size="2.1" layer="94">50</text>
+<text x="24" y="193.57" size="2.1" layer="94">EM12-0-MCX</text>
+<text x="72" y="193.57" size="2.1" layer="94">B</text>
+<text x="84" y="193.57" size="2.1" layer="94">MCX X AXIS SELECTION</text>
+<text x="248" y="193.57" size="2.1" layer="94">107</text>
+<text x="12" y="190.4" size="2.1" layer="94">51</text>
+<text x="24" y="190.4" size="2.1" layer="94">EM12-0-MCY</text>
+<text x="72" y="190.4" size="2.1" layer="94">B</text>
+<text x="84" y="190.4" size="2.1" layer="94">MCY Y AXIS SELECTION</text>
+<text x="248" y="190.4" size="2.1" layer="94">108</text>
+<text x="12" y="187.22" size="2.1" layer="94">52</text>
+<text x="24" y="187.22" size="2.1" layer="94">MC12-0-MXB</text>
+<text x="72" y="187.22" size="2.1" layer="94">D</text>
+<text x="84" y="187.22" size="2.1" layer="94">MEM EXTN BUFFER</text>
+<text x="248" y="187.22" size="2.1" layer="94">110</text>
+<text x="12" y="184.05" size="2.1" layer="94">53</text>
+<text x="24" y="184.05" size="2.1" layer="94">MC12-0-MXF</text>
+<text x="72" y="184.05" size="2.1" layer="94">L</text>
+<text x="84" y="184.05" size="2.1" layer="94">MEM EXTN FIELD</text>
+<text x="248" y="184.05" size="2.1" layer="94">111</text>
+<text x="12" y="180.87" size="2.1" layer="94">54</text>
+<text x="24" y="180.87" size="2.1" layer="94">MC12-0-MXI</text>
+<text x="72" y="180.87" size="2.1" layer="94">A</text>
+<text x="84" y="180.87" size="2.1" layer="94">INHIBIT DRIVERS</text>
+<text x="248" y="180.87" size="2.1" layer="94">112</text>
+<text x="12" y="177.7" size="2.1" layer="94">55</text>
+<text x="24" y="177.7" size="2.1" layer="94">MC12-0-MXR</text>
+<text x="72" y="177.7" size="2.1" layer="94">F</text>
+<text x="84" y="177.7" size="2.1" layer="94">MEM EXTN REGISTER</text>
+<text x="248" y="177.7" size="2.1" layer="94">113</text>
+<text x="12" y="174.52" size="2.1" layer="94">56</text>
+<text x="24" y="174.52" size="2.1" layer="94">MC12-0-MXX</text>
+<text x="72" y="174.52" size="2.1" layer="94">B</text>
+<text x="84" y="174.52" size="2.1" layer="94">X AXIS SELECTION</text>
+<text x="248" y="174.52" size="2.1" layer="94">114</text>
+<text x="12" y="171.35" size="2.1" layer="94">57</text>
+<text x="24" y="171.35" size="2.1" layer="94">MC12-0-MXY</text>
+<text x="72" y="171.35" size="2.1" layer="94">B</text>
+<text x="84" y="171.35" size="2.1" layer="94">Y AXIS SELECTION</text>
+<text x="248" y="171.35" size="2.1" layer="94">115</text>
+<text x="12" y="168.17" size="2.1" layer="94">58</text>
+<text x="24" y="168.17" size="2.1" layer="94">TC12-0-LCS</text>
+<text x="72" y="168.17" size="2.1" layer="94">E</text>
+<text x="84" y="168.17" size="2.1" layer="94">TAPE CONT STATES + INST</text>
+<text x="248" y="168.17" size="2.1" layer="94">125</text>
+<text x="12" y="165" size="2.1" layer="94">59</text>
+<text x="24" y="165" size="2.1" layer="94">TC12-0-LCX</text>
+<text x="72" y="165" size="2.1" layer="94">B</text>
+<text x="84" y="165" size="2.1" layer="94">TAPE EXTENDED OPERATIONS</text>
+<text x="248" y="165" size="2.1" layer="94">126</text>
+<text x="12" y="161.82" size="2.1" layer="94">60</text>
+<text x="24" y="161.82" size="2.1" layer="94">TC12-0-LCXF</text>
+<text x="72" y="161.82" size="2.1" layer="94">A</text>
+<text x="84" y="161.82" size="2.1" layer="94">TAPE EXTENDED FIELDS</text>
+<text x="248" y="161.82" size="2.1" layer="94">127</text>
+<text x="12" y="158.65" size="2.1" layer="94">61</text>
+<text x="24" y="158.65" size="2.1" layer="94">TC12-0-LGP</text>
+<text x="72" y="158.65" size="2.1" layer="94">C</text>
+<text x="84" y="158.65" size="2.1" layer="94">TAPE GROUP COUNTER</text>
+<text x="248" y="158.65" size="2.1" layer="94">128</text>
+<text x="12" y="155.47" size="2.1" layer="94">62</text>
+<text x="24" y="155.47" size="2.1" layer="94">TC12-0-LIN</text>
+<text x="72" y="155.47" size="2.1" layer="94">00</text>
+<text x="84" y="155.47" size="2.1" layer="94">TAPE INSTR</text>
+<text x="248" y="155.47" size="2.1" layer="94">129</text>
+<text x="12" y="152.3" size="2.1" layer="94">63</text>
+<text x="24" y="152.3" size="2.1" layer="94">TC12-0-LIP</text>
+<text x="72" y="152.3" size="2.1" layer="94">E</text>
+<text x="84" y="152.3" size="2.1" layer="94">INTERPROCESSOR SIGNALS</text>
+<text x="248" y="152.3" size="2.1" layer="94">130</text>
+<text x="12" y="149.12" size="2.1" layer="94">64</text>
+<text x="24" y="149.12" size="2.1" layer="94">TC12-0-LMU</text>
+<text x="72" y="149.12" size="2.1" layer="94">B</text>
+<text x="84" y="149.12" size="2.1" layer="94">TAPE UNIT AND MOTION</text>
+<text x="248" y="149.12" size="2.1" layer="94">131</text>
+<text x="12" y="145.95" size="2.1" layer="94">65</text>
+<text x="24" y="145.95" size="2.1" layer="94">TC12-0-LRE</text>
+<text x="72" y="145.95" size="2.1" layer="94">C</text>
+<text x="84" y="145.95" size="2.1" layer="94">TAPE REG ENABLE CTRL</text>
+<text x="248" y="145.95" size="2.1" layer="94">132</text>
+<text x="12" y="142.77" size="2.1" layer="94">66</text>
+<text x="24" y="142.77" size="2.1" layer="94">TC12-0-LRL</text>
+<text x="72" y="142.77" size="2.1" layer="94">A</text>
+<text x="84" y="142.77" size="2.1" layer="94">TAPE REG LOAD CONTROL</text>
+<text x="248" y="142.77" size="2.1" layer="94">133</text>
+<text x="12" y="139.6" size="2.1" layer="94">67</text>
+<text x="24" y="139.6" size="2.1" layer="94">TC12-0-LTC</text>
+<text x="72" y="139.6" size="2.1" layer="94">C</text>
+<text x="84" y="139.6" size="2.1" layer="94">TRANSPORT CONTROL</text>
+<text x="248" y="139.6" size="2.1" layer="94">134</text>
+<text x="12" y="136.42" size="2.1" layer="94">68</text>
+<text x="24" y="136.42" size="2.1" layer="94">TC12-0-LTD</text>
+<text x="72" y="136.42" size="2.1" layer="94">H</text>
+<text x="84" y="136.42" size="2.1" layer="94">TAPE DELAYS</text>
+<text x="248" y="136.42" size="2.1" layer="94">135</text>
+<text x="12" y="133.25" size="2.1" layer="94">69</text>
+<text x="24" y="133.25" size="2.1" layer="94">TC12-0-LTM</text>
+<text x="72" y="133.25" size="2.1" layer="94">A</text>
+<text x="84" y="133.25" size="2.1" layer="94">TAPE MAINT SIGNALS</text>
+<text x="248" y="133.25" size="2.1" layer="94">136</text>
+<text x="12" y="130.07" size="2.1" layer="94">70</text>
+<text x="24" y="130.07" size="2.1" layer="94">TC12-0-LTMR</text>
+<text x="72" y="130.07" size="2.1" layer="94">A</text>
+<text x="84" y="130.07" size="2.1" layer="94">TAPE MAINT REG</text>
+<text x="248" y="130.07" size="2.1" layer="94">137</text>
+<text x="12" y="126.9" size="2.1" layer="94">71</text>
+<text x="24" y="126.9" size="2.1" layer="94">TC12-0-LTR</text>
+<text x="72" y="126.9" size="2.1" layer="94">B</text>
+<text x="84" y="126.9" size="2.1" layer="94">LTR TAPE READER-WRITERS</text>
+<text x="248" y="126.9" size="2.1" layer="94">138</text>
+<text x="12" y="123.72" size="2.1" layer="94">72</text>
+<text x="24" y="123.72" size="2.1" layer="94">TC12-0-LTRA</text>
+<text x="72" y="123.72" size="2.1" layer="94">E</text>
+<text x="84" y="123.72" size="2.1" layer="94">LTRA BITS 0 &amp; 1</text>
+<text x="248" y="123.72" size="2.1" layer="94">139</text>
+<text x="12" y="120.55" size="2.1" layer="94">73</text>
+<text x="24" y="120.55" size="2.1" layer="94">TC12-0-LTRB</text>
+<text x="72" y="120.55" size="2.1" layer="94">D</text>
+<text x="84" y="120.55" size="2.1" layer="94">LTRB BITS 2 &amp; 3</text>
+<text x="248" y="120.55" size="2.1" layer="94">140</text>
+<text x="12" y="117.37" size="2.1" layer="94">74</text>
+<text x="24" y="117.37" size="2.1" layer="94">TC12-0-LTRC</text>
+<text x="72" y="117.37" size="2.1" layer="94">C</text>
+<text x="84" y="117.37" size="2.1" layer="94">LTRC BITS 4 &amp; 5</text>
+<text x="248" y="117.37" size="2.1" layer="94">141</text>
+<text x="12" y="114.2" size="2.1" layer="94">75</text>
+<text x="24" y="114.2" size="2.1" layer="94">TC12-0-LTRD</text>
+<text x="72" y="114.2" size="2.1" layer="94">B</text>
+<text x="84" y="114.2" size="2.1" layer="94">LTRD BITS 6 &amp; 7</text>
+<text x="248" y="114.2" size="2.1" layer="94">142</text>
+<text x="12" y="111.02" size="2.1" layer="94">76</text>
+<text x="24" y="111.02" size="2.1" layer="94">TC12-0-LTRE</text>
+<text x="72" y="111.02" size="2.1" layer="94">B</text>
+<text x="84" y="111.02" size="2.1" layer="94">LTRE BITS 8 &amp; 9</text>
+<text x="248" y="111.02" size="2.1" layer="94">143</text>
+<text x="12" y="107.85" size="2.1" layer="94">77</text>
+<text x="24" y="107.85" size="2.1" layer="94">TC12-0-LTRF</text>
+<text x="72" y="107.85" size="2.1" layer="94">E</text>
+<text x="84" y="107.85" size="2.1" layer="94">LTRF BITS 10 &amp; 11</text>
+<text x="248" y="107.85" size="2.1" layer="94">144</text>
+<text x="12" y="104.67" size="2.1" layer="94">78</text>
+<text x="24" y="104.67" size="2.1" layer="94">TC12-0-LTS</text>
+<text x="72" y="104.67" size="2.1" layer="94">D</text>
+<text x="84" y="104.67" size="2.1" layer="94">TAPE STATES</text>
+<text x="248" y="104.67" size="2.1" layer="94">145</text>
+<text x="12" y="101.5" size="2.1" layer="94">79</text>
+<text x="24" y="101.5" size="2.1" layer="94">TC12-0-LTT</text>
+<text x="72" y="101.5" size="2.1" layer="94">C</text>
+<text x="84" y="101.5" size="2.1" layer="94">TAPE TIME PULSES</text>
+<text x="248" y="101.5" size="2.1" layer="94">146</text>
+<text x="12" y="98.32" size="2.1" layer="94">80</text>
+<text x="24" y="98.32" size="2.1" layer="94">TC12-0-LWN</text>
+<text x="72" y="98.32" size="2.1" layer="94">D</text>
+<text x="84" y="98.32" size="2.1" layer="94">TAPE MARK WINDOW</text>
+<text x="248" y="98.32" size="2.1" layer="94">147</text>
+<text x="12" y="95.15" size="2.1" layer="94">81</text>
+<text x="24" y="95.15" size="2.1" layer="94">VC12-0-DSC</text>
+<text x="72" y="95.15" size="2.1" layer="94">F</text>
+<text x="84" y="95.15" size="2.1" layer="94">DSC DISPLAY CONTROL</text>
+<text x="248" y="95.15" size="2.1" layer="94">152</text>
+<text x="12" y="91.97" size="2.1" layer="94">82</text>
+<text x="24" y="91.97" size="2.1" layer="94">VC12-0-DSX</text>
+<text x="72" y="91.97" size="2.1" layer="94">F</text>
+<text x="84" y="91.97" size="2.1" layer="94">DSX HORIZONTAL D-A</text>
+<text x="248" y="91.97" size="2.1" layer="94">153</text>
+<text x="12" y="88.8" size="2.1" layer="94">83</text>
+<text x="24" y="88.8" size="2.1" layer="94">VC12-0-DSY</text>
+<text x="72" y="88.8" size="2.1" layer="94">B</text>
+<text x="84" y="88.8" size="2.1" layer="94">DSY VERTICAL D-A</text>
+<text x="248" y="88.8" size="2.1" layer="94">154</text>
+<text x="12" y="85.62" size="2.1" layer="94">84</text>
+<text x="24" y="85.62" size="2.1" layer="94">VC12-0-DSI</text>
+<text x="72" y="85.62" size="2.1" layer="94">00</text>
+<text x="84" y="85.62" size="2.1" layer="94">DISPLAY INT REG</text>
+<text x="248" y="85.62" size="2.1" layer="94">155</text>
+<text x="12" y="82.44" size="2.1" layer="94">85</text>
+<text x="24" y="82.44" size="2.1" layer="94">VC12-C-COL</text>
+<text x="72" y="82.44" size="2.1" layer="94">A</text>
+<text x="84" y="82.44" size="2.1" layer="94">COLOR SCOPE CONTROL</text>
+<text x="248" y="82.44" size="2.1" layer="94">156</text>
+<text x="12" y="79.27" size="2.1" layer="94">86</text>
+<text x="24" y="79.27" size="2.1" layer="94">KF12-0-CON</text>
+<text x="72" y="79.27" size="2.1" layer="94">B</text>
+<text x="84" y="79.27" size="2.1" layer="94">CONTROL GATING</text>
+<text x="248" y="79.27" size="2.1" layer="94">166</text>
+<text x="12" y="76.1" size="2.1" layer="94">87</text>
+<text x="24" y="76.1" size="2.1" layer="94">KF12-0-IO1</text>
+<text x="72" y="76.1" size="2.1" layer="94">B</text>
+<text x="84" y="76.1" size="2.1" layer="94">IOT GENERATOR</text>
+<text x="248" y="76.1" size="2.1" layer="94">167</text>
+<text x="12" y="72.92" size="2.1" layer="94">88</text>
+<text x="24" y="72.92" size="2.1" layer="94">KF12-0-MAIN</text>
+<text x="72" y="72.92" size="2.1" layer="94">-</text>
+<text x="84" y="72.92" size="2.1" layer="94">MAINTENANCE</text>
+<text x="248" y="72.92" size="2.1" layer="94">168</text>
+<text x="12" y="69.75" size="2.1" layer="94">89</text>
+<text x="24" y="69.75" size="2.1" layer="94">KF12-0-MUX</text>
+<text x="72" y="69.75" size="2.1" layer="94">D</text>
+<text x="84" y="69.75" size="2.1" layer="94">MULTIPLEXER CONTROL</text>
+<text x="248" y="69.75" size="2.1" layer="94">169</text>
+<text x="12" y="66.57" size="2.1" layer="94">90</text>
+<text x="24" y="66.57" size="2.1" layer="94">KF12-0-MUX1</text>
+<text x="72" y="66.57" size="2.1" layer="94">-</text>
+<text x="84" y="66.57" size="2.1" layer="94">CHANNEL-MULTIPLEXER MUX-API</text>
+<text x="248" y="66.57" size="2.1" layer="94">170</text>
+<text x="12" y="63.4" size="2.1" layer="94">91</text>
+<text x="24" y="63.4" size="2.1" layer="94">KF12-0-MUX2</text>
+<text x="72" y="63.4" size="2.1" layer="94">-</text>
+<text x="84" y="63.4" size="2.1" layer="94">CHANNEL-MULTIPLEXER</text>
+<text x="248" y="63.4" size="2.1" layer="94">171</text>
+<text x="285" y="342.8" size="2.1" layer="94" ratio="12">SHEET</text>
+<text x="297" y="342.8" size="2.1" layer="94" ratio="12">DRAWING</text>
+<text x="345" y="342.8" size="2.1" layer="94" ratio="12">REV</text>
+<text x="357" y="342.8" size="2.1" layer="94" ratio="12">TITLE</text>
+<text x="521" y="342.8" size="2.1" layer="94" ratio="12">PG</text>
+<text x="285" y="339.62" size="2.1" layer="94">92</text>
+<text x="297" y="339.62" size="2.1" layer="94">KF12-0-PA1</text>
+<text x="345" y="339.62" size="2.1" layer="94">A</text>
+<text x="357" y="339.62" size="2.1" layer="94">PRIORITY LEVELS IN</text>
+<text x="521" y="339.62" size="2.1" layer="94">172</text>
+<text x="285" y="336.44" size="2.1" layer="94">93</text>
+<text x="297" y="336.44" size="2.1" layer="94">KF12-0-PA2</text>
+<text x="345" y="336.44" size="2.1" layer="94">-</text>
+<text x="357" y="336.44" size="2.1" layer="94">PRIORITY DECODING</text>
+<text x="521" y="336.44" size="2.1" layer="94">173</text>
+<text x="285" y="333.27" size="2.1" layer="94">94</text>
+<text x="297" y="333.27" size="2.1" layer="94">KF12-0-PTRS</text>
+<text x="345" y="333.27" size="2.1" layer="94">-</text>
+<text x="357" y="333.27" size="2.1" layer="94">STACK &amp; VECTOR POINTERS</text>
+<text x="521" y="333.27" size="2.1" layer="94">174</text>
+<text x="285" y="330.1" size="2.1" layer="94">95</text>
+<text x="297" y="330.1" size="2.1" layer="94">KF12-0-PUSH</text>
+<text x="345" y="330.1" size="2.1" layer="94">-</text>
+<text x="357" y="330.1" size="2.1" layer="94">PUSH GATING</text>
+<text x="521" y="330.1" size="2.1" layer="94">175</text>
+<text x="285" y="326.92" size="2.1" layer="94">96</text>
+<text x="297" y="326.92" size="2.1" layer="94">KF12-0-RES</text>
+<text x="345" y="326.92" size="2.1" layer="94">B</text>
+<text x="357" y="326.92" size="2.1" layer="94">RESTORE GATING</text>
+<text x="521" y="326.92" size="2.1" layer="94">176</text>
+<text x="285" y="323.75" size="2.1" layer="94">97</text>
+<text x="297" y="323.75" size="2.1" layer="94">KF12-0-SSB</text>
+<text x="345" y="323.75" size="2.1" layer="94">-</text>
+<text x="357" y="323.75" size="2.1" layer="94">SAVE STATUS BITS</text>
+<text x="521" y="323.75" size="2.1" layer="94">177</text>
+<text x="285" y="320.57" size="2.1" layer="94">98</text>
+<text x="297" y="320.57" size="2.1" layer="94">DM12-0-MUX3</text>
+<text x="345" y="320.57" size="2.1" layer="94">-</text>
+<text x="357" y="320.57" size="2.1" layer="94">MUX DEVICE 2</text>
+<text x="521" y="320.57" size="2.1" layer="94">184</text>
+<text x="285" y="317.39" size="2.1" layer="94">99</text>
+<text x="297" y="317.39" size="2.1" layer="94">DM12-0-MUX4</text>
+<text x="345" y="317.39" size="2.1" layer="94">-</text>
+<text x="357" y="317.39" size="2.1" layer="94">MUX DEVICE 3</text>
+<text x="521" y="317.39" size="2.1" layer="94">185</text>
+<text x="285" y="314.22" size="2.1" layer="94">100</text>
+<text x="297" y="314.22" size="2.1" layer="94">KE12-0-EAEC</text>
+<text x="345" y="314.22" size="2.1" layer="94">B</text>
+<text x="357" y="314.22" size="2.1" layer="94">EAE CONTROL</text>
+<text x="521" y="314.22" size="2.1" layer="94">191</text>
+<text x="285" y="311.05" size="2.1" layer="94">101</text>
+<text x="297" y="311.05" size="2.1" layer="94">KE12-0-EAES</text>
+<text x="345" y="311.05" size="2.1" layer="94">00</text>
+<text x="357" y="311.05" size="2.1" layer="94">EAE STEP COUNTER &amp; MQ CONTROL</text>
+<text x="521" y="311.05" size="2.1" layer="94">193</text>
+<text x="285" y="307.87" size="2.1" layer="94">102</text>
+<text x="297" y="307.87" size="2.1" layer="94">KE12-0-EAET</text>
+<text x="345" y="307.87" size="2.1" layer="94">00</text>
+<text x="357" y="307.87" size="2.1" layer="94">EAE TIMING</text>
+<text x="521" y="307.87" size="2.1" layer="94">194</text>
+<text x="285" y="304.69" size="2.1" layer="94">103</text>
+<text x="297" y="304.69" size="2.1" layer="94">XY12-0-PCL</text>
+<text x="345" y="304.69" size="2.1" layer="94">A</text>
+<text x="357" y="304.69" size="2.1" layer="94">PCL PLOTTER CONTROL</text>
+<text x="521" y="304.69" size="2.1" layer="94">196</text>
+<text x="285" y="301.52" size="2.1" layer="94">104</text>
+<text x="297" y="301.52" size="2.1" layer="94">KT12-0-TSS</text>
+<text x="345" y="301.52" size="2.1" layer="94">D</text>
+<text x="357" y="301.52" size="2.1" layer="94">PDP-12 TIME SHARING OPTION</text>
+<text x="521" y="301.52" size="2.1" layer="94">200</text>
+<text x="285" y="298.35" size="2.1" layer="94">105</text>
+<text x="297" y="298.35" size="2.1" layer="94">DP12-0-DTTC</text>
+<text x="345" y="298.35" size="2.1" layer="94">B</text>
+<text x="357" y="298.35" size="2.1" layer="94">DTTC DATAPHONE CLOCK</text>
+<text x="521" y="298.35" size="2.1" layer="94">202</text>
+<text x="285" y="295.17" size="2.1" layer="94">106</text>
+<text x="297" y="295.17" size="2.1" layer="94">DP12-0-DTTI</text>
+<text x="345" y="295.17" size="2.1" layer="94">B</text>
+<text x="357" y="295.17" size="2.1" layer="94">DTTI TELETYPE RECEIVER</text>
+<text x="521" y="295.17" size="2.1" layer="94">203</text>
+<text x="285" y="292" size="2.1" layer="94">107</text>
+<text x="297" y="292" size="2.1" layer="94">DP12-0-DTTO</text>
+<text x="345" y="292" size="2.1" layer="94">C</text>
+<text x="357" y="292" size="2.1" layer="94">DTTO TELETYPE TRANSMITTER</text>
+<text x="521" y="292" size="2.1" layer="94">204</text>
+<text x="285" y="288.82" size="2.1" layer="94">108</text>
+<text x="297" y="288.82" size="2.1" layer="94">KP12-0-PWF</text>
+<text x="345" y="288.82" size="2.1" layer="94">-</text>
+<text x="357" y="288.82" size="2.1" layer="94">POWER FAILURE / RESTART</text>
+<text x="521" y="288.82" size="2.1" layer="94">210</text>
+<text x="285" y="285.64" size="2.1" layer="94">109</text>
+<text x="297" y="285.64" size="2.1" layer="94">KW12-0-CLC</text>
+<text x="345" y="285.64" size="2.1" layer="94">E</text>
+<text x="357" y="285.64" size="2.1" layer="94">CLC CLOCK IO CONTROL</text>
+<text x="521" y="285.64" size="2.1" layer="94">213</text>
+<text x="285" y="282.47" size="2.1" layer="94">110</text>
+<text x="297" y="282.47" size="2.1" layer="94">KW12-0-CLEA</text>
+<text x="345" y="282.47" size="2.1" layer="94">E</text>
+<text x="357" y="282.47" size="2.1" layer="94">CLEA INPUT CHAN 1</text>
+<text x="521" y="282.47" size="2.1" layer="94">214</text>
+<text x="285" y="279.3" size="2.1" layer="94">111</text>
+<text x="297" y="279.3" size="2.1" layer="94">KW12-0-CLEB</text>
+<text x="345" y="279.3" size="2.1" layer="94">D</text>
+<text x="357" y="279.3" size="2.1" layer="94">CLEB INPUT CHAN 2</text>
+<text x="521" y="279.3" size="2.1" layer="94">215</text>
+<text x="285" y="276.12" size="2.1" layer="94">112</text>
+<text x="297" y="276.12" size="2.1" layer="94">KW12-0-CLEC</text>
+<text x="345" y="276.12" size="2.1" layer="94">D</text>
+<text x="357" y="276.12" size="2.1" layer="94">CLEC INPUT CHAN 3</text>
+<text x="521" y="276.12" size="2.1" layer="94">216</text>
+<text x="285" y="272.94" size="2.1" layer="94">113</text>
+<text x="297" y="272.94" size="2.1" layer="94">KW12-0-CLIO</text>
+<text x="345" y="272.94" size="2.1" layer="94">B</text>
+<text x="357" y="272.94" size="2.1" layer="94">CLIO CLOCK IO INPUT</text>
+<text x="521" y="272.94" size="2.1" layer="94">217</text>
+<text x="285" y="269.77" size="2.1" layer="94">114</text>
+<text x="297" y="269.77" size="2.1" layer="94">KW12-0-CLKA</text>
+<text x="345" y="269.77" size="2.1" layer="94">-</text>
+<text x="357" y="269.77" size="2.1" layer="94">CLKA CLOCK &amp; BUFFER 00-05</text>
+<text x="521" y="269.77" size="2.1" layer="94">218</text>
+<text x="285" y="266.6" size="2.1" layer="94">115</text>
+<text x="297" y="266.6" size="2.1" layer="94">KW12-0-CLKB</text>
+<text x="345" y="266.6" size="2.1" layer="94">-</text>
+<text x="357" y="266.6" size="2.1" layer="94">CLKB CLOCK &amp; BUFFER 06-11</text>
+<text x="521" y="266.6" size="2.1" layer="94">219</text>
+<text x="285" y="263.42" size="2.1" layer="94">116</text>
+<text x="297" y="263.42" size="2.1" layer="94">KW12-0-CLR</text>
+<text x="345" y="263.42" size="2.1" layer="94">E</text>
+<text x="357" y="263.42" size="2.1" layer="94">CLR CLOCK RATE</text>
+<text x="521" y="263.42" size="2.1" layer="94">220</text>
+<text x="285" y="260.25" size="2.1" layer="94">117</text>
+<text x="297" y="260.25" size="2.1" layer="94">KW12-0-CLTB</text>
+<text x="345" y="260.25" size="2.1" layer="94">A</text>
+<text x="357" y="260.25" size="2.1" layer="94">CLTB CLOCK TIME BASE</text>
+<text x="521" y="260.25" size="2.1" layer="94">221</text>
+<text x="285" y="257.07" size="2.1" layer="94">118</text>
+<text x="297" y="257.07" size="2.1" layer="94">TC12-F-LTP8</text>
+<text x="345" y="257.07" size="2.1" layer="94">D</text>
+<text x="357" y="257.07" size="2.1" layer="94">LTP8 8 TAPE CONTROL</text>
+<text x="521" y="257.07" size="2.1" layer="94">232</text>
+<text x="285" y="253.9" size="2.1" layer="94">119</text>
+<text x="297" y="253.9" size="2.1" layer="94">AD12-0-YAD</text>
+<text x="345" y="253.9" size="2.1" layer="94">D</text>
+<text x="357" y="253.9" size="2.1" layer="94">A-D CONVERTER YAD</text>
+<text x="521" y="253.9" size="2.1" layer="94">234</text>
+<text x="285" y="250.72" size="2.1" layer="94">120</text>
+<text x="297" y="250.72" size="2.1" layer="94">AD12-0-YADA</text>
+<text x="345" y="250.72" size="2.1" layer="94">A</text>
+<text x="357" y="250.72" size="2.1" layer="94">YAD A CHAN 10-17</text>
+<text x="521" y="250.72" size="2.1" layer="94">235</text>
+<text x="285" y="247.55" size="2.1" layer="94">121</text>
+<text x="297" y="247.55" size="2.1" layer="94">AD12-0-YADB</text>
+<text x="345" y="247.55" size="2.1" layer="94">A</text>
+<text x="357" y="247.55" size="2.1" layer="94">YAD B CHAN 20-37</text>
+<text x="521" y="247.55" size="2.1" layer="94">236</text>
+<text x="285" y="244.37" size="2.1" layer="94">122</text>
+<text x="297" y="244.37" size="2.1" layer="94">AD12-0-YADC</text>
+<text x="345" y="244.37" size="2.1" layer="94">E</text>
+<text x="357" y="244.37" size="2.1" layer="94">YADC A-D CONTROL</text>
+<text x="521" y="244.37" size="2.1" layer="94">237</text>
+<text x="440.69" y="35.56" size="2.54" layer="94">SHEET INDEX</text>
+<text x="440.69" y="26.67" size="2.54" layer="94">PDP-12 MASTER  SHEET 1</text>
 <text x="438.15" y="17.78" size="1.778" layer="94">Generated from the transcription sources</text>
 <text x="285" y="200" size="2.1" layer="94" ratio="12">EMPTY SLOTS (31): blank H807 positions, for the board layout</text>
 <text x="289" y="170" size="2.1" layer="94" ratio="12">SUPPLIES FOR EMPTY SLOTS</text>
@@ -13716,811 +13716,811 @@ In this library the device names are the same as the pin names of the symbols, t
 <wire x1="554.99" y1="269.24" x2="561.34" y2="269.24" width="0.4064" layer="94"/>
 <text x="3.175" y="313.055" size="3.81" layer="94" align="center">D</text>
 <text x="558.165" y="313.055" size="3.81" layer="94" align="center">D</text>
-<text x="12" y="348" size="4" layer="94" ratio="12">PDP-12 LOGIC  —  MODULE LOCATOR  (1 of 2)</text>
-<text x="12" y="342.5" size="2.2" layer="94">Slot, module and the master sheet numbers that place it (see the index on sheet 1). Quad modules are listed by their two-row slot name (e.g. CD37 = C37 + D37).</text>
-<text x="12" y="337.18" size="2.1" layer="94" ratio="12">SLOT</text>
-<text x="28" y="337.18" size="2.1" layer="94" ratio="12">MODULE</text>
-<text x="50" y="337.18" size="2.1" layer="94" ratio="12">SHEETS</text>
-<text x="12" y="334" size="2.1" layer="94">A01</text>
-<text x="28" y="334" size="2.1" layer="94">G624</text>
-<text x="50" y="334" size="2.1" layer="94">49</text>
-<text x="12" y="330.82" size="2.1" layer="94">A03</text>
-<text x="28" y="330.82" size="2.1" layer="94">G624</text>
-<text x="50" y="330.82" size="2.1" layer="94">48 49</text>
-<text x="12" y="327.65" size="2.1" layer="94">A04</text>
-<text x="28" y="327.65" size="2.1" layer="94">G228</text>
-<text x="50" y="327.65" size="2.1" layer="94">48</text>
-<text x="12" y="324.48" size="2.1" layer="94">AB05</text>
-<text x="28" y="324.48" size="2.1" layer="94">W025</text>
-<text x="50" y="324.48" size="2.1" layer="94">48 49</text>
-<text x="12" y="321.3" size="2.1" layer="94">AB06</text>
-<text x="28" y="321.3" size="2.1" layer="94">W025</text>
-<text x="50" y="321.3" size="2.1" layer="94">48</text>
-<text x="12" y="318.12" size="2.1" layer="94">A07</text>
-<text x="28" y="318.12" size="2.1" layer="94">G021</text>
-<text x="50" y="318.12" size="2.1" layer="94">48</text>
-<text x="12" y="314.95" size="2.1" layer="94">A08</text>
-<text x="28" y="314.95" size="2.1" layer="94">G021</text>
-<text x="50" y="314.95" size="2.1" layer="94">48</text>
-<text x="12" y="311.77" size="2.1" layer="94">A09</text>
-<text x="28" y="311.77" size="2.1" layer="94">G021</text>
-<text x="50" y="311.77" size="2.1" layer="94">48</text>
-<text x="12" y="308.6" size="2.1" layer="94">A10</text>
-<text x="28" y="308.6" size="2.1" layer="94">M216</text>
-<text x="50" y="308.6" size="2.1" layer="94">116</text>
-<text x="12" y="305.43" size="2.1" layer="94">AB11</text>
-<text x="28" y="305.43" size="2.1" layer="94">W025</text>
-<text x="50" y="305.43" size="2.1" layer="94">48</text>
-<text x="12" y="302.25" size="2.1" layer="94">AB12</text>
-<text x="28" y="302.25" size="2.1" layer="94">W025</text>
-<text x="50" y="302.25" size="2.1" layer="94">54</text>
-<text x="12" y="299.07" size="2.1" layer="94">A13</text>
-<text x="28" y="299.07" size="2.1" layer="94">G228</text>
-<text x="50" y="299.07" size="2.1" layer="94">54</text>
-<text x="12" y="295.9" size="2.1" layer="94">A14</text>
-<text x="28" y="295.9" size="2.1" layer="94">G624</text>
-<text x="50" y="295.9" size="2.1" layer="94">54</text>
-<text x="12" y="292.73" size="2.1" layer="94">A15</text>
-<text x="28" y="292.73" size="2.1" layer="94">G624</text>
-<text x="50" y="292.73" size="2.1" layer="94">54</text>
-<text x="12" y="289.55" size="2.1" layer="94">A16</text>
-<text x="28" y="289.55" size="2.1" layer="94">M169</text>
-<text x="50" y="289.55" size="2.1" layer="94">72 73</text>
-<text x="12" y="286.38" size="2.1" layer="94">AB17</text>
-<text x="28" y="286.38" size="2.1" layer="94">M222</text>
-<text x="50" y="286.38" size="2.1" layer="94">72</text>
-<text x="12" y="283.2" size="2.1" layer="94">AB18</text>
-<text x="28" y="283.2" size="2.1" layer="94">M222</text>
-<text x="50" y="283.2" size="2.1" layer="94">73</text>
-<text x="12" y="280.02" size="2.1" layer="94">AB19</text>
-<text x="28" y="280.02" size="2.1" layer="94">M222</text>
-<text x="50" y="280.02" size="2.1" layer="94">74</text>
-<text x="12" y="276.85" size="2.1" layer="94">AB20</text>
-<text x="28" y="276.85" size="2.1" layer="94">M222</text>
-<text x="50" y="276.85" size="2.1" layer="94">75</text>
-<text x="12" y="273.68" size="2.1" layer="94">AB21</text>
-<text x="28" y="273.68" size="2.1" layer="94">M222</text>
-<text x="50" y="273.68" size="2.1" layer="94">76</text>
-<text x="12" y="270.5" size="2.1" layer="94">AB22</text>
-<text x="28" y="270.5" size="2.1" layer="94">M222</text>
-<text x="50" y="270.5" size="2.1" layer="94">71 77</text>
-<text x="12" y="267.32" size="2.1" layer="94">A23</text>
-<text x="28" y="267.32" size="2.1" layer="94">M617</text>
-<text x="50" y="267.32" size="2.1" layer="94">65 66</text>
-<text x="12" y="264.15" size="2.1" layer="94">A24</text>
-<text x="28" y="264.15" size="2.1" layer="94">M617</text>
-<text x="50" y="264.15" size="2.1" layer="94">65 66</text>
-<text x="12" y="260.98" size="2.1" layer="94">A25</text>
-<text x="28" y="260.98" size="2.1" layer="94">M117</text>
-<text x="50" y="260.98" size="2.1" layer="94">65 66</text>
-<text x="12" y="257.8" size="2.1" layer="94">A26</text>
-<text x="28" y="257.8" size="2.1" layer="94">M113</text>
-<text x="50" y="257.8" size="2.1" layer="94">65</text>
-<text x="12" y="254.62" size="2.1" layer="94">A27</text>
-<text x="28" y="254.62" size="2.1" layer="94">M115</text>
-<text x="50" y="254.62" size="2.1" layer="94">65</text>
-<text x="12" y="251.45" size="2.1" layer="94">A28</text>
-<text x="28" y="251.45" size="2.1" layer="94">M216</text>
-<text x="50" y="251.45" size="2.1" layer="94">58 62</text>
-<text x="12" y="248.28" size="2.1" layer="94">A29</text>
-<text x="28" y="248.28" size="2.1" layer="94">M161</text>
-<text x="50" y="248.28" size="2.1" layer="94">62</text>
-<text x="12" y="245.1" size="2.1" layer="94">A30</text>
-<text x="28" y="245.1" size="2.1" layer="94">M216</text>
-<text x="50" y="245.1" size="2.1" layer="94">58</text>
-<text x="12" y="241.93" size="2.1" layer="94">A31</text>
-<text x="28" y="241.93" size="2.1" layer="94">M119</text>
-<text x="50" y="241.93" size="2.1" layer="94">61 63 70 118</text>
-<text x="12" y="238.75" size="2.1" layer="94">A32</text>
-<text x="28" y="238.75" size="2.1" layer="94">M115</text>
-<text x="50" y="238.75" size="2.1" layer="94">58 63 80</text>
-<text x="12" y="235.57" size="2.1" layer="94">A33</text>
-<text x="28" y="235.57" size="2.1" layer="94">M112</text>
-<text x="50" y="235.57" size="2.1" layer="94">58 59 69 70 80 118</text>
-<text x="12" y="232.4" size="2.1" layer="94">A34</text>
-<text x="28" y="232.4" size="2.1" layer="94">M121</text>
-<text x="50" y="232.4" size="2.1" layer="94">58 80</text>
-<text x="12" y="229.23" size="2.1" layer="94">A35</text>
-<text x="28" y="229.23" size="2.1" layer="94">M111</text>
-<text x="50" y="229.23" size="2.1" layer="94">58 61 70 80 108 118</text>
-<text x="12" y="226.05" size="2.1" layer="94">A36</text>
-<text x="28" y="226.05" size="2.1" layer="94">M113</text>
-<text x="50" y="226.05" size="2.1" layer="94">61 63 80</text>
-<text x="12" y="222.88" size="2.1" layer="94">A37</text>
-<text x="28" y="222.88" size="2.1" layer="94">M117</text>
-<text x="50" y="222.88" size="2.1" layer="94">80</text>
-<text x="12" y="219.7" size="2.1" layer="94">A38</text>
-<text x="28" y="219.7" size="2.1" layer="94">M212</text>
-<text x="50" y="219.7" size="2.1" layer="94">80</text>
-<text x="12" y="216.53" size="2.1" layer="94">A39</text>
-<text x="28" y="216.53" size="2.1" layer="94">M903</text>
-<text x="50" y="216.53" size="2.1" layer="94">47</text>
-<text x="12" y="213.35" size="2.1" layer="94">A40</text>
-<text x="28" y="213.35" size="2.1" layer="94">M901</text>
-<text x="50" y="213.35" size="2.1" layer="94">47</text>
-<text x="12" y="210.18" size="2.1" layer="94">B01</text>
-<text x="28" y="210.18" size="2.1" layer="94">G624</text>
-<text x="50" y="210.18" size="2.1" layer="94">48 49</text>
-<text x="12" y="207" size="2.1" layer="94">B02</text>
-<text x="28" y="207" size="2.1" layer="94">G624</text>
-<text x="50" y="207" size="2.1" layer="94">48 49</text>
-<text x="12" y="203.83" size="2.1" layer="94">B03</text>
-<text x="28" y="203.83" size="2.1" layer="94">G228</text>
-<text x="50" y="203.83" size="2.1" layer="94">48</text>
-<text x="12" y="200.65" size="2.1" layer="94">B04</text>
-<text x="28" y="200.65" size="2.1" layer="94">G228</text>
-<text x="50" y="200.65" size="2.1" layer="94">48</text>
-<text x="12" y="197.47" size="2.1" layer="94">B07</text>
-<text x="28" y="197.47" size="2.1" layer="94">G021</text>
-<text x="50" y="197.47" size="2.1" layer="94">48</text>
-<text x="12" y="194.3" size="2.1" layer="94">B08</text>
-<text x="28" y="194.3" size="2.1" layer="94">G021</text>
-<text x="50" y="194.3" size="2.1" layer="94">48</text>
-<text x="12" y="191.12" size="2.1" layer="94">B09</text>
-<text x="28" y="191.12" size="2.1" layer="94">G021</text>
-<text x="50" y="191.12" size="2.1" layer="94">48</text>
-<text x="12" y="187.95" size="2.1" layer="94">B10</text>
-<text x="28" y="187.95" size="2.1" layer="94">M617</text>
-<text x="50" y="187.95" size="2.1" layer="94">49</text>
-<text x="12" y="184.78" size="2.1" layer="94">B13</text>
-<text x="28" y="184.78" size="2.1" layer="94">G228</text>
-<text x="50" y="184.78" size="2.1" layer="94">54</text>
-<text x="12" y="181.6" size="2.1" layer="94">B14</text>
-<text x="28" y="181.6" size="2.1" layer="94">G228</text>
-<text x="50" y="181.6" size="2.1" layer="94">54</text>
-<text x="12" y="178.43" size="2.1" layer="94">B15</text>
-<text x="28" y="178.43" size="2.1" layer="94">G624</text>
-<text x="50" y="178.43" size="2.1" layer="94">54</text>
-<text x="12" y="175.25" size="2.1" layer="94">B16</text>
-<text x="28" y="175.25" size="2.1" layer="94">M113</text>
-<text x="50" y="175.25" size="2.1" layer="94">49 58 61 63 64 72 76</text>
-<text x="12" y="172.08" size="2.1" layer="94">B23</text>
-<text x="28" y="172.08" size="2.1" layer="94">M617</text>
-<text x="50" y="172.08" size="2.1" layer="94">65 66 69</text>
-<text x="12" y="168.9" size="2.1" layer="94">B24</text>
-<text x="28" y="168.9" size="2.1" layer="94">M113</text>
-<text x="50" y="168.9" size="2.1" layer="94">58 61 66 69 78</text>
-<text x="12" y="165.73" size="2.1" layer="94">B25</text>
-<text x="28" y="165.73" size="2.1" layer="94">M121</text>
-<text x="50" y="165.73" size="2.1" layer="94">65 66 79</text>
-<text x="12" y="162.55" size="2.1" layer="94">B26</text>
-<text x="28" y="162.55" size="2.1" layer="94">M113</text>
-<text x="50" y="162.55" size="2.1" layer="94">58 62 65</text>
-<text x="12" y="159.38" size="2.1" layer="94">B27</text>
-<text x="28" y="159.38" size="2.1" layer="94">M115</text>
-<text x="50" y="159.38" size="2.1" layer="94">63 65 66</text>
-<text x="12" y="156.2" size="2.1" layer="94">B28</text>
-<text x="28" y="156.2" size="2.1" layer="94">M617</text>
-<text x="50" y="156.2" size="2.1" layer="94">59 63 70 80</text>
-<text x="12" y="153.03" size="2.1" layer="94">B29</text>
-<text x="28" y="153.03" size="2.1" layer="94">M160</text>
-<text x="50" y="153.03" size="2.1" layer="94">58 64</text>
-<text x="12" y="149.85" size="2.1" layer="94">B30</text>
-<text x="28" y="149.85" size="2.1" layer="94">M602</text>
-<text x="50" y="149.85" size="2.1" layer="94">58 79</text>
-<text x="12" y="146.68" size="2.1" layer="94">B31</text>
-<text x="28" y="146.68" size="2.1" layer="94">M216</text>
-<text x="50" y="146.68" size="2.1" layer="94">61</text>
-<text x="12" y="143.5" size="2.1" layer="94">B32</text>
-<text x="28" y="143.5" size="2.1" layer="94">M121</text>
-<text x="50" y="143.5" size="2.1" layer="94">58 61 63</text>
-<text x="12" y="140.33" size="2.1" layer="94">B33</text>
-<text x="28" y="140.33" size="2.1" layer="94">M117</text>
-<text x="50" y="140.33" size="2.1" layer="94">58 59 61 64 80</text>
-<text x="12" y="137.15" size="2.1" layer="94">B34</text>
-<text x="28" y="137.15" size="2.1" layer="94">M115</text>
-<text x="50" y="137.15" size="2.1" layer="94">63 64 69</text>
-<text x="12" y="133.98" size="2.1" layer="94">B35</text>
-<text x="28" y="133.98" size="2.1" layer="94">M117</text>
-<text x="50" y="133.98" size="2.1" layer="94">61 69 84</text>
-<text x="12" y="130.8" size="2.1" layer="94">B36</text>
-<text x="28" y="130.8" size="2.1" layer="94">M117</text>
-<text x="50" y="130.8" size="2.1" layer="94">69</text>
-<text x="12" y="127.62" size="2.1" layer="94">B37</text>
-<text x="28" y="127.62" size="2.1" layer="94">M216</text>
-<text x="50" y="127.62" size="2.1" layer="94">61 70</text>
-<text x="12" y="124.45" size="2.1" layer="94">B38</text>
-<text x="28" y="124.45" size="2.1" layer="94">M113</text>
-<text x="50" y="124.45" size="2.1" layer="94">61 69</text>
-<text x="12" y="121.28" size="2.1" layer="94">B39</text>
-<text x="28" y="121.28" size="2.1" layer="94">M903</text>
-<text x="50" y="121.28" size="2.1" layer="94">47</text>
-<text x="12" y="118.1" size="2.1" layer="94">B40</text>
-<text x="28" y="118.1" size="2.1" layer="94">M903</text>
-<text x="50" y="118.1" size="2.1" layer="94">47</text>
-<text x="12" y="114.93" size="2.1" layer="94">C01</text>
-<text x="28" y="114.93" size="2.1" layer="94">G228</text>
-<text x="50" y="114.93" size="2.1" layer="94">49</text>
-<text x="12" y="111.75" size="2.1" layer="94">C02</text>
-<text x="28" y="111.75" size="2.1" layer="94">G221</text>
-<text x="50" y="111.75" size="2.1" layer="94">51</text>
-<text x="12" y="108.58" size="2.1" layer="94">C03</text>
-<text x="28" y="108.58" size="2.1" layer="94">G221</text>
-<text x="50" y="108.58" size="2.1" layer="94">51</text>
-<text x="12" y="105.4" size="2.1" layer="94">CD04</text>
-<text x="28" y="105.4" size="2.1" layer="94">G610</text>
-<text x="50" y="105.4" size="2.1" layer="94">50 51</text>
-<text x="12" y="102.23" size="2.1" layer="94">CD06</text>
-<text x="28" y="102.23" size="2.1" layer="94">G610</text>
-<text x="50" y="102.23" size="2.1" layer="94">50 51</text>
-<text x="12" y="99.05" size="2.1" layer="94">C07</text>
-<text x="28" y="99.05" size="2.1" layer="94">G221</text>
-<text x="50" y="99.05" size="2.1" layer="94">50</text>
-<text x="12" y="95.88" size="2.1" layer="94">C08</text>
-<text x="28" y="95.88" size="2.1" layer="94">G221</text>
-<text x="50" y="95.88" size="2.1" layer="94">50</text>
-<text x="12" y="92.7" size="2.1" layer="94">C09</text>
-<text x="28" y="92.7" size="2.1" layer="94">G221</text>
-<text x="50" y="92.7" size="2.1" layer="94">57</text>
-<text x="12" y="89.53" size="2.1" layer="94">C10</text>
-<text x="28" y="89.53" size="2.1" layer="94">G221</text>
-<text x="50" y="89.53" size="2.1" layer="94">57</text>
-<text x="12" y="86.35" size="2.1" layer="94">CD11</text>
-<text x="28" y="86.35" size="2.1" layer="94">G610</text>
-<text x="50" y="86.35" size="2.1" layer="94">56 57</text>
-<text x="12" y="83.18" size="2.1" layer="94">CD13</text>
-<text x="28" y="83.18" size="2.1" layer="94">G610</text>
-<text x="50" y="83.18" size="2.1" layer="94">56 57</text>
-<text x="12" y="80" size="2.1" layer="94">C14</text>
-<text x="28" y="80" size="2.1" layer="94">G221</text>
-<text x="50" y="80" size="2.1" layer="94">56</text>
-<text x="12" y="76.82" size="2.1" layer="94">C15</text>
-<text x="28" y="76.82" size="2.1" layer="94">G221</text>
-<text x="50" y="76.82" size="2.1" layer="94">56</text>
-<text x="12" y="73.65" size="2.1" layer="94">C16</text>
-<text x="28" y="73.65" size="2.1" layer="94">M113</text>
-<text x="50" y="73.65" size="2.1" layer="94">61 63 64 78</text>
-<text x="12" y="70.48" size="2.1" layer="94">C17</text>
-<text x="28" y="70.48" size="2.1" layer="94">M304</text>
-<text x="50" y="70.48" size="2.1" layer="94">68</text>
-<text x="12" y="67.3" size="2.1" layer="94">C18</text>
-<text x="28" y="67.3" size="2.1" layer="94">M304</text>
-<text x="50" y="67.3" size="2.1" layer="94">79</text>
-<text x="12" y="64.12" size="2.1" layer="94">C19</text>
-<text x="28" y="64.12" size="2.1" layer="94">M304</text>
-<text x="50" y="64.12" size="2.1" layer="94">63 79 118</text>
-<text x="12" y="60.95" size="2.1" layer="94">C20</text>
-<text x="28" y="60.95" size="2.1" layer="94">M304</text>
-<text x="50" y="60.95" size="2.1" layer="94">79</text>
-<text x="12" y="57.78" size="2.1" layer="94">C21</text>
-<text x="28" y="57.78" size="2.1" layer="94">M111</text>
-<text x="50" y="57.78" size="2.1" layer="94">58 62 63 65 66 69 78 118</text>
-<text x="192" y="337.18" size="2.1" layer="94" ratio="12">SLOT</text>
-<text x="208" y="337.18" size="2.1" layer="94" ratio="12">MODULE</text>
-<text x="230" y="337.18" size="2.1" layer="94" ratio="12">SHEETS</text>
-<text x="192" y="334" size="2.1" layer="94">C22</text>
-<text x="208" y="334" size="2.1" layer="94">M119</text>
-<text x="230" y="334" size="2.1" layer="94">60 62 63 78</text>
-<text x="192" y="330.82" size="2.1" layer="94">C23</text>
-<text x="208" y="330.82" size="2.1" layer="94">M117</text>
-<text x="230" y="330.82" size="2.1" layer="94">62 63 64 65 78</text>
-<text x="192" y="327.65" size="2.1" layer="94">C24</text>
-<text x="208" y="327.65" size="2.1" layer="94">M112</text>
-<text x="230" y="327.65" size="2.1" layer="94">58 62 65 74 75 76 77 118</text>
-<text x="192" y="324.48" size="2.1" layer="94">C25</text>
-<text x="208" y="324.48" size="2.1" layer="94">M115</text>
-<text x="230" y="324.48" size="2.1" layer="94">49 61 63</text>
-<text x="192" y="321.3" size="2.1" layer="94">C26</text>
-<text x="208" y="321.3" size="2.1" layer="94">M121</text>
-<text x="230" y="321.3" size="2.1" layer="94">64 73 75 77 78</text>
-<text x="192" y="318.12" size="2.1" layer="94">C27</text>
-<text x="208" y="318.12" size="2.1" layer="94">M115</text>
-<text x="230" y="318.12" size="2.1" layer="94">58 60 63 64 68 109 113</text>
-<text x="192" y="314.95" size="2.1" layer="94">C28</text>
-<text x="208" y="314.95" size="2.1" layer="94">M307</text>
-<text x="230" y="314.95" size="2.1" layer="94">68</text>
-<text x="192" y="311.77" size="2.1" layer="94">C29</text>
-<text x="208" y="311.77" size="2.1" layer="94">M115</text>
-<text x="230" y="311.77" size="2.1" layer="94">63 78 81 118</text>
-<text x="192" y="308.6" size="2.1" layer="94">C30</text>
-<text x="208" y="308.6" size="2.1" layer="94">M307</text>
-<text x="230" y="308.6" size="2.1" layer="94">68</text>
-<text x="192" y="305.43" size="2.1" layer="94">C31</text>
-<text x="208" y="305.43" size="2.1" layer="94">M216</text>
-<text x="230" y="305.43" size="2.1" layer="94">63 122</text>
-<text x="192" y="302.25" size="2.1" layer="94">C32</text>
-<text x="208" y="302.25" size="2.1" layer="94">M216</text>
-<text x="230" y="302.25" size="2.1" layer="94">118</text>
-<text x="192" y="299.07" size="2.1" layer="94">C33</text>
-<text x="208" y="299.07" size="2.1" layer="94">M216</text>
-<text x="230" y="299.07" size="2.1" layer="94">118</text>
-<text x="192" y="295.9" size="2.1" layer="94">C34</text>
-<text x="208" y="295.9" size="2.1" layer="94">M111</text>
-<text x="230" y="295.9" size="2.1" layer="94">122</text>
-<text x="192" y="292.73" size="2.1" layer="94">CD35</text>
-<text x="208" y="292.73" size="2.1" layer="94">A811</text>
-<text x="230" y="292.73" size="2.1" layer="94">119</text>
-<text x="192" y="289.55" size="2.1" layer="94">C36</text>
-<text x="208" y="289.55" size="2.1" layer="94">M7600</text>
-<text x="230" y="289.55" size="2.1" layer="94">122</text>
-<text x="192" y="286.38" size="2.1" layer="94">CD37</text>
-<text x="208" y="286.38" size="2.1" layer="94">M711</text>
-<text x="230" y="286.38" size="2.1" layer="94">81</text>
-<text x="192" y="283.2" size="2.1" layer="94">C38</text>
-<text x="208" y="283.2" size="2.1" layer="94">M101</text>
-<text x="230" y="283.2" size="2.1" layer="94">84</text>
-<text x="192" y="280.02" size="2.1" layer="94">C39</text>
-<text x="208" y="280.02" size="2.1" layer="94">M903</text>
-<text x="230" y="280.02" size="2.1" layer="94">47</text>
-<text x="192" y="276.85" size="2.1" layer="94">C40</text>
-<text x="208" y="276.85" size="2.1" layer="94">M903</text>
-<text x="230" y="276.85" size="2.1" layer="94">47</text>
-<text x="192" y="273.68" size="2.1" layer="94">D01</text>
-<text x="208" y="273.68" size="2.1" layer="94">G228</text>
-<text x="230" y="273.68" size="2.1" layer="94">49</text>
-<text x="192" y="270.5" size="2.1" layer="94">D02</text>
-<text x="208" y="270.5" size="2.1" layer="94">G221</text>
-<text x="230" y="270.5" size="2.1" layer="94">50</text>
-<text x="192" y="267.32" size="2.1" layer="94">D03</text>
-<text x="208" y="267.32" size="2.1" layer="94">G221</text>
-<text x="230" y="267.32" size="2.1" layer="94">50</text>
-<text x="192" y="264.15" size="2.1" layer="94">D07</text>
-<text x="208" y="264.15" size="2.1" layer="94">G221</text>
-<text x="230" y="264.15" size="2.1" layer="94">51</text>
-<text x="192" y="260.98" size="2.1" layer="94">D08</text>
-<text x="208" y="260.98" size="2.1" layer="94">G221</text>
-<text x="230" y="260.98" size="2.1" layer="94">51</text>
-<text x="192" y="257.8" size="2.1" layer="94">D09</text>
-<text x="208" y="257.8" size="2.1" layer="94">G221</text>
-<text x="230" y="257.8" size="2.1" layer="94">56</text>
-<text x="192" y="254.62" size="2.1" layer="94">D10</text>
-<text x="208" y="254.62" size="2.1" layer="94">G221</text>
-<text x="230" y="254.62" size="2.1" layer="94">56</text>
-<text x="192" y="251.45" size="2.1" layer="94">D14</text>
-<text x="208" y="251.45" size="2.1" layer="94">G221</text>
-<text x="230" y="251.45" size="2.1" layer="94">57</text>
-<text x="192" y="248.28" size="2.1" layer="94">D15</text>
-<text x="208" y="248.28" size="2.1" layer="94">G221</text>
-<text x="230" y="248.28" size="2.1" layer="94">57</text>
-<text x="192" y="245.1" size="2.1" layer="94">D16</text>
-<text x="208" y="245.1" size="2.1" layer="94">M112</text>
-<text x="230" y="245.1" size="2.1" layer="94">58 63 69 79</text>
-<text x="192" y="241.93" size="2.1" layer="94">D17</text>
-<text x="208" y="241.93" size="2.1" layer="94">M617</text>
-<text x="230" y="241.93" size="2.1" layer="94">109 116</text>
-<text x="192" y="238.75" size="2.1" layer="94">D18</text>
-<text x="208" y="238.75" size="2.1" layer="94">M304</text>
-<text x="230" y="238.75" size="2.1" layer="94">68</text>
-<text x="192" y="235.57" size="2.1" layer="94">D19</text>
-<text x="208" y="235.57" size="2.1" layer="94">M216</text>
-<text x="230" y="235.57" size="2.1" layer="94">63 64 78</text>
-<text x="192" y="232.4" size="2.1" layer="94">D20</text>
-<text x="208" y="232.4" size="2.1" layer="94">M216</text>
-<text x="230" y="232.4" size="2.1" layer="94">78</text>
-<text x="192" y="229.23" size="2.1" layer="94">D21</text>
-<text x="208" y="229.23" size="2.1" layer="94">M111</text>
-<text x="230" y="229.23" size="2.1" layer="94">49 63 65 67 68 79 110 116 118</text>
-<text x="192" y="226.05" size="2.1" layer="94">D22</text>
-<text x="208" y="226.05" size="2.1" layer="94">M117</text>
-<text x="230" y="226.05" size="2.1" layer="94">116</text>
-<text x="192" y="222.88" size="2.1" layer="94">D23</text>
-<text x="208" y="222.88" size="2.1" layer="94">M115</text>
-<text x="230" y="222.88" size="2.1" layer="94">109 113 116</text>
-<text x="192" y="219.7" size="2.1" layer="94">D24</text>
-<text x="208" y="219.7" size="2.1" layer="94">M113</text>
-<text x="230" y="219.7" size="2.1" layer="94">109 111 113 116</text>
-<text x="192" y="216.53" size="2.1" layer="94">D25</text>
-<text x="208" y="216.53" size="2.1" layer="94">M103</text>
-<text x="230" y="216.53" size="2.1" layer="94">109 110</text>
-<text x="192" y="213.35" size="2.1" layer="94">D26</text>
-<text x="208" y="213.35" size="2.1" layer="94">M623</text>
-<text x="230" y="213.35" size="2.1" layer="94">113</text>
-<text x="192" y="210.18" size="2.1" layer="94">D27</text>
-<text x="208" y="210.18" size="2.1" layer="94">M304</text>
-<text x="230" y="210.18" size="2.1" layer="94">109 116</text>
-<text x="192" y="207" size="2.1" layer="94">D28</text>
-<text x="208" y="207" size="2.1" layer="94">M304</text>
-<text x="230" y="207" size="2.1" layer="94">109 117</text>
-<text x="192" y="203.83" size="2.1" layer="94">D29</text>
-<text x="208" y="203.83" size="2.1" layer="94">M113</text>
-<text x="230" y="203.83" size="2.1" layer="94">109 118 122</text>
-<text x="192" y="200.65" size="2.1" layer="94">D30</text>
-<text x="208" y="200.65" size="2.1" layer="94">A131</text>
-<text x="230" y="200.65" size="2.1" layer="94">121</text>
-<text x="192" y="197.47" size="2.1" layer="94">D31</text>
-<text x="208" y="197.47" size="2.1" layer="94">A131</text>
-<text x="230" y="197.47" size="2.1" layer="94">121</text>
-<text x="192" y="194.3" size="2.1" layer="94">D32</text>
-<text x="208" y="194.3" size="2.1" layer="94">A131</text>
-<text x="230" y="194.3" size="2.1" layer="94">120</text>
-<text x="192" y="191.12" size="2.1" layer="94">D33</text>
-<text x="208" y="191.12" size="2.1" layer="94">A131</text>
-<text x="230" y="191.12" size="2.1" layer="94">119</text>
-<text x="192" y="187.95" size="2.1" layer="94">D34</text>
-<text x="208" y="187.95" size="2.1" layer="94">A215</text>
-<text x="230" y="187.95" size="2.1" layer="94">119</text>
-<text x="192" y="184.78" size="2.1" layer="94">D36</text>
-<text x="208" y="184.78" size="2.1" layer="94">M7601</text>
-<text x="230" y="184.78" size="2.1" layer="94">85</text>
-<text x="192" y="181.6" size="2.1" layer="94">D38</text>
-<text x="208" y="181.6" size="2.1" layer="94">M216</text>
-<text x="230" y="181.6" size="2.1" layer="94">84</text>
-<text x="192" y="178.43" size="2.1" layer="94">D39</text>
-<text x="208" y="178.43" size="2.1" layer="94">M901</text>
-<text x="230" y="178.43" size="2.1" layer="94">47</text>
-<text x="192" y="175.25" size="2.1" layer="94">D40</text>
-<text x="208" y="175.25" size="2.1" layer="94">M903</text>
-<text x="230" y="175.25" size="2.1" layer="94">47</text>
-<text x="192" y="172.08" size="2.1" layer="94">EF01</text>
-<text x="208" y="172.08" size="2.1" layer="94">G805</text>
-<text x="230" y="172.08" size="2.1" layer="94">49</text>
-<text x="192" y="168.9" size="2.1" layer="94">EF02</text>
-<text x="208" y="168.9" size="2.1" layer="94">G826</text>
-<text x="230" y="168.9" size="2.1" layer="94">49</text>
-<text x="192" y="165.73" size="2.1" layer="94">E03</text>
-<text x="208" y="165.73" size="2.1" layer="94">M217</text>
-<text x="230" y="165.73" size="2.1" layer="94">114</text>
-<text x="192" y="162.55" size="2.1" layer="94">E04</text>
-<text x="208" y="162.55" size="2.1" layer="94">M217</text>
-<text x="230" y="162.55" size="2.1" layer="94">114 115</text>
-<text x="192" y="159.38" size="2.1" layer="94">E05</text>
-<text x="208" y="159.38" size="2.1" layer="94">W023</text>
-<text x="230" y="159.38" size="2.1" layer="94">67</text>
-<text x="192" y="156.2" size="2.1" layer="94">EF06</text>
-<text x="208" y="156.2" size="2.1" layer="94">W032</text>
-<text x="230" y="156.2" size="2.1" layer="94">71</text>
-<text x="192" y="153.03" size="2.1" layer="94">E07</text>
-<text x="208" y="153.03" size="2.1" layer="94">M217</text>
-<text x="230" y="153.03" size="2.1" layer="94">115</text>
-<text x="192" y="149.85" size="2.1" layer="94">E08</text>
-<text x="208" y="149.85" size="2.1" layer="94">M216</text>
-<text x="230" y="149.85" size="2.1" layer="94">49 59</text>
-<text x="192" y="146.68" size="2.1" layer="94">E09</text>
-<text x="208" y="146.68" size="2.1" layer="94">M216</text>
-<text x="230" y="146.68" size="2.1" layer="94">116</text>
-<text x="192" y="143.5" size="2.1" layer="94">E10</text>
-<text x="208" y="143.5" size="2.1" layer="94">M310</text>
-<text x="230" y="143.5" size="2.1" layer="94">49</text>
-<text x="192" y="140.33" size="2.1" layer="94">E11</text>
-<text x="208" y="140.33" size="2.1" layer="94">M310</text>
-<text x="230" y="140.33" size="2.1" layer="94">49</text>
-<text x="192" y="137.15" size="2.1" layer="94">E12</text>
-<text x="208" y="137.15" size="2.1" layer="94">M310</text>
-<text x="230" y="137.15" size="2.1" layer="94">49</text>
-<text x="192" y="133.98" size="2.1" layer="94">E13</text>
-<text x="208" y="133.98" size="2.1" layer="94">M310</text>
-<text x="230" y="133.98" size="2.1" layer="94">49</text>
-<text x="192" y="130.8" size="2.1" layer="94">E14</text>
-<text x="208" y="130.8" size="2.1" layer="94">M360</text>
-<text x="230" y="130.8" size="2.1" layer="94">49</text>
-<text x="192" y="127.62" size="2.1" layer="94">E15</text>
-<text x="208" y="127.62" size="2.1" layer="94">M360</text>
-<text x="230" y="127.62" size="2.1" layer="94">49</text>
-<text x="192" y="124.45" size="2.1" layer="94">E16</text>
-<text x="208" y="124.45" size="2.1" layer="94">M117</text>
-<text x="230" y="124.45" size="2.1" layer="94">67</text>
-<text x="192" y="121.28" size="2.1" layer="94">E17</text>
-<text x="208" y="121.28" size="2.1" layer="94">M117</text>
-<text x="230" y="121.28" size="2.1" layer="94">64 65 67</text>
-<text x="192" y="118.1" size="2.1" layer="94">E18</text>
-<text x="208" y="118.1" size="2.1" layer="94">M216</text>
-<text x="230" y="118.1" size="2.1" layer="94">64</text>
-<text x="192" y="114.93" size="2.1" layer="94">E19</text>
-<text x="208" y="114.93" size="2.1" layer="94">M121</text>
-<text x="230" y="114.93" size="2.1" layer="94">59 64 78 79</text>
-<text x="192" y="111.75" size="2.1" layer="94">E20</text>
-<text x="208" y="111.75" size="2.1" layer="94">M216</text>
-<text x="230" y="111.75" size="2.1" layer="94">59 78</text>
-<text x="192" y="108.58" size="2.1" layer="94">E21</text>
-<text x="208" y="108.58" size="2.1" layer="94">M401</text>
-<text x="230" y="108.58" size="2.1" layer="94">78</text>
-<text x="192" y="105.4" size="2.1" layer="94">E22</text>
-<text x="208" y="105.4" size="2.1" layer="94">M121</text>
-<text x="230" y="105.4" size="2.1" layer="94">60 63 81</text>
-<text x="192" y="102.23" size="2.1" layer="94">E23</text>
-<text x="208" y="102.23" size="2.1" layer="94">M113</text>
-<text x="230" y="102.23" size="2.1" layer="94">60 77</text>
-<text x="192" y="99.05" size="2.1" layer="94">E24</text>
-<text x="208" y="99.05" size="2.1" layer="94">M216</text>
-<text x="230" y="99.05" size="2.1" layer="94">60</text>
-<text x="192" y="95.88" size="2.1" layer="94">E25</text>
-<text x="208" y="95.88" size="2.1" layer="94">M216</text>
-<text x="230" y="95.88" size="2.1" layer="94">59 60</text>
-<text x="192" y="92.7" size="2.1" layer="94">E26</text>
-<text x="208" y="92.7" size="2.1" layer="94">A214</text>
-<text x="230" y="92.7" size="2.1" layer="94">121</text>
-<text x="192" y="89.53" size="2.1" layer="94">E27</text>
-<text x="208" y="89.53" size="2.1" layer="94">A214</text>
-<text x="230" y="89.53" size="2.1" layer="94">121</text>
-<text x="192" y="86.35" size="2.1" layer="94">E28</text>
-<text x="208" y="86.35" size="2.1" layer="94">A214</text>
-<text x="230" y="86.35" size="2.1" layer="94">121</text>
-<text x="192" y="83.18" size="2.1" layer="94">E29</text>
-<text x="208" y="83.18" size="2.1" layer="94">A214</text>
-<text x="230" y="83.18" size="2.1" layer="94">121</text>
-<text x="192" y="80" size="2.1" layer="94">E30</text>
-<text x="208" y="80" size="2.1" layer="94">A214</text>
-<text x="230" y="80" size="2.1" layer="94">120</text>
-<text x="192" y="76.82" size="2.1" layer="94">E31</text>
-<text x="208" y="76.82" size="2.1" layer="94">A214</text>
-<text x="230" y="76.82" size="2.1" layer="94">120</text>
-<text x="192" y="73.65" size="2.1" layer="94">E32</text>
-<text x="208" y="73.65" size="2.1" layer="94">A214</text>
-<text x="230" y="73.65" size="2.1" layer="94">120</text>
-<text x="192" y="70.48" size="2.1" layer="94">E33</text>
-<text x="208" y="70.48" size="2.1" layer="94">A214</text>
-<text x="230" y="70.48" size="2.1" layer="94">120</text>
-<text x="192" y="67.3" size="2.1" layer="94">EF34</text>
-<text x="208" y="67.3" size="2.1" layer="94">A404</text>
-<text x="230" y="67.3" size="2.1" layer="94">119</text>
-<text x="192" y="64.12" size="2.1" layer="94">E35</text>
-<text x="208" y="64.12" size="2.1" layer="94">W023</text>
-<text x="230" y="64.12" size="2.1" layer="94">119</text>
-<text x="192" y="60.95" size="2.1" layer="94">EF36</text>
-<text x="208" y="60.95" size="2.1" layer="94">A615</text>
-<text x="230" y="60.95" size="2.1" layer="94">83</text>
-<text x="192" y="57.78" size="2.1" layer="94">EF37</text>
-<text x="208" y="57.78" size="2.1" layer="94">A615</text>
-<text x="230" y="57.78" size="2.1" layer="94">82</text>
-<text x="372" y="337.18" size="2.1" layer="94" ratio="12">SLOT</text>
-<text x="388" y="337.18" size="2.1" layer="94" ratio="12">MODULE</text>
-<text x="410" y="337.18" size="2.1" layer="94" ratio="12">SHEETS</text>
-<text x="372" y="334" size="2.1" layer="94">E38</text>
-<text x="388" y="334" size="2.1" layer="94">M216</text>
-<text x="410" y="334" size="2.1" layer="94">84</text>
-<text x="372" y="330.82" size="2.1" layer="94">E39</text>
-<text x="388" y="330.82" size="2.1" layer="94">M901</text>
-<text x="410" y="330.82" size="2.1" layer="94">47</text>
-<text x="372" y="327.65" size="2.1" layer="94">F03</text>
-<text x="388" y="327.65" size="2.1" layer="94">M703</text>
-<text x="410" y="327.65" size="2.1" layer="94">108</text>
-<text x="372" y="324.48" size="2.1" layer="94">F04</text>
-<text x="388" y="324.48" size="2.1" layer="94">G882</text>
-<text x="410" y="324.48" size="2.1" layer="94">71</text>
-<text x="372" y="321.3" size="2.1" layer="94">F05</text>
-<text x="388" y="321.3" size="2.1" layer="94">G882</text>
-<text x="410" y="321.3" size="2.1" layer="94">71</text>
-<text x="372" y="318.12" size="2.1" layer="94">F07</text>
-<text x="388" y="318.12" size="2.1" layer="94">G882</text>
-<text x="410" y="318.12" size="2.1" layer="94">71</text>
-<text x="372" y="314.95" size="2.1" layer="94">F08</text>
-<text x="388" y="314.95" size="2.1" layer="94">G882</text>
-<text x="410" y="314.95" size="2.1" layer="94">71</text>
-<text x="372" y="311.77" size="2.1" layer="94">F09</text>
-<text x="388" y="311.77" size="2.1" layer="94">G882</text>
-<text x="410" y="311.77" size="2.1" layer="94">71</text>
-<text x="372" y="308.6" size="2.1" layer="94">F10</text>
-<text x="388" y="308.6" size="2.1" layer="94">G853</text>
-<text x="410" y="308.6" size="2.1" layer="94">67</text>
-<text x="372" y="305.43" size="2.1" layer="94">F11</text>
-<text x="388" y="305.43" size="2.1" layer="94">W520</text>
-<text x="410" y="305.43" size="2.1" layer="94">67</text>
-<text x="372" y="302.25" size="2.1" layer="94">F12</text>
-<text x="388" y="302.25" size="2.1" layer="94">R107</text>
-<text x="410" y="302.25" size="2.1" layer="94">71</text>
-<text x="372" y="299.07" size="2.1" layer="94">F13</text>
-<text x="388" y="299.07" size="2.1" layer="94">W512</text>
-<text x="410" y="299.07" size="2.1" layer="94">71</text>
-<text x="372" y="295.9" size="2.1" layer="94">F14</text>
-<text x="388" y="295.9" size="2.1" layer="94">W512</text>
-<text x="410" y="295.9" size="2.1" layer="94">67</text>
-<text x="372" y="292.73" size="2.1" layer="94">F15</text>
-<text x="388" y="292.73" size="2.1" layer="94">W512</text>
-<text x="410" y="292.73" size="2.1" layer="94">67</text>
-<text x="372" y="289.55" size="2.1" layer="94">F16</text>
-<text x="388" y="289.55" size="2.1" layer="94">W603</text>
-<text x="410" y="289.55" size="2.1" layer="94">67 71</text>
-<text x="372" y="286.38" size="2.1" layer="94">F17</text>
-<text x="388" y="286.38" size="2.1" layer="94">R303</text>
-<text x="410" y="286.38" size="2.1" layer="94">10</text>
-<text x="372" y="283.2" size="2.1" layer="94">F18</text>
-<text x="388" y="283.2" size="2.1" layer="94">M405</text>
-<text x="410" y="283.2" size="2.1" layer="94">117</text>
-<text x="372" y="280.02" size="2.1" layer="94">F19</text>
-<text x="388" y="280.02" size="2.1" layer="94">M216</text>
-<text x="410" y="280.02" size="2.1" layer="94">109 113 116 117</text>
-<text x="372" y="276.85" size="2.1" layer="94">F20</text>
-<text x="388" y="276.85" size="2.1" layer="94">M719</text>
-<text x="410" y="276.85" size="2.1" layer="94">109 110 113 117</text>
-<text x="372" y="273.68" size="2.1" layer="94">F21</text>
-<text x="388" y="273.68" size="2.1" layer="94">M719</text>
-<text x="410" y="273.68" size="2.1" layer="94">109 111 116 117</text>
-<text x="372" y="270.5" size="2.1" layer="94">F22</text>
-<text x="388" y="270.5" size="2.1" layer="94">M719</text>
-<text x="410" y="270.5" size="2.1" layer="94">112 113 116 117</text>
-<text x="372" y="267.32" size="2.1" layer="94">F23</text>
-<text x="388" y="267.32" size="2.1" layer="94">M503</text>
-<text x="410" y="267.32" size="2.1" layer="94">110 111</text>
-<text x="372" y="264.15" size="2.1" layer="94">F24</text>
-<text x="388" y="264.15" size="2.1" layer="94">M503</text>
-<text x="410" y="264.15" size="2.1" layer="94">112 116</text>
-<text x="372" y="260.98" size="2.1" layer="94">F25</text>
-<text x="388" y="260.98" size="2.1" layer="94">G783</text>
-<text x="410" y="260.98" size="2.1" layer="94">110 111 112</text>
-<text x="372" y="257.8" size="2.1" layer="94">F26</text>
-<text x="388" y="257.8" size="2.1" layer="94">A214</text>
-<text x="410" y="257.8" size="2.1" layer="94">121</text>
-<text x="372" y="254.62" size="2.1" layer="94">F27</text>
-<text x="388" y="254.62" size="2.1" layer="94">A214</text>
-<text x="410" y="254.62" size="2.1" layer="94">121</text>
-<text x="372" y="251.45" size="2.1" layer="94">F28</text>
-<text x="388" y="251.45" size="2.1" layer="94">A214</text>
-<text x="410" y="251.45" size="2.1" layer="94">121</text>
-<text x="372" y="248.28" size="2.1" layer="94">F29</text>
-<text x="388" y="248.28" size="2.1" layer="94">A214</text>
-<text x="410" y="248.28" size="2.1" layer="94">121</text>
-<text x="372" y="245.1" size="2.1" layer="94">F30</text>
-<text x="388" y="245.1" size="2.1" layer="94">G783</text>
-<text x="410" y="245.1" size="2.1" layer="94">121</text>
-<text x="372" y="241.93" size="2.1" layer="94">F31</text>
-<text x="388" y="241.93" size="2.1" layer="94">G783</text>
-<text x="410" y="241.93" size="2.1" layer="94">121</text>
-<text x="372" y="238.75" size="2.1" layer="94">F32</text>
-<text x="388" y="238.75" size="2.1" layer="94">G783</text>
-<text x="410" y="238.75" size="2.1" layer="94">120</text>
-<text x="372" y="235.57" size="2.1" layer="94">F33</text>
-<text x="388" y="235.57" size="2.1" layer="94">G783</text>
-<text x="410" y="235.57" size="2.1" layer="94">119</text>
-<text x="372" y="232.4" size="2.1" layer="94">F38</text>
-<text x="388" y="232.4" size="2.1" layer="94">W028</text>
-<text x="410" y="232.4" size="2.1" layer="94">82</text>
-<text x="372" y="229.23" size="2.1" layer="94">F39</text>
-<text x="388" y="229.23" size="2.1" layer="94">W028</text>
-<text x="410" y="229.23" size="2.1" layer="94">82</text>
-<text x="372" y="226.05" size="2.1" layer="94">H01</text>
-<text x="388" y="226.05" size="2.1" layer="94">M901</text>
-<text x="410" y="226.05" size="2.1" layer="94">22</text>
-<text x="372" y="222.88" size="2.1" layer="94">H02</text>
-<text x="388" y="222.88" size="2.1" layer="94">M903</text>
-<text x="410" y="222.88" size="2.1" layer="94">22</text>
-<text x="372" y="219.7" size="2.1" layer="94">H03</text>
-<text x="388" y="219.7" size="2.1" layer="94">M310</text>
-<text x="410" y="219.7" size="2.1" layer="94">8 19</text>
-<text x="372" y="216.53" size="2.1" layer="94">H04</text>
-<text x="388" y="216.53" size="2.1" layer="94">M310</text>
-<text x="410" y="216.53" size="2.1" layer="94">19</text>
-<text x="372" y="213.35" size="2.1" layer="94">H05</text>
-<text x="388" y="213.35" size="2.1" layer="94">M310</text>
-<text x="410" y="213.35" size="2.1" layer="94">8</text>
-<text x="372" y="210.18" size="2.1" layer="94">H06</text>
-<text x="388" y="210.18" size="2.1" layer="94">M310</text>
-<text x="410" y="210.18" size="2.1" layer="94">8</text>
-<text x="372" y="207" size="2.1" layer="94">H07</text>
-<text x="388" y="207" size="2.1" layer="94">M310</text>
-<text x="410" y="207" size="2.1" layer="94">8</text>
-<text x="372" y="203.83" size="2.1" layer="94">H08</text>
-<text x="388" y="203.83" size="2.1" layer="94">G718</text>
-<text x="410" y="203.83" size="2.1" layer="94">8</text>
-<text x="372" y="200.65" size="2.1" layer="94">H09</text>
-<text x="388" y="200.65" size="2.1" layer="94">M310</text>
-<text x="410" y="200.65" size="2.1" layer="94">8</text>
-<text x="372" y="197.47" size="2.1" layer="94">H10</text>
-<text x="388" y="197.47" size="2.1" layer="94">M113</text>
-<text x="410" y="197.47" size="2.1" layer="94">7 11 13 19 37 43</text>
-<text x="372" y="194.3" size="2.1" layer="94">H11</text>
-<text x="388" y="194.3" size="2.1" layer="94">M720</text>
-<text x="410" y="194.3" size="2.1" layer="94">52</text>
-<text x="372" y="191.12" size="2.1" layer="94">H12</text>
-<text x="388" y="191.12" size="2.1" layer="94">M160</text>
-<text x="410" y="191.12" size="2.1" layer="94">13</text>
-<text x="372" y="187.95" size="2.1" layer="94">H13</text>
-<text x="388" y="187.95" size="2.1" layer="94">M160</text>
-<text x="410" y="187.95" size="2.1" layer="94">12 28</text>
-<text x="372" y="184.78" size="2.1" layer="94">H14</text>
-<text x="388" y="184.78" size="2.1" layer="94">M113</text>
-<text x="410" y="184.78" size="2.1" layer="94">12 13 16 35 39</text>
-<text x="372" y="181.6" size="2.1" layer="94">H15</text>
-<text x="388" y="181.6" size="2.1" layer="94">M221</text>
-<text x="410" y="181.6" size="2.1" layer="94">28</text>
-<text x="372" y="178.43" size="2.1" layer="94">H16</text>
-<text x="388" y="178.43" size="2.1" layer="94">M221</text>
-<text x="410" y="178.43" size="2.1" layer="94">29</text>
-<text x="372" y="175.25" size="2.1" layer="94">H17</text>
-<text x="388" y="175.25" size="2.1" layer="94">M221</text>
-<text x="410" y="175.25" size="2.1" layer="94">30</text>
-<text x="372" y="172.08" size="2.1" layer="94">H18</text>
-<text x="388" y="172.08" size="2.1" layer="94">M221</text>
-<text x="410" y="172.08" size="2.1" layer="94">31</text>
-<text x="372" y="168.9" size="2.1" layer="94">H19</text>
-<text x="388" y="168.9" size="2.1" layer="94">M221</text>
-<text x="410" y="168.9" size="2.1" layer="94">32</text>
-<text x="372" y="165.73" size="2.1" layer="94">H20</text>
-<text x="388" y="165.73" size="2.1" layer="94">M221</text>
-<text x="410" y="165.73" size="2.1" layer="94">33</text>
-<text x="372" y="162.55" size="2.1" layer="94">H21</text>
-<text x="388" y="162.55" size="2.1" layer="94">M113</text>
-<text x="410" y="162.55" size="2.1" layer="94">36 39</text>
-<text x="372" y="159.38" size="2.1" layer="94">H22</text>
-<text x="388" y="159.38" size="2.1" layer="94">M115</text>
-<text x="410" y="159.38" size="2.1" layer="94">36 39 41</text>
-<text x="372" y="156.2" size="2.1" layer="94">H23</text>
-<text x="388" y="156.2" size="2.1" layer="94">M617</text>
-<text x="410" y="156.2" size="2.1" layer="94">37 38</text>
-<text x="372" y="153.03" size="2.1" layer="94">H24</text>
-<text x="388" y="153.03" size="2.1" layer="94">M113</text>
-<text x="410" y="153.03" size="2.1" layer="94">36 37</text>
-<text x="372" y="149.85" size="2.1" layer="94">H25</text>
-<text x="388" y="149.85" size="2.1" layer="94">M115</text>
-<text x="410" y="149.85" size="2.1" layer="94">12 37 40</text>
-<text x="372" y="146.68" size="2.1" layer="94">H26</text>
-<text x="388" y="146.68" size="2.1" layer="94">M119</text>
-<text x="410" y="146.68" size="2.1" layer="94">6 36</text>
-<text x="372" y="143.5" size="2.1" layer="94">H27</text>
-<text x="388" y="143.5" size="2.1" layer="94">M117</text>
-<text x="410" y="143.5" size="2.1" layer="94">104</text>
-<text x="372" y="140.33" size="2.1" layer="94">H28</text>
-<text x="388" y="140.33" size="2.1" layer="94">M119</text>
-<text x="410" y="140.33" size="2.1" layer="94">39 40</text>
-<text x="372" y="137.15" size="2.1" layer="94">H29</text>
-<text x="388" y="137.15" size="2.1" layer="94">M216</text>
-<text x="410" y="137.15" size="2.1" layer="94">104</text>
-<text x="372" y="133.98" size="2.1" layer="94">H30</text>
-<text x="388" y="133.98" size="2.1" layer="94">M117</text>
-<text x="410" y="133.98" size="2.1" layer="94">35 36 39 41</text>
-<text x="372" y="130.8" size="2.1" layer="94">H31</text>
-<text x="388" y="130.8" size="2.1" layer="94">M115</text>
-<text x="410" y="130.8" size="2.1" layer="94">15 16 41</text>
-<text x="372" y="127.62" size="2.1" layer="94">H32</text>
-<text x="388" y="127.62" size="2.1" layer="94">M112</text>
-<text x="410" y="127.62" size="2.1" layer="94">15 19 26 39 41 42 43</text>
-<text x="372" y="124.45" size="2.1" layer="94">H33</text>
-<text x="388" y="124.45" size="2.1" layer="94">M121</text>
-<text x="410" y="124.45" size="2.1" layer="94">15 39 41</text>
-<text x="372" y="121.28" size="2.1" layer="94">H34</text>
-<text x="388" y="121.28" size="2.1" layer="94">M111</text>
-<text x="410" y="121.28" size="2.1" layer="94">8 15 16 19 24 37 38 43</text>
-<text x="372" y="118.1" size="2.1" layer="94">H35</text>
-<text x="388" y="118.1" size="2.1" layer="94">M117</text>
-<text x="410" y="118.1" size="2.1" layer="94">6 15 39 43 104</text>
-<text x="372" y="114.93" size="2.1" layer="94">H36</text>
-<text x="388" y="114.93" size="2.1" layer="94">M113</text>
-<text x="410" y="114.93" size="2.1" layer="94">15 36</text>
-<text x="372" y="111.75" size="2.1" layer="94">H37</text>
-<text x="388" y="111.75" size="2.1" layer="94">M115</text>
-<text x="410" y="111.75" size="2.1" layer="94">15</text>
-<text x="372" y="108.58" size="2.1" layer="94">H38</text>
-<text x="388" y="108.58" size="2.1" layer="94">M617</text>
-<text x="410" y="108.58" size="2.1" layer="94">10 15</text>
-<text x="372" y="105.4" size="2.1" layer="94">H39</text>
-<text x="388" y="105.4" size="2.1" layer="94">M216</text>
-<text x="410" y="105.4" size="2.1" layer="94">15</text>
-<text x="372" y="102.23" size="2.1" layer="94">H40</text>
-<text x="388" y="102.23" size="2.1" layer="94">M216</text>
-<text x="410" y="102.23" size="2.1" layer="94">15</text>
-<text x="372" y="99.05" size="2.1" layer="94">J01</text>
-<text x="388" y="99.05" size="2.1" layer="94">M903</text>
-<text x="410" y="99.05" size="2.1" layer="94">22</text>
-<text x="372" y="95.88" size="2.1" layer="94">J02</text>
-<text x="388" y="95.88" size="2.1" layer="94">M903</text>
-<text x="410" y="95.88" size="2.1" layer="94">22</text>
-<text x="372" y="92.7" size="2.1" layer="94">J03</text>
-<text x="388" y="92.7" size="2.1" layer="94">M216</text>
-<text x="410" y="92.7" size="2.1" layer="94">7 19</text>
-<text x="372" y="89.53" size="2.1" layer="94">J04</text>
-<text x="388" y="89.53" size="2.1" layer="94">M113</text>
-<text x="410" y="89.53" size="2.1" layer="94">7 8 43</text>
-<text x="372" y="86.35" size="2.1" layer="94">J05</text>
-<text x="388" y="86.35" size="2.1" layer="94">M115</text>
-<text x="410" y="86.35" size="2.1" layer="94">6 7 8 19 43</text>
-<text x="372" y="83.18" size="2.1" layer="94">J06</text>
-<text x="388" y="83.18" size="2.1" layer="94">M617</text>
-<text x="410" y="83.18" size="2.1" layer="94">7 24</text>
-<text x="372" y="80" size="2.1" layer="94">J07</text>
-<text x="388" y="80" size="2.1" layer="94">M617</text>
-<text x="410" y="80" size="2.1" layer="94">6 8 39</text>
-<text x="372" y="76.82" size="2.1" layer="94">J08</text>
-<text x="388" y="76.82" size="2.1" layer="94">M627</text>
-<text x="410" y="76.82" size="2.1" layer="94">7 43</text>
-<text x="372" y="73.65" size="2.1" layer="94">J09</text>
-<text x="388" y="73.65" size="2.1" layer="94">M111</text>
-<text x="410" y="73.65" size="2.1" layer="94">5 8 12 16 18 19 23 43</text>
-<text x="372" y="70.48" size="2.1" layer="94">J10</text>
-<text x="388" y="70.48" size="2.1" layer="94">M112</text>
-<text x="410" y="70.48" size="2.1" layer="94">6 7 8 19 37</text>
-<text x="372" y="67.3" size="2.1" layer="94">J11</text>
-<text x="388" y="67.3" size="2.1" layer="94">M160</text>
-<text x="410" y="67.3" size="2.1" layer="94">6 7 8</text>
-<text x="372" y="64.12" size="2.1" layer="94">J12</text>
-<text x="388" y="64.12" size="2.1" layer="94">M216</text>
-<text x="410" y="64.12" size="2.1" layer="94">6 7 12 13 19 38</text>
-<text x="372" y="60.95" size="2.1" layer="94">J13</text>
-<text x="388" y="60.95" size="2.1" layer="94">M160</text>
-<text x="410" y="60.95" size="2.1" layer="94">12 13</text>
-<text x="372" y="57.78" size="2.1" layer="94">J14</text>
-<text x="388" y="57.78" size="2.1" layer="94">M627</text>
-<text x="410" y="57.78" size="2.1" layer="94">16 28</text>
-<text x="438.15" y="35.56" size="2.54" layer="94">MODULE LOCATOR</text>
-<text x="438.15" y="26.67" size="2.54" layer="94">PDP-12 MASTER  SHEET 2</text>
+<text x="12" y="351.62" size="4" layer="94" ratio="12">PDP-12 LOGIC  —  MODULE LOCATOR  (1 of 2)</text>
+<text x="12" y="347.12" size="2.2" layer="94">Slot, module and the master sheet numbers that place it (see the index on sheet 1). Quad modules are listed by their two-row slot name (e.g. CD37 = C37 + D37).</text>
+<text x="12" y="342.8" size="2.1" layer="94" ratio="12">SLOT</text>
+<text x="28" y="342.8" size="2.1" layer="94" ratio="12">MODULE</text>
+<text x="50" y="342.8" size="2.1" layer="94" ratio="12">SHEETS</text>
+<text x="12" y="339.62" size="2.1" layer="94">A01</text>
+<text x="28" y="339.62" size="2.1" layer="94">G624</text>
+<text x="50" y="339.62" size="2.1" layer="94">49</text>
+<text x="12" y="336.44" size="2.1" layer="94">A03</text>
+<text x="28" y="336.44" size="2.1" layer="94">G624</text>
+<text x="50" y="336.44" size="2.1" layer="94">48 49</text>
+<text x="12" y="333.27" size="2.1" layer="94">A04</text>
+<text x="28" y="333.27" size="2.1" layer="94">G228</text>
+<text x="50" y="333.27" size="2.1" layer="94">48</text>
+<text x="12" y="330.1" size="2.1" layer="94">AB05</text>
+<text x="28" y="330.1" size="2.1" layer="94">W025</text>
+<text x="50" y="330.1" size="2.1" layer="94">48 49</text>
+<text x="12" y="326.92" size="2.1" layer="94">AB06</text>
+<text x="28" y="326.92" size="2.1" layer="94">W025</text>
+<text x="50" y="326.92" size="2.1" layer="94">48</text>
+<text x="12" y="323.75" size="2.1" layer="94">A07</text>
+<text x="28" y="323.75" size="2.1" layer="94">G021</text>
+<text x="50" y="323.75" size="2.1" layer="94">48</text>
+<text x="12" y="320.57" size="2.1" layer="94">A08</text>
+<text x="28" y="320.57" size="2.1" layer="94">G021</text>
+<text x="50" y="320.57" size="2.1" layer="94">48</text>
+<text x="12" y="317.39" size="2.1" layer="94">A09</text>
+<text x="28" y="317.39" size="2.1" layer="94">G021</text>
+<text x="50" y="317.39" size="2.1" layer="94">48</text>
+<text x="12" y="314.22" size="2.1" layer="94">A10</text>
+<text x="28" y="314.22" size="2.1" layer="94">M216</text>
+<text x="50" y="314.22" size="2.1" layer="94">116</text>
+<text x="12" y="311.05" size="2.1" layer="94">AB11</text>
+<text x="28" y="311.05" size="2.1" layer="94">W025</text>
+<text x="50" y="311.05" size="2.1" layer="94">48</text>
+<text x="12" y="307.87" size="2.1" layer="94">AB12</text>
+<text x="28" y="307.87" size="2.1" layer="94">W025</text>
+<text x="50" y="307.87" size="2.1" layer="94">54</text>
+<text x="12" y="304.69" size="2.1" layer="94">A13</text>
+<text x="28" y="304.69" size="2.1" layer="94">G228</text>
+<text x="50" y="304.69" size="2.1" layer="94">54</text>
+<text x="12" y="301.52" size="2.1" layer="94">A14</text>
+<text x="28" y="301.52" size="2.1" layer="94">G624</text>
+<text x="50" y="301.52" size="2.1" layer="94">54</text>
+<text x="12" y="298.35" size="2.1" layer="94">A15</text>
+<text x="28" y="298.35" size="2.1" layer="94">G624</text>
+<text x="50" y="298.35" size="2.1" layer="94">54</text>
+<text x="12" y="295.17" size="2.1" layer="94">A16</text>
+<text x="28" y="295.17" size="2.1" layer="94">M169</text>
+<text x="50" y="295.17" size="2.1" layer="94">72 73</text>
+<text x="12" y="292" size="2.1" layer="94">AB17</text>
+<text x="28" y="292" size="2.1" layer="94">M222</text>
+<text x="50" y="292" size="2.1" layer="94">72</text>
+<text x="12" y="288.82" size="2.1" layer="94">AB18</text>
+<text x="28" y="288.82" size="2.1" layer="94">M222</text>
+<text x="50" y="288.82" size="2.1" layer="94">73</text>
+<text x="12" y="285.64" size="2.1" layer="94">AB19</text>
+<text x="28" y="285.64" size="2.1" layer="94">M222</text>
+<text x="50" y="285.64" size="2.1" layer="94">74</text>
+<text x="12" y="282.47" size="2.1" layer="94">AB20</text>
+<text x="28" y="282.47" size="2.1" layer="94">M222</text>
+<text x="50" y="282.47" size="2.1" layer="94">75</text>
+<text x="12" y="279.3" size="2.1" layer="94">AB21</text>
+<text x="28" y="279.3" size="2.1" layer="94">M222</text>
+<text x="50" y="279.3" size="2.1" layer="94">76</text>
+<text x="12" y="276.12" size="2.1" layer="94">AB22</text>
+<text x="28" y="276.12" size="2.1" layer="94">M222</text>
+<text x="50" y="276.12" size="2.1" layer="94">71 77</text>
+<text x="12" y="272.94" size="2.1" layer="94">A23</text>
+<text x="28" y="272.94" size="2.1" layer="94">M617</text>
+<text x="50" y="272.94" size="2.1" layer="94">65 66</text>
+<text x="12" y="269.77" size="2.1" layer="94">A24</text>
+<text x="28" y="269.77" size="2.1" layer="94">M617</text>
+<text x="50" y="269.77" size="2.1" layer="94">65 66</text>
+<text x="12" y="266.6" size="2.1" layer="94">A25</text>
+<text x="28" y="266.6" size="2.1" layer="94">M117</text>
+<text x="50" y="266.6" size="2.1" layer="94">65 66</text>
+<text x="12" y="263.42" size="2.1" layer="94">A26</text>
+<text x="28" y="263.42" size="2.1" layer="94">M113</text>
+<text x="50" y="263.42" size="2.1" layer="94">65</text>
+<text x="12" y="260.25" size="2.1" layer="94">A27</text>
+<text x="28" y="260.25" size="2.1" layer="94">M115</text>
+<text x="50" y="260.25" size="2.1" layer="94">65</text>
+<text x="12" y="257.07" size="2.1" layer="94">A28</text>
+<text x="28" y="257.07" size="2.1" layer="94">M216</text>
+<text x="50" y="257.07" size="2.1" layer="94">58 62</text>
+<text x="12" y="253.9" size="2.1" layer="94">A29</text>
+<text x="28" y="253.9" size="2.1" layer="94">M161</text>
+<text x="50" y="253.9" size="2.1" layer="94">62</text>
+<text x="12" y="250.72" size="2.1" layer="94">A30</text>
+<text x="28" y="250.72" size="2.1" layer="94">M216</text>
+<text x="50" y="250.72" size="2.1" layer="94">58</text>
+<text x="12" y="247.55" size="2.1" layer="94">A31</text>
+<text x="28" y="247.55" size="2.1" layer="94">M119</text>
+<text x="50" y="247.55" size="2.1" layer="94">61 63 70 118</text>
+<text x="12" y="244.37" size="2.1" layer="94">A32</text>
+<text x="28" y="244.37" size="2.1" layer="94">M115</text>
+<text x="50" y="244.37" size="2.1" layer="94">58 63 80</text>
+<text x="12" y="241.19" size="2.1" layer="94">A33</text>
+<text x="28" y="241.19" size="2.1" layer="94">M112</text>
+<text x="50" y="241.19" size="2.1" layer="94">58 59 69 70 80 118</text>
+<text x="12" y="238.02" size="2.1" layer="94">A34</text>
+<text x="28" y="238.02" size="2.1" layer="94">M121</text>
+<text x="50" y="238.02" size="2.1" layer="94">58 80</text>
+<text x="12" y="234.85" size="2.1" layer="94">A35</text>
+<text x="28" y="234.85" size="2.1" layer="94">M111</text>
+<text x="50" y="234.85" size="2.1" layer="94">58 61 70 80 108 118</text>
+<text x="12" y="231.67" size="2.1" layer="94">A36</text>
+<text x="28" y="231.67" size="2.1" layer="94">M113</text>
+<text x="50" y="231.67" size="2.1" layer="94">61 63 80</text>
+<text x="12" y="228.5" size="2.1" layer="94">A37</text>
+<text x="28" y="228.5" size="2.1" layer="94">M117</text>
+<text x="50" y="228.5" size="2.1" layer="94">80</text>
+<text x="12" y="225.32" size="2.1" layer="94">A38</text>
+<text x="28" y="225.32" size="2.1" layer="94">M212</text>
+<text x="50" y="225.32" size="2.1" layer="94">80</text>
+<text x="12" y="222.15" size="2.1" layer="94">A39</text>
+<text x="28" y="222.15" size="2.1" layer="94">M903</text>
+<text x="50" y="222.15" size="2.1" layer="94">47</text>
+<text x="12" y="218.97" size="2.1" layer="94">A40</text>
+<text x="28" y="218.97" size="2.1" layer="94">M901</text>
+<text x="50" y="218.97" size="2.1" layer="94">47</text>
+<text x="12" y="215.8" size="2.1" layer="94">B01</text>
+<text x="28" y="215.8" size="2.1" layer="94">G624</text>
+<text x="50" y="215.8" size="2.1" layer="94">48 49</text>
+<text x="12" y="212.62" size="2.1" layer="94">B02</text>
+<text x="28" y="212.62" size="2.1" layer="94">G624</text>
+<text x="50" y="212.62" size="2.1" layer="94">48 49</text>
+<text x="12" y="209.45" size="2.1" layer="94">B03</text>
+<text x="28" y="209.45" size="2.1" layer="94">G228</text>
+<text x="50" y="209.45" size="2.1" layer="94">48</text>
+<text x="12" y="206.27" size="2.1" layer="94">B04</text>
+<text x="28" y="206.27" size="2.1" layer="94">G228</text>
+<text x="50" y="206.27" size="2.1" layer="94">48</text>
+<text x="12" y="203.09" size="2.1" layer="94">B07</text>
+<text x="28" y="203.09" size="2.1" layer="94">G021</text>
+<text x="50" y="203.09" size="2.1" layer="94">48</text>
+<text x="12" y="199.92" size="2.1" layer="94">B08</text>
+<text x="28" y="199.92" size="2.1" layer="94">G021</text>
+<text x="50" y="199.92" size="2.1" layer="94">48</text>
+<text x="12" y="196.75" size="2.1" layer="94">B09</text>
+<text x="28" y="196.75" size="2.1" layer="94">G021</text>
+<text x="50" y="196.75" size="2.1" layer="94">48</text>
+<text x="12" y="193.57" size="2.1" layer="94">B10</text>
+<text x="28" y="193.57" size="2.1" layer="94">M617</text>
+<text x="50" y="193.57" size="2.1" layer="94">49</text>
+<text x="12" y="190.4" size="2.1" layer="94">B13</text>
+<text x="28" y="190.4" size="2.1" layer="94">G228</text>
+<text x="50" y="190.4" size="2.1" layer="94">54</text>
+<text x="12" y="187.22" size="2.1" layer="94">B14</text>
+<text x="28" y="187.22" size="2.1" layer="94">G228</text>
+<text x="50" y="187.22" size="2.1" layer="94">54</text>
+<text x="12" y="184.05" size="2.1" layer="94">B15</text>
+<text x="28" y="184.05" size="2.1" layer="94">G624</text>
+<text x="50" y="184.05" size="2.1" layer="94">54</text>
+<text x="12" y="180.87" size="2.1" layer="94">B16</text>
+<text x="28" y="180.87" size="2.1" layer="94">M113</text>
+<text x="50" y="180.87" size="2.1" layer="94">49 58 61 63 64 72 76</text>
+<text x="12" y="177.7" size="2.1" layer="94">B23</text>
+<text x="28" y="177.7" size="2.1" layer="94">M617</text>
+<text x="50" y="177.7" size="2.1" layer="94">65 66 69</text>
+<text x="12" y="174.52" size="2.1" layer="94">B24</text>
+<text x="28" y="174.52" size="2.1" layer="94">M113</text>
+<text x="50" y="174.52" size="2.1" layer="94">58 61 66 69 78</text>
+<text x="12" y="171.35" size="2.1" layer="94">B25</text>
+<text x="28" y="171.35" size="2.1" layer="94">M121</text>
+<text x="50" y="171.35" size="2.1" layer="94">65 66 79</text>
+<text x="12" y="168.17" size="2.1" layer="94">B26</text>
+<text x="28" y="168.17" size="2.1" layer="94">M113</text>
+<text x="50" y="168.17" size="2.1" layer="94">58 62 65</text>
+<text x="12" y="165" size="2.1" layer="94">B27</text>
+<text x="28" y="165" size="2.1" layer="94">M115</text>
+<text x="50" y="165" size="2.1" layer="94">63 65 66</text>
+<text x="12" y="161.82" size="2.1" layer="94">B28</text>
+<text x="28" y="161.82" size="2.1" layer="94">M617</text>
+<text x="50" y="161.82" size="2.1" layer="94">59 63 70 80</text>
+<text x="12" y="158.65" size="2.1" layer="94">B29</text>
+<text x="28" y="158.65" size="2.1" layer="94">M160</text>
+<text x="50" y="158.65" size="2.1" layer="94">58 64</text>
+<text x="12" y="155.47" size="2.1" layer="94">B30</text>
+<text x="28" y="155.47" size="2.1" layer="94">M602</text>
+<text x="50" y="155.47" size="2.1" layer="94">58 79</text>
+<text x="12" y="152.3" size="2.1" layer="94">B31</text>
+<text x="28" y="152.3" size="2.1" layer="94">M216</text>
+<text x="50" y="152.3" size="2.1" layer="94">61</text>
+<text x="12" y="149.12" size="2.1" layer="94">B32</text>
+<text x="28" y="149.12" size="2.1" layer="94">M121</text>
+<text x="50" y="149.12" size="2.1" layer="94">58 61 63</text>
+<text x="12" y="145.95" size="2.1" layer="94">B33</text>
+<text x="28" y="145.95" size="2.1" layer="94">M117</text>
+<text x="50" y="145.95" size="2.1" layer="94">58 59 61 64 80</text>
+<text x="12" y="142.77" size="2.1" layer="94">B34</text>
+<text x="28" y="142.77" size="2.1" layer="94">M115</text>
+<text x="50" y="142.77" size="2.1" layer="94">63 64 69</text>
+<text x="12" y="139.6" size="2.1" layer="94">B35</text>
+<text x="28" y="139.6" size="2.1" layer="94">M117</text>
+<text x="50" y="139.6" size="2.1" layer="94">61 69 84</text>
+<text x="12" y="136.42" size="2.1" layer="94">B36</text>
+<text x="28" y="136.42" size="2.1" layer="94">M117</text>
+<text x="50" y="136.42" size="2.1" layer="94">69</text>
+<text x="12" y="133.25" size="2.1" layer="94">B37</text>
+<text x="28" y="133.25" size="2.1" layer="94">M216</text>
+<text x="50" y="133.25" size="2.1" layer="94">61 70</text>
+<text x="12" y="130.07" size="2.1" layer="94">B38</text>
+<text x="28" y="130.07" size="2.1" layer="94">M113</text>
+<text x="50" y="130.07" size="2.1" layer="94">61 69</text>
+<text x="12" y="126.9" size="2.1" layer="94">B39</text>
+<text x="28" y="126.9" size="2.1" layer="94">M903</text>
+<text x="50" y="126.9" size="2.1" layer="94">47</text>
+<text x="12" y="123.72" size="2.1" layer="94">B40</text>
+<text x="28" y="123.72" size="2.1" layer="94">M903</text>
+<text x="50" y="123.72" size="2.1" layer="94">47</text>
+<text x="12" y="120.55" size="2.1" layer="94">C01</text>
+<text x="28" y="120.55" size="2.1" layer="94">G228</text>
+<text x="50" y="120.55" size="2.1" layer="94">49</text>
+<text x="12" y="117.37" size="2.1" layer="94">C02</text>
+<text x="28" y="117.37" size="2.1" layer="94">G221</text>
+<text x="50" y="117.37" size="2.1" layer="94">51</text>
+<text x="12" y="114.2" size="2.1" layer="94">C03</text>
+<text x="28" y="114.2" size="2.1" layer="94">G221</text>
+<text x="50" y="114.2" size="2.1" layer="94">51</text>
+<text x="12" y="111.02" size="2.1" layer="94">CD04</text>
+<text x="28" y="111.02" size="2.1" layer="94">G610</text>
+<text x="50" y="111.02" size="2.1" layer="94">50 51</text>
+<text x="12" y="107.85" size="2.1" layer="94">CD06</text>
+<text x="28" y="107.85" size="2.1" layer="94">G610</text>
+<text x="50" y="107.85" size="2.1" layer="94">50 51</text>
+<text x="12" y="104.67" size="2.1" layer="94">C07</text>
+<text x="28" y="104.67" size="2.1" layer="94">G221</text>
+<text x="50" y="104.67" size="2.1" layer="94">50</text>
+<text x="12" y="101.5" size="2.1" layer="94">C08</text>
+<text x="28" y="101.5" size="2.1" layer="94">G221</text>
+<text x="50" y="101.5" size="2.1" layer="94">50</text>
+<text x="12" y="98.32" size="2.1" layer="94">C09</text>
+<text x="28" y="98.32" size="2.1" layer="94">G221</text>
+<text x="50" y="98.32" size="2.1" layer="94">57</text>
+<text x="12" y="95.15" size="2.1" layer="94">C10</text>
+<text x="28" y="95.15" size="2.1" layer="94">G221</text>
+<text x="50" y="95.15" size="2.1" layer="94">57</text>
+<text x="12" y="91.97" size="2.1" layer="94">CD11</text>
+<text x="28" y="91.97" size="2.1" layer="94">G610</text>
+<text x="50" y="91.97" size="2.1" layer="94">56 57</text>
+<text x="12" y="88.8" size="2.1" layer="94">CD13</text>
+<text x="28" y="88.8" size="2.1" layer="94">G610</text>
+<text x="50" y="88.8" size="2.1" layer="94">56 57</text>
+<text x="12" y="85.62" size="2.1" layer="94">C14</text>
+<text x="28" y="85.62" size="2.1" layer="94">G221</text>
+<text x="50" y="85.62" size="2.1" layer="94">56</text>
+<text x="12" y="82.44" size="2.1" layer="94">C15</text>
+<text x="28" y="82.44" size="2.1" layer="94">G221</text>
+<text x="50" y="82.44" size="2.1" layer="94">56</text>
+<text x="12" y="79.27" size="2.1" layer="94">C16</text>
+<text x="28" y="79.27" size="2.1" layer="94">M113</text>
+<text x="50" y="79.27" size="2.1" layer="94">61 63 64 78</text>
+<text x="12" y="76.1" size="2.1" layer="94">C17</text>
+<text x="28" y="76.1" size="2.1" layer="94">M304</text>
+<text x="50" y="76.1" size="2.1" layer="94">68</text>
+<text x="12" y="72.92" size="2.1" layer="94">C18</text>
+<text x="28" y="72.92" size="2.1" layer="94">M304</text>
+<text x="50" y="72.92" size="2.1" layer="94">79</text>
+<text x="12" y="69.75" size="2.1" layer="94">C19</text>
+<text x="28" y="69.75" size="2.1" layer="94">M304</text>
+<text x="50" y="69.75" size="2.1" layer="94">63 79 118</text>
+<text x="12" y="66.57" size="2.1" layer="94">C20</text>
+<text x="28" y="66.57" size="2.1" layer="94">M304</text>
+<text x="50" y="66.57" size="2.1" layer="94">79</text>
+<text x="12" y="63.4" size="2.1" layer="94">C21</text>
+<text x="28" y="63.4" size="2.1" layer="94">M111</text>
+<text x="50" y="63.4" size="2.1" layer="94">58 62 63 65 66 69 78 118</text>
+<text x="192" y="342.8" size="2.1" layer="94" ratio="12">SLOT</text>
+<text x="208" y="342.8" size="2.1" layer="94" ratio="12">MODULE</text>
+<text x="230" y="342.8" size="2.1" layer="94" ratio="12">SHEETS</text>
+<text x="192" y="339.62" size="2.1" layer="94">C22</text>
+<text x="208" y="339.62" size="2.1" layer="94">M119</text>
+<text x="230" y="339.62" size="2.1" layer="94">60 62 63 78</text>
+<text x="192" y="336.44" size="2.1" layer="94">C23</text>
+<text x="208" y="336.44" size="2.1" layer="94">M117</text>
+<text x="230" y="336.44" size="2.1" layer="94">62 63 64 65 78</text>
+<text x="192" y="333.27" size="2.1" layer="94">C24</text>
+<text x="208" y="333.27" size="2.1" layer="94">M112</text>
+<text x="230" y="333.27" size="2.1" layer="94">58 62 65 74 75 76 77 118</text>
+<text x="192" y="330.1" size="2.1" layer="94">C25</text>
+<text x="208" y="330.1" size="2.1" layer="94">M115</text>
+<text x="230" y="330.1" size="2.1" layer="94">49 61 63</text>
+<text x="192" y="326.92" size="2.1" layer="94">C26</text>
+<text x="208" y="326.92" size="2.1" layer="94">M121</text>
+<text x="230" y="326.92" size="2.1" layer="94">64 73 75 77 78</text>
+<text x="192" y="323.75" size="2.1" layer="94">C27</text>
+<text x="208" y="323.75" size="2.1" layer="94">M115</text>
+<text x="230" y="323.75" size="2.1" layer="94">58 60 63 64 68 109 113</text>
+<text x="192" y="320.57" size="2.1" layer="94">C28</text>
+<text x="208" y="320.57" size="2.1" layer="94">M307</text>
+<text x="230" y="320.57" size="2.1" layer="94">68</text>
+<text x="192" y="317.39" size="2.1" layer="94">C29</text>
+<text x="208" y="317.39" size="2.1" layer="94">M115</text>
+<text x="230" y="317.39" size="2.1" layer="94">63 78 81 118</text>
+<text x="192" y="314.22" size="2.1" layer="94">C30</text>
+<text x="208" y="314.22" size="2.1" layer="94">M307</text>
+<text x="230" y="314.22" size="2.1" layer="94">68</text>
+<text x="192" y="311.05" size="2.1" layer="94">C31</text>
+<text x="208" y="311.05" size="2.1" layer="94">M216</text>
+<text x="230" y="311.05" size="2.1" layer="94">63 122</text>
+<text x="192" y="307.87" size="2.1" layer="94">C32</text>
+<text x="208" y="307.87" size="2.1" layer="94">M216</text>
+<text x="230" y="307.87" size="2.1" layer="94">118</text>
+<text x="192" y="304.69" size="2.1" layer="94">C33</text>
+<text x="208" y="304.69" size="2.1" layer="94">M216</text>
+<text x="230" y="304.69" size="2.1" layer="94">118</text>
+<text x="192" y="301.52" size="2.1" layer="94">C34</text>
+<text x="208" y="301.52" size="2.1" layer="94">M111</text>
+<text x="230" y="301.52" size="2.1" layer="94">122</text>
+<text x="192" y="298.35" size="2.1" layer="94">CD35</text>
+<text x="208" y="298.35" size="2.1" layer="94">A811</text>
+<text x="230" y="298.35" size="2.1" layer="94">119</text>
+<text x="192" y="295.17" size="2.1" layer="94">C36</text>
+<text x="208" y="295.17" size="2.1" layer="94">M7600</text>
+<text x="230" y="295.17" size="2.1" layer="94">122</text>
+<text x="192" y="292" size="2.1" layer="94">CD37</text>
+<text x="208" y="292" size="2.1" layer="94">M711</text>
+<text x="230" y="292" size="2.1" layer="94">81</text>
+<text x="192" y="288.82" size="2.1" layer="94">C38</text>
+<text x="208" y="288.82" size="2.1" layer="94">M101</text>
+<text x="230" y="288.82" size="2.1" layer="94">84</text>
+<text x="192" y="285.64" size="2.1" layer="94">C39</text>
+<text x="208" y="285.64" size="2.1" layer="94">M903</text>
+<text x="230" y="285.64" size="2.1" layer="94">47</text>
+<text x="192" y="282.47" size="2.1" layer="94">C40</text>
+<text x="208" y="282.47" size="2.1" layer="94">M903</text>
+<text x="230" y="282.47" size="2.1" layer="94">47</text>
+<text x="192" y="279.3" size="2.1" layer="94">D01</text>
+<text x="208" y="279.3" size="2.1" layer="94">G228</text>
+<text x="230" y="279.3" size="2.1" layer="94">49</text>
+<text x="192" y="276.12" size="2.1" layer="94">D02</text>
+<text x="208" y="276.12" size="2.1" layer="94">G221</text>
+<text x="230" y="276.12" size="2.1" layer="94">50</text>
+<text x="192" y="272.94" size="2.1" layer="94">D03</text>
+<text x="208" y="272.94" size="2.1" layer="94">G221</text>
+<text x="230" y="272.94" size="2.1" layer="94">50</text>
+<text x="192" y="269.77" size="2.1" layer="94">D07</text>
+<text x="208" y="269.77" size="2.1" layer="94">G221</text>
+<text x="230" y="269.77" size="2.1" layer="94">51</text>
+<text x="192" y="266.6" size="2.1" layer="94">D08</text>
+<text x="208" y="266.6" size="2.1" layer="94">G221</text>
+<text x="230" y="266.6" size="2.1" layer="94">51</text>
+<text x="192" y="263.42" size="2.1" layer="94">D09</text>
+<text x="208" y="263.42" size="2.1" layer="94">G221</text>
+<text x="230" y="263.42" size="2.1" layer="94">56</text>
+<text x="192" y="260.25" size="2.1" layer="94">D10</text>
+<text x="208" y="260.25" size="2.1" layer="94">G221</text>
+<text x="230" y="260.25" size="2.1" layer="94">56</text>
+<text x="192" y="257.07" size="2.1" layer="94">D14</text>
+<text x="208" y="257.07" size="2.1" layer="94">G221</text>
+<text x="230" y="257.07" size="2.1" layer="94">57</text>
+<text x="192" y="253.9" size="2.1" layer="94">D15</text>
+<text x="208" y="253.9" size="2.1" layer="94">G221</text>
+<text x="230" y="253.9" size="2.1" layer="94">57</text>
+<text x="192" y="250.72" size="2.1" layer="94">D16</text>
+<text x="208" y="250.72" size="2.1" layer="94">M112</text>
+<text x="230" y="250.72" size="2.1" layer="94">58 63 69 79</text>
+<text x="192" y="247.55" size="2.1" layer="94">D17</text>
+<text x="208" y="247.55" size="2.1" layer="94">M617</text>
+<text x="230" y="247.55" size="2.1" layer="94">109 116</text>
+<text x="192" y="244.37" size="2.1" layer="94">D18</text>
+<text x="208" y="244.37" size="2.1" layer="94">M304</text>
+<text x="230" y="244.37" size="2.1" layer="94">68</text>
+<text x="192" y="241.19" size="2.1" layer="94">D19</text>
+<text x="208" y="241.19" size="2.1" layer="94">M216</text>
+<text x="230" y="241.19" size="2.1" layer="94">63 64 78</text>
+<text x="192" y="238.02" size="2.1" layer="94">D20</text>
+<text x="208" y="238.02" size="2.1" layer="94">M216</text>
+<text x="230" y="238.02" size="2.1" layer="94">78</text>
+<text x="192" y="234.85" size="2.1" layer="94">D21</text>
+<text x="208" y="234.85" size="2.1" layer="94">M111</text>
+<text x="230" y="234.85" size="2.1" layer="94">49 63 65 67 68 79 110 116 118</text>
+<text x="192" y="231.67" size="2.1" layer="94">D22</text>
+<text x="208" y="231.67" size="2.1" layer="94">M117</text>
+<text x="230" y="231.67" size="2.1" layer="94">116</text>
+<text x="192" y="228.5" size="2.1" layer="94">D23</text>
+<text x="208" y="228.5" size="2.1" layer="94">M115</text>
+<text x="230" y="228.5" size="2.1" layer="94">109 113 116</text>
+<text x="192" y="225.32" size="2.1" layer="94">D24</text>
+<text x="208" y="225.32" size="2.1" layer="94">M113</text>
+<text x="230" y="225.32" size="2.1" layer="94">109 111 113 116</text>
+<text x="192" y="222.15" size="2.1" layer="94">D25</text>
+<text x="208" y="222.15" size="2.1" layer="94">M103</text>
+<text x="230" y="222.15" size="2.1" layer="94">109 110</text>
+<text x="192" y="218.97" size="2.1" layer="94">D26</text>
+<text x="208" y="218.97" size="2.1" layer="94">M623</text>
+<text x="230" y="218.97" size="2.1" layer="94">113</text>
+<text x="192" y="215.8" size="2.1" layer="94">D27</text>
+<text x="208" y="215.8" size="2.1" layer="94">M304</text>
+<text x="230" y="215.8" size="2.1" layer="94">109 116</text>
+<text x="192" y="212.62" size="2.1" layer="94">D28</text>
+<text x="208" y="212.62" size="2.1" layer="94">M304</text>
+<text x="230" y="212.62" size="2.1" layer="94">109 117</text>
+<text x="192" y="209.45" size="2.1" layer="94">D29</text>
+<text x="208" y="209.45" size="2.1" layer="94">M113</text>
+<text x="230" y="209.45" size="2.1" layer="94">109 118 122</text>
+<text x="192" y="206.27" size="2.1" layer="94">D30</text>
+<text x="208" y="206.27" size="2.1" layer="94">A131</text>
+<text x="230" y="206.27" size="2.1" layer="94">121</text>
+<text x="192" y="203.09" size="2.1" layer="94">D31</text>
+<text x="208" y="203.09" size="2.1" layer="94">A131</text>
+<text x="230" y="203.09" size="2.1" layer="94">121</text>
+<text x="192" y="199.92" size="2.1" layer="94">D32</text>
+<text x="208" y="199.92" size="2.1" layer="94">A131</text>
+<text x="230" y="199.92" size="2.1" layer="94">120</text>
+<text x="192" y="196.75" size="2.1" layer="94">D33</text>
+<text x="208" y="196.75" size="2.1" layer="94">A131</text>
+<text x="230" y="196.75" size="2.1" layer="94">119</text>
+<text x="192" y="193.57" size="2.1" layer="94">D34</text>
+<text x="208" y="193.57" size="2.1" layer="94">A215</text>
+<text x="230" y="193.57" size="2.1" layer="94">119</text>
+<text x="192" y="190.4" size="2.1" layer="94">D36</text>
+<text x="208" y="190.4" size="2.1" layer="94">M7601</text>
+<text x="230" y="190.4" size="2.1" layer="94">85</text>
+<text x="192" y="187.22" size="2.1" layer="94">D38</text>
+<text x="208" y="187.22" size="2.1" layer="94">M216</text>
+<text x="230" y="187.22" size="2.1" layer="94">84</text>
+<text x="192" y="184.05" size="2.1" layer="94">D39</text>
+<text x="208" y="184.05" size="2.1" layer="94">M901</text>
+<text x="230" y="184.05" size="2.1" layer="94">47</text>
+<text x="192" y="180.87" size="2.1" layer="94">D40</text>
+<text x="208" y="180.87" size="2.1" layer="94">M903</text>
+<text x="230" y="180.87" size="2.1" layer="94">47</text>
+<text x="192" y="177.7" size="2.1" layer="94">EF01</text>
+<text x="208" y="177.7" size="2.1" layer="94">G805</text>
+<text x="230" y="177.7" size="2.1" layer="94">49</text>
+<text x="192" y="174.52" size="2.1" layer="94">EF02</text>
+<text x="208" y="174.52" size="2.1" layer="94">G826</text>
+<text x="230" y="174.52" size="2.1" layer="94">49</text>
+<text x="192" y="171.35" size="2.1" layer="94">E03</text>
+<text x="208" y="171.35" size="2.1" layer="94">M217</text>
+<text x="230" y="171.35" size="2.1" layer="94">114</text>
+<text x="192" y="168.17" size="2.1" layer="94">E04</text>
+<text x="208" y="168.17" size="2.1" layer="94">M217</text>
+<text x="230" y="168.17" size="2.1" layer="94">114 115</text>
+<text x="192" y="165" size="2.1" layer="94">E05</text>
+<text x="208" y="165" size="2.1" layer="94">W023</text>
+<text x="230" y="165" size="2.1" layer="94">67</text>
+<text x="192" y="161.82" size="2.1" layer="94">EF06</text>
+<text x="208" y="161.82" size="2.1" layer="94">W032</text>
+<text x="230" y="161.82" size="2.1" layer="94">71</text>
+<text x="192" y="158.65" size="2.1" layer="94">E07</text>
+<text x="208" y="158.65" size="2.1" layer="94">M217</text>
+<text x="230" y="158.65" size="2.1" layer="94">115</text>
+<text x="192" y="155.47" size="2.1" layer="94">E08</text>
+<text x="208" y="155.47" size="2.1" layer="94">M216</text>
+<text x="230" y="155.47" size="2.1" layer="94">49 59</text>
+<text x="192" y="152.3" size="2.1" layer="94">E09</text>
+<text x="208" y="152.3" size="2.1" layer="94">M216</text>
+<text x="230" y="152.3" size="2.1" layer="94">116</text>
+<text x="192" y="149.12" size="2.1" layer="94">E10</text>
+<text x="208" y="149.12" size="2.1" layer="94">M310</text>
+<text x="230" y="149.12" size="2.1" layer="94">49</text>
+<text x="192" y="145.95" size="2.1" layer="94">E11</text>
+<text x="208" y="145.95" size="2.1" layer="94">M310</text>
+<text x="230" y="145.95" size="2.1" layer="94">49</text>
+<text x="192" y="142.77" size="2.1" layer="94">E12</text>
+<text x="208" y="142.77" size="2.1" layer="94">M310</text>
+<text x="230" y="142.77" size="2.1" layer="94">49</text>
+<text x="192" y="139.6" size="2.1" layer="94">E13</text>
+<text x="208" y="139.6" size="2.1" layer="94">M310</text>
+<text x="230" y="139.6" size="2.1" layer="94">49</text>
+<text x="192" y="136.42" size="2.1" layer="94">E14</text>
+<text x="208" y="136.42" size="2.1" layer="94">M360</text>
+<text x="230" y="136.42" size="2.1" layer="94">49</text>
+<text x="192" y="133.25" size="2.1" layer="94">E15</text>
+<text x="208" y="133.25" size="2.1" layer="94">M360</text>
+<text x="230" y="133.25" size="2.1" layer="94">49</text>
+<text x="192" y="130.07" size="2.1" layer="94">E16</text>
+<text x="208" y="130.07" size="2.1" layer="94">M117</text>
+<text x="230" y="130.07" size="2.1" layer="94">67</text>
+<text x="192" y="126.9" size="2.1" layer="94">E17</text>
+<text x="208" y="126.9" size="2.1" layer="94">M117</text>
+<text x="230" y="126.9" size="2.1" layer="94">64 65 67</text>
+<text x="192" y="123.72" size="2.1" layer="94">E18</text>
+<text x="208" y="123.72" size="2.1" layer="94">M216</text>
+<text x="230" y="123.72" size="2.1" layer="94">64</text>
+<text x="192" y="120.55" size="2.1" layer="94">E19</text>
+<text x="208" y="120.55" size="2.1" layer="94">M121</text>
+<text x="230" y="120.55" size="2.1" layer="94">59 64 78 79</text>
+<text x="192" y="117.37" size="2.1" layer="94">E20</text>
+<text x="208" y="117.37" size="2.1" layer="94">M216</text>
+<text x="230" y="117.37" size="2.1" layer="94">59 78</text>
+<text x="192" y="114.2" size="2.1" layer="94">E21</text>
+<text x="208" y="114.2" size="2.1" layer="94">M401</text>
+<text x="230" y="114.2" size="2.1" layer="94">78</text>
+<text x="192" y="111.02" size="2.1" layer="94">E22</text>
+<text x="208" y="111.02" size="2.1" layer="94">M121</text>
+<text x="230" y="111.02" size="2.1" layer="94">60 63 81</text>
+<text x="192" y="107.85" size="2.1" layer="94">E23</text>
+<text x="208" y="107.85" size="2.1" layer="94">M113</text>
+<text x="230" y="107.85" size="2.1" layer="94">60 77</text>
+<text x="192" y="104.67" size="2.1" layer="94">E24</text>
+<text x="208" y="104.67" size="2.1" layer="94">M216</text>
+<text x="230" y="104.67" size="2.1" layer="94">60</text>
+<text x="192" y="101.5" size="2.1" layer="94">E25</text>
+<text x="208" y="101.5" size="2.1" layer="94">M216</text>
+<text x="230" y="101.5" size="2.1" layer="94">59 60</text>
+<text x="192" y="98.32" size="2.1" layer="94">E26</text>
+<text x="208" y="98.32" size="2.1" layer="94">A214</text>
+<text x="230" y="98.32" size="2.1" layer="94">121</text>
+<text x="192" y="95.15" size="2.1" layer="94">E27</text>
+<text x="208" y="95.15" size="2.1" layer="94">A214</text>
+<text x="230" y="95.15" size="2.1" layer="94">121</text>
+<text x="192" y="91.97" size="2.1" layer="94">E28</text>
+<text x="208" y="91.97" size="2.1" layer="94">A214</text>
+<text x="230" y="91.97" size="2.1" layer="94">121</text>
+<text x="192" y="88.8" size="2.1" layer="94">E29</text>
+<text x="208" y="88.8" size="2.1" layer="94">A214</text>
+<text x="230" y="88.8" size="2.1" layer="94">121</text>
+<text x="192" y="85.62" size="2.1" layer="94">E30</text>
+<text x="208" y="85.62" size="2.1" layer="94">A214</text>
+<text x="230" y="85.62" size="2.1" layer="94">120</text>
+<text x="192" y="82.44" size="2.1" layer="94">E31</text>
+<text x="208" y="82.44" size="2.1" layer="94">A214</text>
+<text x="230" y="82.44" size="2.1" layer="94">120</text>
+<text x="192" y="79.27" size="2.1" layer="94">E32</text>
+<text x="208" y="79.27" size="2.1" layer="94">A214</text>
+<text x="230" y="79.27" size="2.1" layer="94">120</text>
+<text x="192" y="76.1" size="2.1" layer="94">E33</text>
+<text x="208" y="76.1" size="2.1" layer="94">A214</text>
+<text x="230" y="76.1" size="2.1" layer="94">120</text>
+<text x="192" y="72.92" size="2.1" layer="94">EF34</text>
+<text x="208" y="72.92" size="2.1" layer="94">A404</text>
+<text x="230" y="72.92" size="2.1" layer="94">119</text>
+<text x="192" y="69.75" size="2.1" layer="94">E35</text>
+<text x="208" y="69.75" size="2.1" layer="94">W023</text>
+<text x="230" y="69.75" size="2.1" layer="94">119</text>
+<text x="192" y="66.57" size="2.1" layer="94">EF36</text>
+<text x="208" y="66.57" size="2.1" layer="94">A615</text>
+<text x="230" y="66.57" size="2.1" layer="94">83</text>
+<text x="192" y="63.4" size="2.1" layer="94">EF37</text>
+<text x="208" y="63.4" size="2.1" layer="94">A615</text>
+<text x="230" y="63.4" size="2.1" layer="94">82</text>
+<text x="372" y="342.8" size="2.1" layer="94" ratio="12">SLOT</text>
+<text x="388" y="342.8" size="2.1" layer="94" ratio="12">MODULE</text>
+<text x="410" y="342.8" size="2.1" layer="94" ratio="12">SHEETS</text>
+<text x="372" y="339.62" size="2.1" layer="94">E38</text>
+<text x="388" y="339.62" size="2.1" layer="94">M216</text>
+<text x="410" y="339.62" size="2.1" layer="94">84</text>
+<text x="372" y="336.44" size="2.1" layer="94">E39</text>
+<text x="388" y="336.44" size="2.1" layer="94">M901</text>
+<text x="410" y="336.44" size="2.1" layer="94">47</text>
+<text x="372" y="333.27" size="2.1" layer="94">F03</text>
+<text x="388" y="333.27" size="2.1" layer="94">M703</text>
+<text x="410" y="333.27" size="2.1" layer="94">108</text>
+<text x="372" y="330.1" size="2.1" layer="94">F04</text>
+<text x="388" y="330.1" size="2.1" layer="94">G882</text>
+<text x="410" y="330.1" size="2.1" layer="94">71</text>
+<text x="372" y="326.92" size="2.1" layer="94">F05</text>
+<text x="388" y="326.92" size="2.1" layer="94">G882</text>
+<text x="410" y="326.92" size="2.1" layer="94">71</text>
+<text x="372" y="323.75" size="2.1" layer="94">F07</text>
+<text x="388" y="323.75" size="2.1" layer="94">G882</text>
+<text x="410" y="323.75" size="2.1" layer="94">71</text>
+<text x="372" y="320.57" size="2.1" layer="94">F08</text>
+<text x="388" y="320.57" size="2.1" layer="94">G882</text>
+<text x="410" y="320.57" size="2.1" layer="94">71</text>
+<text x="372" y="317.39" size="2.1" layer="94">F09</text>
+<text x="388" y="317.39" size="2.1" layer="94">G882</text>
+<text x="410" y="317.39" size="2.1" layer="94">71</text>
+<text x="372" y="314.22" size="2.1" layer="94">F10</text>
+<text x="388" y="314.22" size="2.1" layer="94">G853</text>
+<text x="410" y="314.22" size="2.1" layer="94">67</text>
+<text x="372" y="311.05" size="2.1" layer="94">F11</text>
+<text x="388" y="311.05" size="2.1" layer="94">W520</text>
+<text x="410" y="311.05" size="2.1" layer="94">67</text>
+<text x="372" y="307.87" size="2.1" layer="94">F12</text>
+<text x="388" y="307.87" size="2.1" layer="94">R107</text>
+<text x="410" y="307.87" size="2.1" layer="94">71</text>
+<text x="372" y="304.69" size="2.1" layer="94">F13</text>
+<text x="388" y="304.69" size="2.1" layer="94">W512</text>
+<text x="410" y="304.69" size="2.1" layer="94">71</text>
+<text x="372" y="301.52" size="2.1" layer="94">F14</text>
+<text x="388" y="301.52" size="2.1" layer="94">W512</text>
+<text x="410" y="301.52" size="2.1" layer="94">67</text>
+<text x="372" y="298.35" size="2.1" layer="94">F15</text>
+<text x="388" y="298.35" size="2.1" layer="94">W512</text>
+<text x="410" y="298.35" size="2.1" layer="94">67</text>
+<text x="372" y="295.17" size="2.1" layer="94">F16</text>
+<text x="388" y="295.17" size="2.1" layer="94">W603</text>
+<text x="410" y="295.17" size="2.1" layer="94">67 71</text>
+<text x="372" y="292" size="2.1" layer="94">F17</text>
+<text x="388" y="292" size="2.1" layer="94">R303</text>
+<text x="410" y="292" size="2.1" layer="94">10</text>
+<text x="372" y="288.82" size="2.1" layer="94">F18</text>
+<text x="388" y="288.82" size="2.1" layer="94">M405</text>
+<text x="410" y="288.82" size="2.1" layer="94">117</text>
+<text x="372" y="285.64" size="2.1" layer="94">F19</text>
+<text x="388" y="285.64" size="2.1" layer="94">M216</text>
+<text x="410" y="285.64" size="2.1" layer="94">109 113 116 117</text>
+<text x="372" y="282.47" size="2.1" layer="94">F20</text>
+<text x="388" y="282.47" size="2.1" layer="94">M719</text>
+<text x="410" y="282.47" size="2.1" layer="94">109 110 113 117</text>
+<text x="372" y="279.3" size="2.1" layer="94">F21</text>
+<text x="388" y="279.3" size="2.1" layer="94">M719</text>
+<text x="410" y="279.3" size="2.1" layer="94">109 111 116 117</text>
+<text x="372" y="276.12" size="2.1" layer="94">F22</text>
+<text x="388" y="276.12" size="2.1" layer="94">M719</text>
+<text x="410" y="276.12" size="2.1" layer="94">112 113 116 117</text>
+<text x="372" y="272.94" size="2.1" layer="94">F23</text>
+<text x="388" y="272.94" size="2.1" layer="94">M503</text>
+<text x="410" y="272.94" size="2.1" layer="94">110 111</text>
+<text x="372" y="269.77" size="2.1" layer="94">F24</text>
+<text x="388" y="269.77" size="2.1" layer="94">M503</text>
+<text x="410" y="269.77" size="2.1" layer="94">112 116</text>
+<text x="372" y="266.6" size="2.1" layer="94">F25</text>
+<text x="388" y="266.6" size="2.1" layer="94">G783</text>
+<text x="410" y="266.6" size="2.1" layer="94">110 111 112</text>
+<text x="372" y="263.42" size="2.1" layer="94">F26</text>
+<text x="388" y="263.42" size="2.1" layer="94">A214</text>
+<text x="410" y="263.42" size="2.1" layer="94">121</text>
+<text x="372" y="260.25" size="2.1" layer="94">F27</text>
+<text x="388" y="260.25" size="2.1" layer="94">A214</text>
+<text x="410" y="260.25" size="2.1" layer="94">121</text>
+<text x="372" y="257.07" size="2.1" layer="94">F28</text>
+<text x="388" y="257.07" size="2.1" layer="94">A214</text>
+<text x="410" y="257.07" size="2.1" layer="94">121</text>
+<text x="372" y="253.9" size="2.1" layer="94">F29</text>
+<text x="388" y="253.9" size="2.1" layer="94">A214</text>
+<text x="410" y="253.9" size="2.1" layer="94">121</text>
+<text x="372" y="250.72" size="2.1" layer="94">F30</text>
+<text x="388" y="250.72" size="2.1" layer="94">G783</text>
+<text x="410" y="250.72" size="2.1" layer="94">121</text>
+<text x="372" y="247.55" size="2.1" layer="94">F31</text>
+<text x="388" y="247.55" size="2.1" layer="94">G783</text>
+<text x="410" y="247.55" size="2.1" layer="94">121</text>
+<text x="372" y="244.37" size="2.1" layer="94">F32</text>
+<text x="388" y="244.37" size="2.1" layer="94">G783</text>
+<text x="410" y="244.37" size="2.1" layer="94">120</text>
+<text x="372" y="241.19" size="2.1" layer="94">F33</text>
+<text x="388" y="241.19" size="2.1" layer="94">G783</text>
+<text x="410" y="241.19" size="2.1" layer="94">119</text>
+<text x="372" y="238.02" size="2.1" layer="94">F38</text>
+<text x="388" y="238.02" size="2.1" layer="94">W028</text>
+<text x="410" y="238.02" size="2.1" layer="94">82</text>
+<text x="372" y="234.85" size="2.1" layer="94">F39</text>
+<text x="388" y="234.85" size="2.1" layer="94">W028</text>
+<text x="410" y="234.85" size="2.1" layer="94">82</text>
+<text x="372" y="231.67" size="2.1" layer="94">H01</text>
+<text x="388" y="231.67" size="2.1" layer="94">M901</text>
+<text x="410" y="231.67" size="2.1" layer="94">22</text>
+<text x="372" y="228.5" size="2.1" layer="94">H02</text>
+<text x="388" y="228.5" size="2.1" layer="94">M903</text>
+<text x="410" y="228.5" size="2.1" layer="94">22</text>
+<text x="372" y="225.32" size="2.1" layer="94">H03</text>
+<text x="388" y="225.32" size="2.1" layer="94">M310</text>
+<text x="410" y="225.32" size="2.1" layer="94">8 19</text>
+<text x="372" y="222.15" size="2.1" layer="94">H04</text>
+<text x="388" y="222.15" size="2.1" layer="94">M310</text>
+<text x="410" y="222.15" size="2.1" layer="94">19</text>
+<text x="372" y="218.97" size="2.1" layer="94">H05</text>
+<text x="388" y="218.97" size="2.1" layer="94">M310</text>
+<text x="410" y="218.97" size="2.1" layer="94">8</text>
+<text x="372" y="215.8" size="2.1" layer="94">H06</text>
+<text x="388" y="215.8" size="2.1" layer="94">M310</text>
+<text x="410" y="215.8" size="2.1" layer="94">8</text>
+<text x="372" y="212.62" size="2.1" layer="94">H07</text>
+<text x="388" y="212.62" size="2.1" layer="94">M310</text>
+<text x="410" y="212.62" size="2.1" layer="94">8</text>
+<text x="372" y="209.45" size="2.1" layer="94">H08</text>
+<text x="388" y="209.45" size="2.1" layer="94">G718</text>
+<text x="410" y="209.45" size="2.1" layer="94">8</text>
+<text x="372" y="206.27" size="2.1" layer="94">H09</text>
+<text x="388" y="206.27" size="2.1" layer="94">M310</text>
+<text x="410" y="206.27" size="2.1" layer="94">8</text>
+<text x="372" y="203.09" size="2.1" layer="94">H10</text>
+<text x="388" y="203.09" size="2.1" layer="94">M113</text>
+<text x="410" y="203.09" size="2.1" layer="94">7 11 13 19 37 43</text>
+<text x="372" y="199.92" size="2.1" layer="94">H11</text>
+<text x="388" y="199.92" size="2.1" layer="94">M720</text>
+<text x="410" y="199.92" size="2.1" layer="94">52</text>
+<text x="372" y="196.75" size="2.1" layer="94">H12</text>
+<text x="388" y="196.75" size="2.1" layer="94">M160</text>
+<text x="410" y="196.75" size="2.1" layer="94">13</text>
+<text x="372" y="193.57" size="2.1" layer="94">H13</text>
+<text x="388" y="193.57" size="2.1" layer="94">M160</text>
+<text x="410" y="193.57" size="2.1" layer="94">12 28</text>
+<text x="372" y="190.4" size="2.1" layer="94">H14</text>
+<text x="388" y="190.4" size="2.1" layer="94">M113</text>
+<text x="410" y="190.4" size="2.1" layer="94">12 13 16 35 39</text>
+<text x="372" y="187.22" size="2.1" layer="94">H15</text>
+<text x="388" y="187.22" size="2.1" layer="94">M221</text>
+<text x="410" y="187.22" size="2.1" layer="94">28</text>
+<text x="372" y="184.05" size="2.1" layer="94">H16</text>
+<text x="388" y="184.05" size="2.1" layer="94">M221</text>
+<text x="410" y="184.05" size="2.1" layer="94">29</text>
+<text x="372" y="180.87" size="2.1" layer="94">H17</text>
+<text x="388" y="180.87" size="2.1" layer="94">M221</text>
+<text x="410" y="180.87" size="2.1" layer="94">30</text>
+<text x="372" y="177.7" size="2.1" layer="94">H18</text>
+<text x="388" y="177.7" size="2.1" layer="94">M221</text>
+<text x="410" y="177.7" size="2.1" layer="94">31</text>
+<text x="372" y="174.52" size="2.1" layer="94">H19</text>
+<text x="388" y="174.52" size="2.1" layer="94">M221</text>
+<text x="410" y="174.52" size="2.1" layer="94">32</text>
+<text x="372" y="171.35" size="2.1" layer="94">H20</text>
+<text x="388" y="171.35" size="2.1" layer="94">M221</text>
+<text x="410" y="171.35" size="2.1" layer="94">33</text>
+<text x="372" y="168.17" size="2.1" layer="94">H21</text>
+<text x="388" y="168.17" size="2.1" layer="94">M113</text>
+<text x="410" y="168.17" size="2.1" layer="94">36 39</text>
+<text x="372" y="165" size="2.1" layer="94">H22</text>
+<text x="388" y="165" size="2.1" layer="94">M115</text>
+<text x="410" y="165" size="2.1" layer="94">36 39 41</text>
+<text x="372" y="161.82" size="2.1" layer="94">H23</text>
+<text x="388" y="161.82" size="2.1" layer="94">M617</text>
+<text x="410" y="161.82" size="2.1" layer="94">37 38</text>
+<text x="372" y="158.65" size="2.1" layer="94">H24</text>
+<text x="388" y="158.65" size="2.1" layer="94">M113</text>
+<text x="410" y="158.65" size="2.1" layer="94">36 37</text>
+<text x="372" y="155.47" size="2.1" layer="94">H25</text>
+<text x="388" y="155.47" size="2.1" layer="94">M115</text>
+<text x="410" y="155.47" size="2.1" layer="94">12 37 40</text>
+<text x="372" y="152.3" size="2.1" layer="94">H26</text>
+<text x="388" y="152.3" size="2.1" layer="94">M119</text>
+<text x="410" y="152.3" size="2.1" layer="94">6 36</text>
+<text x="372" y="149.12" size="2.1" layer="94">H27</text>
+<text x="388" y="149.12" size="2.1" layer="94">M117</text>
+<text x="410" y="149.12" size="2.1" layer="94">104</text>
+<text x="372" y="145.95" size="2.1" layer="94">H28</text>
+<text x="388" y="145.95" size="2.1" layer="94">M119</text>
+<text x="410" y="145.95" size="2.1" layer="94">39 40</text>
+<text x="372" y="142.77" size="2.1" layer="94">H29</text>
+<text x="388" y="142.77" size="2.1" layer="94">M216</text>
+<text x="410" y="142.77" size="2.1" layer="94">104</text>
+<text x="372" y="139.6" size="2.1" layer="94">H30</text>
+<text x="388" y="139.6" size="2.1" layer="94">M117</text>
+<text x="410" y="139.6" size="2.1" layer="94">35 36 39 41</text>
+<text x="372" y="136.42" size="2.1" layer="94">H31</text>
+<text x="388" y="136.42" size="2.1" layer="94">M115</text>
+<text x="410" y="136.42" size="2.1" layer="94">15 16 41</text>
+<text x="372" y="133.25" size="2.1" layer="94">H32</text>
+<text x="388" y="133.25" size="2.1" layer="94">M112</text>
+<text x="410" y="133.25" size="2.1" layer="94">15 19 26 39 41 42 43</text>
+<text x="372" y="130.07" size="2.1" layer="94">H33</text>
+<text x="388" y="130.07" size="2.1" layer="94">M121</text>
+<text x="410" y="130.07" size="2.1" layer="94">15 39 41</text>
+<text x="372" y="126.9" size="2.1" layer="94">H34</text>
+<text x="388" y="126.9" size="2.1" layer="94">M111</text>
+<text x="410" y="126.9" size="2.1" layer="94">8 15 16 19 24 37 38 43</text>
+<text x="372" y="123.72" size="2.1" layer="94">H35</text>
+<text x="388" y="123.72" size="2.1" layer="94">M117</text>
+<text x="410" y="123.72" size="2.1" layer="94">6 15 39 43 104</text>
+<text x="372" y="120.55" size="2.1" layer="94">H36</text>
+<text x="388" y="120.55" size="2.1" layer="94">M113</text>
+<text x="410" y="120.55" size="2.1" layer="94">15 36</text>
+<text x="372" y="117.37" size="2.1" layer="94">H37</text>
+<text x="388" y="117.37" size="2.1" layer="94">M115</text>
+<text x="410" y="117.37" size="2.1" layer="94">15</text>
+<text x="372" y="114.2" size="2.1" layer="94">H38</text>
+<text x="388" y="114.2" size="2.1" layer="94">M617</text>
+<text x="410" y="114.2" size="2.1" layer="94">10 15</text>
+<text x="372" y="111.02" size="2.1" layer="94">H39</text>
+<text x="388" y="111.02" size="2.1" layer="94">M216</text>
+<text x="410" y="111.02" size="2.1" layer="94">15</text>
+<text x="372" y="107.85" size="2.1" layer="94">H40</text>
+<text x="388" y="107.85" size="2.1" layer="94">M216</text>
+<text x="410" y="107.85" size="2.1" layer="94">15</text>
+<text x="372" y="104.67" size="2.1" layer="94">J01</text>
+<text x="388" y="104.67" size="2.1" layer="94">M903</text>
+<text x="410" y="104.67" size="2.1" layer="94">22</text>
+<text x="372" y="101.5" size="2.1" layer="94">J02</text>
+<text x="388" y="101.5" size="2.1" layer="94">M903</text>
+<text x="410" y="101.5" size="2.1" layer="94">22</text>
+<text x="372" y="98.32" size="2.1" layer="94">J03</text>
+<text x="388" y="98.32" size="2.1" layer="94">M216</text>
+<text x="410" y="98.32" size="2.1" layer="94">7 19</text>
+<text x="372" y="95.15" size="2.1" layer="94">J04</text>
+<text x="388" y="95.15" size="2.1" layer="94">M113</text>
+<text x="410" y="95.15" size="2.1" layer="94">7 8 43</text>
+<text x="372" y="91.97" size="2.1" layer="94">J05</text>
+<text x="388" y="91.97" size="2.1" layer="94">M115</text>
+<text x="410" y="91.97" size="2.1" layer="94">6 7 8 19 43</text>
+<text x="372" y="88.8" size="2.1" layer="94">J06</text>
+<text x="388" y="88.8" size="2.1" layer="94">M617</text>
+<text x="410" y="88.8" size="2.1" layer="94">7 24</text>
+<text x="372" y="85.62" size="2.1" layer="94">J07</text>
+<text x="388" y="85.62" size="2.1" layer="94">M617</text>
+<text x="410" y="85.62" size="2.1" layer="94">6 8 39</text>
+<text x="372" y="82.44" size="2.1" layer="94">J08</text>
+<text x="388" y="82.44" size="2.1" layer="94">M627</text>
+<text x="410" y="82.44" size="2.1" layer="94">7 43</text>
+<text x="372" y="79.27" size="2.1" layer="94">J09</text>
+<text x="388" y="79.27" size="2.1" layer="94">M111</text>
+<text x="410" y="79.27" size="2.1" layer="94">5 8 12 16 18 19 23 43</text>
+<text x="372" y="76.1" size="2.1" layer="94">J10</text>
+<text x="388" y="76.1" size="2.1" layer="94">M112</text>
+<text x="410" y="76.1" size="2.1" layer="94">6 7 8 19 37</text>
+<text x="372" y="72.92" size="2.1" layer="94">J11</text>
+<text x="388" y="72.92" size="2.1" layer="94">M160</text>
+<text x="410" y="72.92" size="2.1" layer="94">6 7 8</text>
+<text x="372" y="69.75" size="2.1" layer="94">J12</text>
+<text x="388" y="69.75" size="2.1" layer="94">M216</text>
+<text x="410" y="69.75" size="2.1" layer="94">6 7 12 13 19 38</text>
+<text x="372" y="66.57" size="2.1" layer="94">J13</text>
+<text x="388" y="66.57" size="2.1" layer="94">M160</text>
+<text x="410" y="66.57" size="2.1" layer="94">12 13</text>
+<text x="372" y="63.4" size="2.1" layer="94">J14</text>
+<text x="388" y="63.4" size="2.1" layer="94">M627</text>
+<text x="410" y="63.4" size="2.1" layer="94">16 28</text>
+<text x="440.69" y="35.56" size="2.54" layer="94">MODULE LOCATOR</text>
+<text x="440.69" y="26.67" size="2.54" layer="94">PDP-12 MASTER  SHEET 2</text>
 <text x="438.15" y="17.78" size="1.778" layer="94">Generated from the transcription sources</text>
 </plain>
 <instances>
@@ -14585,706 +14585,706 @@ In this library the device names are the same as the pin names of the symbols, t
 <wire x1="554.99" y1="269.24" x2="561.34" y2="269.24" width="0.4064" layer="94"/>
 <text x="3.175" y="313.055" size="3.81" layer="94" align="center">D</text>
 <text x="558.165" y="313.055" size="3.81" layer="94" align="center">D</text>
-<text x="12" y="348" size="4" layer="94" ratio="12">PDP-12 LOGIC  —  MODULE LOCATOR  (2 of 2)</text>
-<text x="12" y="342.5" size="2.2" layer="94">Slot, module and the master sheet numbers that place it (see the index on sheet 1). Quad modules are listed by their two-row slot name (e.g. CD37 = C37 + D37).</text>
-<text x="12" y="337.18" size="2.1" layer="94" ratio="12">SLOT</text>
-<text x="28" y="337.18" size="2.1" layer="94" ratio="12">MODULE</text>
-<text x="50" y="337.18" size="2.1" layer="94" ratio="12">SHEETS</text>
-<text x="12" y="334" size="2.1" layer="94">J21</text>
-<text x="28" y="334" size="2.1" layer="94">M617</text>
-<text x="50" y="334" size="2.1" layer="94">6 39</text>
-<text x="12" y="330.82" size="2.1" layer="94">J22</text>
-<text x="28" y="330.82" size="2.1" layer="94">M117</text>
-<text x="50" y="330.82" size="2.1" layer="94">35 38 39</text>
-<text x="12" y="327.65" size="2.1" layer="94">J23</text>
-<text x="28" y="327.65" size="2.1" layer="94">M617</text>
-<text x="50" y="327.65" size="2.1" layer="94">24 38 40</text>
-<text x="12" y="324.48" size="2.1" layer="94">J24</text>
-<text x="28" y="324.48" size="2.1" layer="94">M121</text>
-<text x="50" y="324.48" size="2.1" layer="94">35 37 40</text>
-<text x="12" y="321.3" size="2.1" layer="94">J25</text>
-<text x="28" y="321.3" size="2.1" layer="94">M113</text>
-<text x="50" y="321.3" size="2.1" layer="94">13 36 104 108</text>
-<text x="12" y="318.12" size="2.1" layer="94">J26</text>
-<text x="28" y="318.12" size="2.1" layer="94">M160</text>
-<text x="50" y="318.12" size="2.1" layer="94">36</text>
-<text x="12" y="314.95" size="2.1" layer="94">J27</text>
-<text x="28" y="314.95" size="2.1" layer="94">M160</text>
-<text x="50" y="314.95" size="2.1" layer="94">36 41 104</text>
-<text x="12" y="311.77" size="2.1" layer="94">J28</text>
-<text x="28" y="311.77" size="2.1" layer="94">M160</text>
-<text x="50" y="311.77" size="2.1" layer="94">35 37</text>
-<text x="12" y="308.6" size="2.1" layer="94">J29</text>
-<text x="28" y="308.6" size="2.1" layer="94">M216</text>
-<text x="50" y="308.6" size="2.1" layer="94">6 10 35 41 101</text>
-<text x="12" y="305.43" size="2.1" layer="94">J30</text>
-<text x="28" y="305.43" size="2.1" layer="94">M115</text>
-<text x="50" y="305.43" size="2.1" layer="94">35 39 41</text>
-<text x="12" y="302.25" size="2.1" layer="94">J31</text>
-<text x="28" y="302.25" size="2.1" layer="94">M113</text>
-<text x="50" y="302.25" size="2.1" layer="94">35 39 41 53</text>
-<text x="12" y="299.07" size="2.1" layer="94">J32</text>
-<text x="28" y="299.07" size="2.1" layer="94">M119</text>
-<text x="50" y="299.07" size="2.1" layer="94">16 35 39 41 43</text>
-<text x="12" y="295.9" size="2.1" layer="94">J33</text>
-<text x="28" y="295.9" size="2.1" layer="94">M113</text>
-<text x="50" y="295.9" size="2.1" layer="94">16 36 43</text>
-<text x="12" y="292.73" size="2.1" layer="94">J34</text>
-<text x="28" y="292.73" size="2.1" layer="94">M161</text>
-<text x="50" y="292.73" size="2.1" layer="94">16</text>
-<text x="12" y="289.55" size="2.1" layer="94">J35</text>
-<text x="28" y="289.55" size="2.1" layer="94">M161</text>
-<text x="50" y="289.55" size="2.1" layer="94">16</text>
-<text x="12" y="286.38" size="2.1" layer="94">J36</text>
-<text x="28" y="286.38" size="2.1" layer="94">M161</text>
-<text x="50" y="286.38" size="2.1" layer="94">16</text>
-<text x="12" y="283.2" size="2.1" layer="94">J37</text>
-<text x="28" y="283.2" size="2.1" layer="94">M161</text>
-<text x="50" y="283.2" size="2.1" layer="94">16</text>
-<text x="12" y="280.02" size="2.1" layer="94">J38</text>
-<text x="28" y="280.02" size="2.1" layer="94">M161</text>
-<text x="50" y="280.02" size="2.1" layer="94">16</text>
-<text x="12" y="276.85" size="2.1" layer="94">J39</text>
-<text x="28" y="276.85" size="2.1" layer="94">M161</text>
-<text x="50" y="276.85" size="2.1" layer="94">16</text>
-<text x="12" y="273.68" size="2.1" layer="94">J40</text>
-<text x="28" y="273.68" size="2.1" layer="94">M161</text>
-<text x="50" y="273.68" size="2.1" layer="94">16</text>
-<text x="12" y="270.5" size="2.1" layer="94">K01</text>
-<text x="28" y="270.5" size="2.1" layer="94">M903</text>
-<text x="50" y="270.5" size="2.1" layer="94">22</text>
-<text x="12" y="267.32" size="2.1" layer="94">K02</text>
-<text x="28" y="267.32" size="2.1" layer="94">M903</text>
-<text x="50" y="267.32" size="2.1" layer="94">22</text>
-<text x="12" y="264.15" size="2.1" layer="94">K03</text>
-<text x="28" y="264.15" size="2.1" layer="94">M113</text>
-<text x="50" y="264.15" size="2.1" layer="94">6 24 36</text>
-<text x="12" y="260.98" size="2.1" layer="94">K04</text>
-<text x="28" y="260.98" size="2.1" layer="94">M115</text>
-<text x="50" y="260.98" size="2.1" layer="94">6 19</text>
-<text x="12" y="257.8" size="2.1" layer="94">K05</text>
-<text x="28" y="257.8" size="2.1" layer="94">M117</text>
-<text x="50" y="257.8" size="2.1" layer="94">5 6 11 19</text>
-<text x="12" y="254.62" size="2.1" layer="94">K06</text>
-<text x="28" y="254.62" size="2.1" layer="94">M216</text>
-<text x="50" y="254.62" size="2.1" layer="94">6</text>
-<text x="12" y="251.45" size="2.1" layer="94">K07</text>
-<text x="28" y="251.45" size="2.1" layer="94">M216</text>
-<text x="50" y="251.45" size="2.1" layer="94">6</text>
-<text x="12" y="248.28" size="2.1" layer="94">K08</text>
-<text x="28" y="248.28" size="2.1" layer="94">M160</text>
-<text x="50" y="248.28" size="2.1" layer="94">5 6 19</text>
-<text x="12" y="245.1" size="2.1" layer="94">K09</text>
-<text x="28" y="245.1" size="2.1" layer="94">M111</text>
-<text x="50" y="245.1" size="2.1" layer="94">6 8 11 13 23 35 36 39 43 55</text>
-<text x="12" y="241.93" size="2.1" layer="94">K10</text>
-<text x="28" y="241.93" size="2.1" layer="94">M119</text>
-<text x="50" y="241.93" size="2.1" layer="94">5 19</text>
-<text x="12" y="238.75" size="2.1" layer="94">K11</text>
-<text x="28" y="238.75" size="2.1" layer="94">M216</text>
-<text x="50" y="238.75" size="2.1" layer="94">19</text>
-<text x="12" y="235.57" size="2.1" layer="94">K12</text>
-<text x="28" y="235.57" size="2.1" layer="94">M617</text>
-<text x="50" y="235.57" size="2.1" layer="94">5 19 24</text>
-<text x="12" y="232.4" size="2.1" layer="94">K13</text>
-<text x="28" y="232.4" size="2.1" layer="94">M115</text>
-<text x="50" y="232.4" size="2.1" layer="94">5 6 9 10 26 27</text>
-<text x="12" y="229.23" size="2.1" layer="94">K14</text>
-<text x="28" y="229.23" size="2.1" layer="94">M113</text>
-<text x="50" y="229.23" size="2.1" layer="94">19 26 27 36</text>
-<text x="12" y="226.05" size="2.1" layer="94">K15</text>
-<text x="28" y="226.05" size="2.1" layer="94">M169</text>
-<text x="50" y="226.05" size="2.1" layer="94">26</text>
-<text x="12" y="222.88" size="2.1" layer="94">K16</text>
-<text x="28" y="222.88" size="2.1" layer="94">M169</text>
-<text x="50" y="222.88" size="2.1" layer="94">26</text>
-<text x="12" y="219.7" size="2.1" layer="94">K17</text>
-<text x="28" y="219.7" size="2.1" layer="94">M169</text>
-<text x="50" y="219.7" size="2.1" layer="94">26</text>
-<text x="12" y="216.53" size="2.1" layer="94">K18</text>
-<text x="28" y="216.53" size="2.1" layer="94">M169</text>
-<text x="50" y="216.53" size="2.1" layer="94">27</text>
-<text x="12" y="213.35" size="2.1" layer="94">K19</text>
-<text x="28" y="213.35" size="2.1" layer="94">M169</text>
-<text x="50" y="213.35" size="2.1" layer="94">27</text>
-<text x="12" y="210.18" size="2.1" layer="94">K20</text>
-<text x="28" y="210.18" size="2.1" layer="94">M169</text>
-<text x="50" y="210.18" size="2.1" layer="94">27</text>
-<text x="12" y="207" size="2.1" layer="94">K21</text>
-<text x="28" y="207" size="2.1" layer="94">M160</text>
-<text x="50" y="207" size="2.1" layer="94">13 38 39</text>
-<text x="12" y="203.83" size="2.1" layer="94">K22</text>
-<text x="28" y="203.83" size="2.1" layer="94">M113</text>
-<text x="50" y="203.83" size="2.1" layer="94">6 10 24 38 39 40 106</text>
-<text x="12" y="200.65" size="2.1" layer="94">K23</text>
-<text x="28" y="200.65" size="2.1" layer="94">M617</text>
-<text x="50" y="200.65" size="2.1" layer="94">25 37 38 40</text>
-<text x="12" y="197.47" size="2.1" layer="94">K24</text>
-<text x="28" y="197.47" size="2.1" layer="94">M212</text>
-<text x="50" y="197.47" size="2.1" layer="94">25</text>
-<text x="12" y="194.3" size="2.1" layer="94">K25</text>
-<text x="28" y="194.3" size="2.1" layer="94">M212</text>
-<text x="50" y="194.3" size="2.1" layer="94">25</text>
-<text x="12" y="191.12" size="2.1" layer="94">K26</text>
-<text x="28" y="191.12" size="2.1" layer="94">M115</text>
-<text x="50" y="191.12" size="2.1" layer="94">24 36 38</text>
-<text x="12" y="187.95" size="2.1" layer="94">K28</text>
-<text x="28" y="187.95" size="2.1" layer="94">M113</text>
-<text x="50" y="187.95" size="2.1" layer="94">12 13 33 35 36</text>
-<text x="12" y="184.78" size="2.1" layer="94">K29</text>
-<text x="28" y="184.78" size="2.1" layer="94">M115</text>
-<text x="50" y="184.78" size="2.1" layer="94">11 16 35</text>
-<text x="12" y="181.6" size="2.1" layer="94">K30</text>
-<text x="28" y="181.6" size="2.1" layer="94">M113</text>
-<text x="50" y="181.6" size="2.1" layer="94">10 11 35 37</text>
-<text x="12" y="178.43" size="2.1" layer="94">K31</text>
-<text x="28" y="178.43" size="2.1" layer="94">M160</text>
-<text x="50" y="178.43" size="2.1" layer="94">24 41 42</text>
-<text x="12" y="175.25" size="2.1" layer="94">KL32</text>
-<text x="28" y="175.25" size="2.1" layer="94">M700</text>
-<text x="50" y="175.25" size="2.1" layer="94">8 10</text>
-<text x="12" y="172.08" size="2.1" layer="94">K33</text>
-<text x="28" y="172.08" size="2.1" layer="94">M113</text>
-<text x="50" y="172.08" size="2.1" layer="94">10 24 36 41 42 43</text>
-<text x="12" y="168.9" size="2.1" layer="94">K34</text>
-<text x="28" y="168.9" size="2.1" layer="94">M111</text>
-<text x="50" y="168.9" size="2.1" layer="94">35 41 42 43</text>
-<text x="12" y="165.73" size="2.1" layer="94">K35</text>
-<text x="28" y="165.73" size="2.1" layer="94">M115</text>
-<text x="50" y="165.73" size="2.1" layer="94">24 41 42 43</text>
-<text x="12" y="162.55" size="2.1" layer="94">K36</text>
-<text x="28" y="162.55" size="2.1" layer="94">M113</text>
-<text x="50" y="162.55" size="2.1" layer="94">24 43</text>
-<text x="12" y="159.38" size="2.1" layer="94">K37</text>
-<text x="28" y="159.38" size="2.1" layer="94">M160</text>
-<text x="50" y="159.38" size="2.1" layer="94">41 43</text>
-<text x="12" y="156.2" size="2.1" layer="94">K38</text>
-<text x="28" y="156.2" size="2.1" layer="94">M141</text>
-<text x="50" y="156.2" size="2.1" layer="94">5 42</text>
-<text x="12" y="153.03" size="2.1" layer="94">K39</text>
-<text x="28" y="153.03" size="2.1" layer="94">M141</text>
-<text x="50" y="153.03" size="2.1" layer="94">5 42 53</text>
-<text x="12" y="149.85" size="2.1" layer="94">K40</text>
-<text x="28" y="149.85" size="2.1" layer="94">M141</text>
-<text x="50" y="149.85" size="2.1" layer="94">5 42 53</text>
-<text x="12" y="146.68" size="2.1" layer="94">L01</text>
-<text x="28" y="146.68" size="2.1" layer="94">M903</text>
-<text x="50" y="146.68" size="2.1" layer="94">22</text>
-<text x="12" y="143.5" size="2.1" layer="94">L02</text>
-<text x="28" y="143.5" size="2.1" layer="94">M901</text>
-<text x="50" y="143.5" size="2.1" layer="94">22</text>
-<text x="12" y="140.33" size="2.1" layer="94">L03</text>
-<text x="28" y="140.33" size="2.1" layer="94">M119</text>
-<text x="50" y="140.33" size="2.1" layer="94">11 52 122</text>
-<text x="12" y="137.15" size="2.1" layer="94">L04</text>
-<text x="28" y="137.15" size="2.1" layer="94">M216</text>
-<text x="50" y="137.15" size="2.1" layer="94">21</text>
-<text x="12" y="133.98" size="2.1" layer="94">L05</text>
-<text x="28" y="133.98" size="2.1" layer="94">M617</text>
-<text x="50" y="133.98" size="2.1" layer="94">8 21 23 24</text>
-<text x="12" y="130.8" size="2.1" layer="94">L06</text>
-<text x="28" y="130.8" size="2.1" layer="94">M160</text>
-<text x="50" y="130.8" size="2.1" layer="94">11</text>
-<text x="12" y="127.62" size="2.1" layer="94">L07</text>
-<text x="28" y="127.62" size="2.1" layer="94">M216</text>
-<text x="50" y="127.62" size="2.1" layer="94">5 7 24</text>
-<text x="12" y="124.45" size="2.1" layer="94">L08</text>
-<text x="28" y="124.45" size="2.1" layer="94">M115</text>
-<text x="50" y="124.45" size="2.1" layer="94">5 11 21 24</text>
-<text x="12" y="121.28" size="2.1" layer="94">L09</text>
-<text x="28" y="121.28" size="2.1" layer="94">M113</text>
-<text x="50" y="121.28" size="2.1" layer="94">5 10 11 24</text>
-<text x="12" y="118.1" size="2.1" layer="94">L10</text>
-<text x="28" y="118.1" size="2.1" layer="94">M112</text>
-<text x="50" y="118.1" size="2.1" layer="94">5 24 35 36 38 53</text>
-<text x="12" y="114.93" size="2.1" layer="94">L11</text>
-<text x="28" y="114.93" size="2.1" layer="94">M160</text>
-<text x="50" y="114.93" size="2.1" layer="94">7 11</text>
-<text x="12" y="111.75" size="2.1" layer="94">L12</text>
-<text x="28" y="111.75" size="2.1" layer="94">M113</text>
-<text x="50" y="111.75" size="2.1" layer="94">11 12 13 24 36 38</text>
-<text x="12" y="108.58" size="2.1" layer="94">L13</text>
-<text x="28" y="108.58" size="2.1" layer="94">M117</text>
-<text x="50" y="108.58" size="2.1" layer="94">23 24 36 106 107</text>
-<text x="12" y="105.4" size="2.1" layer="94">L14</text>
-<text x="28" y="105.4" size="2.1" layer="94">M111</text>
-<text x="50" y="105.4" size="2.1" layer="94">17</text>
-<text x="12" y="102.23" size="2.1" layer="94">L15</text>
-<text x="28" y="102.23" size="2.1" layer="94">M111</text>
-<text x="50" y="102.23" size="2.1" layer="94">16 17 18 23 24 26</text>
-<text x="12" y="99.05" size="2.1" layer="94">L16</text>
-<text x="28" y="99.05" size="2.1" layer="94">M906</text>
-<text x="50" y="99.05" size="2.1" layer="94">17</text>
-<text x="12" y="95.88" size="2.1" layer="94">L17</text>
-<text x="28" y="95.88" size="2.1" layer="94">M906</text>
-<text x="50" y="95.88" size="2.1" layer="94">17 18</text>
-<text x="12" y="92.7" size="2.1" layer="94">L18</text>
-<text x="28" y="92.7" size="2.1" layer="94">M906</text>
-<text x="50" y="92.7" size="2.1" layer="94">18 20</text>
-<text x="12" y="89.53" size="2.1" layer="94">L19</text>
-<text x="28" y="89.53" size="2.1" layer="94">M906</text>
-<text x="50" y="89.53" size="2.1" layer="94">20</text>
-<text x="12" y="86.35" size="2.1" layer="94">L20</text>
-<text x="28" y="86.35" size="2.1" layer="94">M906</text>
-<text x="50" y="86.35" size="2.1" layer="94">7 20 23</text>
-<text x="12" y="83.18" size="2.1" layer="94">L21</text>
-<text x="28" y="83.18" size="2.1" layer="94">M113</text>
-<text x="50" y="83.18" size="2.1" layer="94">19 23 24 27 39 52 106</text>
-<text x="12" y="80" size="2.1" layer="94">L22</text>
-<text x="28" y="80" size="2.1" layer="94">M117</text>
-<text x="50" y="80" size="2.1" layer="94">7 10 24 35 36</text>
-<text x="12" y="76.82" size="2.1" layer="94">L23</text>
-<text x="28" y="76.82" size="2.1" layer="94">M121</text>
-<text x="50" y="76.82" size="2.1" layer="94">23 24 55</text>
-<text x="12" y="73.65" size="2.1" layer="94">L24</text>
-<text x="28" y="73.65" size="2.1" layer="94">M117</text>
-<text x="50" y="73.65" size="2.1" layer="94">10 17 18 23 53 55</text>
-<text x="12" y="70.48" size="2.1" layer="94">L25</text>
-<text x="28" y="70.48" size="2.1" layer="94">M121</text>
-<text x="50" y="70.48" size="2.1" layer="94">53 55</text>
-<text x="12" y="67.3" size="2.1" layer="94">L26</text>
-<text x="28" y="67.3" size="2.1" layer="94">M113</text>
-<text x="50" y="67.3" size="2.1" layer="94">23 24 39</text>
-<text x="12" y="64.12" size="2.1" layer="94">L27</text>
-<text x="28" y="64.12" size="2.1" layer="94">M216</text>
-<text x="50" y="64.12" size="2.1" layer="94">24 53</text>
-<text x="12" y="60.95" size="2.1" layer="94">L28</text>
-<text x="28" y="60.95" size="2.1" layer="94">M216</text>
-<text x="50" y="60.95" size="2.1" layer="94">24</text>
-<text x="12" y="57.78" size="2.1" layer="94">L29</text>
-<text x="28" y="57.78" size="2.1" layer="94">M115</text>
-<text x="50" y="57.78" size="2.1" layer="94">100 101</text>
-<text x="192" y="337.18" size="2.1" layer="94" ratio="12">SLOT</text>
-<text x="208" y="337.18" size="2.1" layer="94" ratio="12">MODULE</text>
-<text x="230" y="337.18" size="2.1" layer="94" ratio="12">SHEETS</text>
-<text x="192" y="334" size="2.1" layer="94">L30</text>
-<text x="208" y="334" size="2.1" layer="94">M117</text>
-<text x="230" y="334" size="2.1" layer="94">100 102</text>
-<text x="192" y="330.82" size="2.1" layer="94">L31</text>
-<text x="208" y="330.82" size="2.1" layer="94">M121</text>
-<text x="230" y="330.82" size="2.1" layer="94">100 102</text>
-<text x="192" y="327.65" size="2.1" layer="94">L33</text>
-<text x="208" y="327.65" size="2.1" layer="94">M111</text>
-<text x="230" y="327.65" size="2.1" layer="94">100 101 102</text>
-<text x="192" y="324.48" size="2.1" layer="94">L34</text>
-<text x="208" y="324.48" size="2.1" layer="94">M115</text>
-<text x="230" y="324.48" size="2.1" layer="94">100 101 102</text>
-<text x="192" y="321.3" size="2.1" layer="94">L35</text>
-<text x="208" y="321.3" size="2.1" layer="94">M113</text>
-<text x="230" y="321.3" size="2.1" layer="94">100</text>
-<text x="192" y="318.12" size="2.1" layer="94">L36</text>
-<text x="208" y="318.12" size="2.1" layer="94">M113</text>
-<text x="230" y="318.12" size="2.1" layer="94">100 102</text>
-<text x="192" y="314.95" size="2.1" layer="94">L37</text>
-<text x="208" y="314.95" size="2.1" layer="94">M160</text>
-<text x="230" y="314.95" size="2.1" layer="94">100 102</text>
-<text x="192" y="311.77" size="2.1" layer="94">L38</text>
-<text x="208" y="311.77" size="2.1" layer="94">M112</text>
-<text x="230" y="311.77" size="2.1" layer="94">9 10 19 24 35 43 100</text>
-<text x="192" y="308.6" size="2.1" layer="94">L39</text>
-<text x="208" y="308.6" size="2.1" layer="94">M117</text>
-<text x="230" y="308.6" size="2.1" layer="94">9 10 38 100</text>
-<text x="192" y="305.43" size="2.1" layer="94">L40</text>
-<text x="208" y="305.43" size="2.1" layer="94">M113</text>
-<text x="230" y="305.43" size="2.1" layer="94">9 10 38</text>
-<text x="192" y="302.25" size="2.1" layer="94">M02</text>
-<text x="208" y="302.25" size="2.1" layer="94">M901</text>
-<text x="230" y="302.25" size="2.1" layer="94">22</text>
-<text x="192" y="299.07" size="2.1" layer="94">M03</text>
-<text x="208" y="299.07" size="2.1" layer="94">W681</text>
-<text x="230" y="299.07" size="2.1" layer="94">81</text>
-<text x="192" y="295.9" size="2.1" layer="94">MN05</text>
-<text x="208" y="295.9" size="2.1" layer="94">M704</text>
-<text x="230" y="295.9" size="2.1" layer="94">103</text>
-<text x="192" y="292.73" size="2.1" layer="94">M06</text>
-<text x="208" y="292.73" size="2.1" layer="94">M706</text>
-<text x="230" y="292.73" size="2.1" layer="94">45</text>
-<text x="192" y="289.55" size="2.1" layer="94">M07</text>
-<text x="208" y="289.55" size="2.1" layer="94">M707</text>
-<text x="230" y="289.55" size="2.1" layer="94">46</text>
-<text x="192" y="286.38" size="2.1" layer="94">M08</text>
-<text x="208" y="286.38" size="2.1" layer="94">M113</text>
-<text x="230" y="286.38" size="2.1" layer="94">9 45 46 105 106</text>
-<text x="192" y="283.2" size="2.1" layer="94">MN09</text>
-<text x="208" y="283.2" size="2.1" layer="94">M706</text>
-<text x="230" y="283.2" size="2.1" layer="94">106</text>
-<text x="192" y="280.02" size="2.1" layer="94">MN10</text>
-<text x="208" y="280.02" size="2.1" layer="94">M707</text>
-<text x="230" y="280.02" size="2.1" layer="94">107</text>
-<text x="192" y="276.85" size="2.1" layer="94">M11</text>
-<text x="208" y="276.85" size="2.1" layer="94">M660</text>
-<text x="230" y="276.85" size="2.1" layer="94">20</text>
-<text x="192" y="273.68" size="2.1" layer="94">M12</text>
-<text x="208" y="273.68" size="2.1" layer="94">M660</text>
-<text x="230" y="273.68" size="2.1" layer="94">20</text>
-<text x="192" y="270.5" size="2.1" layer="94">M13</text>
-<text x="208" y="270.5" size="2.1" layer="94">M660</text>
-<text x="230" y="270.5" size="2.1" layer="94">20</text>
-<text x="192" y="267.32" size="2.1" layer="94">M14</text>
-<text x="208" y="267.32" size="2.1" layer="94">M623</text>
-<text x="230" y="267.32" size="2.1" layer="94">20</text>
-<text x="192" y="264.15" size="2.1" layer="94">M15</text>
-<text x="208" y="264.15" size="2.1" layer="94">M623</text>
-<text x="230" y="264.15" size="2.1" layer="94">20</text>
-<text x="192" y="260.98" size="2.1" layer="94">M16</text>
-<text x="208" y="260.98" size="2.1" layer="94">M623</text>
-<text x="230" y="260.98" size="2.1" layer="94">20 23</text>
-<text x="192" y="257.8" size="2.1" layer="94">M17</text>
-<text x="208" y="257.8" size="2.1" layer="94">M516</text>
-<text x="230" y="257.8" size="2.1" layer="94">17</text>
-<text x="192" y="254.62" size="2.1" layer="94">M18</text>
-<text x="208" y="254.62" size="2.1" layer="94">M516</text>
-<text x="230" y="254.62" size="2.1" layer="94">17</text>
-<text x="192" y="251.45" size="2.1" layer="94">M19</text>
-<text x="208" y="251.45" size="2.1" layer="94">M516</text>
-<text x="230" y="251.45" size="2.1" layer="94">18</text>
-<text x="192" y="248.28" size="2.1" layer="94">M20</text>
-<text x="208" y="248.28" size="2.1" layer="94">M623</text>
-<text x="230" y="248.28" size="2.1" layer="94">23</text>
-<text x="192" y="245.1" size="2.1" layer="94">M21</text>
-<text x="208" y="245.1" size="2.1" layer="94">M623</text>
-<text x="230" y="245.1" size="2.1" layer="94">18 23 104</text>
-<text x="192" y="241.93" size="2.1" layer="94">M22</text>
-<text x="208" y="241.93" size="2.1" layer="94">M617</text>
-<text x="230" y="241.93" size="2.1" layer="94">52 55</text>
-<text x="192" y="238.75" size="2.1" layer="94">M23</text>
-<text x="208" y="238.75" size="2.1" layer="94">M617</text>
-<text x="230" y="238.75" size="2.1" layer="94">52 55</text>
-<text x="192" y="235.57" size="2.1" layer="94">M24</text>
-<text x="208" y="235.57" size="2.1" layer="94">M617</text>
-<text x="230" y="235.57" size="2.1" layer="94">52</text>
-<text x="192" y="232.4" size="2.1" layer="94">M25</text>
-<text x="208" y="232.4" size="2.1" layer="94">M617</text>
-<text x="230" y="232.4" size="2.1" layer="94">52 55</text>
-<text x="192" y="229.23" size="2.1" layer="94">M26</text>
-<text x="208" y="229.23" size="2.1" layer="94">M617</text>
-<text x="230" y="229.23" size="2.1" layer="94">52 53</text>
-<text x="192" y="226.05" size="2.1" layer="94">M27</text>
-<text x="208" y="226.05" size="2.1" layer="94">M113</text>
-<text x="230" y="226.05" size="2.1" layer="94">52 53 55 104</text>
-<text x="192" y="222.88" size="2.1" layer="94">M28</text>
-<text x="208" y="222.88" size="2.1" layer="94">M121</text>
-<text x="230" y="222.88" size="2.1" layer="94">55 104</text>
-<text x="192" y="219.7" size="2.1" layer="94">M29</text>
-<text x="208" y="219.7" size="2.1" layer="94">M216</text>
-<text x="230" y="219.7" size="2.1" layer="94">55</text>
-<text x="192" y="216.53" size="2.1" layer="94">M30</text>
-<text x="208" y="216.53" size="2.1" layer="94">M216</text>
-<text x="230" y="216.53" size="2.1" layer="94">55</text>
-<text x="192" y="213.35" size="2.1" layer="94">M31</text>
-<text x="208" y="213.35" size="2.1" layer="94">M216</text>
-<text x="230" y="213.35" size="2.1" layer="94">55</text>
-<text x="192" y="210.18" size="2.1" layer="94">M32</text>
-<text x="208" y="210.18" size="2.1" layer="94">M169</text>
-<text x="230" y="210.18" size="2.1" layer="94">55</text>
-<text x="192" y="207" size="2.1" layer="94">M33</text>
-<text x="208" y="207" size="2.1" layer="94">M113</text>
-<text x="230" y="207" size="2.1" layer="94">101 102</text>
-<text x="192" y="203.83" size="2.1" layer="94">M34</text>
-<text x="208" y="203.83" size="2.1" layer="94">M117</text>
-<text x="230" y="203.83" size="2.1" layer="94">10 101 102</text>
-<text x="192" y="200.65" size="2.1" layer="94">M35</text>
-<text x="208" y="200.65" size="2.1" layer="94">M160</text>
-<text x="230" y="200.65" size="2.1" layer="94">101 102</text>
-<text x="192" y="197.47" size="2.1" layer="94">M36</text>
-<text x="208" y="197.47" size="2.1" layer="94">M160</text>
-<text x="230" y="197.47" size="2.1" layer="94">101</text>
-<text x="192" y="194.3" size="2.1" layer="94">M37</text>
-<text x="208" y="194.3" size="2.1" layer="94">M216</text>
-<text x="230" y="194.3" size="2.1" layer="94">101 102</text>
-<text x="192" y="191.12" size="2.1" layer="94">M38</text>
-<text x="208" y="191.12" size="2.1" layer="94">M111</text>
-<text x="230" y="191.12" size="2.1" layer="94">5 8 9 10 18 24 100</text>
-<text x="192" y="187.95" size="2.1" layer="94">M39</text>
-<text x="208" y="187.95" size="2.1" layer="94">M216</text>
-<text x="230" y="187.95" size="2.1" layer="94">10 38</text>
-<text x="192" y="184.78" size="2.1" layer="94">M40</text>
-<text x="208" y="184.78" size="2.1" layer="94">M111</text>
-<text x="230" y="184.78" size="2.1" layer="94">9 10 18 24 53 104</text>
-<text x="192" y="181.6" size="2.1" layer="94">N02</text>
-<text x="208" y="181.6" size="2.1" layer="94">W076</text>
-<text x="230" y="181.6" size="2.1" layer="94">45 46</text>
-<text x="192" y="178.43" size="2.1" layer="94">N03</text>
-<text x="208" y="178.43" size="2.1" layer="94">W076</text>
-<text x="230" y="178.43" size="2.1" layer="94">106 107</text>
-<text x="192" y="175.25" size="2.1" layer="94">N04</text>
-<text x="208" y="175.25" size="2.1" layer="94">W025</text>
-<text x="230" y="175.25" size="2.1" layer="94">103</text>
-<text x="192" y="172.08" size="2.1" layer="94">N08</text>
-<text x="208" y="172.08" size="2.1" layer="94">M452</text>
-<text x="230" y="172.08" size="2.1" layer="94">46</text>
-<text x="192" y="168.9" size="2.1" layer="94">N11</text>
-<text x="208" y="168.9" size="2.1" layer="94">M405</text>
-<text x="230" y="168.9" size="2.1" layer="94">105</text>
-<text x="192" y="165.73" size="2.1" layer="94">N12</text>
-<text x="208" y="165.73" size="2.1" layer="94">M216</text>
-<text x="230" y="165.73" size="2.1" layer="94">105</text>
-<text x="192" y="162.55" size="2.1" layer="94">N13</text>
-<text x="208" y="162.55" size="2.1" layer="94">M903</text>
-<text x="230" y="162.55" size="2.1" layer="94">14</text>
-<text x="192" y="159.38" size="2.1" layer="94">N14</text>
-<text x="208" y="159.38" size="2.1" layer="94">M903</text>
-<text x="230" y="159.38" size="2.1" layer="94">14</text>
-<text x="192" y="156.2" size="2.1" layer="94">N15</text>
-<text x="208" y="156.2" size="2.1" layer="94">M903</text>
-<text x="230" y="156.2" size="2.1" layer="94">14</text>
-<text x="192" y="153.03" size="2.1" layer="94">N16</text>
-<text x="208" y="153.03" size="2.1" layer="94">M903</text>
-<text x="230" y="153.03" size="2.1" layer="94">14</text>
-<text x="192" y="149.85" size="2.1" layer="94">N17</text>
-<text x="208" y="149.85" size="2.1" layer="94">M903</text>
-<text x="230" y="149.85" size="2.1" layer="94">14</text>
-<text x="192" y="146.68" size="2.1" layer="94">N18</text>
-<text x="208" y="146.68" size="2.1" layer="94">M903</text>
-<text x="230" y="146.68" size="2.1" layer="94">14</text>
-<text x="192" y="143.5" size="2.1" layer="94">N20</text>
-<text x="208" y="143.5" size="2.1" layer="94">W021</text>
-<text x="230" y="143.5" size="2.1" layer="94">14</text>
-<text x="192" y="140.33" size="2.1" layer="94">N21</text>
-<text x="208" y="140.33" size="2.1" layer="94">W021</text>
-<text x="230" y="140.33" size="2.1" layer="94">14</text>
-<text x="192" y="137.15" size="2.1" layer="94">N22</text>
-<text x="208" y="137.15" size="2.1" layer="94">W021</text>
-<text x="230" y="137.15" size="2.1" layer="94">14</text>
-<text x="192" y="133.98" size="2.1" layer="94">N23</text>
-<text x="208" y="133.98" size="2.1" layer="94">W021</text>
-<text x="230" y="133.98" size="2.1" layer="94">14</text>
-<text x="192" y="130.8" size="2.1" layer="94">N24</text>
-<text x="208" y="130.8" size="2.1" layer="94">W021</text>
-<text x="230" y="130.8" size="2.1" layer="94">14</text>
-<text x="192" y="127.62" size="2.1" layer="94">N25</text>
-<text x="208" y="127.62" size="2.1" layer="94">M304</text>
-<text x="230" y="127.62" size="2.1" layer="94">10 105</text>
-<text x="192" y="124.45" size="2.1" layer="94">N26</text>
-<text x="208" y="124.45" size="2.1" layer="94">W603</text>
-<text x="230" y="124.45" size="2.1" layer="94">10</text>
-<text x="192" y="121.28" size="2.1" layer="94">N27</text>
-<text x="208" y="121.28" size="2.1" layer="94">W512</text>
-<text x="230" y="121.28" size="2.1" layer="94">10 81</text>
-<text x="192" y="118.1" size="2.1" layer="94">N28</text>
-<text x="208" y="118.1" size="2.1" layer="94">M900</text>
-<text x="230" y="118.1" size="2.1" layer="94">21</text>
-<text x="192" y="114.93" size="2.1" layer="94">N29</text>
-<text x="208" y="114.93" size="2.1" layer="94">M900</text>
-<text x="230" y="114.93" size="2.1" layer="94">4</text>
-<text x="192" y="111.75" size="2.1" layer="94">N30</text>
-<text x="208" y="111.75" size="2.1" layer="94">M900</text>
-<text x="230" y="111.75" size="2.1" layer="94">4</text>
-<text x="192" y="108.58" size="2.1" layer="94">N31</text>
-<text x="208" y="108.58" size="2.1" layer="94">M900</text>
-<text x="230" y="108.58" size="2.1" layer="94">4</text>
-<text x="192" y="105.4" size="2.1" layer="94">N32</text>
-<text x="208" y="105.4" size="2.1" layer="94">M900</text>
-<text x="230" y="105.4" size="2.1" layer="94">4</text>
-<text x="192" y="102.23" size="2.1" layer="94">N33</text>
-<text x="208" y="102.23" size="2.1" layer="94">G793</text>
-<text x="230" y="102.23" size="2.1" layer="94">9</text>
-<text x="192" y="99.05" size="2.1" layer="94">N34</text>
-<text x="208" y="99.05" size="2.1" layer="94">G793</text>
-<text x="230" y="99.05" size="2.1" layer="94">9</text>
-<text x="192" y="95.88" size="2.1" layer="94">N35</text>
-<text x="208" y="95.88" size="2.1" layer="94">G793</text>
-<text x="230" y="95.88" size="2.1" layer="94">9</text>
-<text x="192" y="92.7" size="2.1" layer="94">N36</text>
-<text x="208" y="92.7" size="2.1" layer="94">G793</text>
-<text x="230" y="92.7" size="2.1" layer="94">9</text>
-<text x="192" y="89.53" size="2.1" layer="94">N37</text>
-<text x="208" y="89.53" size="2.1" layer="94">G916</text>
-<text x="230" y="89.53" size="2.1" layer="94">9 10 71</text>
-<text x="192" y="86.35" size="2.1" layer="94">N40</text>
-<text x="208" y="86.35" size="2.1" layer="94">M113</text>
-<text x="230" y="86.35" size="2.1" layer="94">9 10 55</text>
-<text x="192" y="83.18" size="2.1" layer="94">P02</text>
-<text x="208" y="83.18" size="2.1" layer="94">M905</text>
-<text x="230" y="83.18" size="2.1" layer="94">41</text>
-<text x="192" y="80" size="2.1" layer="94">P03</text>
-<text x="208" y="80" size="2.1" layer="94">M133</text>
-<text x="230" y="80" size="2.1" layer="94">6 34 44 90 97</text>
-<text x="192" y="76.82" size="2.1" layer="94">P04</text>
-<text x="208" y="76.82" size="2.1" layer="94">M611</text>
-<text x="230" y="76.82" size="2.1" layer="94">6 44 87 90 95 96</text>
-<text x="192" y="73.65" size="2.1" layer="94">P05</text>
-<text x="208" y="73.65" size="2.1" layer="94">M127</text>
-<text x="230" y="73.65" size="2.1" layer="94">44</text>
-<text x="192" y="70.48" size="2.1" layer="94">P06</text>
-<text x="208" y="70.48" size="2.1" layer="94">M135</text>
-<text x="230" y="70.48" size="2.1" layer="94">34 44 86 87 95 96</text>
-<text x="192" y="67.3" size="2.1" layer="94">P07</text>
-<text x="208" y="67.3" size="2.1" layer="94">M133</text>
-<text x="230" y="67.3" size="2.1" layer="94">18 44 87 94</text>
-<text x="192" y="64.12" size="2.1" layer="94">P08</text>
-<text x="208" y="64.12" size="2.1" layer="94">M611</text>
-<text x="230" y="64.12" size="2.1" layer="94">34 87 95 96</text>
-<text x="192" y="60.95" size="2.1" layer="94">P09</text>
-<text x="208" y="60.95" size="2.1" layer="94">M121</text>
-<text x="230" y="60.95" size="2.1" layer="94">44</text>
-<text x="192" y="57.78" size="2.1" layer="94">P10</text>
-<text x="208" y="57.78" size="2.1" layer="94">M623</text>
-<text x="230" y="57.78" size="2.1" layer="94">90</text>
-<text x="372" y="337.18" size="2.1" layer="94" ratio="12">SLOT</text>
-<text x="388" y="337.18" size="2.1" layer="94" ratio="12">MODULE</text>
-<text x="410" y="337.18" size="2.1" layer="94" ratio="12">SHEETS</text>
-<text x="372" y="334" size="2.1" layer="94">P11</text>
-<text x="388" y="334" size="2.1" layer="94">M623</text>
-<text x="410" y="334" size="2.1" layer="94">90 92</text>
-<text x="372" y="330.82" size="2.1" layer="94">PR12</text>
-<text x="388" y="330.82" size="2.1" layer="94">M107</text>
-<text x="410" y="330.82" size="2.1" layer="94">87</text>
-<text x="372" y="327.65" size="2.1" layer="94">PR13</text>
-<text x="388" y="327.65" size="2.1" layer="94">M734</text>
-<text x="410" y="327.65" size="2.1" layer="94">87</text>
-<text x="372" y="324.48" size="2.1" layer="94">P26</text>
-<text x="388" y="324.48" size="2.1" layer="94">M903</text>
-<text x="410" y="324.48" size="2.1" layer="94">89</text>
-<text x="372" y="321.3" size="2.1" layer="94">P28</text>
-<text x="388" y="321.3" size="2.1" layer="94">M401</text>
-<text x="410" y="321.3" size="2.1" layer="94">86</text>
-<text x="372" y="318.12" size="2.1" layer="94">P29</text>
-<text x="388" y="318.12" size="2.1" layer="94">M139</text>
-<text x="410" y="318.12" size="2.1" layer="94">86 87 94</text>
-<text x="372" y="314.95" size="2.1" layer="94">P30</text>
-<text x="388" y="314.95" size="2.1" layer="94">M133</text>
-<text x="410" y="314.95" size="2.1" layer="94">34 86 95 96</text>
-<text x="372" y="311.77" size="2.1" layer="94">P31</text>
-<text x="388" y="311.77" size="2.1" layer="94">M216</text>
-<text x="410" y="311.77" size="2.1" layer="94">86 89</text>
-<text x="372" y="308.6" size="2.1" layer="94">P32</text>
-<text x="388" y="308.6" size="2.1" layer="94">M133</text>
-<text x="410" y="308.6" size="2.1" layer="94">34 89 95</text>
-<text x="372" y="305.43" size="2.1" layer="94">P33</text>
-<text x="388" y="305.43" size="2.1" layer="94">M133</text>
-<text x="410" y="305.43" size="2.1" layer="94">34 93 95</text>
-<text x="372" y="302.25" size="2.1" layer="94">P34</text>
-<text x="388" y="302.25" size="2.1" layer="94">M611</text>
-<text x="410" y="302.25" size="2.1" layer="94">34 89 90 92 95 96</text>
-<text x="372" y="299.07" size="2.1" layer="94">P35</text>
-<text x="388" y="299.07" size="2.1" layer="94">M159</text>
-<text x="410" y="299.07" size="2.1" layer="94">93</text>
-<text x="372" y="295.9" size="2.1" layer="94">P36</text>
-<text x="388" y="295.9" size="2.1" layer="94">M121</text>
-<text x="410" y="295.9" size="2.1" layer="94">86 89 92 93</text>
-<text x="372" y="292.73" size="2.1" layer="94">P37</text>
-<text x="388" y="292.73" size="2.1" layer="94">M611</text>
-<text x="410" y="292.73" size="2.1" layer="94">18 44 87 89 93 95</text>
-<text x="372" y="289.55" size="2.1" layer="94">P38</text>
-<text x="388" y="289.55" size="2.1" layer="94">M133</text>
-<text x="410" y="289.55" size="2.1" layer="94">44 86 93 96</text>
-<text x="372" y="286.38" size="2.1" layer="94">P39</text>
-<text x="388" y="286.38" size="2.1" layer="94">M192</text>
-<text x="410" y="286.38" size="2.1" layer="94">92</text>
-<text x="372" y="283.2" size="2.1" layer="94">P40</text>
-<text x="388" y="283.2" size="2.1" layer="94">M133</text>
-<text x="410" y="283.2" size="2.1" layer="94">86 88</text>
-<text x="372" y="280.02" size="2.1" layer="94">R02</text>
-<text x="388" y="280.02" size="2.1" layer="94">M627</text>
-<text x="410" y="280.02" size="2.1" layer="94">34 87 89 94</text>
-<text x="372" y="276.85" size="2.1" layer="94">R03</text>
-<text x="388" y="276.85" size="2.1" layer="94">M238</text>
-<text x="410" y="276.85" size="2.1" layer="94">94</text>
-<text x="372" y="273.68" size="2.1" layer="94">R04</text>
-<text x="388" y="273.68" size="2.1" layer="94">M238</text>
-<text x="410" y="273.68" size="2.1" layer="94">94</text>
-<text x="372" y="270.5" size="2.1" layer="94">R05</text>
-<text x="388" y="270.5" size="2.1" layer="94">M238</text>
-<text x="410" y="270.5" size="2.1" layer="94">94</text>
-<text x="372" y="267.32" size="2.1" layer="94">R06</text>
-<text x="388" y="267.32" size="2.1" layer="94">M238</text>
-<text x="410" y="267.32" size="2.1" layer="94">94</text>
-<text x="372" y="264.15" size="2.1" layer="94">R07</text>
-<text x="388" y="264.15" size="2.1" layer="94">M611</text>
-<text x="410" y="264.15" size="2.1" layer="94">44 86 89 90 94</text>
-<text x="372" y="260.98" size="2.1" layer="94">R08</text>
-<text x="388" y="260.98" size="2.1" layer="94">M103</text>
-<text x="410" y="260.98" size="2.1" layer="94">88</text>
-<text x="372" y="257.8" size="2.1" layer="94">R09</text>
-<text x="388" y="257.8" size="2.1" layer="94">M623</text>
-<text x="410" y="257.8" size="2.1" layer="94">97</text>
-<text x="372" y="254.62" size="2.1" layer="94">R10</text>
-<text x="388" y="254.62" size="2.1" layer="94">M623</text>
-<text x="410" y="254.62" size="2.1" layer="94">92 97</text>
-<text x="372" y="251.45" size="2.1" layer="94">R11</text>
-<text x="388" y="251.45" size="2.1" layer="94">M623</text>
-<text x="410" y="251.45" size="2.1" layer="94">95</text>
-<text x="372" y="248.28" size="2.1" layer="94">R14</text>
-<text x="388" y="248.28" size="2.1" layer="94">M101</text>
-<text x="410" y="248.28" size="2.1" layer="94">88</text>
-<text x="372" y="245.1" size="2.1" layer="94">R15</text>
-<text x="388" y="245.1" size="2.1" layer="94">M002</text>
-<text x="410" y="245.1" size="2.1" layer="94">92</text>
-<text x="372" y="241.93" size="2.1" layer="94">R16</text>
-<text x="388" y="241.93" size="2.1" layer="94">M905</text>
-<text x="410" y="241.93" size="2.1" layer="94">92</text>
-<text x="372" y="238.75" size="2.1" layer="94">R19</text>
-<text x="388" y="238.75" size="2.1" layer="94">M623</text>
-<text x="410" y="238.75" size="2.1" layer="94">91</text>
-<text x="372" y="235.57" size="2.1" layer="94">R20</text>
-<text x="388" y="235.57" size="2.1" layer="94">M623</text>
-<text x="410" y="235.57" size="2.1" layer="94">91</text>
-<text x="372" y="232.4" size="2.1" layer="94">R21</text>
-<text x="388" y="232.4" size="2.1" layer="94">M906</text>
-<text x="410" y="232.4" size="2.1" layer="94">91</text>
-<text x="372" y="229.23" size="2.1" layer="94">R22</text>
-<text x="388" y="229.23" size="2.1" layer="94">M906</text>
-<text x="410" y="229.23" size="2.1" layer="94">89 90 91 98 99</text>
-<text x="372" y="226.05" size="2.1" layer="94">R23</text>
-<text x="388" y="226.05" size="2.1" layer="94">M623</text>
-<text x="410" y="226.05" size="2.1" layer="94">98</text>
-<text x="372" y="222.88" size="2.1" layer="94">R24</text>
-<text x="388" y="222.88" size="2.1" layer="94">M623</text>
-<text x="410" y="222.88" size="2.1" layer="94">98</text>
-<text x="372" y="219.7" size="2.1" layer="94">R25</text>
-<text x="388" y="219.7" size="2.1" layer="94">M906</text>
-<text x="410" y="219.7" size="2.1" layer="94">98</text>
-<text x="372" y="216.53" size="2.1" layer="94">R26</text>
-<text x="388" y="216.53" size="2.1" layer="94">M623</text>
-<text x="410" y="216.53" size="2.1" layer="94">99</text>
-<text x="372" y="213.35" size="2.1" layer="94">R27</text>
-<text x="388" y="213.35" size="2.1" layer="94">M623</text>
-<text x="410" y="213.35" size="2.1" layer="94">99</text>
-<text x="372" y="210.18" size="2.1" layer="94">R28</text>
-<text x="388" y="210.18" size="2.1" layer="94">M906</text>
-<text x="410" y="210.18" size="2.1" layer="94">99</text>
-<text x="372" y="207" size="2.1" layer="94">R29</text>
-<text x="388" y="207" size="2.1" layer="94">M112</text>
-<text x="410" y="207" size="2.1" layer="94">34 86 87 90</text>
-<text x="372" y="203.83" size="2.1" layer="94">R30</text>
-<text x="388" y="203.83" size="2.1" layer="94">M133</text>
-<text x="410" y="203.83" size="2.1" layer="94">18 34 44 86 93 96</text>
-<text x="372" y="200.65" size="2.1" layer="94">R31</text>
-<text x="388" y="200.65" size="2.1" layer="94">M627</text>
-<text x="410" y="200.65" size="2.1" layer="94">44 86 89 96</text>
-<text x="372" y="197.47" size="2.1" layer="94">R32</text>
-<text x="388" y="197.47" size="2.1" layer="94">M611</text>
-<text x="410" y="197.47" size="2.1" layer="94">34 44 86 89 95</text>
-<text x="372" y="194.3" size="2.1" layer="94">R33</text>
-<text x="388" y="194.3" size="2.1" layer="94">M205</text>
-<text x="410" y="194.3" size="2.1" layer="94">86 87</text>
-<text x="372" y="191.12" size="2.1" layer="94">R34</text>
-<text x="388" y="191.12" size="2.1" layer="94">M207X</text>
-<text x="410" y="191.12" size="2.1" layer="94">86 89</text>
-<text x="372" y="187.95" size="2.1" layer="94">R35</text>
-<text x="388" y="187.95" size="2.1" layer="94">M155</text>
-<text x="410" y="187.95" size="2.1" layer="94">86</text>
-<text x="372" y="184.78" size="2.1" layer="94">R36</text>
-<text x="388" y="184.78" size="2.1" layer="94">M238</text>
-<text x="410" y="184.78" size="2.1" layer="94">86 93</text>
-<text x="372" y="181.6" size="2.1" layer="94">R37</text>
-<text x="388" y="181.6" size="2.1" layer="94">M205</text>
-<text x="410" y="181.6" size="2.1" layer="94">92</text>
-<text x="372" y="178.43" size="2.1" layer="94">R38</text>
-<text x="388" y="178.43" size="2.1" layer="94">M205</text>
-<text x="410" y="178.43" size="2.1" layer="94">92</text>
-<text x="372" y="175.25" size="2.1" layer="94">R39</text>
-<text x="388" y="175.25" size="2.1" layer="94">M205</text>
-<text x="410" y="175.25" size="2.1" layer="94">92</text>
-<text x="372" y="172.08" size="2.1" layer="94">R40</text>
-<text x="388" y="172.08" size="2.1" layer="94">M135</text>
-<text x="410" y="172.08" size="2.1" layer="94">34 89 92 95 96</text>
-<text x="372" y="168.9" size="2.1" layer="94">TU55-AB02</text>
-<text x="388" y="168.9" size="2.1" layer="94">W032</text>
-<text x="410" y="168.9" size="2.1" layer="94">71</text>
-<text x="438.15" y="35.56" size="2.54" layer="94">MODULE LOCATOR</text>
-<text x="438.15" y="26.67" size="2.54" layer="94">PDP-12 MASTER  SHEET 3</text>
+<text x="12" y="351.62" size="4" layer="94" ratio="12">PDP-12 LOGIC  —  MODULE LOCATOR  (2 of 2)</text>
+<text x="12" y="347.12" size="2.2" layer="94">Slot, module and the master sheet numbers that place it (see the index on sheet 1). Quad modules are listed by their two-row slot name (e.g. CD37 = C37 + D37).</text>
+<text x="12" y="342.8" size="2.1" layer="94" ratio="12">SLOT</text>
+<text x="28" y="342.8" size="2.1" layer="94" ratio="12">MODULE</text>
+<text x="50" y="342.8" size="2.1" layer="94" ratio="12">SHEETS</text>
+<text x="12" y="339.62" size="2.1" layer="94">J21</text>
+<text x="28" y="339.62" size="2.1" layer="94">M617</text>
+<text x="50" y="339.62" size="2.1" layer="94">6 39</text>
+<text x="12" y="336.44" size="2.1" layer="94">J22</text>
+<text x="28" y="336.44" size="2.1" layer="94">M117</text>
+<text x="50" y="336.44" size="2.1" layer="94">35 38 39</text>
+<text x="12" y="333.27" size="2.1" layer="94">J23</text>
+<text x="28" y="333.27" size="2.1" layer="94">M617</text>
+<text x="50" y="333.27" size="2.1" layer="94">24 38 40</text>
+<text x="12" y="330.1" size="2.1" layer="94">J24</text>
+<text x="28" y="330.1" size="2.1" layer="94">M121</text>
+<text x="50" y="330.1" size="2.1" layer="94">35 37 40</text>
+<text x="12" y="326.92" size="2.1" layer="94">J25</text>
+<text x="28" y="326.92" size="2.1" layer="94">M113</text>
+<text x="50" y="326.92" size="2.1" layer="94">13 36 104 108</text>
+<text x="12" y="323.75" size="2.1" layer="94">J26</text>
+<text x="28" y="323.75" size="2.1" layer="94">M160</text>
+<text x="50" y="323.75" size="2.1" layer="94">36</text>
+<text x="12" y="320.57" size="2.1" layer="94">J27</text>
+<text x="28" y="320.57" size="2.1" layer="94">M160</text>
+<text x="50" y="320.57" size="2.1" layer="94">36 41 104</text>
+<text x="12" y="317.39" size="2.1" layer="94">J28</text>
+<text x="28" y="317.39" size="2.1" layer="94">M160</text>
+<text x="50" y="317.39" size="2.1" layer="94">35 37</text>
+<text x="12" y="314.22" size="2.1" layer="94">J29</text>
+<text x="28" y="314.22" size="2.1" layer="94">M216</text>
+<text x="50" y="314.22" size="2.1" layer="94">6 10 35 41 101</text>
+<text x="12" y="311.05" size="2.1" layer="94">J30</text>
+<text x="28" y="311.05" size="2.1" layer="94">M115</text>
+<text x="50" y="311.05" size="2.1" layer="94">35 39 41</text>
+<text x="12" y="307.87" size="2.1" layer="94">J31</text>
+<text x="28" y="307.87" size="2.1" layer="94">M113</text>
+<text x="50" y="307.87" size="2.1" layer="94">35 39 41 53</text>
+<text x="12" y="304.69" size="2.1" layer="94">J32</text>
+<text x="28" y="304.69" size="2.1" layer="94">M119</text>
+<text x="50" y="304.69" size="2.1" layer="94">16 35 39 41 43</text>
+<text x="12" y="301.52" size="2.1" layer="94">J33</text>
+<text x="28" y="301.52" size="2.1" layer="94">M113</text>
+<text x="50" y="301.52" size="2.1" layer="94">16 36 43</text>
+<text x="12" y="298.35" size="2.1" layer="94">J34</text>
+<text x="28" y="298.35" size="2.1" layer="94">M161</text>
+<text x="50" y="298.35" size="2.1" layer="94">16</text>
+<text x="12" y="295.17" size="2.1" layer="94">J35</text>
+<text x="28" y="295.17" size="2.1" layer="94">M161</text>
+<text x="50" y="295.17" size="2.1" layer="94">16</text>
+<text x="12" y="292" size="2.1" layer="94">J36</text>
+<text x="28" y="292" size="2.1" layer="94">M161</text>
+<text x="50" y="292" size="2.1" layer="94">16</text>
+<text x="12" y="288.82" size="2.1" layer="94">J37</text>
+<text x="28" y="288.82" size="2.1" layer="94">M161</text>
+<text x="50" y="288.82" size="2.1" layer="94">16</text>
+<text x="12" y="285.64" size="2.1" layer="94">J38</text>
+<text x="28" y="285.64" size="2.1" layer="94">M161</text>
+<text x="50" y="285.64" size="2.1" layer="94">16</text>
+<text x="12" y="282.47" size="2.1" layer="94">J39</text>
+<text x="28" y="282.47" size="2.1" layer="94">M161</text>
+<text x="50" y="282.47" size="2.1" layer="94">16</text>
+<text x="12" y="279.3" size="2.1" layer="94">J40</text>
+<text x="28" y="279.3" size="2.1" layer="94">M161</text>
+<text x="50" y="279.3" size="2.1" layer="94">16</text>
+<text x="12" y="276.12" size="2.1" layer="94">K01</text>
+<text x="28" y="276.12" size="2.1" layer="94">M903</text>
+<text x="50" y="276.12" size="2.1" layer="94">22</text>
+<text x="12" y="272.94" size="2.1" layer="94">K02</text>
+<text x="28" y="272.94" size="2.1" layer="94">M903</text>
+<text x="50" y="272.94" size="2.1" layer="94">22</text>
+<text x="12" y="269.77" size="2.1" layer="94">K03</text>
+<text x="28" y="269.77" size="2.1" layer="94">M113</text>
+<text x="50" y="269.77" size="2.1" layer="94">6 24 36</text>
+<text x="12" y="266.6" size="2.1" layer="94">K04</text>
+<text x="28" y="266.6" size="2.1" layer="94">M115</text>
+<text x="50" y="266.6" size="2.1" layer="94">6 19</text>
+<text x="12" y="263.42" size="2.1" layer="94">K05</text>
+<text x="28" y="263.42" size="2.1" layer="94">M117</text>
+<text x="50" y="263.42" size="2.1" layer="94">5 6 11 19</text>
+<text x="12" y="260.25" size="2.1" layer="94">K06</text>
+<text x="28" y="260.25" size="2.1" layer="94">M216</text>
+<text x="50" y="260.25" size="2.1" layer="94">6</text>
+<text x="12" y="257.07" size="2.1" layer="94">K07</text>
+<text x="28" y="257.07" size="2.1" layer="94">M216</text>
+<text x="50" y="257.07" size="2.1" layer="94">6</text>
+<text x="12" y="253.9" size="2.1" layer="94">K08</text>
+<text x="28" y="253.9" size="2.1" layer="94">M160</text>
+<text x="50" y="253.9" size="2.1" layer="94">5 6 19</text>
+<text x="12" y="250.72" size="2.1" layer="94">K09</text>
+<text x="28" y="250.72" size="2.1" layer="94">M111</text>
+<text x="50" y="250.72" size="2.1" layer="94">6 8 11 13 23 35 36 39 43 55</text>
+<text x="12" y="247.55" size="2.1" layer="94">K10</text>
+<text x="28" y="247.55" size="2.1" layer="94">M119</text>
+<text x="50" y="247.55" size="2.1" layer="94">5 19</text>
+<text x="12" y="244.37" size="2.1" layer="94">K11</text>
+<text x="28" y="244.37" size="2.1" layer="94">M216</text>
+<text x="50" y="244.37" size="2.1" layer="94">19</text>
+<text x="12" y="241.19" size="2.1" layer="94">K12</text>
+<text x="28" y="241.19" size="2.1" layer="94">M617</text>
+<text x="50" y="241.19" size="2.1" layer="94">5 19 24</text>
+<text x="12" y="238.02" size="2.1" layer="94">K13</text>
+<text x="28" y="238.02" size="2.1" layer="94">M115</text>
+<text x="50" y="238.02" size="2.1" layer="94">5 6 9 10 26 27</text>
+<text x="12" y="234.85" size="2.1" layer="94">K14</text>
+<text x="28" y="234.85" size="2.1" layer="94">M113</text>
+<text x="50" y="234.85" size="2.1" layer="94">19 26 27 36</text>
+<text x="12" y="231.67" size="2.1" layer="94">K15</text>
+<text x="28" y="231.67" size="2.1" layer="94">M169</text>
+<text x="50" y="231.67" size="2.1" layer="94">26</text>
+<text x="12" y="228.5" size="2.1" layer="94">K16</text>
+<text x="28" y="228.5" size="2.1" layer="94">M169</text>
+<text x="50" y="228.5" size="2.1" layer="94">26</text>
+<text x="12" y="225.32" size="2.1" layer="94">K17</text>
+<text x="28" y="225.32" size="2.1" layer="94">M169</text>
+<text x="50" y="225.32" size="2.1" layer="94">26</text>
+<text x="12" y="222.15" size="2.1" layer="94">K18</text>
+<text x="28" y="222.15" size="2.1" layer="94">M169</text>
+<text x="50" y="222.15" size="2.1" layer="94">27</text>
+<text x="12" y="218.97" size="2.1" layer="94">K19</text>
+<text x="28" y="218.97" size="2.1" layer="94">M169</text>
+<text x="50" y="218.97" size="2.1" layer="94">27</text>
+<text x="12" y="215.8" size="2.1" layer="94">K20</text>
+<text x="28" y="215.8" size="2.1" layer="94">M169</text>
+<text x="50" y="215.8" size="2.1" layer="94">27</text>
+<text x="12" y="212.62" size="2.1" layer="94">K21</text>
+<text x="28" y="212.62" size="2.1" layer="94">M160</text>
+<text x="50" y="212.62" size="2.1" layer="94">13 38 39</text>
+<text x="12" y="209.45" size="2.1" layer="94">K22</text>
+<text x="28" y="209.45" size="2.1" layer="94">M113</text>
+<text x="50" y="209.45" size="2.1" layer="94">6 10 24 38 39 40 106</text>
+<text x="12" y="206.27" size="2.1" layer="94">K23</text>
+<text x="28" y="206.27" size="2.1" layer="94">M617</text>
+<text x="50" y="206.27" size="2.1" layer="94">25 37 38 40</text>
+<text x="12" y="203.09" size="2.1" layer="94">K24</text>
+<text x="28" y="203.09" size="2.1" layer="94">M212</text>
+<text x="50" y="203.09" size="2.1" layer="94">25</text>
+<text x="12" y="199.92" size="2.1" layer="94">K25</text>
+<text x="28" y="199.92" size="2.1" layer="94">M212</text>
+<text x="50" y="199.92" size="2.1" layer="94">25</text>
+<text x="12" y="196.75" size="2.1" layer="94">K26</text>
+<text x="28" y="196.75" size="2.1" layer="94">M115</text>
+<text x="50" y="196.75" size="2.1" layer="94">24 36 38</text>
+<text x="12" y="193.57" size="2.1" layer="94">K28</text>
+<text x="28" y="193.57" size="2.1" layer="94">M113</text>
+<text x="50" y="193.57" size="2.1" layer="94">12 13 33 35 36</text>
+<text x="12" y="190.4" size="2.1" layer="94">K29</text>
+<text x="28" y="190.4" size="2.1" layer="94">M115</text>
+<text x="50" y="190.4" size="2.1" layer="94">11 16 35</text>
+<text x="12" y="187.22" size="2.1" layer="94">K30</text>
+<text x="28" y="187.22" size="2.1" layer="94">M113</text>
+<text x="50" y="187.22" size="2.1" layer="94">10 11 35 37</text>
+<text x="12" y="184.05" size="2.1" layer="94">K31</text>
+<text x="28" y="184.05" size="2.1" layer="94">M160</text>
+<text x="50" y="184.05" size="2.1" layer="94">24 41 42</text>
+<text x="12" y="180.87" size="2.1" layer="94">KL32</text>
+<text x="28" y="180.87" size="2.1" layer="94">M700</text>
+<text x="50" y="180.87" size="2.1" layer="94">8 10</text>
+<text x="12" y="177.7" size="2.1" layer="94">K33</text>
+<text x="28" y="177.7" size="2.1" layer="94">M113</text>
+<text x="50" y="177.7" size="2.1" layer="94">10 24 36 41 42 43</text>
+<text x="12" y="174.52" size="2.1" layer="94">K34</text>
+<text x="28" y="174.52" size="2.1" layer="94">M111</text>
+<text x="50" y="174.52" size="2.1" layer="94">35 41 42 43</text>
+<text x="12" y="171.35" size="2.1" layer="94">K35</text>
+<text x="28" y="171.35" size="2.1" layer="94">M115</text>
+<text x="50" y="171.35" size="2.1" layer="94">24 41 42 43</text>
+<text x="12" y="168.17" size="2.1" layer="94">K36</text>
+<text x="28" y="168.17" size="2.1" layer="94">M113</text>
+<text x="50" y="168.17" size="2.1" layer="94">24 43</text>
+<text x="12" y="165" size="2.1" layer="94">K37</text>
+<text x="28" y="165" size="2.1" layer="94">M160</text>
+<text x="50" y="165" size="2.1" layer="94">41 43</text>
+<text x="12" y="161.82" size="2.1" layer="94">K38</text>
+<text x="28" y="161.82" size="2.1" layer="94">M141</text>
+<text x="50" y="161.82" size="2.1" layer="94">5 42</text>
+<text x="12" y="158.65" size="2.1" layer="94">K39</text>
+<text x="28" y="158.65" size="2.1" layer="94">M141</text>
+<text x="50" y="158.65" size="2.1" layer="94">5 42 53</text>
+<text x="12" y="155.47" size="2.1" layer="94">K40</text>
+<text x="28" y="155.47" size="2.1" layer="94">M141</text>
+<text x="50" y="155.47" size="2.1" layer="94">5 42 53</text>
+<text x="12" y="152.3" size="2.1" layer="94">L01</text>
+<text x="28" y="152.3" size="2.1" layer="94">M903</text>
+<text x="50" y="152.3" size="2.1" layer="94">22</text>
+<text x="12" y="149.12" size="2.1" layer="94">L02</text>
+<text x="28" y="149.12" size="2.1" layer="94">M901</text>
+<text x="50" y="149.12" size="2.1" layer="94">22</text>
+<text x="12" y="145.95" size="2.1" layer="94">L03</text>
+<text x="28" y="145.95" size="2.1" layer="94">M119</text>
+<text x="50" y="145.95" size="2.1" layer="94">11 52 122</text>
+<text x="12" y="142.77" size="2.1" layer="94">L04</text>
+<text x="28" y="142.77" size="2.1" layer="94">M216</text>
+<text x="50" y="142.77" size="2.1" layer="94">21</text>
+<text x="12" y="139.6" size="2.1" layer="94">L05</text>
+<text x="28" y="139.6" size="2.1" layer="94">M617</text>
+<text x="50" y="139.6" size="2.1" layer="94">8 21 23 24</text>
+<text x="12" y="136.42" size="2.1" layer="94">L06</text>
+<text x="28" y="136.42" size="2.1" layer="94">M160</text>
+<text x="50" y="136.42" size="2.1" layer="94">11</text>
+<text x="12" y="133.25" size="2.1" layer="94">L07</text>
+<text x="28" y="133.25" size="2.1" layer="94">M216</text>
+<text x="50" y="133.25" size="2.1" layer="94">5 7 24</text>
+<text x="12" y="130.07" size="2.1" layer="94">L08</text>
+<text x="28" y="130.07" size="2.1" layer="94">M115</text>
+<text x="50" y="130.07" size="2.1" layer="94">5 11 21 24</text>
+<text x="12" y="126.9" size="2.1" layer="94">L09</text>
+<text x="28" y="126.9" size="2.1" layer="94">M113</text>
+<text x="50" y="126.9" size="2.1" layer="94">5 10 11 24</text>
+<text x="12" y="123.72" size="2.1" layer="94">L10</text>
+<text x="28" y="123.72" size="2.1" layer="94">M112</text>
+<text x="50" y="123.72" size="2.1" layer="94">5 24 35 36 38 53</text>
+<text x="12" y="120.55" size="2.1" layer="94">L11</text>
+<text x="28" y="120.55" size="2.1" layer="94">M160</text>
+<text x="50" y="120.55" size="2.1" layer="94">7 11</text>
+<text x="12" y="117.37" size="2.1" layer="94">L12</text>
+<text x="28" y="117.37" size="2.1" layer="94">M113</text>
+<text x="50" y="117.37" size="2.1" layer="94">11 12 13 24 36 38</text>
+<text x="12" y="114.2" size="2.1" layer="94">L13</text>
+<text x="28" y="114.2" size="2.1" layer="94">M117</text>
+<text x="50" y="114.2" size="2.1" layer="94">23 24 36 106 107</text>
+<text x="12" y="111.02" size="2.1" layer="94">L14</text>
+<text x="28" y="111.02" size="2.1" layer="94">M111</text>
+<text x="50" y="111.02" size="2.1" layer="94">17</text>
+<text x="12" y="107.85" size="2.1" layer="94">L15</text>
+<text x="28" y="107.85" size="2.1" layer="94">M111</text>
+<text x="50" y="107.85" size="2.1" layer="94">16 17 18 23 24 26</text>
+<text x="12" y="104.67" size="2.1" layer="94">L16</text>
+<text x="28" y="104.67" size="2.1" layer="94">M906</text>
+<text x="50" y="104.67" size="2.1" layer="94">17</text>
+<text x="12" y="101.5" size="2.1" layer="94">L17</text>
+<text x="28" y="101.5" size="2.1" layer="94">M906</text>
+<text x="50" y="101.5" size="2.1" layer="94">17 18</text>
+<text x="12" y="98.32" size="2.1" layer="94">L18</text>
+<text x="28" y="98.32" size="2.1" layer="94">M906</text>
+<text x="50" y="98.32" size="2.1" layer="94">18 20</text>
+<text x="12" y="95.15" size="2.1" layer="94">L19</text>
+<text x="28" y="95.15" size="2.1" layer="94">M906</text>
+<text x="50" y="95.15" size="2.1" layer="94">20</text>
+<text x="12" y="91.97" size="2.1" layer="94">L20</text>
+<text x="28" y="91.97" size="2.1" layer="94">M906</text>
+<text x="50" y="91.97" size="2.1" layer="94">7 20 23</text>
+<text x="12" y="88.8" size="2.1" layer="94">L21</text>
+<text x="28" y="88.8" size="2.1" layer="94">M113</text>
+<text x="50" y="88.8" size="2.1" layer="94">19 23 24 27 39 52 106</text>
+<text x="12" y="85.62" size="2.1" layer="94">L22</text>
+<text x="28" y="85.62" size="2.1" layer="94">M117</text>
+<text x="50" y="85.62" size="2.1" layer="94">7 10 24 35 36</text>
+<text x="12" y="82.44" size="2.1" layer="94">L23</text>
+<text x="28" y="82.44" size="2.1" layer="94">M121</text>
+<text x="50" y="82.44" size="2.1" layer="94">23 24 55</text>
+<text x="12" y="79.27" size="2.1" layer="94">L24</text>
+<text x="28" y="79.27" size="2.1" layer="94">M117</text>
+<text x="50" y="79.27" size="2.1" layer="94">10 17 18 23 53 55</text>
+<text x="12" y="76.1" size="2.1" layer="94">L25</text>
+<text x="28" y="76.1" size="2.1" layer="94">M121</text>
+<text x="50" y="76.1" size="2.1" layer="94">53 55</text>
+<text x="12" y="72.92" size="2.1" layer="94">L26</text>
+<text x="28" y="72.92" size="2.1" layer="94">M113</text>
+<text x="50" y="72.92" size="2.1" layer="94">23 24 39</text>
+<text x="12" y="69.75" size="2.1" layer="94">L27</text>
+<text x="28" y="69.75" size="2.1" layer="94">M216</text>
+<text x="50" y="69.75" size="2.1" layer="94">24 53</text>
+<text x="12" y="66.57" size="2.1" layer="94">L28</text>
+<text x="28" y="66.57" size="2.1" layer="94">M216</text>
+<text x="50" y="66.57" size="2.1" layer="94">24</text>
+<text x="12" y="63.4" size="2.1" layer="94">L29</text>
+<text x="28" y="63.4" size="2.1" layer="94">M115</text>
+<text x="50" y="63.4" size="2.1" layer="94">100 101</text>
+<text x="192" y="342.8" size="2.1" layer="94" ratio="12">SLOT</text>
+<text x="208" y="342.8" size="2.1" layer="94" ratio="12">MODULE</text>
+<text x="230" y="342.8" size="2.1" layer="94" ratio="12">SHEETS</text>
+<text x="192" y="339.62" size="2.1" layer="94">L30</text>
+<text x="208" y="339.62" size="2.1" layer="94">M117</text>
+<text x="230" y="339.62" size="2.1" layer="94">100 102</text>
+<text x="192" y="336.44" size="2.1" layer="94">L31</text>
+<text x="208" y="336.44" size="2.1" layer="94">M121</text>
+<text x="230" y="336.44" size="2.1" layer="94">100 102</text>
+<text x="192" y="333.27" size="2.1" layer="94">L33</text>
+<text x="208" y="333.27" size="2.1" layer="94">M111</text>
+<text x="230" y="333.27" size="2.1" layer="94">100 101 102</text>
+<text x="192" y="330.1" size="2.1" layer="94">L34</text>
+<text x="208" y="330.1" size="2.1" layer="94">M115</text>
+<text x="230" y="330.1" size="2.1" layer="94">100 101 102</text>
+<text x="192" y="326.92" size="2.1" layer="94">L35</text>
+<text x="208" y="326.92" size="2.1" layer="94">M113</text>
+<text x="230" y="326.92" size="2.1" layer="94">100</text>
+<text x="192" y="323.75" size="2.1" layer="94">L36</text>
+<text x="208" y="323.75" size="2.1" layer="94">M113</text>
+<text x="230" y="323.75" size="2.1" layer="94">100 102</text>
+<text x="192" y="320.57" size="2.1" layer="94">L37</text>
+<text x="208" y="320.57" size="2.1" layer="94">M160</text>
+<text x="230" y="320.57" size="2.1" layer="94">100 102</text>
+<text x="192" y="317.39" size="2.1" layer="94">L38</text>
+<text x="208" y="317.39" size="2.1" layer="94">M112</text>
+<text x="230" y="317.39" size="2.1" layer="94">9 10 19 24 35 43 100</text>
+<text x="192" y="314.22" size="2.1" layer="94">L39</text>
+<text x="208" y="314.22" size="2.1" layer="94">M117</text>
+<text x="230" y="314.22" size="2.1" layer="94">9 10 38 100</text>
+<text x="192" y="311.05" size="2.1" layer="94">L40</text>
+<text x="208" y="311.05" size="2.1" layer="94">M113</text>
+<text x="230" y="311.05" size="2.1" layer="94">9 10 38</text>
+<text x="192" y="307.87" size="2.1" layer="94">M02</text>
+<text x="208" y="307.87" size="2.1" layer="94">M901</text>
+<text x="230" y="307.87" size="2.1" layer="94">22</text>
+<text x="192" y="304.69" size="2.1" layer="94">M03</text>
+<text x="208" y="304.69" size="2.1" layer="94">W681</text>
+<text x="230" y="304.69" size="2.1" layer="94">81</text>
+<text x="192" y="301.52" size="2.1" layer="94">MN05</text>
+<text x="208" y="301.52" size="2.1" layer="94">M704</text>
+<text x="230" y="301.52" size="2.1" layer="94">103</text>
+<text x="192" y="298.35" size="2.1" layer="94">M06</text>
+<text x="208" y="298.35" size="2.1" layer="94">M706</text>
+<text x="230" y="298.35" size="2.1" layer="94">45</text>
+<text x="192" y="295.17" size="2.1" layer="94">M07</text>
+<text x="208" y="295.17" size="2.1" layer="94">M707</text>
+<text x="230" y="295.17" size="2.1" layer="94">46</text>
+<text x="192" y="292" size="2.1" layer="94">M08</text>
+<text x="208" y="292" size="2.1" layer="94">M113</text>
+<text x="230" y="292" size="2.1" layer="94">9 45 46 105 106</text>
+<text x="192" y="288.82" size="2.1" layer="94">MN09</text>
+<text x="208" y="288.82" size="2.1" layer="94">M706</text>
+<text x="230" y="288.82" size="2.1" layer="94">106</text>
+<text x="192" y="285.64" size="2.1" layer="94">MN10</text>
+<text x="208" y="285.64" size="2.1" layer="94">M707</text>
+<text x="230" y="285.64" size="2.1" layer="94">107</text>
+<text x="192" y="282.47" size="2.1" layer="94">M11</text>
+<text x="208" y="282.47" size="2.1" layer="94">M660</text>
+<text x="230" y="282.47" size="2.1" layer="94">20</text>
+<text x="192" y="279.3" size="2.1" layer="94">M12</text>
+<text x="208" y="279.3" size="2.1" layer="94">M660</text>
+<text x="230" y="279.3" size="2.1" layer="94">20</text>
+<text x="192" y="276.12" size="2.1" layer="94">M13</text>
+<text x="208" y="276.12" size="2.1" layer="94">M660</text>
+<text x="230" y="276.12" size="2.1" layer="94">20</text>
+<text x="192" y="272.94" size="2.1" layer="94">M14</text>
+<text x="208" y="272.94" size="2.1" layer="94">M623</text>
+<text x="230" y="272.94" size="2.1" layer="94">20</text>
+<text x="192" y="269.77" size="2.1" layer="94">M15</text>
+<text x="208" y="269.77" size="2.1" layer="94">M623</text>
+<text x="230" y="269.77" size="2.1" layer="94">20</text>
+<text x="192" y="266.6" size="2.1" layer="94">M16</text>
+<text x="208" y="266.6" size="2.1" layer="94">M623</text>
+<text x="230" y="266.6" size="2.1" layer="94">20 23</text>
+<text x="192" y="263.42" size="2.1" layer="94">M17</text>
+<text x="208" y="263.42" size="2.1" layer="94">M516</text>
+<text x="230" y="263.42" size="2.1" layer="94">17</text>
+<text x="192" y="260.25" size="2.1" layer="94">M18</text>
+<text x="208" y="260.25" size="2.1" layer="94">M516</text>
+<text x="230" y="260.25" size="2.1" layer="94">17</text>
+<text x="192" y="257.07" size="2.1" layer="94">M19</text>
+<text x="208" y="257.07" size="2.1" layer="94">M516</text>
+<text x="230" y="257.07" size="2.1" layer="94">18</text>
+<text x="192" y="253.9" size="2.1" layer="94">M20</text>
+<text x="208" y="253.9" size="2.1" layer="94">M623</text>
+<text x="230" y="253.9" size="2.1" layer="94">23</text>
+<text x="192" y="250.72" size="2.1" layer="94">M21</text>
+<text x="208" y="250.72" size="2.1" layer="94">M623</text>
+<text x="230" y="250.72" size="2.1" layer="94">18 23 104</text>
+<text x="192" y="247.55" size="2.1" layer="94">M22</text>
+<text x="208" y="247.55" size="2.1" layer="94">M617</text>
+<text x="230" y="247.55" size="2.1" layer="94">52 55</text>
+<text x="192" y="244.37" size="2.1" layer="94">M23</text>
+<text x="208" y="244.37" size="2.1" layer="94">M617</text>
+<text x="230" y="244.37" size="2.1" layer="94">52 55</text>
+<text x="192" y="241.19" size="2.1" layer="94">M24</text>
+<text x="208" y="241.19" size="2.1" layer="94">M617</text>
+<text x="230" y="241.19" size="2.1" layer="94">52</text>
+<text x="192" y="238.02" size="2.1" layer="94">M25</text>
+<text x="208" y="238.02" size="2.1" layer="94">M617</text>
+<text x="230" y="238.02" size="2.1" layer="94">52 55</text>
+<text x="192" y="234.85" size="2.1" layer="94">M26</text>
+<text x="208" y="234.85" size="2.1" layer="94">M617</text>
+<text x="230" y="234.85" size="2.1" layer="94">52 53</text>
+<text x="192" y="231.67" size="2.1" layer="94">M27</text>
+<text x="208" y="231.67" size="2.1" layer="94">M113</text>
+<text x="230" y="231.67" size="2.1" layer="94">52 53 55 104</text>
+<text x="192" y="228.5" size="2.1" layer="94">M28</text>
+<text x="208" y="228.5" size="2.1" layer="94">M121</text>
+<text x="230" y="228.5" size="2.1" layer="94">55 104</text>
+<text x="192" y="225.32" size="2.1" layer="94">M29</text>
+<text x="208" y="225.32" size="2.1" layer="94">M216</text>
+<text x="230" y="225.32" size="2.1" layer="94">55</text>
+<text x="192" y="222.15" size="2.1" layer="94">M30</text>
+<text x="208" y="222.15" size="2.1" layer="94">M216</text>
+<text x="230" y="222.15" size="2.1" layer="94">55</text>
+<text x="192" y="218.97" size="2.1" layer="94">M31</text>
+<text x="208" y="218.97" size="2.1" layer="94">M216</text>
+<text x="230" y="218.97" size="2.1" layer="94">55</text>
+<text x="192" y="215.8" size="2.1" layer="94">M32</text>
+<text x="208" y="215.8" size="2.1" layer="94">M169</text>
+<text x="230" y="215.8" size="2.1" layer="94">55</text>
+<text x="192" y="212.62" size="2.1" layer="94">M33</text>
+<text x="208" y="212.62" size="2.1" layer="94">M113</text>
+<text x="230" y="212.62" size="2.1" layer="94">101 102</text>
+<text x="192" y="209.45" size="2.1" layer="94">M34</text>
+<text x="208" y="209.45" size="2.1" layer="94">M117</text>
+<text x="230" y="209.45" size="2.1" layer="94">10 101 102</text>
+<text x="192" y="206.27" size="2.1" layer="94">M35</text>
+<text x="208" y="206.27" size="2.1" layer="94">M160</text>
+<text x="230" y="206.27" size="2.1" layer="94">101 102</text>
+<text x="192" y="203.09" size="2.1" layer="94">M36</text>
+<text x="208" y="203.09" size="2.1" layer="94">M160</text>
+<text x="230" y="203.09" size="2.1" layer="94">101</text>
+<text x="192" y="199.92" size="2.1" layer="94">M37</text>
+<text x="208" y="199.92" size="2.1" layer="94">M216</text>
+<text x="230" y="199.92" size="2.1" layer="94">101 102</text>
+<text x="192" y="196.75" size="2.1" layer="94">M38</text>
+<text x="208" y="196.75" size="2.1" layer="94">M111</text>
+<text x="230" y="196.75" size="2.1" layer="94">5 8 9 10 18 24 100</text>
+<text x="192" y="193.57" size="2.1" layer="94">M39</text>
+<text x="208" y="193.57" size="2.1" layer="94">M216</text>
+<text x="230" y="193.57" size="2.1" layer="94">10 38</text>
+<text x="192" y="190.4" size="2.1" layer="94">M40</text>
+<text x="208" y="190.4" size="2.1" layer="94">M111</text>
+<text x="230" y="190.4" size="2.1" layer="94">9 10 18 24 53 104</text>
+<text x="192" y="187.22" size="2.1" layer="94">N02</text>
+<text x="208" y="187.22" size="2.1" layer="94">W076</text>
+<text x="230" y="187.22" size="2.1" layer="94">45 46</text>
+<text x="192" y="184.05" size="2.1" layer="94">N03</text>
+<text x="208" y="184.05" size="2.1" layer="94">W076</text>
+<text x="230" y="184.05" size="2.1" layer="94">106 107</text>
+<text x="192" y="180.87" size="2.1" layer="94">N04</text>
+<text x="208" y="180.87" size="2.1" layer="94">W025</text>
+<text x="230" y="180.87" size="2.1" layer="94">103</text>
+<text x="192" y="177.7" size="2.1" layer="94">N08</text>
+<text x="208" y="177.7" size="2.1" layer="94">M452</text>
+<text x="230" y="177.7" size="2.1" layer="94">46</text>
+<text x="192" y="174.52" size="2.1" layer="94">N11</text>
+<text x="208" y="174.52" size="2.1" layer="94">M405</text>
+<text x="230" y="174.52" size="2.1" layer="94">105</text>
+<text x="192" y="171.35" size="2.1" layer="94">N12</text>
+<text x="208" y="171.35" size="2.1" layer="94">M216</text>
+<text x="230" y="171.35" size="2.1" layer="94">105</text>
+<text x="192" y="168.17" size="2.1" layer="94">N13</text>
+<text x="208" y="168.17" size="2.1" layer="94">M903</text>
+<text x="230" y="168.17" size="2.1" layer="94">14</text>
+<text x="192" y="165" size="2.1" layer="94">N14</text>
+<text x="208" y="165" size="2.1" layer="94">M903</text>
+<text x="230" y="165" size="2.1" layer="94">14</text>
+<text x="192" y="161.82" size="2.1" layer="94">N15</text>
+<text x="208" y="161.82" size="2.1" layer="94">M903</text>
+<text x="230" y="161.82" size="2.1" layer="94">14</text>
+<text x="192" y="158.65" size="2.1" layer="94">N16</text>
+<text x="208" y="158.65" size="2.1" layer="94">M903</text>
+<text x="230" y="158.65" size="2.1" layer="94">14</text>
+<text x="192" y="155.47" size="2.1" layer="94">N17</text>
+<text x="208" y="155.47" size="2.1" layer="94">M903</text>
+<text x="230" y="155.47" size="2.1" layer="94">14</text>
+<text x="192" y="152.3" size="2.1" layer="94">N18</text>
+<text x="208" y="152.3" size="2.1" layer="94">M903</text>
+<text x="230" y="152.3" size="2.1" layer="94">14</text>
+<text x="192" y="149.12" size="2.1" layer="94">N20</text>
+<text x="208" y="149.12" size="2.1" layer="94">W021</text>
+<text x="230" y="149.12" size="2.1" layer="94">14</text>
+<text x="192" y="145.95" size="2.1" layer="94">N21</text>
+<text x="208" y="145.95" size="2.1" layer="94">W021</text>
+<text x="230" y="145.95" size="2.1" layer="94">14</text>
+<text x="192" y="142.77" size="2.1" layer="94">N22</text>
+<text x="208" y="142.77" size="2.1" layer="94">W021</text>
+<text x="230" y="142.77" size="2.1" layer="94">14</text>
+<text x="192" y="139.6" size="2.1" layer="94">N23</text>
+<text x="208" y="139.6" size="2.1" layer="94">W021</text>
+<text x="230" y="139.6" size="2.1" layer="94">14</text>
+<text x="192" y="136.42" size="2.1" layer="94">N24</text>
+<text x="208" y="136.42" size="2.1" layer="94">W021</text>
+<text x="230" y="136.42" size="2.1" layer="94">14</text>
+<text x="192" y="133.25" size="2.1" layer="94">N25</text>
+<text x="208" y="133.25" size="2.1" layer="94">M304</text>
+<text x="230" y="133.25" size="2.1" layer="94">10 105</text>
+<text x="192" y="130.07" size="2.1" layer="94">N26</text>
+<text x="208" y="130.07" size="2.1" layer="94">W603</text>
+<text x="230" y="130.07" size="2.1" layer="94">10</text>
+<text x="192" y="126.9" size="2.1" layer="94">N27</text>
+<text x="208" y="126.9" size="2.1" layer="94">W512</text>
+<text x="230" y="126.9" size="2.1" layer="94">10 81</text>
+<text x="192" y="123.72" size="2.1" layer="94">N28</text>
+<text x="208" y="123.72" size="2.1" layer="94">M900</text>
+<text x="230" y="123.72" size="2.1" layer="94">21</text>
+<text x="192" y="120.55" size="2.1" layer="94">N29</text>
+<text x="208" y="120.55" size="2.1" layer="94">M900</text>
+<text x="230" y="120.55" size="2.1" layer="94">4</text>
+<text x="192" y="117.37" size="2.1" layer="94">N30</text>
+<text x="208" y="117.37" size="2.1" layer="94">M900</text>
+<text x="230" y="117.37" size="2.1" layer="94">4</text>
+<text x="192" y="114.2" size="2.1" layer="94">N31</text>
+<text x="208" y="114.2" size="2.1" layer="94">M900</text>
+<text x="230" y="114.2" size="2.1" layer="94">4</text>
+<text x="192" y="111.02" size="2.1" layer="94">N32</text>
+<text x="208" y="111.02" size="2.1" layer="94">M900</text>
+<text x="230" y="111.02" size="2.1" layer="94">4</text>
+<text x="192" y="107.85" size="2.1" layer="94">N33</text>
+<text x="208" y="107.85" size="2.1" layer="94">G793</text>
+<text x="230" y="107.85" size="2.1" layer="94">9</text>
+<text x="192" y="104.67" size="2.1" layer="94">N34</text>
+<text x="208" y="104.67" size="2.1" layer="94">G793</text>
+<text x="230" y="104.67" size="2.1" layer="94">9</text>
+<text x="192" y="101.5" size="2.1" layer="94">N35</text>
+<text x="208" y="101.5" size="2.1" layer="94">G793</text>
+<text x="230" y="101.5" size="2.1" layer="94">9</text>
+<text x="192" y="98.32" size="2.1" layer="94">N36</text>
+<text x="208" y="98.32" size="2.1" layer="94">G793</text>
+<text x="230" y="98.32" size="2.1" layer="94">9</text>
+<text x="192" y="95.15" size="2.1" layer="94">N37</text>
+<text x="208" y="95.15" size="2.1" layer="94">G916</text>
+<text x="230" y="95.15" size="2.1" layer="94">9 10 71</text>
+<text x="192" y="91.97" size="2.1" layer="94">N40</text>
+<text x="208" y="91.97" size="2.1" layer="94">M113</text>
+<text x="230" y="91.97" size="2.1" layer="94">9 10 55</text>
+<text x="192" y="88.8" size="2.1" layer="94">P02</text>
+<text x="208" y="88.8" size="2.1" layer="94">M905</text>
+<text x="230" y="88.8" size="2.1" layer="94">41</text>
+<text x="192" y="85.62" size="2.1" layer="94">P03</text>
+<text x="208" y="85.62" size="2.1" layer="94">M133</text>
+<text x="230" y="85.62" size="2.1" layer="94">6 34 44 90 97</text>
+<text x="192" y="82.44" size="2.1" layer="94">P04</text>
+<text x="208" y="82.44" size="2.1" layer="94">M611</text>
+<text x="230" y="82.44" size="2.1" layer="94">6 44 87 90 95 96</text>
+<text x="192" y="79.27" size="2.1" layer="94">P05</text>
+<text x="208" y="79.27" size="2.1" layer="94">M127</text>
+<text x="230" y="79.27" size="2.1" layer="94">44</text>
+<text x="192" y="76.1" size="2.1" layer="94">P06</text>
+<text x="208" y="76.1" size="2.1" layer="94">M135</text>
+<text x="230" y="76.1" size="2.1" layer="94">34 44 86 87 95 96</text>
+<text x="192" y="72.92" size="2.1" layer="94">P07</text>
+<text x="208" y="72.92" size="2.1" layer="94">M133</text>
+<text x="230" y="72.92" size="2.1" layer="94">18 44 87 94</text>
+<text x="192" y="69.75" size="2.1" layer="94">P08</text>
+<text x="208" y="69.75" size="2.1" layer="94">M611</text>
+<text x="230" y="69.75" size="2.1" layer="94">34 87 95 96</text>
+<text x="192" y="66.57" size="2.1" layer="94">P09</text>
+<text x="208" y="66.57" size="2.1" layer="94">M121</text>
+<text x="230" y="66.57" size="2.1" layer="94">44</text>
+<text x="192" y="63.4" size="2.1" layer="94">P10</text>
+<text x="208" y="63.4" size="2.1" layer="94">M623</text>
+<text x="230" y="63.4" size="2.1" layer="94">90</text>
+<text x="372" y="342.8" size="2.1" layer="94" ratio="12">SLOT</text>
+<text x="388" y="342.8" size="2.1" layer="94" ratio="12">MODULE</text>
+<text x="410" y="342.8" size="2.1" layer="94" ratio="12">SHEETS</text>
+<text x="372" y="339.62" size="2.1" layer="94">P11</text>
+<text x="388" y="339.62" size="2.1" layer="94">M623</text>
+<text x="410" y="339.62" size="2.1" layer="94">90 92</text>
+<text x="372" y="336.44" size="2.1" layer="94">PR12</text>
+<text x="388" y="336.44" size="2.1" layer="94">M107</text>
+<text x="410" y="336.44" size="2.1" layer="94">87</text>
+<text x="372" y="333.27" size="2.1" layer="94">PR13</text>
+<text x="388" y="333.27" size="2.1" layer="94">M734</text>
+<text x="410" y="333.27" size="2.1" layer="94">87</text>
+<text x="372" y="330.1" size="2.1" layer="94">P26</text>
+<text x="388" y="330.1" size="2.1" layer="94">M903</text>
+<text x="410" y="330.1" size="2.1" layer="94">89</text>
+<text x="372" y="326.92" size="2.1" layer="94">P28</text>
+<text x="388" y="326.92" size="2.1" layer="94">M401</text>
+<text x="410" y="326.92" size="2.1" layer="94">86</text>
+<text x="372" y="323.75" size="2.1" layer="94">P29</text>
+<text x="388" y="323.75" size="2.1" layer="94">M139</text>
+<text x="410" y="323.75" size="2.1" layer="94">86 87 94</text>
+<text x="372" y="320.57" size="2.1" layer="94">P30</text>
+<text x="388" y="320.57" size="2.1" layer="94">M133</text>
+<text x="410" y="320.57" size="2.1" layer="94">34 86 95 96</text>
+<text x="372" y="317.39" size="2.1" layer="94">P31</text>
+<text x="388" y="317.39" size="2.1" layer="94">M216</text>
+<text x="410" y="317.39" size="2.1" layer="94">86 89</text>
+<text x="372" y="314.22" size="2.1" layer="94">P32</text>
+<text x="388" y="314.22" size="2.1" layer="94">M133</text>
+<text x="410" y="314.22" size="2.1" layer="94">34 89 95</text>
+<text x="372" y="311.05" size="2.1" layer="94">P33</text>
+<text x="388" y="311.05" size="2.1" layer="94">M133</text>
+<text x="410" y="311.05" size="2.1" layer="94">34 93 95</text>
+<text x="372" y="307.87" size="2.1" layer="94">P34</text>
+<text x="388" y="307.87" size="2.1" layer="94">M611</text>
+<text x="410" y="307.87" size="2.1" layer="94">34 89 90 92 95 96</text>
+<text x="372" y="304.69" size="2.1" layer="94">P35</text>
+<text x="388" y="304.69" size="2.1" layer="94">M159</text>
+<text x="410" y="304.69" size="2.1" layer="94">93</text>
+<text x="372" y="301.52" size="2.1" layer="94">P36</text>
+<text x="388" y="301.52" size="2.1" layer="94">M121</text>
+<text x="410" y="301.52" size="2.1" layer="94">86 89 92 93</text>
+<text x="372" y="298.35" size="2.1" layer="94">P37</text>
+<text x="388" y="298.35" size="2.1" layer="94">M611</text>
+<text x="410" y="298.35" size="2.1" layer="94">18 44 87 89 93 95</text>
+<text x="372" y="295.17" size="2.1" layer="94">P38</text>
+<text x="388" y="295.17" size="2.1" layer="94">M133</text>
+<text x="410" y="295.17" size="2.1" layer="94">44 86 93 96</text>
+<text x="372" y="292" size="2.1" layer="94">P39</text>
+<text x="388" y="292" size="2.1" layer="94">M192</text>
+<text x="410" y="292" size="2.1" layer="94">92</text>
+<text x="372" y="288.82" size="2.1" layer="94">P40</text>
+<text x="388" y="288.82" size="2.1" layer="94">M133</text>
+<text x="410" y="288.82" size="2.1" layer="94">86 88</text>
+<text x="372" y="285.64" size="2.1" layer="94">R02</text>
+<text x="388" y="285.64" size="2.1" layer="94">M627</text>
+<text x="410" y="285.64" size="2.1" layer="94">34 87 89 94</text>
+<text x="372" y="282.47" size="2.1" layer="94">R03</text>
+<text x="388" y="282.47" size="2.1" layer="94">M238</text>
+<text x="410" y="282.47" size="2.1" layer="94">94</text>
+<text x="372" y="279.3" size="2.1" layer="94">R04</text>
+<text x="388" y="279.3" size="2.1" layer="94">M238</text>
+<text x="410" y="279.3" size="2.1" layer="94">94</text>
+<text x="372" y="276.12" size="2.1" layer="94">R05</text>
+<text x="388" y="276.12" size="2.1" layer="94">M238</text>
+<text x="410" y="276.12" size="2.1" layer="94">94</text>
+<text x="372" y="272.94" size="2.1" layer="94">R06</text>
+<text x="388" y="272.94" size="2.1" layer="94">M238</text>
+<text x="410" y="272.94" size="2.1" layer="94">94</text>
+<text x="372" y="269.77" size="2.1" layer="94">R07</text>
+<text x="388" y="269.77" size="2.1" layer="94">M611</text>
+<text x="410" y="269.77" size="2.1" layer="94">44 86 89 90 94</text>
+<text x="372" y="266.6" size="2.1" layer="94">R08</text>
+<text x="388" y="266.6" size="2.1" layer="94">M103</text>
+<text x="410" y="266.6" size="2.1" layer="94">88</text>
+<text x="372" y="263.42" size="2.1" layer="94">R09</text>
+<text x="388" y="263.42" size="2.1" layer="94">M623</text>
+<text x="410" y="263.42" size="2.1" layer="94">97</text>
+<text x="372" y="260.25" size="2.1" layer="94">R10</text>
+<text x="388" y="260.25" size="2.1" layer="94">M623</text>
+<text x="410" y="260.25" size="2.1" layer="94">92 97</text>
+<text x="372" y="257.07" size="2.1" layer="94">R11</text>
+<text x="388" y="257.07" size="2.1" layer="94">M623</text>
+<text x="410" y="257.07" size="2.1" layer="94">95</text>
+<text x="372" y="253.9" size="2.1" layer="94">R14</text>
+<text x="388" y="253.9" size="2.1" layer="94">M101</text>
+<text x="410" y="253.9" size="2.1" layer="94">88</text>
+<text x="372" y="250.72" size="2.1" layer="94">R15</text>
+<text x="388" y="250.72" size="2.1" layer="94">M002</text>
+<text x="410" y="250.72" size="2.1" layer="94">92</text>
+<text x="372" y="247.55" size="2.1" layer="94">R16</text>
+<text x="388" y="247.55" size="2.1" layer="94">M905</text>
+<text x="410" y="247.55" size="2.1" layer="94">92</text>
+<text x="372" y="244.37" size="2.1" layer="94">R19</text>
+<text x="388" y="244.37" size="2.1" layer="94">M623</text>
+<text x="410" y="244.37" size="2.1" layer="94">91</text>
+<text x="372" y="241.19" size="2.1" layer="94">R20</text>
+<text x="388" y="241.19" size="2.1" layer="94">M623</text>
+<text x="410" y="241.19" size="2.1" layer="94">91</text>
+<text x="372" y="238.02" size="2.1" layer="94">R21</text>
+<text x="388" y="238.02" size="2.1" layer="94">M906</text>
+<text x="410" y="238.02" size="2.1" layer="94">91</text>
+<text x="372" y="234.85" size="2.1" layer="94">R22</text>
+<text x="388" y="234.85" size="2.1" layer="94">M906</text>
+<text x="410" y="234.85" size="2.1" layer="94">89 90 91 98 99</text>
+<text x="372" y="231.67" size="2.1" layer="94">R23</text>
+<text x="388" y="231.67" size="2.1" layer="94">M623</text>
+<text x="410" y="231.67" size="2.1" layer="94">98</text>
+<text x="372" y="228.5" size="2.1" layer="94">R24</text>
+<text x="388" y="228.5" size="2.1" layer="94">M623</text>
+<text x="410" y="228.5" size="2.1" layer="94">98</text>
+<text x="372" y="225.32" size="2.1" layer="94">R25</text>
+<text x="388" y="225.32" size="2.1" layer="94">M906</text>
+<text x="410" y="225.32" size="2.1" layer="94">98</text>
+<text x="372" y="222.15" size="2.1" layer="94">R26</text>
+<text x="388" y="222.15" size="2.1" layer="94">M623</text>
+<text x="410" y="222.15" size="2.1" layer="94">99</text>
+<text x="372" y="218.97" size="2.1" layer="94">R27</text>
+<text x="388" y="218.97" size="2.1" layer="94">M623</text>
+<text x="410" y="218.97" size="2.1" layer="94">99</text>
+<text x="372" y="215.8" size="2.1" layer="94">R28</text>
+<text x="388" y="215.8" size="2.1" layer="94">M906</text>
+<text x="410" y="215.8" size="2.1" layer="94">99</text>
+<text x="372" y="212.62" size="2.1" layer="94">R29</text>
+<text x="388" y="212.62" size="2.1" layer="94">M112</text>
+<text x="410" y="212.62" size="2.1" layer="94">34 86 87 90</text>
+<text x="372" y="209.45" size="2.1" layer="94">R30</text>
+<text x="388" y="209.45" size="2.1" layer="94">M133</text>
+<text x="410" y="209.45" size="2.1" layer="94">18 34 44 86 93 96</text>
+<text x="372" y="206.27" size="2.1" layer="94">R31</text>
+<text x="388" y="206.27" size="2.1" layer="94">M627</text>
+<text x="410" y="206.27" size="2.1" layer="94">44 86 89 96</text>
+<text x="372" y="203.09" size="2.1" layer="94">R32</text>
+<text x="388" y="203.09" size="2.1" layer="94">M611</text>
+<text x="410" y="203.09" size="2.1" layer="94">34 44 86 89 95</text>
+<text x="372" y="199.92" size="2.1" layer="94">R33</text>
+<text x="388" y="199.92" size="2.1" layer="94">M205</text>
+<text x="410" y="199.92" size="2.1" layer="94">86 87</text>
+<text x="372" y="196.75" size="2.1" layer="94">R34</text>
+<text x="388" y="196.75" size="2.1" layer="94">M207X</text>
+<text x="410" y="196.75" size="2.1" layer="94">86 89</text>
+<text x="372" y="193.57" size="2.1" layer="94">R35</text>
+<text x="388" y="193.57" size="2.1" layer="94">M155</text>
+<text x="410" y="193.57" size="2.1" layer="94">86</text>
+<text x="372" y="190.4" size="2.1" layer="94">R36</text>
+<text x="388" y="190.4" size="2.1" layer="94">M238</text>
+<text x="410" y="190.4" size="2.1" layer="94">86 93</text>
+<text x="372" y="187.22" size="2.1" layer="94">R37</text>
+<text x="388" y="187.22" size="2.1" layer="94">M205</text>
+<text x="410" y="187.22" size="2.1" layer="94">92</text>
+<text x="372" y="184.05" size="2.1" layer="94">R38</text>
+<text x="388" y="184.05" size="2.1" layer="94">M205</text>
+<text x="410" y="184.05" size="2.1" layer="94">92</text>
+<text x="372" y="180.87" size="2.1" layer="94">R39</text>
+<text x="388" y="180.87" size="2.1" layer="94">M205</text>
+<text x="410" y="180.87" size="2.1" layer="94">92</text>
+<text x="372" y="177.7" size="2.1" layer="94">R40</text>
+<text x="388" y="177.7" size="2.1" layer="94">M135</text>
+<text x="410" y="177.7" size="2.1" layer="94">34 89 92 95 96</text>
+<text x="372" y="174.52" size="2.1" layer="94">TU55-AB02</text>
+<text x="388" y="174.52" size="2.1" layer="94">W032</text>
+<text x="410" y="174.52" size="2.1" layer="94">71</text>
+<text x="440.69" y="35.56" size="2.54" layer="94">MODULE LOCATOR</text>
+<text x="440.69" y="26.67" size="2.54" layer="94">PDP-12 MASTER  SHEET 3</text>
 <text x="438.15" y="17.78" size="1.778" layer="94">Generated from the transcription sources</text>
 </plain>
 <instances>
@@ -15352,6 +15352,9 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="438.15" y="35.56" size="2.54" layer="94">CONSOLE INDICATORS</text>
 <text x="438.15" y="26.67" size="2.54" layer="94">D-BS-EP12-0-CIN  REV D</text>
 <text x="438.15" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="398.78" y="109.76" size="1.778" layer="97" font="fixed">*NOTE:  THIS SIGNAL IS CONNECTED TO</text>
+<text x="398.78" y="106.76" size="1.778" layer="97" font="fixed">        THE 'IP' LIGHT ON THE CONSOLE</text>
+<text x="398.78" y="103.76" size="1.778" layer="97" font="fixed">        LIGHT PANEL.</text>
 </plain>
 <instances>
 <instance part="N29" gate="BOT17" x="55.88" y="314.96"/>
@@ -17248,6 +17251,28 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="481.33" y="35.56" size="2.54" layer="94">CENTRAL PROCESSOR STATES</text>
 <text x="481.33" y="26.67" size="2.54" layer="94">D-BS-EP12-0-CPS  REV R</text>
 <text x="481.33" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="210.82" y="198.12" size="1.778" layer="97">**</text>
+<text x="335.28" y="121.92" size="1.778" layer="97">***</text>
+<text x="477.52" y="121.92" size="1.778" layer="97">***</text>
+<text x="289.56" y="94.52" size="1.778" layer="97" font="fixed">*NOTE: SKH CLR SKIPS L SERVES</text>
+<text x="289.56" y="91.52" size="1.778" layer="97" font="fixed">       NO LOGICAL PURPOSE HERE EXCEPT</text>
+<text x="289.56" y="88.52" size="1.778" layer="97" font="fixed">       FOR POWER CLEAR. THIS CLEARS</text>
+<text x="289.56" y="85.52" size="1.778" layer="97" font="fixed">       COMMON WITH FLIP FLOP ON SKH</text>
+<text x="289.56" y="82.52" size="1.778" layer="97" font="fixed">       PRINT.</text>
+<text x="383.54" y="91.98" size="1.778" layer="97" font="fixed">NOTE:  PDP12'S WITH DM01'S PERFORM</text>
+<text x="383.54" y="88.98" size="1.778" layer="97" font="fixed">       THE FOLLOWING CHANGES:</text>
+<text x="383.54" y="85.98" size="1.778" layer="97" font="fixed">  **  REPLACE WITH CPTP TP3 H</text>
+<text x="383.54" y="82.98" size="1.778" layer="97" font="fixed">  *** REPLACE WITH CPTP TP3 L</text>
+<text x="383.54" y="79.98" size="1.778" layer="97" font="fixed">        H35H2-J10P1  DEL</text>
+<text x="383.54" y="76.98" size="1.778" layer="97" font="fixed">        J10P1-J04K1  DEL</text>
+<text x="383.54" y="73.98" size="1.778" layer="97" font="fixed">        H35H2-J04K1  ADD</text>
+<text x="383.54" y="70.98" size="1.778" layer="97" font="fixed">        J04P1-J10P1  ADD</text>
+<text x="383.54" y="67.98" size="1.778" layer="97" font="fixed">        J21D2-H34K1  DEL</text>
+<text x="383.54" y="64.98" size="1.778" layer="97" font="fixed">        J21D2-J09E1  ADD</text>
+<text x="383.54" y="61.98" size="1.778" layer="97" font="fixed">        K04K1-J09H1  DEL</text>
+<text x="383.54" y="58.98" size="1.778" layer="97" font="fixed">        K04K1-L33B1  DEL</text>
+<text x="383.54" y="55.98" size="1.778" layer="97" font="fixed">        L33B1-J09H1  ADD</text>
+<text x="383.54" y="52.98" size="1.778" layer="97" font="fixed">        K04K1-J21D2  ADD</text>
 </plain>
 <instances>
 <instance part="K09" gate="E1" x="132.08" y="350.52"/>
@@ -18762,6 +18787,12 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="308.61" y="35.56" size="2.54" layer="94">CP TIME STATES</text>
 <text x="308.61" y="26.67" size="2.54" layer="94">D-BS-EP12-0-CPT  REV E</text>
 <text x="308.61" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="337.82" y="81.82" size="1.778" layer="97" font="fixed">NOTE:</text>
+<text x="337.82" y="78.82" size="1.778" layer="97" font="fixed">  * THIS SIGNAL PERMITS AN I/O DEVICE</text>
+<text x="337.82" y="75.82" size="1.778" layer="97" font="fixed">    TO PAUSE THE CPU IF GROUND WIRE</text>
+<text x="337.82" y="72.82" size="1.778" layer="97" font="fixed">    IS REMOVED FROM N16V2.  DATA</text>
+<text x="337.82" y="69.82" size="1.778" layer="97" font="fixed">    BREAKS AND TAPE BREAKS ARE</text>
+<text x="337.82" y="66.82" size="1.778" layer="97" font="fixed">    STILL PERMITTED.</text>
 </plain>
 <instances>
 <instance part="J04" gate="V2" x="93.98" y="241.3"/>
@@ -19741,6 +19772,12 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="308.61" y="35.56" size="2.54" layer="94">CENTRAL PROCESSOR TIME PULSES</text>
 <text x="308.61" y="26.67" size="2.54" layer="94">D-BS-EP12-0-CPTP  REV F</text>
 <text x="308.61" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="309.88" y="81.82" size="1.778" layer="97" font="fixed">NOTE:</text>
+<text x="309.88" y="78.82" size="1.778" layer="97" font="fixed">    BY TURNING G718 MODULE OVER THE SYSTEM</text>
+<text x="309.88" y="75.82" size="1.778" layer="97" font="fixed">    WILL OPERATE APPROX 150 NSECS FASTER. THIS</text>
+<text x="309.88" y="72.82" size="1.778" layer="97" font="fixed">    SPEED IS BEYOND GUARANTEED OPERATION BUT</text>
+<text x="309.88" y="69.82" size="1.778" layer="97" font="fixed">    POTENTIALLY USEFUL FOR SPECIAL MAINTENANCE</text>
+<text x="309.88" y="66.82" size="1.778" layer="97" font="fixed">    BROKEN LINES INDICATE CONNECTION WHEN MODULE IS INVERTED.</text>
 </plain>
 <instances>
 <instance part="H05" gate="H2" x="83.82" y="226.06"/>
@@ -24677,6 +24714,18 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">IO &amp; EXT MEM CABLES</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-EP12-0-ICB  REV H</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="208.28" y="165.64" size="1.778" layer="97" font="fixed">NOTE:</text>
+<text x="208.28" y="162.64" size="1.778" layer="97" font="fixed">    IF AN FPP12 IS NOT</text>
+<text x="208.28" y="159.64" size="1.778" layer="97" font="fixed">    USED, ADD GROUND WIRE</text>
+<text x="208.28" y="156.64" size="1.778" layer="97" font="fixed">    N16V2 TO N19T1.  IF</text>
+<text x="208.28" y="153.64" size="1.778" layer="97" font="fixed">    FPP12 IS ADDED</text>
+<text x="208.28" y="150.64" size="1.778" layer="97" font="fixed">    TO BUS, GROUND</text>
+<text x="208.28" y="147.64" size="1.778" layer="97" font="fixed">    MUST BE REMOVED.</text>
+<text x="414.02" y="112.3" size="1.778" layer="97" font="fixed">* PLACE A M906 CABLE TERMINATOR</text>
+<text x="414.02" y="109.3" size="1.778" layer="97" font="fixed">  MODULE AT THE END OF THIS BUS</text>
+<text x="414.02" y="106.3" size="1.778" layer="97" font="fixed">  WHEN USING A MM8I. ADD +5V TO</text>
+<text x="414.02" y="103.3" size="1.778" layer="97" font="fixed">  THE RESPECTIVE MODULE SLOT.</text>
+<text x="414.02" y="100.3" size="1.778" layer="97" font="fixed">  (A32A2 OR D32A2)</text>
 </plain>
 <instances>
 <instance part="N14" gate="B1" x="66.04" y="294.64"/>
@@ -28650,6 +28699,11 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">IO INPUT PART A</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-EP12-0-IOA  REV A</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="81.28" y="84.36" size="1.778" layer="97" font="fixed">NOTE:</text>
+<text x="81.28" y="81.36" size="1.778" layer="97" font="fixed">    ALL SIGNALS STARTING WITH 'EXT' COME</text>
+<text x="81.28" y="78.36" size="1.778" layer="97" font="fixed">    FROM THE EXTERNAL IO BUS. THE CABLES</text>
+<text x="81.28" y="75.36" size="1.778" layer="97" font="fixed">    ARE SHOWN ON DRAWING ICB. SEE DRAWING</text>
+<text x="81.28" y="72.36" size="1.778" layer="97" font="fixed">    IOB FOR DESCRIPTION OF M516 INPUTS.</text>
 </plain>
 <instances>
 <instance part="L16" gate="B1" x="73.66" y="297.18"/>
@@ -29658,6 +29712,21 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="308.61" y="35.56" size="2.54" layer="94">IO INPUT PART B</text>
 <text x="308.61" y="26.67" size="2.54" layer="94">D-BS-EP12-0-IOB  REV F</text>
 <text x="308.61" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="53.34" y="97.06" size="1.778" layer="97" font="fixed">NOTE:</text>
+<text x="53.34" y="94.06" size="1.778" layer="97" font="fixed">    THE FIRST INPUT OF A M516 IS CLAMPED AT</text>
+<text x="53.34" y="91.06" size="1.778" layer="97" font="fixed">    GND AND +3V. IN ADDITION, THIS INPUT IS</text>
+<text x="53.34" y="88.06" size="1.778" layer="97" font="fixed">    SUPPLIED WITH 220 OHMS TO +5V. THE</text>
+<text x="53.34" y="85.06" size="1.778" layer="97" font="fixed">    SECOND INPUT IS EFFECTIVELY A 500 OHMS</text>
+<text x="53.34" y="82.06" size="1.778" layer="97" font="fixed">    TO 3.3V. BOTH THE FIRST AND SECOND INPUTS</text>
+<text x="53.34" y="79.06" size="1.778" layer="97" font="fixed">    ARE USED FOR COLLECTOR ORED BUS INPUTS</text>
+<text x="53.34" y="76.06" size="1.778" layer="97" font="fixed">    THIRD AND FORTH M516 INPUTS ARE STD TTL</text>
+<text x="53.34" y="73.06" size="1.778" layer="97" font="fixed">    GATE INPUTS.</text>
+<text x="256.54" y="89.44" size="1.778" layer="97" font="fixed">NOTE:</text>
+<text x="256.54" y="86.44" size="1.778" layer="97" font="fixed">    ALL SIGNALS PREFIXED WITH 'EXT' AS WELL</text>
+<text x="256.54" y="83.44" size="1.778" layer="97" font="fixed">    AS IOB DATA IN, IOB CA INCREMENT, AND THE</text>
+<text x="256.54" y="80.44" size="1.778" layer="97" font="fixed">    IOB XL SIGNALS COME FROM THE EXTERNAL IO</text>
+<text x="256.54" y="77.44" size="1.778" layer="97" font="fixed">    BUS. THE CABLE CONNECTIONS ARE SHOWN ON</text>
+<text x="256.54" y="74.44" size="1.778" layer="97" font="fixed">    DRAWING ICB.</text>
 </plain>
 <instances>
 <instance part="M21" gate="U2" x="81.28" y="251.46"/>
@@ -31252,6 +31321,10 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="308.61" y="35.56" size="2.54" layer="94">IO OUTPUT BUFFERS</text>
 <text x="308.61" y="26.67" size="2.54" layer="94">D-BS-EP12-0-IOO  REV A</text>
 <text x="308.61" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="330.2" y="81.82" size="1.778" layer="97" font="fixed">NOTE:</text>
+<text x="330.2" y="78.82" size="1.778" layer="97" font="fixed">    THESE TWO INITIALIZE SIGNALS ARE</text>
+<text x="330.2" y="75.82" size="1.778" layer="97" font="fixed">    LOGICALLY IDENTICAL BUT GO OUT ON</text>
+<text x="330.2" y="72.82" size="1.778" layer="97" font="fixed">    SEPARATE WIRES.</text>
 </plain>
 <instances>
 <instance part="M14" gate="D1" x="66.04" y="233.68"/>
@@ -32599,6 +32672,13 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">INTER PROC CABLES</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-EP12-0-IPC  REV K</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="45.72" y="74.2" size="1.778" layer="97" font="fixed">* USE M906 IF SYSTEM</text>
+<text x="45.72" y="71.2" size="1.778" layer="97" font="fixed">  DOES NOT HAVE TAPES.</text>
+<text x="340.36" y="91.98" size="1.778" layer="97" font="fixed">* ADD GND DISABLE</text>
+<text x="340.36" y="88.98" size="1.778" layer="97" font="fixed">  WIRE FOR PDP-12C</text>
+<text x="340.36" y="85.98" size="1.778" layer="97" font="fixed">  SYSTEMS ONLY WHICH</text>
+<text x="340.36" y="82.98" size="1.778" layer="97" font="fixed">  DO NOT HAVE VC12 SCOPE</text>
+<text x="340.36" y="79.98" size="1.778" layer="97" font="fixed">  CONTROL.</text>
 </plain>
 <instances>
 <instance part="H01" gate="A1" x="55.88" y="292.1"/>
@@ -42246,6 +42326,8 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="351.79" y="35.56" size="2.54" layer="94">PROCESSOR REGISTER GATING</text>
 <text x="351.79" y="26.67" size="2.54" layer="94">D-BS-EP12-0-PRG  REV B</text>
 <text x="351.79" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="355.6" y="104.68" size="1.778" layer="97" font="fixed">* M906 INSTALLED IN P28</text>
+<text x="355.6" y="101.68" size="1.778" layer="97" font="fixed">  WHEN KF12 NOT INSTALLED</text>
 </plain>
 <instances>
 <instance part="P33" gate="N2" x="99.06" y="269.24"/>
@@ -50676,6 +50758,9 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">SET &amp; RESTORE FIELDS</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-EP12-0-SRF  REV A</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="269.24" y="99.6" size="1.778" layer="97" font="fixed">* KF12 OPTION</text>
+<text x="269.24" y="96.6" size="1.778" layer="97" font="fixed">** M906 INSTALLED IN P28</text>
+<text x="269.24" y="93.6" size="1.778" layer="97" font="fixed">   WHEN KF12 NOT INSTALLED.</text>
 </plain>
 <instances>
 <instance part="P09" gate="P2" x="91.44" y="271.78"/>
@@ -52035,6 +52120,18 @@ In this library the device names are the same as the pin names of the symbols, t
 <label x="276.86" y="99.06" size="1.778" layer="95" rot="R180"/>
 </segment>
 </net>
+<net name="TTO_TPR_FLG_(0)H" class="0">
+<segment>
+<pinref part="M07" gate="G$1" pin="BK2"/>
+<wire x1="342.9" y1="172.72" x2="350.52" y2="172.72" width="0.1524" layer="91"/>
+<label x="350.52" y="172.72" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="M08" gate="K1" pin="IN2"/>
+<wire x1="276.86" y1="68.58" x2="284.48" y2="68.58" width="0.1524" layer="91"/>
+<label x="276.86" y="68.58" size="1.778" layer="95" rot="R180"/>
+</segment>
+</net>
 <net name="IOC_IO_PRESET_H" class="0">
 <segment>
 <pinref part="M07" gate="G$1" pin="BE2"/>
@@ -52099,13 +52196,6 @@ In this library the device names are the same as the pin names of the symbols, t
 <pinref part="M08" gate="K1" pin="IN1"/>
 <wire x1="276.86" y1="73.66" x2="284.48" y2="73.66" width="0.1524" layer="91"/>
 <label x="276.86" y="73.66" size="1.778" layer="95" rot="R180"/>
-</segment>
-</net>
-<net name="TTO_TPR_FLG_(0)H" class="0">
-<segment>
-<pinref part="M08" gate="K1" pin="IN2"/>
-<wire x1="276.86" y1="68.58" x2="284.48" y2="68.58" width="0.1524" layer="91"/>
-<label x="276.86" y="68.58" size="1.778" layer="95" rot="R180"/>
 </segment>
 </net>
 <net name="N$43_M08_K1" class="0">
@@ -52467,11 +52557,6 @@ In this library the device names are the same as the pin names of the symbols, t
 <pinref part="A40" gate="D1" pin="P$2"/>
 <wire x1="60.96" y1="281.94" x2="68.58" y2="281.94" width="0.1524" layer="91"/>
 <label x="68.58" y="281.94" size="1.778" layer="95"/>
-</segment>
-<segment>
-<pinref part="C39" gate="V2" pin="P$2"/>
-<wire x1="281.94" y1="101.6" x2="289.56" y2="101.6" width="0.1524" layer="91"/>
-<label x="289.56" y="101.6" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="LIP_TAPE_INTERRUPT_L" class="0">
@@ -53153,7 +53238,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <label x="358.14" y="182.88" size="1.778" layer="95"/>
 </segment>
 </net>
-<net name="IOC_IO_STROBE_L" class="0">
+<net name="IOC_IO_STROBE_H" class="0">
 <segment>
 <pinref part="A39" gate="T2" pin="P$2"/>
 <wire x1="350.52" y1="180.34" x2="358.14" y2="180.34" width="0.1524" layer="91"/>
@@ -53216,7 +53301,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <label x="426.72" y="274.32" size="1.778" layer="95"/>
 </segment>
 </net>
-<net name="INR_IR_07_B_(0)H" class="0">
+<net name="INR_IR_07_(0)H" class="0">
 <segment>
 <pinref part="E39" gate="J1" pin="P$2"/>
 <wire x1="419.1" y1="271.78" x2="426.72" y2="271.78" width="0.1524" layer="91"/>
@@ -53517,7 +53602,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <label x="139.7" y="111.76" size="1.778" layer="95"/>
 </segment>
 </net>
-<net name="CST_IO_PRESET_H" class="0">
+<net name="CST_IO_PRESET_L" class="0">
 <segment>
 <pinref part="B39" gate="T2" pin="P$2"/>
 <wire x1="132.08" y1="106.68" x2="139.7" y2="106.68" width="0.1524" layer="91"/>
@@ -53648,6 +53733,13 @@ In this library the device names are the same as the pin names of the symbols, t
 <pinref part="C39" gate="T2" pin="P$2"/>
 <wire x1="281.94" y1="106.68" x2="289.56" y2="106.68" width="0.1524" layer="91"/>
 <label x="289.56" y="106.68" size="1.778" layer="95"/>
+</segment>
+</net>
+<net name="CPS_T_BREAK_(1)H" class="0">
+<segment>
+<pinref part="C39" gate="V2" pin="P$2"/>
+<wire x1="281.94" y1="101.6" x2="289.56" y2="101.6" width="0.1524" layer="91"/>
+<label x="289.56" y="101.6" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="YAD_AD_02_(1)H" class="0">
@@ -53948,6 +54040,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="524.51" y="35.56" size="2.54" layer="94">MCS SENSE AMPS &amp; INHIBIT DRIVERS</text>
 <text x="524.51" y="26.67" size="2.54" layer="94">D-BS-EM12-0-MCS  REV A</text>
 <text x="524.51" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="63.5" y="41.18" size="1.778" layer="97" font="fixed">* USE G020 ONLY IF MC12 IS NOT INSTALLED</text>
 </plain>
 <instances>
 <instance part="AB05" gate="AC" x="116.84" y="388.62" rot="R270"/>
@@ -55441,6 +55534,8 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="524.51" y="35.56" size="2.54" layer="94">MCT MEMORY CONTROL</text>
 <text x="524.51" y="26.67" size="2.54" layer="94">D-BS-EM12-0-MCT  REV C</text>
 <text x="524.51" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="358.14" y="58.96" size="1.778" layer="97" font="fixed">* USE ONLY IF MC12</text>
+<text x="358.14" y="55.96" size="1.778" layer="97" font="fixed">  IS INSTALLED</text>
 </plain>
 <instances>
 <instance part="B10" gate="E1" x="88.9" y="370.84"/>
@@ -62274,6 +62369,9 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">TAPE CONT STATES + INST</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-TC12-0-LCS  REV E</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="388.62" y="69.12" size="1.778" layer="97" font="fixed">NOTE:</text>
+<text x="388.62" y="66.12" size="1.778" layer="97" font="fixed">    STATE CHANGES ON TRAILING</text>
+<text x="388.62" y="63.12" size="1.778" layer="97" font="fixed">    EDGE OF CHANGE STATE PULSE</text>
 </plain>
 <instances>
 <instance part="B26" gate="N2" x="91.44" y="264.16"/>
@@ -69947,6 +70045,19 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">TAPE DELAYS</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-TC12-0-LTD  REV H</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="55.88" y="290.1" size="1.778" layer="97" font="fixed">               DELAY SETTINGS</text>
+<text x="55.88" y="287.1" size="1.778" layer="97" font="fixed">DELAY   TU55     TOLL.    SWITCH SET *</text>
+<text x="55.88" y="284.1" size="1.778" layer="97" font="fixed">TTOK    40 USEC  +- 4       5</text>
+<text x="55.88" y="281.1" size="1.778" layer="97" font="fixed">ACIP    180 MSEC +- 20      1</text>
+<text x="55.88" y="278.1" size="1.778" layer="97" font="fixed">XTLX    7 USEC   +- 1       5</text>
+<text x="55.88" y="275.1" size="1.778" layer="97" font="fixed">TAPE    300 MSEC +- 50      1</text>
+<text x="55.88" y="272.1" size="1.778" layer="97" font="fixed">FAIL</text>
+<text x="55.88" y="269.1" size="1.778" layer="97" font="fixed">MARK    7.5 USEC +- 0.3     5</text>
+<text x="55.88" y="266.1" size="1.778" layer="97" font="fixed">CLOCK</text>
+<text x="55.88" y="234.22" size="1.778" layer="97" font="fixed">* ON M307 REV.B AND</text>
+<text x="55.88" y="231.22" size="1.778" layer="97" font="fixed">  GREATER-SEE</text>
+<text x="55.88" y="228.22" size="1.778" layer="97" font="fixed">  B-CS-M307-0-1</text>
+<text x="55.88" y="225.22" size="1.778" layer="97" font="fixed">  FOR DETAILS.</text>
 </plain>
 <instances>
 <instance part="C28" gate="R1" x="304.8" y="304.8"/>
@@ -71375,6 +71486,56 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">TAPE MAINT REG</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-TC12-0-LTMR  REV A</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="55.88" y="300.26" size="1.778" layer="97" font="fixed">MSC 3 TAC TO AC</text>
+<text x="55.88" y="297.26" size="1.778" layer="97" font="fixed">MSC I 3 AC TO TMA SETUP</text>
+<text x="55.88" y="294.26" size="1.778" layer="97" font="fixed"></text>
+<text x="55.88" y="291.26" size="1.778" layer="97" font="fixed">          IOT 6151</text>
+<text x="55.88" y="288.26" size="1.778" layer="97" font="fixed">AC BIT  FUNCTION</text>
+<text x="55.88" y="285.26" size="1.778" layer="97" font="fixed">  0     TO MAINT INST REG</text>
+<text x="55.88" y="282.26" size="1.778" layer="97" font="fixed">  1     TO MAINT INST REG</text>
+<text x="55.88" y="279.26" size="1.778" layer="97" font="fixed">  2     TO MAINT INST REG</text>
+<text x="55.88" y="276.26" size="1.778" layer="97" font="fixed">  3     TO MAINT INST REG</text>
+<text x="55.88" y="273.26" size="1.778" layer="97" font="fixed">  4     CLEAR TAPE DONE</text>
+<text x="55.88" y="270.26" size="1.778" layer="97" font="fixed">  5     SKIP ON TAPE DONE</text>
+<text x="55.88" y="267.26" size="1.778" layer="97" font="fixed">  6     GENERATE TT0</text>
+<text x="55.88" y="264.26" size="1.778" layer="97" font="fixed">  7     GENERATE TT3</text>
+<text x="55.88" y="261.26" size="1.778" layer="97" font="fixed">  8     SIMULATE MARK INPUT</text>
+<text x="55.88" y="258.26" size="1.778" layer="97" font="fixed">  9     SIMULATE DATA 1 INPUT</text>
+<text x="55.88" y="255.26" size="1.778" layer="97" font="fixed"> 10     SIMULATE DATA 2 INPUT</text>
+<text x="55.88" y="252.26" size="1.778" layer="97" font="fixed"> 11     SIMULATE DATA 3 INPUT</text>
+<text x="154.94" y="300.26" size="1.778" layer="97" font="fixed">          IOT 6152</text>
+<text x="154.94" y="297.26" size="1.778" layer="97" font="fixed">AC BIT  FUNCTION</text>
+<text x="154.94" y="294.26" size="1.778" layer="97" font="fixed">  0     TAPE PRESET</text>
+<text x="154.94" y="291.26" size="1.778" layer="97" font="fixed">  1     SHIFT RWB</text>
+<text x="154.94" y="288.26" size="1.778" layer="97" font="fixed">  2     TB TO RWB</text>
+<text x="154.94" y="285.26" size="1.778" layer="97" font="fixed">  3     TB + TAC TO TAC</text>
+<text x="154.94" y="282.26" size="1.778" layer="97" font="fixed">  4     0 TO TAPE WORD FF</text>
+<text x="154.94" y="279.26" size="1.778" layer="97" font="fixed">  5     SET 8 TAPE</text>
+<text x="154.94" y="276.26" size="1.778" layer="97" font="fixed">  6     SET UNIT 1</text>
+<text x="154.94" y="273.26" size="1.778" layer="97" font="fixed">  7     SET BKWRD</text>
+<text x="154.94" y="270.26" size="1.778" layer="97" font="fixed">  8     SET WRITE SYNC</text>
+<text x="154.94" y="267.26" size="1.778" layer="97" font="fixed">  9     SET 8 TAPE MOTN</text>
+<text x="154.94" y="264.26" size="1.778" layer="97" font="fixed"> 10     SET 8 WRITE</text>
+<text x="154.94" y="261.26" size="1.778" layer="97" font="fixed"> 11</text>
+<text x="248.92" y="300.26" size="1.778" layer="97" font="fixed">               IOT 6154</text>
+<text x="248.92" y="297.26" size="1.778" layer="97" font="fixed">CONTENTS MAINT</text>
+<text x="248.92" y="294.26" size="1.778" layer="97" font="fixed">INST     REG     ACTION</text>
+<text x="248.92" y="291.26" size="1.778" layer="97" font="fixed">000      0       AC TO TB</text>
+<text x="248.92" y="288.26" size="1.778" layer="97" font="fixed">000      1       AC TO TBN</text>
+<text x="248.92" y="285.26" size="1.778" layer="97" font="fixed">001      0       AC TO TAC</text>
+<text x="248.92" y="282.26" size="1.778" layer="97" font="fixed">001      1       AC TO TMA</text>
+<text x="248.92" y="279.26" size="1.778" layer="97" font="fixed">010      0       TMA SETUP TO AC</text>
+<text x="248.92" y="276.26" size="1.778" layer="97" font="fixed">010      1       TBN TO AC</text>
+<text x="248.92" y="273.26" size="1.778" layer="97" font="fixed">011      0       TB TO AC</text>
+<text x="248.92" y="270.26" size="1.778" layer="97" font="fixed">011      1       RWB TO AC</text>
+<text x="248.92" y="267.26" size="1.778" layer="97" font="fixed">100      0       MARK WINDOW TO AC</text>
+<text x="248.92" y="264.26" size="1.778" layer="97" font="fixed">100      1       STATES TO AC</text>
+<text x="248.92" y="261.26" size="1.778" layer="97" font="fixed">101      0       UNITS + MTN TO AC</text>
+<text x="248.92" y="258.26" size="1.778" layer="97" font="fixed">101      1       TINST TO AC</text>
+<text x="248.92" y="255.26" size="1.778" layer="97" font="fixed">110      0       MISC STATUS 1 TO AC</text>
+<text x="248.92" y="252.26" size="1.778" layer="97" font="fixed">110      1       MISC STATUS 2 TO AC</text>
+<text x="248.92" y="249.26" size="1.778" layer="97" font="fixed">111      0       TMA TO AC</text>
+<text x="248.92" y="246.26" size="1.778" layer="97" font="fixed">111      1       NOT USED</text>
 </plain>
 <instances>
 <instance part="B37" gate="E1" x="119.38" y="198.12"/>
@@ -76075,6 +76236,11 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">TAPE STATES</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-TC12-0-LTS  REV D</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="73.66" y="178.34" size="1.778" layer="97" font="fixed">* SEE DWG LTD</text>
+<text x="73.66" y="175.34" size="1.778" layer="97" font="fixed">  FOR FREQUENCY</text>
+<text x="381" y="175.8" size="1.778" layer="97" font="fixed">NOTE:</text>
+<text x="381" y="172.8" size="1.778" layer="97" font="fixed">    LMU FAIL SET MTN SERVES NO LOGICAL</text>
+<text x="381" y="169.8" size="1.778" layer="97" font="fixed">    FUNCTION FOR LC 01 AND LC 00</text>
 </plain>
 <instances>
 <instance part="C23" gate="V1" x="340.36" y="302.26"/>
@@ -78660,6 +78826,14 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">DSX HORIZONTAL D-A</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-VC12-0-DSX  REV F</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="340.36" y="143.51" size="1.778" layer="97">*</text>
+<text x="411.48" y="143.51" size="1.778" layer="97">*</text>
+<text x="309.88" y="64.04" size="1.778" layer="97" font="fixed">NOTE: HQ POWER FOR THIS MODULE</text>
+<text x="309.88" y="61.04" size="1.778" layer="97" font="fixed">      AND E,F 36 IS DERIVED FROM HQ</text>
+<text x="309.88" y="58.04" size="1.778" layer="97" font="fixed">      POWER SUPPLY SHOWN ON AD12-0-YAD</text>
+<text x="309.88" y="55.04" size="1.778" layer="97" font="fixed">*  AG783 CABLE ASSY. MAY</text>
+<text x="309.88" y="52.04" size="1.778" layer="97" font="fixed">   ALSO BE USED.</text>
+<text x="309.88" y="49.04" size="1.778" layer="97" font="fixed">** USED WITH VC12-S OPTION</text>
 </plain>
 <instances>
 <instance part="EF37" gate="DA" x="193.04" y="274.32"/>
@@ -80044,6 +80218,20 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">COLOR SCOPE CONTROL</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-VC12-C-COL  REV A</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="365.76" y="193.58" size="1.778" layer="97" font="fixed">NOTE:</text>
+<text x="365.76" y="190.58" size="1.778" layer="97" font="fixed">    HAND WIRING LIST BELOW REQUIRED</text>
+<text x="365.76" y="187.58" size="1.778" layer="97" font="fixed">    BEFORE INSTALLING INTO THE PDP-12</text>
+<text x="180.34" y="145.32" size="1.778" layer="97" font="fixed">                    WIRE LIST</text>
+<text x="180.34" y="142.32" size="1.778" layer="97" font="fixed">SIGNAL           FROM    TO      ADD  DELETE</text>
+<text x="180.34" y="139.32" size="1.778" layer="97" font="fixed">DSC 503 INTEN L  M02B2   M03N2         X</text>
+<text x="180.34" y="136.32" size="1.778" layer="97" font="fixed">GND              R40U2   R40C2         X</text>
+<text x="180.34" y="133.32" size="1.778" layer="97" font="fixed">DSC BUSY H       D39U1   D37N2         X</text>
+<text x="180.34" y="130.32" size="1.778" layer="97" font="fixed">+3V              H01R2   H03R2         X</text>
+<text x="180.34" y="127.32" size="1.778" layer="97" font="fixed">INS N EQ 07 H    L29P1   M02B2   X</text>
+<text x="180.34" y="124.32" size="1.778" layer="97" font="fixed">INS N EQ 06 H    L39H1   H01U2   X</text>
+<text x="180.34" y="121.32" size="1.778" layer="97" font="fixed">INS N EQ 06 H    D36R2   R40U2   X</text>
+<text x="180.34" y="118.32" size="1.778" layer="97" font="fixed">SKL I SENSE L    K40K1   H01R2   X</text>
+<text x="180.34" y="115.32" size="1.778" layer="97" font="fixed">DSC BUSY H       D39U1   D36L1   X</text>
 </plain>
 <instances>
 <instance part="D36" gate="COL" x="193.04" y="254"/>
@@ -80259,6 +80447,11 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">CONTROL GATING</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-KF12-0-CON  REV B</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="142.24" y="104.68" size="1.778" layer="97" font="fixed">** NOTE</text>
+<text x="142.24" y="101.68" size="1.778" layer="97" font="fixed">   1. TRAILING EDGE OF API ADD ACC(0)L</text>
+<text x="142.24" y="98.68" size="1.778" layer="97" font="fixed">      SETS BRK DONE FLOP.</text>
+<text x="142.24" y="95.68" size="1.778" layer="97" font="fixed">   * M906 INSTALLED IN P28</text>
+<text x="142.24" y="92.68" size="1.778" layer="97" font="fixed">     WHEN KF12 NOT INSTALLED.</text>
 </plain>
 <instances>
 <instance part="R31" gate="U1" x="30.48" y="81.28"/>
@@ -82843,6 +83036,10 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">MULTIPLEXER CONTROL</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-KF12-0-MUX  REV D</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="66.04" y="119.92" size="1.778" layer="97" font="fixed">NOTE:</text>
+<text x="66.04" y="116.92" size="1.778" layer="97" font="fixed">1. * M906 INSTALLED IN P28 WHEN</text>
+<text x="66.04" y="113.92" size="1.778" layer="97" font="fixed">     KF12 NOT INSTALLED.</text>
+<text x="66.04" y="110.92" size="1.778" layer="97" font="fixed">2. ** CABLE FROM DM04.</text>
 </plain>
 <instances>
 <instance part="R02" gate="U1" x="30.48" y="66.04"/>
@@ -84564,6 +84761,15 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">PRIORITY LEVELS IN</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-KF12-0-PA1  REV A</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="405.13" y="165.1" size="1.778" layer="97">*</text>
+<text x="403.86" y="252.73" size="1.778" layer="97">*</text>
+<text x="414.02" y="231.68" size="1.778" layer="97" font="fixed">* NOTE:</text>
+<text x="414.02" y="228.68" size="1.778" layer="97" font="fixed">    M192 'ENCODER'</text>
+<text x="414.02" y="225.68" size="1.778" layer="97" font="fixed">    CHARACTERISTICS:</text>
+<text x="414.02" y="222.68" size="1.778" layer="97" font="fixed">(1) 'E OUT' IS LOW WHEN ALL</text>
+<text x="414.02" y="219.68" size="1.778" layer="97" font="fixed">    INPUTS ARE HIGH.</text>
+<text x="414.02" y="216.68" size="1.778" layer="97" font="fixed">(2) WHEN 'E IN' IS HIGH ALL</text>
+<text x="414.02" y="213.68" size="1.778" layer="97" font="fixed">    OUTPUTS ARE HIGH.</text>
 </plain>
 <instances>
 <instance part="R37" gate="J2" x="116.84" y="279.4"/>
@@ -85738,6 +85944,12 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">PRIORITY DECODING</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-KF12-0-PA2  REV -</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="414.02" y="227.33" size="1.778" layer="97">*</text>
+<text x="406.4" y="114.84" size="1.778" layer="97" font="fixed">* NOTE:</text>
+<text x="406.4" y="111.84" size="1.778" layer="97" font="fixed">  M238 CHARACTERISTICS.</text>
+<text x="406.4" y="108.84" size="1.778" layer="97" font="fixed">  I/O PRESET SETS ALL OUTPUTS LOW</text>
+<text x="406.4" y="105.84" size="1.778" layer="97" font="fixed">  WHICH IS LEVEL '17' OR</text>
+<text x="406.4" y="102.84" size="1.778" layer="97" font="fixed">  MACHINE LEVEL.</text>
 </plain>
 <instances>
 <instance part="P38" gate="U1" x="335.28" y="55.88"/>
@@ -92470,6 +92682,9 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">PCL PLOTTER CONTROL</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-XY12-0-PCL  REV A</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="447.04" y="94.52" size="1.778" layer="97" font="fixed">NOTE: SKIP AND INT</text>
+<text x="447.04" y="91.52" size="1.778" layer="97" font="fixed">      REQUESTS ARE OPEN</text>
+<text x="447.04" y="88.52" size="1.778" layer="97" font="fixed">      COLLECTOR OUTPUT</text>
 </plain>
 <instances>
 <instance part="MN05" gate="G$1" x="233.68" y="187.96"/>
@@ -93426,6 +93641,26 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">DTTC DATAPHONE CLOCK</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-DP12-0-DTTC  REV B</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="157.48" y="178.34" size="1.778" layer="97" font="fixed">DP12-A</text>
+<text x="157.48" y="175.34" size="1.778" layer="97" font="fixed">    WHEN THE DP12 IS USED TO DRIVE A</text>
+<text x="157.48" y="172.34" size="1.778" layer="97" font="fixed">    TELETYPE AT 110 BAUD, THE M405 (N11)</text>
+<text x="157.48" y="169.34" size="1.778" layer="97" font="fixed">    AND M216 (N12) ARE NOT USED.  G718</text>
+<text x="157.48" y="166.34" size="1.778" layer="97" font="fixed">    MODULE IS PLACED IN SLOT N11 THEREBY</text>
+<text x="157.48" y="163.34" size="1.778" layer="97" font="fixed">    CONNECTING THE PDP-12 TELETYPE TO</text>
+<text x="157.48" y="160.34" size="1.778" layer="97" font="fixed">    THE DP12 INPUT AND OUTPUT MODULES.</text>
+<text x="157.48" y="157.34" size="1.778" layer="97" font="fixed">DP12-B</text>
+<text x="157.48" y="154.34" size="1.778" layer="97" font="fixed">    WHEN THE DP12 IS USED AT OTHER</text>
+<text x="157.48" y="151.34" size="1.778" layer="97" font="fixed">    BAUD RATES (UP TO 10,000 BAUD) THE</text>
+<text x="157.48" y="148.34" size="1.778" layer="97" font="fixed">    CRYSTAL CLOCK (M405, N11) IS SELECTED</text>
+<text x="157.48" y="145.34" size="1.778" layer="97" font="fixed">    TO BE 128 TIMES THE BAUD RATE.</text>
+<text x="157.48" y="142.34" size="1.778" layer="97" font="fixed">    FOR BAUD RATES BETWEEN 10,000 TO</text>
+<text x="157.48" y="139.34" size="1.778" layer="97" font="fixed">    100,000 THE WIRE FROM N12L2 TO N12M1</text>
+<text x="157.48" y="136.34" size="1.778" layer="97" font="fixed">    IS REMOVED AND A WIRE IS ADDED FROM</text>
+<text x="157.48" y="133.34" size="1.778" layer="97" font="fixed">    N12L2 TO N11D2.  THE CRYSTAL RATE IS</text>
+<text x="157.48" y="130.34" size="1.778" layer="97" font="fixed">    THEN SELECTED TO BE 16 TIMES THE BAUD</text>
+<text x="157.48" y="127.34" size="1.778" layer="97" font="fixed">    RATE.</text>
+<text x="157.48" y="124.34" size="1.778" layer="97" font="fixed">    USE CABLE BC01A-25 FOR INTER-CONNECTION</text>
+<text x="157.48" y="121.34" size="1.778" layer="97" font="fixed">    TO DATAPHONE.</text>
 </plain>
 <instances>
 <instance part="M08" gate="V1" x="30.48" y="101.6"/>
@@ -93705,6 +93940,11 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">DTTI TELETYPE RECEIVER</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-DP12-0-DTTI  REV B</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="269.24" y="46.26" size="1.778" layer="97" font="fixed">NOTE: USE A W076 TELETYPE MODULE WITH DP12-A OPTION.</text>
+<text x="269.24" y="43.26" size="1.778" layer="97" font="fixed">      WITH DP12-B OPTION USE M850 LEVEL CONVERTER.</text>
+<text x="269.24" y="40.26" size="1.778" layer="97" font="fixed">      WHEN NEITHER CONNECTOR IS INSERTED, INSTALL</text>
+<text x="269.24" y="37.26" size="1.778" layer="97" font="fixed">      G700YA DATAPHONE DISABLE MODULE TO PREVENT</text>
+<text x="269.24" y="34.26" size="1.778" layer="97" font="fixed">      SPURIOUS INTERRUPTS CAUSED BY FLOATING DTTI DATA L.</text>
 </plain>
 <instances>
 <instance part="MN09" gate="G$3" x="243.84" y="203.2"/>
@@ -94167,6 +94407,11 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">DTTO TELETYPE TRANSMITTER</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-DP12-0-DTTO  REV C</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="363.22" y="312.96" size="1.778" layer="97" font="fixed">* NOTE: USE A W076 TELETYPE MODULE WITH DP12-A OPTION.</text>
+<text x="363.22" y="309.96" size="1.778" layer="97" font="fixed">        WITH DP12-B OPTION USE M850 LEVEL CONVERTER.</text>
+<text x="363.22" y="306.96" size="1.778" layer="97" font="fixed">        WHEN NEITHER CONNECTOR IS INSERTED, INSTALL</text>
+<text x="363.22" y="303.96" size="1.778" layer="97" font="fixed">        G700YA DATAPHONE DISABLE MODULE TO PREVENT</text>
+<text x="363.22" y="300.96" size="1.778" layer="97" font="fixed">        SPURIOUS INTERRUPTS CAUSED BY FLOATING DTTI DATA L.</text>
 </plain>
 <instances>
 <instance part="MN10" gate="G$1" x="243.84" y="203.2"/>
@@ -94410,6 +94655,13 @@ In this library the device names are the same as the pin names of the symbols, t
 <pinref part="L13" gate="V1" pin="P$1"/>
 <wire x1="457.2" y1="134.62" x2="464.82" y2="134.62" width="0.1524" layer="91"/>
 <label x="464.82" y="134.62" size="1.778" layer="95"/>
+</segment>
+</net>
+<net name="DTTO_TPR_FLG_(0)H" class="0">
+<segment>
+<pinref part="MN10" gate="G$1" pin="BK2"/>
+<wire x1="332.74" y1="172.72" x2="340.36" y2="172.72" width="0.1524" layer="91"/>
+<label x="340.36" y="172.72" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="IOC_IO_PRESET_H" class="0">
@@ -98502,6 +98754,18 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">CLTB CLOCK TIME BASE</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-KW12-0-CLTB  REV A</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="434.34" y="114.84" size="1.778" layer="97" font="fixed">NOTE: DECADE COUNT SEQUENCE</text>
+<text x="434.34" y="111.84" size="1.778" layer="97" font="fixed">           0110</text>
+<text x="434.34" y="108.84" size="1.778" layer="97" font="fixed">           0111</text>
+<text x="434.34" y="105.84" size="1.778" layer="97" font="fixed">           1000</text>
+<text x="434.34" y="102.84" size="1.778" layer="97" font="fixed">           1001</text>
+<text x="434.34" y="99.84" size="1.778" layer="97" font="fixed">           1010</text>
+<text x="434.34" y="96.84" size="1.778" layer="97" font="fixed">           1011</text>
+<text x="434.34" y="93.84" size="1.778" layer="97" font="fixed">           1100</text>
+<text x="434.34" y="90.84" size="1.778" layer="97" font="fixed">           1101</text>
+<text x="434.34" y="87.84" size="1.778" layer="97" font="fixed">           1110</text>
+<text x="434.34" y="84.84" size="1.778" layer="97" font="fixed">           1111</text>
+<text x="434.34" y="81.84" size="1.778" layer="97" font="fixed">           0000</text>
 </plain>
 <instances>
 <instance part="F18" gate="CLK" x="50.8" y="91.44"/>
@@ -98786,6 +99050,20 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">LTP8 8 TAPE CONTROL</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-TC12-F-LTP8  REV D</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="208.28" y="99.6" size="1.778" layer="97" font="fixed">          IOT 6152</text>
+<text x="208.28" y="96.6" size="1.778" layer="97" font="fixed">AC BIT    FUNCTIONS</text>
+<text x="208.28" y="93.6" size="1.778" layer="97" font="fixed">AC 4(1)   CLEAR BLOCK</text>
+<text x="208.28" y="90.6" size="1.778" layer="97" font="fixed">AC 5(1)</text>
+<text x="208.28" y="87.6" size="1.778" layer="97" font="fixed">          SET BACKWARD</text>
+<text x="208.28" y="84.6" size="1.778" layer="97" font="fixed">AC 6(1)   SELECT UNIT 1</text>
+<text x="208.28" y="81.6" size="1.778" layer="97" font="fixed">AC 7(1)   SET FORWARD</text>
+<text x="208.28" y="78.6" size="1.778" layer="97" font="fixed">AC 9(1)   SET 8 MOTION &amp; FORWARD IF MOTION=0</text>
+<text x="208.28" y="75.6" size="1.778" layer="97" font="fixed">AC 10(1)  SEL 8 TAPE AND AC 11 -&gt; WRITE</text>
+<text x="208.28" y="72.6" size="1.778" layer="97" font="fixed">SKL 14 = SKIP ON 8 BLOCK</text>
+<text x="208.28" y="69.6" size="1.778" layer="97" font="fixed">SKL 17 = SKIP ON 8 WORD</text>
+<text x="208.28" y="66.6" size="1.778" layer="97" font="fixed">TAPE PRESET = 0 -&gt; WRITE</text>
+<text x="208.28" y="63.6" size="1.778" layer="97" font="fixed">              0 -&gt; MOTION</text>
+<text x="208.28" y="60.6" size="1.778" layer="97" font="fixed">              DESELECT 8 TAPE</text>
 </plain>
 <instances>
 <instance part="A33" gate="U1" x="25.4" y="304.8"/>
@@ -99589,6 +99867,9 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">A-D CONVERTER YAD</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-AD12-0-YAD  REV D</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="261.62" y="86.9" size="1.778" layer="97" font="fixed">* AD12'S PRE-WIRED TO EM12 REV.V</text>
+<text x="261.62" y="83.9" size="1.778" layer="97" font="fixed">  OR HIGHER USES A905 INSTEAD</text>
+<text x="261.62" y="80.9" size="1.778" layer="97" font="fixed">  OF A404.</text>
 </plain>
 <instances>
 <instance part="F33" gate="E1" x="50.8" y="294.64"/>
@@ -100156,6 +100437,10 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">YAD A CHAN 10-17</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-AD12-0-YADA  REV A</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="96.52" y="306.07" size="1.778" layer="97">*</text>
+<text x="83.82" y="84.36" size="1.778" layer="97" font="fixed">* WHEN PREAMPS ARE NOT USED;</text>
+<text x="83.82" y="81.36" size="1.778" layer="97" font="fixed">  SUCH AS WITH THE AGL2;</text>
+<text x="83.82" y="78.36" size="1.778" layer="97" font="fixed">  CABLE IS A W021 OR EQUIVALENT.</text>
 </plain>
 <instances>
 <instance part="F32" gate="V1" x="91.44" y="304.8"/>
@@ -100790,6 +101075,11 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">YAD B CHAN 20-37</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-AD12-0-YADB  REV A</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="55.88" y="306.07" size="1.778" layer="97">*</text>
+<text x="299.72" y="306.07" size="1.778" layer="97">*</text>
+<text x="76.2" y="61.5" size="1.778" layer="97" font="fixed">* WHEN PREAMPS ARE NOT USE -</text>
+<text x="76.2" y="58.5" size="1.778" layer="97" font="fixed">  SUCH AS WITH THE AGL2 -</text>
+<text x="76.2" y="55.5" size="1.778" layer="97" font="fixed">  CABLE IS A W021 OR EQUIVALENT.</text>
 </plain>
 <instances>
 <instance part="F31" gate="V1" x="50.8" y="304.8"/>
@@ -101949,6 +102239,9 @@ In this library the device names are the same as the pin names of the symbols, t
 <text x="394.97" y="35.56" size="2.54" layer="94">YADC A-D CONTROL</text>
 <text x="394.97" y="26.67" size="2.54" layer="94">D-BS-AD12-0-YADC  REV E</text>
 <text x="394.97" y="17.78" size="1.778" layer="94">Transcribed from DEC-12-HR1B-D Vol III (Jun 72)</text>
+<text x="109.22" y="198.12" size="1.778" layer="97">*</text>
+<text x="48.26" y="84.36" size="1.778" layer="97" font="fixed">* AD12'S PRE-WIRED TO EM12 REV. U OR LOWER</text>
+<text x="48.26" y="81.36" size="1.778" layer="97" font="fixed">  USE M160 INSTEAD OF M7600.</text>
 </plain>
 <instances>
 <instance part="D29" gate="U1" x="30.48" y="233.68"/>
@@ -102653,65 +102946,111 @@ In this library the device names are the same as the pin names of the symbols, t
 </sheet>
 </sheets>
 <errors>
-<approved hash="101,45,426.72,119.38,M06BL2,P$2,,,,"/>
+<approved hash="106,122,134.62,175.26,YADC_A-D_PAUSE_(1)H,,,,,"/>
+<approved hash="106,122,134.62,180.34,YADC_HOLD_(1)H,,,,,"/>
+<approved hash="106,122,134.62,182.88,YADC_A-D_BUSY_(0)H,,,,,"/>
+<approved hash="114,98,293.37,269.24,R24,U2,A,,,"/>
+<approved hash="114,98,293.37,269.24,R24,U2,B,,,"/>
+<approved hash="114,98,293.37,269.24,R24,U2,C,,,"/>
+<approved hash="114,99,293.37,269.24,R27,U2,A,,,"/>
+<approved hash="114,99,293.37,269.24,R27,U2,B,,,"/>
+<approved hash="114,99,293.37,269.24,R27,U2,C,,,"/>
 <approved hash="101,106,426.72,119.38,MN09BL2,P$2,,,,"/>
-<approved hash="202,19,401.32,274.32,J10K1,IN2,,,,"/>
-<approved hash="114,6,254,238.718,P04,H1,IN,,,"/>
-<approved hash="114,6,254,238.718,P04,K1,IN,,,"/>
-<approved hash="114,6,254,238.718,P04,S1,IN,,,"/>
+<approved hash="106,106,345.44,208.28,DTTI_REC_PRESET_L,,,,,"/>
+<approved hash="106,106,345.44,228.6,DTTI_SHIFT_H,,,,,"/>
+<approved hash="114,106,243.84,207.861,MN09,BP1,P$2,,,"/>
+<approved hash="106,107,332.74,149.86,+3V_N10_J1_H,,,,,"/>
+<approved hash="114,49,305.245,269.24,E11,J1,IN,,,"/>
+<approved hash="114,49,347.98,117.086,C01,F1,H,,,"/>
+<approved hash="114,49,347.98,117.086,C01,H2,H,,,"/>
+<approved hash="114,49,347.98,117.086,C01,N1,H,,,"/>
+<approved hash="114,49,347.98,117.086,C01,R2,H,,,"/>
+<approved hash="114,49,389.89,210.82,E15,G$1,IN,,,"/>
+<approved hash="114,49,483.045,266.7,E13,J1,IN,,,"/>
+<approved hash="114,49,497.84,117.086,D01,F1,H,,,"/>
+<approved hash="114,49,497.84,117.086,D01,H2,H,,,"/>
+<approved hash="114,49,497.84,117.086,D01,N1,H,,,"/>
+<approved hash="114,49,497.84,117.086,D01,R2,H,,,"/>
+<approved hash="206,49,203.2,373.38,MCT_B_FIELD_(0)H,,,,,"/>
+<approved hash="206,49,203.2,393.7,MCT_B_FIELD_(0)H,,,,,"/>
+<approved hash="206,49,254,327.66,MCT_MEM_BEGIN_L,,,,,"/>
+<approved hash="206,49,254,347.98,MCT_MEM_BEGIN_L,,,,,"/>
+<approved hash="206,49,320.04,373.38,MCT_B_FIELD_(1)H,,,,,"/>
+<approved hash="206,49,320.04,393.7,MCT_B_FIELD_(1)H,,,,,"/>
+<approved hash="106,6,274.32,182.88,CPS_BSC_(0)H,,,,,"/>
+<approved hash="106,6,363.22,149.86,CPS_INT_SYNC_(1)H,,,,,"/>
+<approved hash="106,6,505.46,147.32,CPS_TAPE_SYNC_(0)H,,,,,"/>
 <approved hash="114,6,254,238.718,P04,F2,IN,,,"/>
+<approved hash="114,6,254,238.718,P04,H1,IN,,,"/>
 <approved hash="114,6,254,238.718,P04,J2,IN,,,"/>
+<approved hash="114,6,254,238.718,P04,K1,IN,,,"/>
 <approved hash="114,6,254,238.718,P04,R2,IN,,,"/>
-<approved hash="202,10,127,180.34,F17,X,,,,"/>
+<approved hash="114,6,254,238.718,P04,S1,IN,,,"/>
+<approved hash="106,7,381,119.38,CPT_MEM_IDLE_(0)H,,,,,"/>
+<approved hash="106,10,261.62,58.42,CST_MFTS0_L,,,,,"/>
+<approved hash="106,10,271.78,266.7,CST_DO_(0)H,,,,,"/>
+<approved hash="106,10,317.5,99.06,CST_MFTS2_(0)H,,,,,"/>
+<approved hash="106,10,416.56,274.32,CST_STEP_EXAM_(1)H,,,,,"/>
+<approved hash="106,10,472.44,243.84,CST_A_ENAB_(1)H,,,,,"/>
 <approved hash="114,10,119.38,247.65,N25,P1,IN1,,,"/>
 <approved hash="114,10,119.38,247.65,N25,P1,IN2,,,"/>
-<approved hash="114,10,203.2,182.88,N26,T2,IN,,,"/>
-<approved hash="114,10,203.2,182.88,N26,N2,IN,,,"/>
 <approved hash="114,10,203.2,182.88,N26,F2,IN,,,"/>
 <approved hash="114,10,203.2,182.88,N26,J2,IN,,,"/>
-<approved hash="114,10,203.2,182.88,N26,R2,IN,,,"/>
 <approved hash="114,10,203.2,182.88,N26,L2,IN,,,"/>
+<approved hash="114,10,203.2,182.88,N26,N2,IN,,,"/>
+<approved hash="114,10,203.2,182.88,N26,R2,IN,,,"/>
+<approved hash="114,10,203.2,182.88,N26,T2,IN,,,"/>
 <approved hash="114,10,60.96,182.88,N27,J,IN,,,"/>
 <approved hash="114,10,60.96,182.88,N27,L,IN,,,"/>
 <approved hash="114,10,60.96,182.88,N27,N,IN,,,"/>
 <approved hash="114,10,60.96,182.88,N27,R,IN,,,"/>
 <approved hash="114,10,60.96,182.88,N27,T,IN,,,"/>
+<approved hash="202,10,127,180.34,F17,X,,,,"/>
 <approved hash="114,11,106.68,163.83,L06,T2,IN1A,,,"/>
 <approved hash="114,11,106.68,163.83,L06,T2,IN1B,,,"/>
+<approved hash="114,11,106.68,163.83,L06,T2,IN1C,,,"/>
+<approved hash="114,11,106.68,163.83,L06,T2,IN1D,,,"/>
 <approved hash="114,11,106.68,163.83,L06,T2,IN2A,,,"/>
 <approved hash="114,11,106.68,163.83,L06,T2,IN2B,,,"/>
 <approved hash="114,11,106.68,163.83,L06,T2,IN3A,,,"/>
 <approved hash="114,11,106.68,163.83,L06,T2,IN3B,,,"/>
 <approved hash="114,11,106.68,163.83,L06,T2,IN4A,,,"/>
 <approved hash="114,11,106.68,163.83,L06,T2,IN4B,,,"/>
-<approved hash="114,11,106.68,163.83,L06,T2,IN1C,,,"/>
-<approved hash="114,11,106.68,163.83,L06,T2,IN1D,,,"/>
 <approved hash="114,11,106.68,163.83,L06,T2,IN4C,,,"/>
 <approved hash="114,11,106.68,163.83,L06,T2,IN4D,,,"/>
+<approved hash="106,16,101.6,271.78,INS_DCA_H,,,,,"/>
+<approved hash="106,16,101.6,274.32,INS_ISZ_L,,,,,"/>
+<approved hash="106,16,101.6,281.94,INS_TAD_H,,,,,"/>
+<approved hash="106,16,187.96,251.46,INS_EXC_H,,,,,"/>
+<approved hash="106,16,187.96,254,INS_PRE_MTP_L,,,,,"/>
+<approved hash="106,16,187.96,271.78,INS_NO_INST_1_H,,,,,"/>
+<approved hash="106,16,187.96,274.32,INS_LOPR_L,,,,,"/>
+<approved hash="106,16,274.32,256.54,INS_NO_INST_2_H,,,,,"/>
+<approved hash="106,16,274.32,274.32,INS_SRO_L,,,,,"/>
+<approved hash="106,16,274.32,279.4,INS_SAE_L,,,,,"/>
+<approved hash="106,16,353.06,261.62,INS_N_EQ_14_L,,,,,"/>
+<approved hash="106,16,353.06,271.78,INS_N_EQ_12_L,,,,,"/>
+<approved hash="106,16,355.6,180.34,INS_SCR_H,,,,,"/>
+<approved hash="106,16,355.6,200.66,INS_DIS_H,,,,,"/>
+<approved hash="106,16,436.88,203.2,INS_ADA_H,,,,,"/>
+<approved hash="106,16,436.88,208.28,INS_STA_H,,,,,"/>
+<approved hash="106,16,436.88,213.36,INS_LDA_H,,,,,"/>
+<approved hash="106,16,436.88,251.46,INS_N_EQ_06_L,,,,,"/>
+<approved hash="106,16,436.88,261.62,INS_N_EQ_04_L,,,,,"/>
 <approved hash="114,16,203.2,88.8577,L15,M1,IN,,,"/>
 <approved hash="114,18,160.02,99.0177,P07,F1,IN1,,,"/>
 <approved hash="114,18,160.02,99.0177,P07,F1,IN2,,,"/>
 <approved hash="114,18,160.02,99.0177,P07,V2,IN1,,,"/>
 <approved hash="114,18,160.02,99.0177,P07,V2,IN2,,,"/>
-<approved hash="114,18,185.42,246.338,P37,S1,IN,,,"/>
-<approved hash="114,18,185.42,246.338,P37,T2,IN,,,"/>
 <approved hash="114,18,185.42,246.338,P37,P1,IN,,,"/>
 <approved hash="114,18,185.42,246.338,P37,R2,IN,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,TOP1,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,TOP2,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,TOP3,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,TOP4,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,TOP5,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,TOP16,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,TOP17,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,TOP18,1,,,"/>
+<approved hash="114,18,185.42,246.338,P37,S1,IN,,,"/>
+<approved hash="114,18,185.42,246.338,P37,T2,IN,,,"/>
+<approved hash="106,19,279.4,289.56,IOC_ADD_ACCEPTED_(0)H,,,,,"/>
+<approved hash="106,19,368.3,226.06,IOC_IOP_SAMPLE_(0)H,,,,,"/>
+<approved hash="106,19,378.46,287.02,IOC_INT_DELAY_(0)H,,,,,"/>
+<approved hash="202,19,401.32,274.32,J10K1,IN2,,,,"/>
 <approved hash="114,21,152.442,89.3445,N28,BOT1,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,BOT2,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,BOT3,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,BOT4,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,BOT5,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,BOT6,1,,,"/>
-<approved hash="114,21,152.442,89.3445,N28,BOT9,1,,,"/>
 <approved hash="114,21,152.442,89.3445,N28,BOT11,1,,,"/>
 <approved hash="114,21,152.442,89.3445,N28,BOT12,1,,,"/>
 <approved hash="114,21,152.442,89.3445,N28,BOT14,1,,,"/>
@@ -102720,11 +103059,46 @@ In this library the device names are the same as the pin names of the symbols, t
 <approved hash="114,21,152.442,89.3445,N28,BOT17,1,,,"/>
 <approved hash="114,21,152.442,89.3445,N28,BOT18,1,,,"/>
 <approved hash="114,21,152.442,89.3445,N28,BOT19,1,,,"/>
-<approved hash="114,34,281.94,231.098,P08,S1,IN,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,BOT2,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,BOT3,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,BOT4,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,BOT5,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,BOT6,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,BOT9,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,TOP1,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,TOP16,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,TOP17,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,TOP18,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,TOP2,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,TOP3,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,TOP4,1,,,"/>
+<approved hash="114,21,152.442,89.3445,N28,TOP5,1,,,"/>
+<approved hash="106,24,243.84,99.06,MPG_INH_SYNC_(0)H,,,,,"/>
+<approved hash="106,24,345.44,218.44,MPG_IB_04_(0)H,,,,,"/>
+<approved hash="106,24,345.44,264.16,MPG_IB_03_(1)H,,,,,"/>
+<approved hash="106,28,76.2,132.08,PRA_PARTIAL_SUM_01_L,,,,,"/>
+<approved hash="106,29,76.2,132.08,PRB_PARTIAL_SUM_03_L,,,,,"/>
+<approved hash="106,29,76.2,254,PRB_PARTIAL_SUM_02_L,,,,,"/>
+<approved hash="106,30,76.2,132.08,PRC_PARTIAL_SUM_05_L,,,,,"/>
+<approved hash="106,30,76.2,254,PRC_PARTIAL_SUM_04_L,,,,,"/>
+<approved hash="106,31,76.2,132.08,PRD_PARTIAL_SUM_07_L,,,,,"/>
+<approved hash="106,31,76.2,254,PRD_PARTIAL_SUM_06_L,,,,,"/>
+<approved hash="106,32,76.2,132.08,PRE_PARTIAL_SUM_09_L,,,,,"/>
+<approved hash="106,32,76.2,254,PRE_PARTIAL_SUM_08_L,,,,,"/>
+<approved hash="106,33,76.2,132.08,PRF_PARTIAL_SUM_11_L,,,,,"/>
+<approved hash="106,33,76.2,254,PRF_PARTIAL_SUM_10_L,,,,,"/>
 <approved hash="114,34,281.94,231.098,P08,J2,IN,,,"/>
+<approved hash="114,34,281.94,231.098,P08,S1,IN,,,"/>
+<approved hash="206,35,127,132.08,RCA_SET_AC_H,,,,,"/>
+<approved hash="206,35,127,144.78,RCA_SET_AC_H,,,,,"/>
 <approved hash="202,37,327.66,246.38,H24K2,IN2,,,,"/>
+<approved hash="209,37,81.28,193.04,RCC_J28_UNUSED_R2-S2,,,,,"/>
+<approved hash="209,37,81.28,195.58,RCC_J28_UNUSED_R2-S2,,,,,"/>
+<approved hash="106,38,203.2,88.9,RCD_EN_T_TRAP_(0)H,,,,,"/>
 <approved hash="114,41,198.12,238.76,K37,R1,IN1A,,,"/>
 <approved hash="114,41,198.12,238.76,K37,R1,IN1B,,,"/>
+<approved hash="114,41,198.12,238.76,K37,R1,IN1C,,,"/>
+<approved hash="114,41,198.12,238.76,K37,R1,IN1D,,,"/>
 <approved hash="114,41,198.12,238.76,K37,R1,IN2A,,,"/>
 <approved hash="114,41,198.12,238.76,K37,R1,IN2B,,,"/>
 <approved hash="114,41,198.12,238.76,K37,R1,IN3A,,,"/>
@@ -102733,53 +103107,27 @@ In this library the device names are the same as the pin names of the symbols, t
 <approved hash="114,41,198.12,238.76,K37,R1,IN4B,,,"/>
 <approved hash="114,41,198.12,238.76,K37,R1,IN5A,,,"/>
 <approved hash="114,41,198.12,238.76,K37,R1,IN5B,,,"/>
-<approved hash="114,41,198.12,238.76,K37,R1,IN1D,,,"/>
-<approved hash="114,41,198.12,238.76,K37,R1,IN1C,,,"/>
 <approved hash="114,41,198.12,238.76,K37,R1,IN5C,,,"/>
-<approved hash="114,44,416.56,289.518,P38,F1,IN1,,,"/>
-<approved hash="114,44,416.56,289.518,P38,F1,IN2,,,"/>
 <approved hash="114,44,391.16,111.718,R07,E1,IN,,,"/>
-<approved hash="114,44,391.16,111.718,R07,T2,IN,,,"/>
 <approved hash="114,44,391.16,111.718,R07,R2,IN,,,"/>
+<approved hash="114,44,391.16,111.718,R07,T2,IN,,,"/>
 <approved hash="114,44,391.16,111.718,R07,U1,IN,,,"/>
 <approved hash="114,44,391.16,111.718,R07,V2,IN,,,"/>
+<approved hash="114,44,416.56,289.518,P38,F1,IN1,,,"/>
+<approved hash="114,44,416.56,289.518,P38,F1,IN2,,,"/>
+<approved hash="101,45,426.72,119.38,M06BL2,P$2,,,,"/>
+<approved hash="106,45,355.6,208.28,TTI_REC_PRESET_L,,,,,"/>
+<approved hash="106,45,355.6,228.6,TTI_SHIFT_H,,,,,"/>
 <approved hash="114,45,254,207.861,M06,BP1,P$2,,,"/>
-<approved hash="114,49,305.245,269.24,E11,J1,IN,,,"/>
-<approved hash="114,49,483.045,266.7,E13,J1,IN,,,"/>
-<approved hash="114,49,389.89,210.82,E15,G$1,IN,,,"/>
-<approved hash="114,49,347.98,117.086,C01,H2,H,,,"/>
-<approved hash="114,49,347.98,117.086,C01,F1,H,,,"/>
-<approved hash="114,49,347.98,117.086,C01,R2,H,,,"/>
-<approved hash="114,49,347.98,117.086,C01,N1,H,,,"/>
-<approved hash="114,49,497.84,117.086,D01,H2,H,,,"/>
-<approved hash="114,49,497.84,117.086,D01,F1,H,,,"/>
-<approved hash="114,49,497.84,117.086,D01,R2,H,,,"/>
-<approved hash="114,49,497.84,117.086,D01,N1,H,,,"/>
-<approved hash="202,55,76.2,127,M32M1,EN1,,,,"/>
-<approved hash="114,64,414.02,198.12,E17,V2,IN1,,,"/>
-<approved hash="114,64,414.02,198.12,E17,V2,IN2,,,"/>
-<approved hash="114,64,414.02,198.12,E17,V2,IN3,,,"/>
-<approved hash="114,64,414.02,198.12,E17,V2,IN4,,,"/>
-<approved hash="114,67,224.79,167.598,F11,U2,INP,,,"/>
-<approved hash="114,67,224.79,167.598,F11,U2,INM,,,"/>
-<approved hash="114,67,233.68,299.72,F15,T,IN,,,"/>
-<approved hash="114,71,96.52,164.042,F12,R,I$1,,,"/>
-<approved hash="114,71,96.52,164.042,F12,T,I$1,,,"/>
-<approved hash="202,72,58.42,518.16,AB17M,BN2,,,,"/>
-<approved hash="202,73,58.42,518.16,AB18M,BN2,,,,"/>
-<approved hash="202,80,63.5,299.72,A38D1,AC0,,,,"/>
-<approved hash="202,80,63.5,292.1,A38D1,SR_IN,,,,"/>
-<approved hash="202,80,63.5,284.48,A38D1,AC1,,,,"/>
-<approved hash="202,80,121.92,50.8,A38K1,SL_IN,,,,"/>
-<approved hash="114,84,91.44,276.818,C38,N2,IN,,,"/>
-<approved hash="114,84,91.44,276.818,C38,R2,IN,,,"/>
-<approved hash="114,84,91.44,276.818,C38,T2,IN,,,"/>
-<approved hash="114,84,91.44,276.818,C38,V2,IN,,,"/>
-<approved hash="202,85,190.5,251.46,D36,A1,,,,"/>
-<approved hash="202,85,190.5,236.22,D36,D2,,,,"/>
-<approved hash="114,86,462.28,163.411,P31,S1,S,,,"/>
-<approved hash="114,86,462.28,163.411,P31,S1,D,,,"/>
-<approved hash="114,86,462.28,163.411,P31,S1,C,,,"/>
+<approved hash="106,46,342.9,149.86,+3V_NJ1_H,,,,,"/>
+<approved hash="114,100,391.16,281.898,L33,H1,IN,,,"/>
+<approved hash="106,102,386.08,284.48,EAET_MQ_LOAD_(1)H,,,,,"/>
+<approved hash="106,86,248.92,304.8,CON_CLOCK_L,,,,,"/>
+<approved hash="106,86,314.96,119.38,CON_BRK_DONE_(1)H,,,,,"/>
+<approved hash="106,86,472.44,165.1,CON_API_BRK_REQ_(0)H,,,,,"/>
+<approved hash="114,86,187.96,115.71,R34,L1,C,,,"/>
+<approved hash="114,86,187.96,115.71,R34,L1,J,,,"/>
+<approved hash="114,86,187.96,115.71,R34,L1,K,,,"/>
 <approved hash="114,86,398.78,116.84,P36,V2,IN1A,,,"/>
 <approved hash="114,86,398.78,116.84,P36,V2,IN1B,,,"/>
 <approved hash="114,86,398.78,116.84,P36,V2,IN2A,,,"/>
@@ -102788,74 +103136,78 @@ In this library the device names are the same as the pin names of the symbols, t
 <approved hash="114,86,411.48,213.318,P40,S2,IN2,,,"/>
 <approved hash="114,86,411.48,213.318,P40,V2,IN1,,,"/>
 <approved hash="114,86,411.48,213.318,P40,V2,IN2,,,"/>
-<approved hash="202,86,177.8,71.12,R34E1,J,,,,"/>
-<approved hash="202,86,177.8,66.04,R34E1,C,,,,"/>
+<approved hash="114,86,462.28,163.411,P31,S1,C,,,"/>
+<approved hash="114,86,462.28,163.411,P31,S1,D,,,"/>
+<approved hash="114,86,462.28,163.411,P31,S1,S,,,"/>
 <approved hash="202,86,177.8,60.96,R34E1,K,,,,"/>
-<approved hash="114,86,187.96,115.71,R34,L1,J,,,"/>
-<approved hash="114,86,187.96,115.71,R34,L1,C,,,"/>
-<approved hash="114,86,187.96,115.71,R34,L1,K,,,"/>
+<approved hash="202,86,177.8,66.04,R34E1,C,,,,"/>
+<approved hash="202,86,177.8,71.12,R34E1,J,,,,"/>
+<approved hash="106,87,287.02,299.72,IO1_DEV_77_H,,,,,"/>
+<approved hash="106,87,317.5,228.6,IO1_IOT_7-4_L,,,,,"/>
+<approved hash="106,87,317.5,233.68,IO1_IOT_7-2_L,,,,,"/>
+<approved hash="106,87,317.5,243.84,IO1_IOT_6-4_L,,,,,"/>
+<approved hash="106,87,317.5,254,IO1_IOT_5-4_L,,,,,"/>
+<approved hash="106,87,317.5,269.24,IO1_IOT_3-2_L,,,,,"/>
+<approved hash="106,87,441.96,154.94,IO1_API_ON_(0)H,,,,,"/>
+<approved hash="106,88,370.84,264.16,MAIN_05_H,,,,,"/>
+<approved hash="106,88,398.78,226.06,MAIN_LD_4_L,,,,,"/>
+<approved hash="114,88,106.68,294.598,R14,R2,IN,,,"/>
+<approved hash="114,88,106.68,294.598,R14,T2,IN,,,"/>
+<approved hash="114,88,106.68,294.598,R14,V2,IN,,,"/>
 <approved hash="114,88,311.341,208.37,R08,K1,IN1,,,"/>
 <approved hash="114,88,311.341,208.37,R08,K1,IN2,,,"/>
 <approved hash="114,88,311.341,208.37,R08,N1,IN1,,,"/>
 <approved hash="114,88,311.341,208.37,R08,N1,IN2,,,"/>
-<approved hash="114,88,106.68,294.598,R14,R2,IN,,,"/>
-<approved hash="114,88,106.68,294.598,R14,T2,IN,,,"/>
-<approved hash="114,88,106.68,294.598,R14,V2,IN,,,"/>
-<approved hash="202,90,375.92,195.58,P11K1,B,,,,"/>
-<approved hash="114,90,293.37,203.2,P11,N2,C,,,"/>
+<approved hash="106,89,462.28,162.56,MUX_EN_BRK_2_(1)H,,,,,"/>
+<approved hash="106,89,462.28,208.28,MUX_EN_BRK_1_(1)H,,,,,"/>
+<approved hash="106,89,462.28,254,MUX_EN_BRK_0_(1)H,,,,,"/>
 <approved hash="114,90,293.37,203.2,P11,N2,A,,,"/>
 <approved hash="114,90,293.37,203.2,P11,N2,B,,,"/>
-<approved hash="114,91,293.37,269.24,R20,U2,C,,,"/>
+<approved hash="114,90,293.37,203.2,P11,N2,C,,,"/>
+<approved hash="202,90,375.92,195.58,P11K1,B,,,,"/>
 <approved hash="114,91,293.37,269.24,R20,U2,A,,,"/>
 <approved hash="114,91,293.37,269.24,R20,U2,B,,,"/>
-<approved hash="202,97,294.64,228.6,R10K1,B,,,,"/>
-<approved hash="114,92,354.33,213.36,R10,U2,C,,,"/>
+<approved hash="114,91,293.37,269.24,R20,U2,C,,,"/>
+<approved hash="106,92,127,116.84,PA1_LEV_3_(1)H,,,,,"/>
+<approved hash="106,92,127,170.18,PA1_LEV_2_(1)H,,,,,"/>
+<approved hash="106,92,127,223.52,PA1_LEV_1_(1)H,,,,,"/>
+<approved hash="106,92,127,276.86,PA1_LEV_0_(1)H,,,,,"/>
+<approved hash="106,92,127,63.5,PA1_LEV_4_(1)H,,,,,"/>
+<approved hash="106,92,223.52,116.84,PA1_LEV_8_(1)H,,,,,"/>
+<approved hash="106,92,223.52,170.18,PA1_LEV_7_(1)H,,,,,"/>
+<approved hash="106,92,223.52,223.52,PA1_LEV_6_(1)H,,,,,"/>
+<approved hash="106,92,223.52,276.86,PA1_LEV_5_(1)H,,,,,"/>
+<approved hash="106,92,223.52,63.5,PA1_LEV_9_(1)H,,,,,"/>
+<approved hash="106,92,314.96,116.84,PA1_LEV_13_(1)H,,,,,"/>
+<approved hash="106,92,314.96,170.18,PA1_LEV_12_(1)H,,,,,"/>
+<approved hash="106,92,314.96,223.52,PA1_LEV_11_(1)H,,,,,"/>
+<approved hash="106,92,314.96,276.86,PA1_LEV_10_(1)H,,,,,"/>
+<approved hash="106,92,314.96,63.5,PA1_LEV_14_(1)H,,,,,"/>
 <approved hash="114,92,354.33,213.36,R10,U2,A,,,"/>
 <approved hash="114,92,354.33,213.36,R10,U2,B,,,"/>
+<approved hash="114,92,354.33,213.36,R10,U2,C,,,"/>
 <approved hash="202,94,109.22,274.32,R03F2,D,,,,"/>
+<approved hash="202,94,231.14,114.3,R06P2,D,,,,"/>
 <approved hash="202,94,231.14,172.72,R05F2,D,,,,"/>
 <approved hash="202,94,353.06,165.1,R06F2,A,,,,"/>
-<approved hash="202,94,231.14,114.3,R06P2,D,,,,"/>
 <approved hash="202,95,96.52,289.56,R11D1,A,,,,"/>
 <approved hash="202,97,121.92,287.02,R09D1,A,,,,"/>
-<approved hash="114,98,293.37,269.24,R24,U2,C,,,"/>
-<approved hash="114,98,293.37,269.24,R24,U2,A,,,"/>
-<approved hash="114,98,293.37,269.24,R24,U2,B,,,"/>
-<approved hash="114,99,293.37,269.24,R27,U2,C,,,"/>
-<approved hash="114,99,293.37,269.24,R27,U2,A,,,"/>
-<approved hash="114,99,293.37,269.24,R27,U2,B,,,"/>
-<approved hash="114,100,391.16,281.898,L33,H1,IN,,,"/>
-<approved hash="202,104,264.16,210.82,H29S1,D,,,,"/>
-<approved hash="202,104,264.16,203.2,H29S1,C,,,,"/>
-<approved hash="114,104,284.48,272.631,H29,L1,D,,,"/>
+<approved hash="202,97,294.64,228.6,R10K1,B,,,,"/>
+<approved hash="106,108,289.56,170.18,PWF_RESTART_H,,,,,"/>
+<approved hash="106,108,289.56,185.42,PWF_PWR_LOW_(1)H,,,,,"/>
+<approved hash="106,104,294.64,274.32,TSS_U_INT_(0)H,,,,,"/>
+<approved hash="106,104,299.72,149.86,TSS_UB_(1)H,,,,,"/>
 <approved hash="114,104,284.48,272.631,H29,L1,C,,,"/>
+<approved hash="114,104,284.48,272.631,H29,L1,D,,,"/>
 <approved hash="114,104,284.48,272.631,H29,L1,S,,,"/>
-<approved hash="114,106,243.84,207.861,MN09,BP1,P$2,,,"/>
-<approved hash="114,112,99.695,248.013,F24,ST2,K2,,,"/>
-<approved hash="114,112,99.695,248.013,F24,ST2,K1,,,"/>
-<approved hash="114,112,99.695,248.013,F24,ST2,L2,,,"/>
-<approved hash="202,113,365.76,170.18,D26H2,B,,,,"/>
-<approved hash="114,116,355.6,138.43,A10,P2,D,,,"/>
-<approved hash="114,116,355.6,138.43,A10,P2,C,,,"/>
-<approved hash="114,116,355.6,138.43,A10,P2,S,,,"/>
-<approved hash="114,116,355.6,138.43,A10,P2,R,,,"/>
-<approved hash="114,116,355.6,138.43,A10,S1,S,,,"/>
-<approved hash="114,116,355.6,138.43,A10,S1,D,,,"/>
-<approved hash="114,116,355.6,138.43,A10,S1,C,,,"/>
-<approved hash="114,116,355.6,138.43,A10,V2,S,,,"/>
-<approved hash="114,116,355.6,138.43,A10,V2,D,,,"/>
-<approved hash="114,116,355.6,138.43,A10,V2,C,,,"/>
-<approved hash="114,116,355.6,138.43,A10,L1,D,,,"/>
-<approved hash="114,116,355.6,138.43,A10,L1,C,,,"/>
-<approved hash="114,116,355.6,138.43,A10,L1,S,,,"/>
-<approved hash="106,107,332.74,149.86,+3V_N10_J1_H,,,,,"/>
-<approved hash="106,46,342.9,149.86,+3V_NJ1_H,,,,,"/>
-<approved hash="106,109,370.84,137.16,CLC_CLR_CNT_H,,,,,"/>
-<approved hash="106,109,231.14,256.54,CLC_IOP_1_L,,,,,"/>
-<approved hash="106,109,231.14,246.38,CLC_IOP_2_L,,,,,"/>
+<approved hash="202,104,264.16,203.2,H29S1,C,,,,"/>
+<approved hash="202,104,264.16,210.82,H29S1,D,,,,"/>
 <approved hash="106,109,203.2,274.32,CLC_IOT_SELECT_H,,,,,"/>
-<approved hash="106,109,370.84,180.34,CLC_LD_CTRL_1_L,,,,,"/>
+<approved hash="106,109,231.14,246.38,CLC_IOP_2_L,,,,,"/>
+<approved hash="106,109,231.14,256.54,CLC_IOP_1_L,,,,,"/>
 <approved hash="106,109,314.96,68.58,CLC_SYNC_STROBE_2_H,,,,,"/>
+<approved hash="106,109,370.84,137.16,CLC_CLR_CNT_H,,,,,"/>
+<approved hash="106,109,370.84,180.34,CLC_LD_CTRL_1_L,,,,,"/>
 <approved hash="106,110,256.54,160.02,CLEA_EN_EV_1_INT_(1)H,,,,,"/>
 <approved hash="106,110,256.54,162.56,CLEA_EN_INPUT_1_(0)H,,,,,"/>
 <approved hash="106,110,256.54,170.18,CLEA_INPUT_1_(0)H,,,,,"/>
@@ -102865,266 +103217,206 @@ In this library the device names are the same as the pin names of the symbols, t
 <approved hash="106,112,256.54,160.02,CLEC_EN_EV_3_INT_(1)H,,,,,"/>
 <approved hash="106,112,256.54,162.56,CLEC_EN_INPUT_3_(0)H,,,,,"/>
 <approved hash="106,112,256.54,170.18,CLEC_INPUT_3_(0)H,,,,,"/>
+<approved hash="114,112,99.695,248.013,F24,ST2,K1,,,"/>
+<approved hash="114,112,99.695,248.013,F24,ST2,K2,,,"/>
+<approved hash="114,112,99.695,248.013,F24,ST2,L2,,,"/>
 <approved hash="106,113,101.6,165.1,CLIO_EN_OVF_INT_(0)H,,,,,"/>
-<approved hash="106,114,99.06,233.68,CLKA_BUF_00_(0)H,,,,,"/>
-<approved hash="106,114,99.06,236.22,CLKA_BUF_00_(1)H,,,,,"/>
-<approved hash="106,114,251.46,233.68,CLKA_BUF_01_(0)H,,,,,"/>
-<approved hash="106,114,251.46,236.22,CLKA_BUF_01_(1)H,,,,,"/>
-<approved hash="106,114,403.86,233.68,CLKA_BUF_02_(0)H,,,,,"/>
-<approved hash="106,114,403.86,236.22,CLKA_BUF_02_(1)H,,,,,"/>
-<approved hash="106,114,99.06,142.24,CLKA_BUF_03_(0)H,,,,,"/>
-<approved hash="106,114,99.06,144.78,CLKA_BUF_03_(1)H,,,,,"/>
+<approved hash="202,113,365.76,170.18,D26H2,B,,,,"/>
 <approved hash="106,114,251.46,142.24,CLKA_BUF_04_(0)H,,,,,"/>
 <approved hash="106,114,251.46,144.78,CLKA_BUF_04_(1)H,,,,,"/>
-<approved hash="106,114,403.86,142.24,CLKA_BUF_05_(0)H,,,,,"/>
-<approved hash="106,114,403.86,144.78,CLKA_BUF_05_(1)H,,,,,"/>
-<approved hash="106,114,99.06,241.3,CLKA_CNT_00_(1)H,,,,,"/>
+<approved hash="106,114,251.46,149.86,CLKA_CNT_04_(1)H,,,,,"/>
+<approved hash="106,114,251.46,233.68,CLKA_BUF_01_(0)H,,,,,"/>
+<approved hash="106,114,251.46,236.22,CLKA_BUF_01_(1)H,,,,,"/>
 <approved hash="106,114,251.46,238.76,CLKA_CNT_01_(0)H,,,,,"/>
 <approved hash="106,114,251.46,241.3,CLKA_CNT_01_(1)H,,,,,"/>
-<approved hash="106,114,403.86,238.76,CLKA_CNT_02_(0)H,,,,,"/>
-<approved hash="106,114,403.86,241.3,CLKA_CNT_02_(1)H,,,,,"/>
-<approved hash="106,114,99.06,147.32,CLKA_CNT_03_(0)H,,,,,"/>
-<approved hash="106,114,99.06,149.86,CLKA_CNT_03_(1)H,,,,,"/>
-<approved hash="106,114,251.46,149.86,CLKA_CNT_04_(1)H,,,,,"/>
+<approved hash="106,114,403.86,142.24,CLKA_BUF_05_(0)H,,,,,"/>
+<approved hash="106,114,403.86,144.78,CLKA_BUF_05_(1)H,,,,,"/>
 <approved hash="106,114,403.86,147.32,CLKA_CNT_05_(0)H,,,,,"/>
 <approved hash="106,114,403.86,149.86,CLKA_CNT_05_(1)H,,,,,"/>
-<approved hash="106,115,99.06,233.68,CLKB_BUF_06_(0)H,,,,,"/>
-<approved hash="106,115,99.06,236.22,CLKB_BUF_06_(1)H,,,,,"/>
-<approved hash="106,115,251.46,233.68,CLKB_BUF_07_(0)H,,,,,"/>
-<approved hash="106,115,251.46,236.22,CLKB_BUF_07_(1)H,,,,,"/>
-<approved hash="106,115,403.86,233.68,CLKB_BUF_08_(0)H,,,,,"/>
-<approved hash="106,115,403.86,236.22,CLKB_BUF_08_(1)H,,,,,"/>
-<approved hash="106,115,99.06,142.24,CLKB_BUF_09_(0)H,,,,,"/>
-<approved hash="106,115,99.06,144.78,CLKB_BUF_09_(1)H,,,,,"/>
+<approved hash="106,114,403.86,233.68,CLKA_BUF_02_(0)H,,,,,"/>
+<approved hash="106,114,403.86,236.22,CLKA_BUF_02_(1)H,,,,,"/>
+<approved hash="106,114,403.86,238.76,CLKA_CNT_02_(0)H,,,,,"/>
+<approved hash="106,114,403.86,241.3,CLKA_CNT_02_(1)H,,,,,"/>
+<approved hash="106,114,99.06,142.24,CLKA_BUF_03_(0)H,,,,,"/>
+<approved hash="106,114,99.06,144.78,CLKA_BUF_03_(1)H,,,,,"/>
+<approved hash="106,114,99.06,147.32,CLKA_CNT_03_(0)H,,,,,"/>
+<approved hash="106,114,99.06,149.86,CLKA_CNT_03_(1)H,,,,,"/>
+<approved hash="106,114,99.06,233.68,CLKA_BUF_00_(0)H,,,,,"/>
+<approved hash="106,114,99.06,236.22,CLKA_BUF_00_(1)H,,,,,"/>
+<approved hash="106,114,99.06,241.3,CLKA_CNT_00_(1)H,,,,,"/>
 <approved hash="106,115,251.46,142.24,CLKB_BUF_10_(0)H,,,,,"/>
 <approved hash="106,115,251.46,144.78,CLKB_BUF_10_(1)H,,,,,"/>
-<approved hash="106,115,403.86,142.24,CLKB_BUF_11_(0)H,,,,,"/>
-<approved hash="106,115,403.86,144.78,CLKB_BUF_11_(1)H,,,,,"/>
-<approved hash="106,115,99.06,238.76,CLKB_CNT_06_(0)H,,,,,"/>
-<approved hash="106,115,99.06,241.3,CLKB_CNT_06_(1)H,,,,,"/>
-<approved hash="106,115,251.46,238.76,CLKB_CNT_07_(0)H,,,,,"/>
-<approved hash="106,115,251.46,241.3,CLKB_CNT_07_(1)H,,,,,"/>
-<approved hash="106,115,403.86,241.3,CLKB_CNT_08_(1)H,,,,,"/>
-<approved hash="106,115,99.06,147.32,CLKB_CNT_09_(0)H,,,,,"/>
-<approved hash="106,115,99.06,149.86,CLKB_CNT_09_(1)H,,,,,"/>
 <approved hash="106,115,251.46,147.32,CLKB_CNT_10_(0)H,,,,,"/>
 <approved hash="106,115,251.46,149.86,CLKB_CNT_10_(1)H,,,,,"/>
+<approved hash="106,115,251.46,233.68,CLKB_BUF_07_(0)H,,,,,"/>
+<approved hash="106,115,251.46,236.22,CLKB_BUF_07_(1)H,,,,,"/>
+<approved hash="106,115,251.46,238.76,CLKB_CNT_07_(0)H,,,,,"/>
+<approved hash="106,115,251.46,241.3,CLKB_CNT_07_(1)H,,,,,"/>
+<approved hash="106,115,403.86,142.24,CLKB_BUF_11_(0)H,,,,,"/>
+<approved hash="106,115,403.86,144.78,CLKB_BUF_11_(1)H,,,,,"/>
 <approved hash="106,115,403.86,147.32,CLKB_CNT_11_(0)H,,,,,"/>
 <approved hash="106,115,403.86,149.86,CLKB_CNT_11_(1)H,,,,,"/>
+<approved hash="106,115,403.86,233.68,CLKB_BUF_08_(0)H,,,,,"/>
+<approved hash="106,115,403.86,236.22,CLKB_BUF_08_(1)H,,,,,"/>
+<approved hash="106,115,403.86,241.3,CLKB_CNT_08_(1)H,,,,,"/>
+<approved hash="106,115,99.06,142.24,CLKB_BUF_09_(0)H,,,,,"/>
+<approved hash="106,115,99.06,144.78,CLKB_BUF_09_(1)H,,,,,"/>
+<approved hash="106,115,99.06,147.32,CLKB_CNT_09_(0)H,,,,,"/>
+<approved hash="106,115,99.06,149.86,CLKB_CNT_09_(1)H,,,,,"/>
+<approved hash="106,115,99.06,233.68,CLKB_BUF_06_(0)H,,,,,"/>
+<approved hash="106,115,99.06,236.22,CLKB_BUF_06_(1)H,,,,,"/>
+<approved hash="106,115,99.06,238.76,CLKB_CNT_06_(0)H,,,,,"/>
+<approved hash="106,115,99.06,241.3,CLKB_CNT_06_(1)H,,,,,"/>
 <approved hash="106,116,294.64,279.4,CLR_MODE_0_(0)H,,,,,"/>
 <approved hash="106,116,365.76,284.48,CLR_MODE_1_(1)H,,,,,"/>
+<approved hash="114,116,355.6,138.43,A10,L1,C,,,"/>
+<approved hash="114,116,355.6,138.43,A10,L1,D,,,"/>
+<approved hash="114,116,355.6,138.43,A10,L1,S,,,"/>
+<approved hash="114,116,355.6,138.43,A10,P2,C,,,"/>
+<approved hash="114,116,355.6,138.43,A10,P2,D,,,"/>
+<approved hash="114,116,355.6,138.43,A10,P2,R,,,"/>
+<approved hash="114,116,355.6,138.43,A10,P2,S,,,"/>
+<approved hash="114,116,355.6,138.43,A10,S1,C,,,"/>
+<approved hash="114,116,355.6,138.43,A10,S1,D,,,"/>
+<approved hash="114,116,355.6,138.43,A10,S1,S,,,"/>
+<approved hash="114,116,355.6,138.43,A10,V2,C,,,"/>
+<approved hash="114,116,355.6,138.43,A10,V2,D,,,"/>
+<approved hash="114,116,355.6,138.43,A10,V2,S,,,"/>
 <approved hash="106,117,396.24,297.18,CLTB_100_HERTZ_H,,,,,"/>
-<approved hash="106,85,215.9,243.84,COL_DSC_BUSY_H,,,,,"/>
-<approved hash="106,85,215.9,236.22,COL_RED_DELAY,,,,,"/>
-<approved hash="106,86,472.44,165.1,CON_API_BRK_REQ_(0)H,,,,,"/>
-<approved hash="106,86,314.96,119.38,CON_BRK_DONE_(1)H,,,,,"/>
-<approved hash="106,86,248.92,304.8,CON_CLOCK_L,,,,,"/>
-<approved hash="106,6,274.32,182.88,CPS_BSC_(0)H,,,,,"/>
-<approved hash="106,6,363.22,149.86,CPS_INT_SYNC_(1)H,,,,,"/>
-<approved hash="106,6,505.46,147.32,CPS_TAPE_SYNC_(0)H,,,,,"/>
-<approved hash="106,7,381,119.38,CPT_MEM_IDLE_(0)H,,,,,"/>
-<approved hash="106,10,472.44,243.84,CST_A_ENAB_(1)H,,,,,"/>
-<approved hash="106,10,271.78,266.7,CST_DO_(0)H,,,,,"/>
-<approved hash="106,10,261.62,58.42,CST_MFTS0_L,,,,,"/>
-<approved hash="106,10,317.5,99.06,CST_MFTS2_(0)H,,,,,"/>
-<approved hash="106,10,416.56,274.32,CST_STEP_EXAM_(1)H,,,,,"/>
-<approved hash="106,81,218.44,271.78,DSC_INTEN_L,,,,,"/>
-<approved hash="106,82,215.9,266.7,DSX_CHAN_(1)H,,,,,"/>
-<approved hash="106,82,215.9,246.38,DSX_HA_10_(0)H,,,,,"/>
-<approved hash="106,82,215.9,269.24,DSX_X_DEF_L,,,,,"/>
-<approved hash="106,83,215.9,251.46,DSY_VA_9_(1)H,,,,,"/>
-<approved hash="106,83,215.9,269.24,DSY_Y_DEF_L,,,,,"/>
-<approved hash="106,106,345.44,208.28,DTTI_REC_PRESET_L,,,,,"/>
-<approved hash="106,106,345.44,228.6,DTTI_SHIFT_H,,,,,"/>
-<approved hash="106,102,386.08,284.48,EAET_MQ_LOAD_(1)H,,,,,"/>
-<approved hash="106,16,436.88,203.2,INS_ADA_H,,,,,"/>
-<approved hash="106,16,101.6,271.78,INS_DCA_H,,,,,"/>
-<approved hash="106,16,355.6,200.66,INS_DIS_H,,,,,"/>
-<approved hash="106,16,187.96,251.46,INS_EXC_H,,,,,"/>
-<approved hash="106,16,101.6,274.32,INS_ISZ_L,,,,,"/>
-<approved hash="106,16,436.88,213.36,INS_LDA_H,,,,,"/>
-<approved hash="106,16,187.96,274.32,INS_LOPR_L,,,,,"/>
-<approved hash="106,16,187.96,271.78,INS_NO_INST_1_H,,,,,"/>
-<approved hash="106,16,274.32,256.54,INS_NO_INST_2_H,,,,,"/>
-<approved hash="106,16,436.88,261.62,INS_N_EQ_04_L,,,,,"/>
-<approved hash="106,16,436.88,251.46,INS_N_EQ_06_L,,,,,"/>
-<approved hash="106,16,353.06,271.78,INS_N_EQ_12_L,,,,,"/>
-<approved hash="106,16,353.06,261.62,INS_N_EQ_14_L,,,,,"/>
-<approved hash="106,16,187.96,254,INS_PRE_MTP_L,,,,,"/>
-<approved hash="106,16,274.32,279.4,INS_SAE_L,,,,,"/>
-<approved hash="106,16,355.6,180.34,INS_SCR_H,,,,,"/>
-<approved hash="106,16,274.32,274.32,INS_SRO_L,,,,,"/>
-<approved hash="106,16,436.88,208.28,INS_STA_H,,,,,"/>
-<approved hash="106,16,101.6,281.94,INS_TAD_H,,,,,"/>
-<approved hash="106,87,441.96,154.94,IO1_API_ON_(0)H,,,,,"/>
-<approved hash="106,87,287.02,299.72,IO1_DEV_77_H,,,,,"/>
-<approved hash="106,87,317.5,269.24,IO1_IOT_3-2_L,,,,,"/>
-<approved hash="106,87,317.5,254,IO1_IOT_5-4_L,,,,,"/>
-<approved hash="106,87,317.5,243.84,IO1_IOT_6-4_L,,,,,"/>
-<approved hash="106,87,317.5,233.68,IO1_IOT_7-2_L,,,,,"/>
-<approved hash="106,87,317.5,228.6,IO1_IOT_7-4_L,,,,,"/>
-<approved hash="106,87,464.82,233.68,IO1_IOT_SET_LEV_H,,,,,"/>
-<approved hash="106,19,279.4,289.56,IOC_ADD_ACCEPTED_(0)H,,,,,"/>
-<approved hash="106,19,378.46,287.02,IOC_INT_DELAY_(0)H,,,,,"/>
-<approved hash="106,19,368.3,226.06,IOC_IOP_SAMPLE_(0)H,,,,,"/>
-<approved hash="106,60,327.66,175.26,LCXF_TDF_00_(0)H,,,,,"/>
-<approved hash="106,60,327.66,132.08,LCXF_TDF_01_(0)H,,,,,"/>
-<approved hash="106,60,327.66,93.98,LCXF_TDF_02_(0)H,,,,,"/>
-<approved hash="106,60,187.96,281.94,LCXF_TF_00_(0)H,,,,,"/>
-<approved hash="106,60,187.96,236.22,LCXF_TF_01_(0)H,,,,,"/>
-<approved hash="106,60,187.96,190.5,LCXF_TF_02_(0)H,,,,,"/>
-<approved hash="106,60,327.66,289.56,LCXF_TIF_00_(0)H,,,,,"/>
-<approved hash="106,60,327.66,251.46,LCXF_TIF_01_(0)H,,,,,"/>
-<approved hash="106,60,327.66,213.36,LCXF_TIF_02_(0)H,,,,,"/>
+<approved hash="106,53,116.84,144.78,MXF_TF_EN_(0)H,,,,,"/>
+<approved hash="106,53,116.84,185.42,MXF_BF_EN_(0)H,,,,,"/>
+<approved hash="106,53,121.92,226.06,MXF_DF_EN_(0)H,,,,,"/>
+<approved hash="106,53,116.84,276.86,MXF_IF_EN_(1)H,,,,,"/>
+<approved hash="106,55,200.66,124.46,MXR_IB_02_(0)H,,,,,"/>
+<approved hash="106,55,200.66,170.18,MXR_IB_01_(0)H,,,,,"/>
+<approved hash="106,55,200.66,215.9,MXR_IB_00_(0)H,,,,,"/>
+<approved hash="106,55,477.52,121.92,MXR_BF_02_(0)H,,,,,"/>
+<approved hash="106,55,477.52,167.64,MXR_BF_01_(0)H,,,,,"/>
+<approved hash="106,55,477.52,215.9,MXR_BF_00_(0)H,,,,,"/>
+<approved hash="202,55,76.2,127,M32M1,EN1,,,,"/>
+<approved hash="106,59,180.34,109.22,LCX_TDF_04_(0)H,,,,,"/>
+<approved hash="106,59,180.34,157.48,LCX_TDF_03_(0)H,,,,,"/>
+<approved hash="106,59,180.34,233.68,LCX_TIF_04_(0)H,,,,,"/>
+<approved hash="106,59,180.34,279.4,LCX_TIF_03_(0)H,,,,,"/>
 <approved hash="106,59,439.42,101.6,LCX_HOLD_MOTION_(0)H,,,,,"/>
 <approved hash="106,59,439.42,157.48,LCX_NO_PAUSE_(1)H,,,,,"/>
-<approved hash="106,59,180.34,157.48,LCX_TDF_03_(0)H,,,,,"/>
-<approved hash="106,59,180.34,109.22,LCX_TDF_04_(0)H,,,,,"/>
-<approved hash="106,59,180.34,279.4,LCX_TIF_03_(0)H,,,,,"/>
-<approved hash="106,59,180.34,233.68,LCX_TIF_04_(0)H,,,,,"/>
+<approved hash="106,60,187.96,190.5,LCXF_TF_02_(0)H,,,,,"/>
+<approved hash="106,60,187.96,236.22,LCXF_TF_01_(0)H,,,,,"/>
+<approved hash="106,60,187.96,281.94,LCXF_TF_00_(0)H,,,,,"/>
+<approved hash="106,60,327.66,132.08,LCXF_TDF_01_(0)H,,,,,"/>
+<approved hash="106,60,327.66,175.26,LCXF_TDF_00_(0)H,,,,,"/>
+<approved hash="106,60,327.66,213.36,LCXF_TIF_02_(0)H,,,,,"/>
+<approved hash="106,60,327.66,251.46,LCXF_TIF_01_(0)H,,,,,"/>
+<approved hash="106,60,327.66,289.56,LCXF_TIF_00_(0)H,,,,,"/>
+<approved hash="106,60,327.66,93.98,LCXF_TDF_02_(0)H,,,,,"/>
 <approved hash="106,62,431.8,251.46,LIN_CHK_L,,,,,"/>
 <approved hash="106,62,431.8,276.86,LIN_RDE_L,,,,,"/>
 <approved hash="106,62,431.8,281.94,LIN_RDG_L,,,,,"/>
-<approved hash="106,63,302.26,86.36,LIP_TAPE_DONE_(0)H,,,,,"/>
 <approved hash="106,63,106.68,274.32,LIP_TAPE_WORD_(0)H,,,,,"/>
+<approved hash="106,63,302.26,86.36,LIP_TAPE_DONE_(0)H,,,,,"/>
+<approved hash="114,64,414.02,198.12,E17,V2,IN1,,,"/>
+<approved hash="114,64,414.02,198.12,E17,V2,IN2,,,"/>
+<approved hash="114,64,414.02,198.12,E17,V2,IN3,,,"/>
+<approved hash="114,64,414.02,198.12,E17,V2,IN4,,,"/>
+<approved hash="114,67,224.79,167.598,F11,U2,INM,,,"/>
+<approved hash="114,67,224.79,167.598,F11,U2,INP,,,"/>
+<approved hash="114,67,233.68,299.72,F15,T,IN,,,"/>
 <approved hash="106,68,355.6,91.44,LTD_MTN_DLY_4_H,,,,,"/>
 <approved hash="106,68,360.68,170.18,LTD_NO_TAPE_H,,,,,"/>
-<approved hash="106,68,388.62,279.4,LTD_TTOK_L,,,,,"/>
 <approved hash="106,68,388.62,251.46,LTD_XTLK_H,,,,,"/>
-<approved hash="106,118,121.92,160.02,LTP8_BLOCK_(0)H,,,,,"/>
-<approved hash="106,118,406.4,203.2,LTP8_CLOSE_8_WIND_H,,,,,"/>
-<approved hash="106,118,459.74,254,LTP8_TAPE_(1)H,,,,,"/>
-<approved hash="106,118,414.02,284.48,LTP8_W1_(0)H,,,,,"/>
-<approved hash="106,118,289.56,243.84,LTP8_W4_(1)H,,,,,"/>
-<approved hash="106,118,205.74,246.38,LTP8_W6_(1)H,,,,,"/>
-<approved hash="106,118,81.28,276.86,LTP8_W9_(1)H,,,,,"/>
-<approved hash="106,118,177.8,149.86,LTP8_WRITE_(1)H,,,,,"/>
+<approved hash="106,68,388.62,279.4,LTD_TTOK_L,,,,,"/>
+<approved hash="114,71,96.52,164.042,F12,R,I$1,,,"/>
+<approved hash="114,71,96.52,164.042,F12,T,I$1,,,"/>
 <approved hash="106,72,238.76,497.84,LTRA_CARRY_OUT_00_L,,,,,"/>
-<approved hash="106,72,701.04,365.76,LTRA_RWB_01_(1)H,,,,,"/>
-<approved hash="106,72,513.08,358.14,LTRA_TAC_01_(0)H,,,,,"/>
-<approved hash="106,72,589.28,480.06,LTRA_TB_00_(1)H,,,,,"/>
-<approved hash="106,72,589.28,378.46,LTRA_TB_01_(1)H,,,,,"/>
-<approved hash="106,72,383.54,480.06,LTRA_TMA_00_(1)H,,,,,"/>
-<approved hash="106,72,383.54,378.46,LTRA_TMA_01_(1)H,,,,,"/>
-<approved hash="106,72,320.04,480.06,LTRA_TMA_SETUP_00_(1)H,,,,,"/>
 <approved hash="106,72,320.04,378.46,LTRA_TMA_SETUP_01_(1)H,,,,,"/>
-<approved hash="106,73,701.04,365.76,LTRB_RWB_03_(1)H,,,,,"/>
-<approved hash="106,73,513.08,459.74,LTRB_TAC_02_(0)H,,,,,"/>
-<approved hash="106,73,513.08,358.14,LTRB_TAC_03_(0)H,,,,,"/>
-<approved hash="106,73,589.28,480.06,LTRB_TB_02_(1)H,,,,,"/>
-<approved hash="106,73,589.28,378.46,LTRB_TB_03_(1)H,,,,,"/>
-<approved hash="106,73,383.54,480.06,LTRB_TMA_02_(1)H,,,,,"/>
-<approved hash="106,73,383.54,378.46,LTRB_TMA_03_(1)H,,,,,"/>
-<approved hash="106,73,320.04,480.06,LTRB_TMA_SETUP_02_(1)H,,,,,"/>
+<approved hash="106,72,320.04,480.06,LTRA_TMA_SETUP_00_(1)H,,,,,"/>
+<approved hash="106,72,383.54,378.46,LTRA_TMA_01_(1)H,,,,,"/>
+<approved hash="106,72,383.54,480.06,LTRA_TMA_00_(1)H,,,,,"/>
+<approved hash="106,72,513.08,358.14,LTRA_TAC_01_(0)H,,,,,"/>
+<approved hash="106,72,589.28,378.46,LTRA_TB_01_(1)H,,,,,"/>
+<approved hash="106,72,589.28,480.06,LTRA_TB_00_(1)H,,,,,"/>
+<approved hash="106,72,701.04,365.76,LTRA_RWB_01_(1)H,,,,,"/>
+<approved hash="202,72,58.42,518.16,AB17M,BN2,,,,"/>
 <approved hash="106,73,320.04,378.46,LTRB_TMA_SETUP_03_(1)H,,,,,"/>
-<approved hash="106,74,701.04,365.76,LTRC_RWB_05_(1)H,,,,,"/>
-<approved hash="106,74,513.08,459.74,LTRC_TAC_04_(0)H,,,,,"/>
-<approved hash="106,74,513.08,358.14,LTRC_TAC_05_(0)H,,,,,"/>
-<approved hash="106,74,589.28,480.06,LTRC_TB_04_(1)H,,,,,"/>
-<approved hash="106,74,589.28,378.46,LTRC_TB_05_(1)H,,,,,"/>
-<approved hash="106,74,383.54,480.06,LTRC_TMA_04_(1)H,,,,,"/>
-<approved hash="106,74,383.54,378.46,LTRC_TMA_05_(1)H,,,,,"/>
-<approved hash="106,74,320.04,480.06,LTRC_TMA_SETUP_04_(1)H,,,,,"/>
+<approved hash="106,73,320.04,480.06,LTRB_TMA_SETUP_02_(1)H,,,,,"/>
+<approved hash="106,73,383.54,378.46,LTRB_TMA_03_(1)H,,,,,"/>
+<approved hash="106,73,383.54,480.06,LTRB_TMA_02_(1)H,,,,,"/>
+<approved hash="106,73,513.08,358.14,LTRB_TAC_03_(0)H,,,,,"/>
+<approved hash="106,73,513.08,459.74,LTRB_TAC_02_(0)H,,,,,"/>
+<approved hash="106,73,589.28,378.46,LTRB_TB_03_(1)H,,,,,"/>
+<approved hash="106,73,589.28,480.06,LTRB_TB_02_(1)H,,,,,"/>
+<approved hash="106,73,701.04,365.76,LTRB_RWB_03_(1)H,,,,,"/>
+<approved hash="202,73,58.42,518.16,AB18M,BN2,,,,"/>
 <approved hash="106,74,320.04,378.46,LTRC_TMA_SETUP_05_(1)H,,,,,"/>
-<approved hash="106,75,701.04,365.76,LTRD_RWB_07_(1)H,,,,,"/>
-<approved hash="106,75,513.08,459.74,LTRD_TAC_06_(0)H,,,,,"/>
-<approved hash="106,75,513.08,358.14,LTRD_TAC_07_(0)H,,,,,"/>
-<approved hash="106,75,589.28,480.06,LTRD_TB_06_(1)H,,,,,"/>
-<approved hash="106,75,589.28,378.46,LTRD_TB_07_(1)H,,,,,"/>
-<approved hash="106,75,383.54,480.06,LTRD_TMA_06_(1)H,,,,,"/>
-<approved hash="106,75,383.54,378.46,LTRD_TMA_07_(1)H,,,,,"/>
-<approved hash="106,75,320.04,480.06,LTRD_TMA_SETUP_06_(1)H,,,,,"/>
+<approved hash="106,74,320.04,480.06,LTRC_TMA_SETUP_04_(1)H,,,,,"/>
+<approved hash="106,74,383.54,378.46,LTRC_TMA_05_(1)H,,,,,"/>
+<approved hash="106,74,383.54,480.06,LTRC_TMA_04_(1)H,,,,,"/>
+<approved hash="106,74,513.08,358.14,LTRC_TAC_05_(0)H,,,,,"/>
+<approved hash="106,74,513.08,459.74,LTRC_TAC_04_(0)H,,,,,"/>
+<approved hash="106,74,589.28,378.46,LTRC_TB_05_(1)H,,,,,"/>
+<approved hash="106,74,589.28,480.06,LTRC_TB_04_(1)H,,,,,"/>
+<approved hash="106,74,701.04,365.76,LTRC_RWB_05_(1)H,,,,,"/>
 <approved hash="106,75,320.04,378.46,LTRD_TMA_SETUP_07_(1)H,,,,,"/>
-<approved hash="106,76,701.04,365.76,LTRE_RWB_09_(1)H,,,,,"/>
-<approved hash="106,76,513.08,459.74,LTRE_TAC_08_(0)H,,,,,"/>
-<approved hash="106,76,589.28,480.06,LTRE_TB_08_(1)H,,,,,"/>
-<approved hash="106,76,589.28,378.46,LTRE_TB_09_(1)H,,,,,"/>
-<approved hash="106,76,383.54,480.06,LTRE_TMA_08_(1)H,,,,,"/>
-<approved hash="106,76,383.54,378.46,LTRE_TMA_09_(1)H,,,,,"/>
-<approved hash="106,76,320.04,480.06,LTRE_TMA_SETUP_08_(1)H,,,,,"/>
+<approved hash="106,75,320.04,480.06,LTRD_TMA_SETUP_06_(1)H,,,,,"/>
+<approved hash="106,75,383.54,378.46,LTRD_TMA_07_(1)H,,,,,"/>
+<approved hash="106,75,383.54,480.06,LTRD_TMA_06_(1)H,,,,,"/>
+<approved hash="106,75,513.08,358.14,LTRD_TAC_07_(0)H,,,,,"/>
+<approved hash="106,75,513.08,459.74,LTRD_TAC_06_(0)H,,,,,"/>
+<approved hash="106,75,589.28,378.46,LTRD_TB_07_(1)H,,,,,"/>
+<approved hash="106,75,589.28,480.06,LTRD_TB_06_(1)H,,,,,"/>
+<approved hash="106,75,701.04,365.76,LTRD_RWB_07_(1)H,,,,,"/>
 <approved hash="106,76,320.04,378.46,LTRE_TMA_SETUP_09_(1)H,,,,,"/>
-<approved hash="106,77,701.04,365.76,LTRF_RWB_11_(1)H,,,,,"/>
-<approved hash="106,77,513.08,358.14,LTRF_TAC_11_(0)H,,,,,"/>
-<approved hash="106,77,589.28,480.06,LTRF_TB_10_(1)H,,,,,"/>
-<approved hash="106,77,589.28,378.46,LTRF_TB_11_(1)H,,,,,"/>
-<approved hash="106,77,383.54,480.06,LTRF_TMA_10_(1)H,,,,,"/>
-<approved hash="106,77,383.54,378.46,LTRF_TMA_11_(1)H,,,,,"/>
-<approved hash="106,77,320.04,480.06,LTRF_TMA_SETUP_10_(1)H,,,,,"/>
+<approved hash="106,76,320.04,480.06,LTRE_TMA_SETUP_08_(1)H,,,,,"/>
+<approved hash="106,76,383.54,378.46,LTRE_TMA_09_(1)H,,,,,"/>
+<approved hash="106,76,383.54,480.06,LTRE_TMA_08_(1)H,,,,,"/>
+<approved hash="106,76,513.08,459.74,LTRE_TAC_08_(0)H,,,,,"/>
+<approved hash="106,76,589.28,378.46,LTRE_TB_09_(1)H,,,,,"/>
+<approved hash="106,76,589.28,480.06,LTRE_TB_08_(1)H,,,,,"/>
+<approved hash="106,76,701.04,365.76,LTRE_RWB_09_(1)H,,,,,"/>
 <approved hash="106,77,320.04,378.46,LTRF_TMA_SETUP_11_(1)H,,,,,"/>
+<approved hash="106,77,320.04,480.06,LTRF_TMA_SETUP_10_(1)H,,,,,"/>
+<approved hash="106,77,383.54,378.46,LTRF_TMA_11_(1)H,,,,,"/>
+<approved hash="106,77,383.54,480.06,LTRF_TMA_10_(1)H,,,,,"/>
+<approved hash="106,77,513.08,358.14,LTRF_TAC_11_(0)H,,,,,"/>
+<approved hash="106,77,589.28,378.46,LTRF_TB_11_(1)H,,,,,"/>
+<approved hash="106,77,589.28,480.06,LTRF_TB_10_(1)H,,,,,"/>
+<approved hash="106,77,701.04,365.76,LTRF_RWB_11_(1)H,,,,,"/>
 <approved hash="106,78,106.68,266.7,LTS_TTS_00_(0)H,,,,,"/>
 <approved hash="106,78,187.96,269.24,LTS_TTS_01_(0)H,,,,,"/>
 <approved hash="106,78,259.08,266.7,LTS_TTS_02_(0)H,,,,,"/>
 <approved hash="106,78,327.66,264.16,LTS_TTS_03_(0)H,,,,,"/>
 <approved hash="106,78,414.02,259.08,LTS_TTS_04_(0)H,,,,,"/>
-<approved hash="106,88,370.84,264.16,MAIN_05_H,,,,,"/>
-<approved hash="106,88,398.78,226.06,MAIN_LD_4_L,,,,,"/>
-<approved hash="206,49,203.2,393.7,MCT_B_FIELD_(0)H,,,,,"/>
-<approved hash="206,49,203.2,373.38,MCT_B_FIELD_(0)H,,,,,"/>
-<approved hash="206,49,320.04,393.7,MCT_B_FIELD_(1)H,,,,,"/>
-<approved hash="206,49,320.04,373.38,MCT_B_FIELD_(1)H,,,,,"/>
-<approved hash="206,49,254,347.98,MCT_MEM_BEGIN_L,,,,,"/>
-<approved hash="206,49,254,327.66,MCT_MEM_BEGIN_L,,,,,"/>
-<approved hash="106,24,345.44,264.16,MPG_IB_03_(1)H,,,,,"/>
-<approved hash="106,24,345.44,218.44,MPG_IB_04_(0)H,,,,,"/>
-<approved hash="106,24,243.84,99.06,MPG_INH_SYNC_(0)H,,,,,"/>
-<approved hash="106,89,462.28,254,MUX_EN_BRK_0_(1)H,,,,,"/>
-<approved hash="106,89,462.28,208.28,MUX_EN_BRK_1_(1)H,,,,,"/>
-<approved hash="106,89,462.28,162.56,MUX_EN_BRK_2_(1)H,,,,,"/>
-<approved hash="106,53,116.84,185.42,MXF_BF_EN_(0)H,,,,,"/>
-<approved hash="106,53,121.92,226.06,MXF_DF_EN_(0)H,,,,,"/>
-<approved hash="106,53,116.84,276.86,MXF_IF_EN_(1)H,,,,,"/>
-<approved hash="106,53,116.84,144.78,MXF_TF_EN_(0)H,,,,,"/>
-<approved hash="106,55,477.52,215.9,MXR_BF_00_(0)H,,,,,"/>
-<approved hash="106,55,477.52,167.64,MXR_BF_01_(0)H,,,,,"/>
-<approved hash="106,55,477.52,121.92,MXR_BF_02_(0)H,,,,,"/>
-<approved hash="106,55,200.66,215.9,MXR_IB_00_(0)H,,,,,"/>
-<approved hash="106,55,200.66,170.18,MXR_IB_01_(0)H,,,,,"/>
-<approved hash="106,55,200.66,124.46,MXR_IB_02_(0)H,,,,,"/>
-<approved hash="106,92,127,276.86,PA1_LEV_0_(1)H,,,,,"/>
-<approved hash="106,92,127,223.52,PA1_LEV_1_(1)H,,,,,"/>
-<approved hash="106,92,127,170.18,PA1_LEV_2_(1)H,,,,,"/>
-<approved hash="106,92,127,116.84,PA1_LEV_3_(1)H,,,,,"/>
-<approved hash="106,92,127,63.5,PA1_LEV_4_(1)H,,,,,"/>
-<approved hash="106,92,223.52,276.86,PA1_LEV_5_(1)H,,,,,"/>
-<approved hash="106,92,223.52,223.52,PA1_LEV_6_(1)H,,,,,"/>
-<approved hash="106,92,223.52,170.18,PA1_LEV_7_(1)H,,,,,"/>
-<approved hash="106,92,223.52,116.84,PA1_LEV_8_(1)H,,,,,"/>
-<approved hash="106,92,223.52,63.5,PA1_LEV_9_(1)H,,,,,"/>
-<approved hash="106,92,314.96,276.86,PA1_LEV_10_(1)H,,,,,"/>
-<approved hash="106,92,314.96,223.52,PA1_LEV_11_(1)H,,,,,"/>
-<approved hash="106,92,314.96,170.18,PA1_LEV_12_(1)H,,,,,"/>
-<approved hash="106,92,314.96,116.84,PA1_LEV_13_(1)H,,,,,"/>
-<approved hash="106,92,314.96,63.5,PA1_LEV_14_(1)H,,,,,"/>
-<approved hash="106,103,276.86,180.34,PCL_50_INST_H,,,,,"/>
-<approved hash="106,103,276.86,187.96,PCL_FAST_OP_DONE_L,,,,,"/>
+<approved hash="202,80,121.92,50.8,A38K1,SL_IN,,,,"/>
+<approved hash="202,80,63.5,284.48,A38D1,AC1,,,,"/>
+<approved hash="202,80,63.5,292.1,A38D1,SR_IN,,,,"/>
+<approved hash="202,80,63.5,299.72,A38D1,AC0,,,,"/>
+<approved hash="106,118,121.92,160.02,LTP8_BLOCK_(0)H,,,,,"/>
+<approved hash="106,118,177.8,149.86,LTP8_WRITE_(1)H,,,,,"/>
+<approved hash="106,118,205.74,246.38,LTP8_W6_(1)H,,,,,"/>
+<approved hash="106,118,289.56,243.84,LTP8_W4_(1)H,,,,,"/>
+<approved hash="106,118,406.4,203.2,LTP8_CLOSE_8_WIND_H,,,,,"/>
+<approved hash="106,118,414.02,284.48,LTP8_W1_(0)H,,,,,"/>
+<approved hash="106,118,459.74,254,LTP8_TAPE_(1)H,,,,,"/>
+<approved hash="106,118,81.28,276.86,LTP8_W9_(1)H,,,,,"/>
+<approved hash="106,81,218.44,271.78,DSC_INTEN_L,,,,,"/>
+<approved hash="114,84,91.44,276.818,C38,N2,IN,,,"/>
+<approved hash="114,84,91.44,276.818,C38,R2,IN,,,"/>
+<approved hash="114,84,91.44,276.818,C38,T2,IN,,,"/>
+<approved hash="114,84,91.44,276.818,C38,V2,IN,,,"/>
+<approved hash="106,82,215.9,246.38,DSX_HA_10_(0)H,,,,,"/>
+<approved hash="106,82,215.9,266.7,DSX_CHAN_(1)H,,,,,"/>
+<approved hash="106,82,215.9,269.24,DSX_X_DEF_L,,,,,"/>
+<approved hash="106,83,215.9,251.46,DSY_VA_9_(1)H,,,,,"/>
+<approved hash="106,83,215.9,269.24,DSY_Y_DEF_L,,,,,"/>
+<approved hash="106,85,215.9,236.22,COL_RED_DELAY,,,,,"/>
+<approved hash="106,85,215.9,243.84,COL_DSC_BUSY_H,,,,,"/>
+<approved hash="202,85,190.5,236.22,D36,D2,,,,"/>
+<approved hash="202,85,190.5,251.46,D36,A1,,,,"/>
 <approved hash="106,103,276.86,170.18,PCL_PLTR_FLAG_(0)H,,,,,"/>
 <approved hash="106,103,276.86,175.26,PCL_PLTR_IOT_H,,,,,"/>
+<approved hash="106,103,276.86,180.34,PCL_50_INST_H,,,,,"/>
 <approved hash="106,103,276.86,185.42,PCL_SLOW_OP_DONE_L,,,,,"/>
-<approved hash="106,28,76.2,132.08,PRA_PARTIAL_SUM_01_L,,,,,"/>
-<approved hash="106,29,76.2,254,PRB_PARTIAL_SUM_02_L,,,,,"/>
-<approved hash="106,29,76.2,132.08,PRB_PARTIAL_SUM_03_L,,,,,"/>
-<approved hash="106,30,76.2,254,PRC_PARTIAL_SUM_04_L,,,,,"/>
-<approved hash="106,30,76.2,132.08,PRC_PARTIAL_SUM_05_L,,,,,"/>
-<approved hash="106,31,76.2,254,PRD_PARTIAL_SUM_06_L,,,,,"/>
-<approved hash="106,31,76.2,132.08,PRD_PARTIAL_SUM_07_L,,,,,"/>
-<approved hash="106,32,76.2,254,PRE_PARTIAL_SUM_08_L,,,,,"/>
-<approved hash="106,32,76.2,132.08,PRE_PARTIAL_SUM_09_L,,,,,"/>
-<approved hash="106,33,76.2,254,PRF_PARTIAL_SUM_10_L,,,,,"/>
-<approved hash="106,33,76.2,132.08,PRF_PARTIAL_SUM_11_L,,,,,"/>
-<approved hash="106,108,289.56,185.42,PWF_PWR_LOW_(1)H,,,,,"/>
-<approved hash="106,108,289.56,170.18,PWF_RESTART_H,,,,,"/>
-<approved hash="206,35,127,144.78,RCA_SET_AC_H,,,,,"/>
-<approved hash="206,35,127,132.08,RCA_SET_AC_H,,,,,"/>
-<approved hash="209,37,81.28,195.58,RCC_J28_UNUSED_R2-S2,,,,,"/>
-<approved hash="209,37,81.28,193.04,RCC_J28_UNUSED_R2-S2,,,,,"/>
-<approved hash="106,38,203.2,88.9,RCD_EN_T_TRAP_(0)H,,,,,"/>
-<approved hash="106,104,299.72,149.86,TSS_UB_(1)H,,,,,"/>
-<approved hash="106,104,294.64,274.32,TSS_U_INT_(0)H,,,,,"/>
-<approved hash="106,45,355.6,208.28,TTI_REC_PRESET_L,,,,,"/>
-<approved hash="106,45,355.6,228.6,TTI_SHIFT_H,,,,,"/>
-<approved hash="106,122,134.62,182.88,YADC_A-D_BUSY_(0)H,,,,,"/>
-<approved hash="106,122,134.62,175.26,YADC_A-D_PAUSE_(1)H,,,,,"/>
-<approved hash="106,122,134.62,180.34,YADC_HOLD_(1)H,,,,,"/>
+<approved hash="106,103,276.86,187.96,PCL_FAST_OP_DONE_L,,,,,"/>
 </errors>
 </schematic>
 </drawing>

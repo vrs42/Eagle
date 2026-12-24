@@ -1,0 +1,21 @@
+# Transcription of D-BS-KW12-0-CLKA  "CLKA CLOCK & BUFFER 00-05"  (KW12 real-time clock)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 218
+
+SHEET KW12-0-CLKA - "CLKA CLOCK & BUFFER 00-05"
+SCALE 1.2
+
+PART E03 M217
+PART E04 M217
+
+GATE E03 A @800,900  D2="PRA AC 00 (1)H" B1="CLKA CNT 00 (1)H" C1="CLKA CNT 00 (0)H" J2="CLKA BUF 00 (1)H" H2="CLKA BUF 00 (0)H" K2="INT IO BUS 00 L"
+GATE E03 B @2300,900  D1="PRA AC 01 (1)H" F2="CLKA CNT 01 (1)H" E2="CLKA CNT 01 (0)H" K1="CLKA BUF 01 (1)H" A1="CLKA BUF 01 (0)H" J1="INT IO BUS 01 L"
+GATE E03 C @3800,900  F1="PRB AC 02 (1)H" P2="CLKA CNT 02 (1)H" R2="CLKA CNT 02 (0)H" M2="CLKA BUF 02 (1)H" P1="CLKA BUF 02 (0)H" L1="INT IO BUS 02 L"
+GATE E03 D @800,1800  H1="PRB AC 03 (1)H" T2="CLKA CNT 03 (1)H" U2="CLKA CNT 03 (0)H" R1="CLKA BUF 03 (1)H" S1="CLKA BUF 03 (0)H" N1="INT IO BUS 03 L" V1="CLKA CNT 04 (0)H"
+GATE E04 A @2300,1800  D2="PRC AC 04 (1)H" B1="CLKA CNT 04 (1)H" C1="CLKA CNT 04 (0)H" J2="CLKA BUF 04 (1)H" H2="CLKA BUF 04 (0)H" K2="INT IO BUS 04 L"
+GATE E04 B @3800,1800  D1="PRC AC 05 (1)H" F2="CLKA CNT 05 (1)H" E2="CLKA CNT 05 (0)H" K1="CLKA BUF 05 (1)H" A1="CLKA BUF 05 (0)H" J1="INT IO BUS 05 L"
+
+GATE E03 CTL @1300,2650  V2="CLC CLR CNT L" L2="CLR LOAD CNT H" N2="CLC CNT TO BUF H" S2="CLC CLR BUF L" E1="CLC AC TO BUF H" M1="CLC BUF TO AC H"
+GATE E04 CTL @3500,2650  V2="CLC CLR CNT L" L2="CLR LOAD CNT H" N2="CLC CNT TO BUF H" S2="CLC CLR BUF L" E1="CLC AC TO BUF H" M1="CLC BUF TO AC H"
+
+NOTE M217 has no module print; each bit (counter flop, buffer flop, AC load gate, bus gate) is placed as a provisional M217 section A-D, and the shared clear/load/strobe contacts as section CTL. The counter ripples from bit D (clock V1) to bit A inside the module; between modules V1 takes the next lower-order module's bit-A CNT (0) output (C1).
+NOTE The print gives no revision. "CLKB CNT 06 (0)H" (E04 R2) drawn at the top right is the internal clock of bit 05; the E04 control contacts are drawn on both CLKA and CLKB and placed here.

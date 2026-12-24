@@ -106,12 +106,153 @@ def parse(path):
             SCALE[0] = float(rest)
         elif kw == 'NOTE':
             sh['notes'].append(rest)
+        elif kw == 'BOX':                          # BOX x1,y1 x2,y2 : dashed-style outline (e.g. an empty/terminator slot)
+            m = re.match(r'(\d+),(\d+)\s+(\d+),(\d+)', rest)
+            sh.setdefault('boxes', []).append(tuple(int(v) for v in m.groups()))
+        elif kw == 'DECNOTES':                     # DECNOTES x,y : top left of the print's own notes block
+            m = re.match(r'(\d+),(\d+)', rest)
+            sh.setdefault('decnotes', []).append([int(m.group(1)), int(m.group(2)), []])
+        elif kw == 'DECNOTE':                      # DECNOTE "line" : one line of the print's notes, verbatim
+            if not sh.get('decnotes'):
+                raise SystemExit(f'{path}:{ln}: DECNOTE before DECNOTES x,y')
+            sh['decnotes'][-1][2].append(re.match(r'"(.*)"\s*$', rest).group(1))
+        elif kw == 'SUPPLYAT':                     # SUPPLYAT k X,Y : supply symbol k (1 = first) at Eagle X,Y mm
+            m = re.match(r'(\d+)\s+([-\d.]+),([-\d.]+)', rest)
+            sh.setdefault('supplyat', {})[int(m.group(1))] = (float(m.group(2)), float(m.group(3)))
+        elif kw == 'MARKAT':                       # MARKAT x,y "text" : a note marker at a fixed spot (layer 97)
+            m = re.match(r'(\d+),(\d+)\s+"(.*)"\s*$', rest)
+            sh.setdefault('markats', []).append((int(m.group(1)), int(m.group(2)), m.group(3)))
+        elif kw == 'MARK':                         # MARK slot pad "text" : a note marker next to a pin
+            m = re.match(r'(\S+)\s+(\S+)\s+"(.*)"\s*$', rest)
+            sh.setdefault('marks', []).append((m.group(1), m.group(2), m.group(3), ln))
+        elif kw == 'TEXT':                         # TEXT x,y "string" : free text on the sheet
+            m = re.match(r'(\d+),(\d+)\s+"([^"]*)"', rest)
+            sh.setdefault('texts', []).append((int(m.group(1)), int(m.group(2)), m.group(3)))
         else:
             raise SystemExit(f'{path}:{ln}: unknown keyword {kw}')
         for a, b_ in RENAMED:
             if (a, b_) not in [(x, y) for _, x, y in sh['renames']]:
                 sh['renames'].append((ln, a, b_))
     return sh
+
+DECNOTE_PITCH = 3.0                                # mm between lines of a DECNOTES block
+
+PINLEN = {'point': 0, 'short': 2.54, 'middle': 5.08, 'long': 7.62, None: 7.62}
+
+
+def pin_lines(libs, parts, sheet):
+    """the pin lines of every instance on the sheet, as segments in sheet coordinates"""
+    syms, gsym = {}, {}
+    for lib in libs.iter('library'):
+        for sy in lib.iter('symbol'):
+            syms[(lib.get('name'), sy.get('name'))] = sy
+        for d in lib.iter('deviceset'):
+            for g in d.iter('gate'):
+                gsym[(lib.get('name'), d.get('name'), g.get('name'))] = (lib.get('name'), g.get('symbol'))
+    pp = {p.get('name'): p for p in parts.iter('part')}
+    rd = {None: 0, 'R0': 0, 'R90': 90, 'R180': 180, 'R270': 270}
+    out = []
+    for i in sheet.iter('instance'):
+        p = pp.get(i.get('part'))
+        k = p is not None and gsym.get((p.get('library'), p.get('deviceset'), i.get('gate')))
+        sy = k and syms.get(k)
+        if sy is None or sy is False:
+            continue
+        ir = i.get('rot') or 'R0'
+        mir = ir.startswith('M')
+        deg = rd.get(ir.lstrip('M'), 0)
+        x0, y0 = float(i.get('x')), float(i.get('y'))
+        c, sn = math.cos(math.radians(deg)), math.sin(math.radians(deg))
+        for pin in sy.iter('pin'):
+            L = PINLEN.get(pin.get('length'), 7.62)
+            if not L:
+                continue
+            px, py = float(pin.get('x')), float(pin.get('y'))
+            rx, ry = px * c - py * sn, px * sn + py * c
+            a = ((x0 - rx) if mir else (x0 + rx), y0 + ry)
+            pr = rd.get(pin.get('rot'), 0)
+            pdg = (180 - (pr + deg)) if mir else pr + deg
+            b = (a[0] + L * math.cos(math.radians(pdg)), a[1] + L * math.sin(math.radians(pdg)))
+            out.append((a, b))
+    return out
+
+
+def place_decnotes(sh, ptext, W, H, m, netwires=(), netlabels=()):
+    """The print's own notes (DECNOTES/DECNOTE), on layer 97 (Info) so they can be hidden. Each block goes at the
+    position the source gives (the print's position) if that is clear of gates, wires, labels, pins and the title
+    block; otherwise at the nearest clear position, searched on a 0.1 in grid."""
+    board = sh.get('_board')
+    taken = []                                            # boxes of blocks already placed, texts, dashed boxes
+    for x, y, t in sh.get('texts', []):
+        a, b = px2mm(x, y)
+        taken.append((a, b - 0.5, a + 0.8 * 1.778 * len(t), b + 2.3))
+    for x1, y1, x2, y2 in sh.get('boxes', []):
+        (a, b), (c, d) = px2mm(x1, y1), px2mm(x2, y2)
+        taken.append((min(a, c), min(b, d), max(a, c), max(b, d)))
+    nsup = len(sh.get('_supplies', ())) or 4
+    if sh.get('supplyat'):                                # supplies placed by hand: keep clear of each one
+        for ix, iy in sh['supplyat'].values():
+            taken.append((ix - 0.3 * MM, iy - 0.3 * MM, ix + 0.6 * MM, iy + 0.5 * MM))
+    else:
+        taken.append((0, 0, m + (0.6 + 0.5 * nsup) * MM, m + 0.8 * MM))   # the row of supply symbols, lower left
+    def free(box):
+        if any(not (box[2] <= t[0] or t[2] <= box[0] or box[3] <= t[1] or t[3] <= box[1]) for t in taken):
+            return False
+        if any(seg_hits_box(a, b, box) for a, b in netwires):
+            return False
+        if any(box[0] - 25 < x < box[2] and box[1] - 1 < y < box[3] + 3 for x, y in netlabels):
+            return False                                  # a label's text runs to the right of its point
+        return board.label_ok(None, box) if board else True
+    for x, y, t in sh.get('markats', []):
+        a, b = px2mm(x, y)
+        ptext(t, a, b, 1.778, layer='97')
+        taken.append((a - 0.3, b - 0.3, a + len(t) * 0.8 * 1.778 + 0.6, b + 2.4))
+    for slot, pad, t, ln in sh.get('marks', []):          # note markers, as near their pin as is clear
+        where = [(x, y) for g in sh.get('_inst', []) if g['slot'] == slot for x, y, pd, net in g['allpins'] if pd == pad]
+        if not where:
+            print(f"warning: line {ln}: MARK {slot} {pad}: no such pin drawn on {sh['drawing']}")
+            continue
+        x0, y0 = where[0]
+        w, h = len(t) * 0.8 * 1.778 + 0.6, 2.4
+        best = None
+        for r in range(1, 40):
+            ring = [(i, j) for i in range(-r, r + 1) for j in range(-r, r + 1) if max(abs(i), abs(j)) == r]
+            for i, j in sorted(ring, key=lambda q: (abs(q[0]) + abs(q[1]), -q[1], q[0])):
+                ax, ay = x0 + i * 1.27, y0 + j * 1.27
+                box = (ax - 0.3, ay - 0.3, ax + w, ay + h)
+                if box[0] > m and box[1] > m and box[2] < W - m and box[3] < H - m and free(box):
+                    best = (ax, ay, box); break
+            if best:
+                break
+        if not best:
+            print(f"warning: line {ln}: no clear place for MARK {slot} {pad}")
+            best = (x0 + 1.27, y0 + 1.27, None)
+        ax, ay, box = best
+        if box:
+            taken.append(box)
+        ptext(t, ax, ay, 1.778, layer='97')
+    for x, y, lines in sh.get('decnotes', []):
+        w = max(len(t) for t in lines) * 0.8 * 1.778 + 1.0
+        h = len(lines) * DECNOTE_PITCH + 1.0
+        px, py = px2mm(x, y)                              # wanted top left
+        best = None
+        for r in range(0, 400):                           # rings of 0.1 in around the wanted spot
+            ring = [(i, j) for i in range(-r, r + 1) for j in range(-r, r + 1) if max(abs(i), abs(j)) == r]
+            for i, j in sorted(ring, key=lambda q: abs(q[0]) + abs(q[1])):
+                ax, ay = px + i * GRID, py + j * GRID
+                box = (ax - 0.5, ay - h, ax + w, ay + 0.5)
+                if box[0] > m and box[1] > m and box[2] < W - m and box[3] < H - m and free(box):
+                    best = (ax, ay, box); break
+            if best:
+                break
+        if not best:
+            print(f"warning: no clear place for a DECNOTES block on {sh['drawing']}; drawn at the print position")
+            best = (px, py, (px - 0.5, py - h, px + w, py + 0.5))
+        ax, ay, box = best
+        taken.append(box)
+        for k, t in enumerate(lines):
+            ptext(t, ax, ay - 2.0 - k * DECNOTE_PITCH, 1.778, layer='97', font='fixed')   # fixed: tables keep their columns
+
 
 # ---------------------------------------------------------------- library
 class Lib:
@@ -687,6 +828,8 @@ def make_segments(sh, nets, inst):
         out[net].append(dict(pins=tree, wires=wires, labels=[lab] if lab else []))
     if problems:
         print('ROUTING PROBLEMS:\n  ' + '\n  '.join(problems))
+    sh['_board'] = board                       # write_sch places the print's notes clear of everything drawn
+    sh['_inst'] = inst
     return out
 
 
@@ -890,19 +1033,25 @@ def write_sch(sh, lib, inst, segs, path):
         ET.SubElement(parts, 'part', name=slot, library='dec-m', deviceset=mod, device='', value=sh.get('values', {}).get(slot, mod))
     code = re.sub(r'[^A-Z0-9]', '', sh['drawing'].split('-')[-1].upper())
     supplies = [(f'SUPPLY_{code}_{k + 1}',) + t for k, t in enumerate(sup_src)]
+    sh['_supplies'] = supplies
     for pn_, n, ln, d, gname, pin in supplies:
         ET.SubElement(parts, 'part', name=pn_, library=ln, deviceset=n, device='', value=n)
     sheets = ET.SubElement(sch, 'sheets')
     sheet = ET.SubElement(sheets, 'sheet')
     # sheet description: the drawing's three-letter suffix first, so sheets are easy to tell apart in a merged schematic
-    ET.SubElement(sheet, 'description').text = f"{sh['drawing'].split('-')[-1]} {sh['title']} ({sh['drawing']} rev {sh['rev']})"
+    parts = sh['drawing'].split('-')
+    tag = parts.pop()
+    while parts and re.fullmatch(r'\d+[A-Z]?|[A-Z]', tag):
+        tag = parts.pop() + '-' + tag              # e.g. MMSW-1A rather than 1A
+    ET.SubElement(sheet, 'description').text = f"{tag} {sh['title']} ({sh['drawing']} rev {sh['rev']})"
     plain = ET.SubElement(sheet, 'plain')
     W, H = 17 * MM * SCALE[0], 11 * MM * SCALE[0]
     def pline(x1, y1, x2, y2, w=0.4064, layer='94'):
         ET.SubElement(plain, 'wire', x1=f(x1), y1=f(y1), x2=f(x2), y2=f(y2), width=f(w), layer=layer)
-    def ptext(t, x, y, size=2.54, layer='94', align=None):
+    def ptext(t, x, y, size=2.54, layer='94', align=None, font=None):
         e = ET.SubElement(plain, 'text', x=f(x), y=f(y), size=f(size), layer=layer)
         if align: e.set('align', align)
+        if font: e.set('font', font)
         e.text = t
     m = 0.25 * MM
     for a, b in [((0, 0), (W, 0)), ((W, 0), (W, H)), ((W, H), (0, H)), ((0, H), (0, 0))]:
@@ -922,7 +1071,14 @@ def write_sch(sh, lib, inst, segs, path):
     tx, ty = W - m - 4.6 * MM, m + 0.25 * MM
     ptext(sh['title'], tx, ty + 0.9 * MM, 2.54)
     ptext(f"D-BS-{sh['drawing']}  REV {sh['rev']}", tx, ty + 0.55 * MM, 2.54)
-    ptext('Transcribed from DEC-12-HR1B-D Vol III (Jun 72)', tx, ty + 0.2 * MM, 1.778)
+    ptext('Transcribed from ' + os.environ.get('BS_SOURCE', 'DEC-12-HR1B-D Vol III (Jun 72)'), tx, ty + 0.2 * MM, 1.778)
+    for x1, y1, x2, y2 in sh.get('boxes', []):
+        (a, b), (c, d) = px2mm(x1, y1), px2mm(x2, y2)
+        for p_, q_ in [((a, b), (c, b)), ((c, b), (c, d)), ((c, d), (a, d)), ((a, d), (a, b))]:
+            ET.SubElement(plain, 'wire', x1=f(p_[0]), y1=f(p_[1]), x2=f(q_[0]), y2=f(q_[1]), width=f(0.254), layer='94', style='shortdash')
+    for x, y, t in sh.get('texts', []):
+        a, b = px2mm(x, y)
+        ptext(t, a, b, 1.778)
     insts = ET.SubElement(sheet, 'instances')
     for g in inst:
         ie = ET.SubElement(insts, 'instance', part=g['slot'], gate=g['gate'], x=f(g['ex']), y=f(g['ey']))
@@ -934,6 +1090,9 @@ def write_sch(sh, lib, inst, segs, path):
         X = snap(m + 0.35 * MM + k * 0.5 * MM)
         up = py < 0                                    # symbol above its pin (VCC style): stub goes down
         Y = snap(m + 0.35 * MM) if not up else snap(m + 0.55 * MM)
+        if k + 1 in sh.get('supplyat', {}):            # placed by hand in Eagle and carried back (SUPPLYAT)
+            ix, iy = sh['supplyat'][k + 1]
+            X, Y = ix + px, iy + py
         sup_xy[pn_] = (X, Y, -2.54 if up else 2.54)
         ET.SubElement(insts, 'instance', part=pn_, gate=gname, x=f(X - px), y=f(Y - py))
     ET.SubElement(sheet, 'busses')
@@ -983,6 +1142,11 @@ def write_sch(sh, lib, inst, segs, path):
                 e = ET.SubElement(se, 'label', x=f(end[0]), y=f(end[1]), size=f(LABEL_SIZE), layer='95')
                 if rot != 'R0':
                     e.set('rot', rot)
+    netwires = [((float(w.get('x1')), float(w.get('y1'))), (float(w.get('x2')), float(w.get('y2'))))
+                for w in nets_el.iter('wire')]
+    netlabels = [(float(l.get('x')), float(l.get('y'))) for l in nets_el.iter('label')]
+    netwires += pin_lines(libs, sch.find('parts'), sheet)          # long pins reach well outside a gate's body
+    place_decnotes(sh, ptext, W, H, m, netwires, netlabels)    # last, so it sees every wire and label written
     ET.indent(eagle)
     with open(path, 'w') as fh:
         fh.write('<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE eagle SYSTEM "eagle.dtd">\n')

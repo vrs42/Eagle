@@ -1,0 +1,53 @@
+# Transcription of D-BS-KT12-0-TSS rev D  "PDP-12 TIME SHARING OPTION"  (KT12)
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 200
+
+SHEET KT12-0-TSS D "PDP-12 TIME SHARING OPTION"
+SCALE 1.2
+
+PART H27 M117
+PART H29 M216
+PART H35 M117
+PART J25 M113
+PART J27 M160
+PART M21 M623
+PART M27 M113
+PART M28 M121
+PART M40 M111
+
+GATE H27 U1 @300,2850  U1="+3V H27U1 H"
+GATE H27 V1 @700,2850  V1="+3V H27V1 H"
+GATE M27 U1 @3300,1250 U1="+3V M27U1 H"
+GATE J25 V1 @1100,2850 V1="+3V J25V1 H"
+GATE H35 V1 @2200,2650 V1="TSS UF (0)H"
+GATE H35 U1 @2800,2650 U1="TSS SUF (0)H"
+
+# ---- user-mode interrupt (IOTs and HLT/OSR in user mode) ----
+GATE H27 E1 @1400,520   A1="MPG EXT INST H" B1="PRD MB 06 (0)H" C1="PRD MB 07 (0)H" D1="PRE MB 08 (0)H" E1=$H27_E1
+GATE H27 S1 @700,780    M1="RCA (OPR2*TS5) H" N1="PRE MB 09 (1)H" P1="+3V H27U1 H" R1="+3V H27U1 H" S1="TSS OSR L"
+GATE H27 L1 @1400,780   F1="INS 8 IOT L" H1="CPR 8 HALT L" J1="TSS OSR L" K1="TSS OSR L" L1=$H27_L1
+GATE M28 E1 @2050,650   A1=$H27_E1 B1="TSS U INT (1)H" C1=$H27_L1 D1="TSS UF (1)H" E1="TSS INT REQ L"
+GATE H29 V2 @2800,620   T2="TSS INT REQ L" S2="CPTP TP5D H" U2="IOC IO PRESET L" V1="TSS U INT (1)H" V2="TSS U INT (0)H"
+GATE H29 P2 @4300,1950  K2="+3V H27V1 H" N2="+3V H27V1 H" M2="TSS UF (1)H" L2="MPG LOAD SF H" P2="TSS SUF (1)H" R2="TSS SUF (0)H"
+GATE H27 J2 @3700,520   D2="PRD MB 07 (0)H" E2="PRE MB 08 (1)H" F2="MPG SAVE INST H" H2="TSS U INT (1)H" J2="TSS INT SKIP L"
+
+# ---- interrupt request and skip onto the buses (enabled by the unused H29 S1 flop, held set) ----
+GATE H29 S1 @2700,1250  R1=GND U1="+3V M27U1 H" S1=NC
+GATE M21 N2 @3900,1300  K2="TSS INT REQ L" L2="TSS INT SKIP L" M2="+3V M27U1 H" N2="TSS INT RQST L" P2="INT SKIP BUS L"
+
+# ---- user buffer / user field / save user field flops ----
+GATE H27 P2 @700,1900   K2="PRD MB 07 (1)H" L2="MPG SAVE INST H" M2="+3V H27U1 H" N2="+3V H27U1 H" P2=$H27_P2
+GATE H27 V2 @1300,1900  R2=$H27_P2 S2=$H27_P2 T2=$H27_P2 U2=$H27_P2 V2="TSS CUF H"
+GATE M28 S1 @2050,1550  M1="TSS CUF H" N1="PRE MB 08 (1)H" P1="TSS SUF (1)H" R1="MPG EN SAVE FIELD H" S1=$M28_S1
+GATE M28 L1 @2050,1900  F1="MPG EN SAVE FIELD H" H1="CPTP TP5D H" J1="CPTP TP5D H" K1="TSS CUF H" L1=$M28_L1
+GATE M40 P1 @2450,1900  N1=$M28_L1 P1=$M40_P1
+GATE H29 E1 @2850,1800  C1=$M28_S1 B1=$M40_P1 A1="RES UF L" D1="MXF 0-IF-IB L" F1="TSS UB (1)H" E1="TSS UB (0)H"
+GATE H29 H2 @3500,1800  E2="TSS UB (0)H" D2="MPG LOAD IF 00-02 H" F2=$J27_T2 J2="TSS UF (1)H" H2="TSS UF (0)H"
+GATE J27 T2 @1700,2400  D2=GND E2=GND F2=GND H2=GND J2="CPT TS3 (1)H" K2="CPS INTER (1)H" L2="IOC IO PRESET H" M2="+3V J25V1 H" N2=GND P2=GND R2=GND S2=GND T2=$J27_T2
+
+NOTE H29 flops are drawn with the reset (A1, K2) on top and the set (D1, F2, U2) below, so (1) is the upper output as printed (F1, J2, V1); TSS SUF (P2) is drawn the normal way up with both S (N2) and R (K2) tied to +3V.
+NOTE H29 S1 (unlabelled on the print) has its set R1 grounded, so its 0 output U1 (pull-up M27 U1) is held low and enables both M623 M21 drivers; its D (P1) and C (N1) are open.
+NOTE M21 N2 output is printed TSS INT REQ L, the same name as its input; the KF12 request jumper (KF12-0-PA1 R16) loads TSS INT RQST L, used here for the bus driver output.
+NOTE H27 M1 is printed RCA (OPR2*TSS) H. Its driver on EP12-0-RCA (K09 T2, from J31: SLA OPR2 H and CPT TS5 (1)H) is printed RCA (OPR2*TS5) H - OPR2 at time state 5 - so that name is used. The time-sharing qualification is downstream: H27 S1 (with MB 09, OSR) and H27 L1 (with HLT) feed M28 E1 together with TSS UF (1)H. H27 H1 is printed CPR 8 HLT L; the processor signal is CPR 8 HALT L.
+NOTE H27 V2 inputs R2, S2, T2, U2 are drawn tied together. J27 (M160) section T2: the GND*27 inputs are grounded at J27; M2 is +3V J25V1 H, the V1 pull-up of the M113 in J25 (placed here, its first use).
+NOTE H35 V1 and U1 are pull-ups on TSS UF (0)H and TSS SUF (0)H.
+NOTE H29 D2 is printed MPG LD IF 0-2 H; the driver (EP12-0-MPG) is MPG LOAD IF 00-02 H (used).

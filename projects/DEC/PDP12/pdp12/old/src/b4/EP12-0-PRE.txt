@@ -1,0 +1,31 @@
+# Transcription of D-BS-EP12-0-PRE rev C  "PROCESSOR REG. BITS 8 & 9"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 72
+# Uses dec-m M221 (checked against the module schematic) (pads: print H.. = A.., J.. = B..).
+
+SHEET EP12-0-PRE C "PROCESSOR REG. BITS 8 & 9"
+SCALE 1.2
+
+PART H19 M221
+
+# ---- bit 08 ----
+GATE H19 HD1 @600,470 BL2="RCD EN DATA ADD H" AN1="IOA DATA ADD 08 H" AV1="RCB EN MEM 6-11 H" AL1="MCS MEM 08 H" AK1="RCC EN PC 2-11 H" AD2="RCD EN RSW 6-11 H" AE2="CSI RSW 08 H" AR1="RCB EN MA 5-11 H" AP1="RCB EN MB 5-11 H" AF2="PMB BMSC 08 H" AJ1="RCA SET AC H" BT2="PRE PARTIAL SUM 08 L" BD1="RCC EN BCL H" AT2="RCA EN AC 6-11 H" BH1="RCC EN -AC H" AS2="RCC EN MQ H" AR2="MQR MQ 08 (1)H" AU1="PMB TMSC 08 H" BE1="RCC EN BSE H" AH2="PRE ADDER 08 L" AH1="PRE CARRY 08 L" AE1="RCS EN SHIFT RIGHT H" AB1="-PRD ADDER 07 H" AJ2="RCS EN NO SHIFT H" AF1="RCS EN SHIFT LEFT H" AC1="RCC EN LSW H" AN2="CSI LSW 08 H" AD1="PRE REG BUS 08 H"
+GATE H19 HV2 @600,1680 BP1="IOA DATA ADD 09 H" BL1="MCS MEM 09 H" BM1="CSI RSW 09 H" BM2="RCB EN MA 5-11 H" BP2="RCB EN MB 5-11 H" BN1="PMB BMSC 09 H" BV2="PRE PARTIAL SUM 09 L" BJ1="MQR MQ 09 (1)H" BK1="PMB TMSC 09 H" AK2="PRE ADDER 09 L" AM1="PRF CARRY 10 L" AM2="CSI LSW 09 H" AL2="-PRF ADDER 10 H" AV2="PRE REG BUS 09 H"
+GATE H19 HA1 @2420,1230 AA1="PRE ADDRESS MATCH 8-9 H"
+GATE H19 HS1 @3350,330 BF2="RCL LOAD MA H" AS1="PRE MA 08 (1)H" BV1="PRE MA 08 (0)H"
+GATE H19 JB1 @3350,600 BA1="RCL LOAD PC H" BB1="PRE PC 08 (0)H"
+GATE H19 JF1 @3350,870 BC1="RCL LOAD MB H" BF1="PRE MB 08 (1)H" BS1="PRE MB 08 (0)H"
+GATE H19 HB2 @3350,1140 AU2="RCL LOAD AC H" AB2="PRE AC 08 (1)H" BU1="PRE AC 08 (0)H"
+GATE H19 JN2 @3350,1420 BN2="PRE MA 09 (1)H" BK2="PRE MA 09 (0)H"
+GATE H19 JE2 @3350,1660 BE2="PRE PC 09 (0)H"
+GATE H19 JR2 @3350,1900 BR2="PRE MB 09 (1)H" BR1="PRE MB 09 (0)H"
+GATE H19 JJ2 @3350,2140 BJ2="PRE AC 09 (1)H" BD2="PRE AC 09 (0)H"
+GATE H19 JU2 @4250,1000 BU2="PRE CARRY OK 8-9 L"
+GATE H19 JS2 @4250,1650 BS2="PRE AC-EQ MB 8-9 L"
+# ---- bit 09 ----
+# ---- pair outputs ----
+# ---- other modules ----
+
+NOTE The M221 (H19/J19) is drawn with its internals: the source-select, function-select, adder, shift-mux, flip-flop, carry-OK and AC=MB logic. Only lettered pins are module pins; unlettered gate inputs are internal.
+NOTE Pins shared by both bits (JL2 HV1 HK1 HD2 HJ1, JD1 HT2 JH1 HS2 JE1, HE1 HJ2 HF1 HC1, flop clocks JF2 JA1 JC1 HU2) are drawn on both bits on the print; here they are on the bit-08 gates only.
+NOTE HP2 and JH2 (function-select outputs) feed the adders internally and are left unconnected outside.
+NOTE ERC pass: printed "RCC EN-AC H" -> RCC EN -AC H (driver spelling, or a misread on the driver sheet for RCC EN -AC H; PRE MB 05 is on PRC).

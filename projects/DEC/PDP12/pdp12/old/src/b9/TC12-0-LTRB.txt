@@ -1,0 +1,28 @@
+# Transcription of D-BS-TC12-0-LTRB rev D  "LTRB BITS 2 & 3"
+# Source: DEC-12-HR1B-D PDP-12 Maint. Manual Vol III (Jun 72), PDF page 140
+# M222 drawn as one symbol (dec-m M222, from the module schematic); M222X is the separate-gate form.
+
+SHEET TC12-0-LTRB D "LTRB BITS 2 & 3"
+SCALE 2.0
+
+PART AB18 M222
+PART A16 M169
+PART C26 M121
+
+# ---- M222 AB18 (functional gates; layout as printed) ----
+GATE AB18 M @300,170 BN2=NC BM2=GND BP2="PRB AC 02 (1)H" BU1="LRE EN AC H" BK2="LWN WIND 01 (1)H" BL2="LTM EN MARK WIND H" BJ2="LCS SEARCH (1)H" BS1="LTM EN STATES H" BR1="-LTC UNIT 2 H" BF1="LTM EN UNITS H" BM1="LCXF TF 02 (1)H" BL1="LRE EN EX OP BUF H" BK1="LRE EN TB H" AS1="PRB MB 02 (1)H" AR2="LRE EN MB 0-2 H" AM2="LTS LC 00 (1)H" AE2="LTM EN STATUS 1 H" AD2="LRE EN RWB H" AM1="LTRB TBN 02 (1)H" AL1="LRE EN TBN H" AS2="LRE EN TMA H" AP1="LRE EN TMA SETUP H" AP2="LTRB MSC IN 02 H" AL2="LRE EN TAC H" BV2="LTRB TAPE BUS 02 H" AV2="LTRB CARRY OUT 02 L" BS2="+3V C26U1 H" BV1="LTRB RWB 02 OUT H" AK1="LRL LOAD TMA SET UP H" AR1="LTRB TMA SETUP 02 (1)H" AU2="LRL LOAD TMA H" AT2="LTRB TMA 02 (1)H" AJ1="LRL LOAD TBN H" AU1="LTRB TBN 02 (1)H" AA1="LRL LOAD TAC H" AN1="LTRB TAC 02 (1)H" AJ2="LTRB TAC 02 (0)H" BT2="LRL LOAD TB H" BP1="LTRB TB 02 (1)H" BE2="LRL SHIFT RWB H" BF2="LRL TB TO RWB H" BH2="PRB AC 03 (1)H" BJ1="LWN WIND 02 (1)H" BC1="LCS BLOCK (1)H" BH1="-LTC UNIT 3 H" BE1=GND AB2="PRB MB 03 (1)H" AC1="LRE EN MB 3-11 H" AE1="LTS LC 01 (1)H" AF2="LTRB TBN 03 (1)H" AF1="LTRB MSC IN 03 H" BA1="LTRC CARRY OUT 04 L" BR2="LTRB TAPE BUS 03 H" AH1="LTRB TMA SETUP 03 (1)H" AD1="LTRB TMA 03 (1)H" AK2="LTRB TBN 03 (1)H" AH2="LTRB TAC 03 (1)H" AB1="LTRB TAC 03 (0)H" BD1="LTRB TB 03 (1)H" AV1="LTRB RWB 03 SERIAL IN H" BD2="LTRB RWB 03 (1)H"
+
+# ---- MSC in 02/03 (M169 A16) and RWB 03 serial input (M121 C26) ----
+GATE C26 U1 @3900,2050 U1="+3V C26U1 H"
+GATE A16 A1 @4100,2350 C1="LRE EN GP 1-2 H" D1="LGP GP 02 (1)H" D2="LRE EN TAC 10-11 H" E1="LTRF TAC 11 (1)H" E2="LTM EN INSTR H" F1="LIN MTB H" F2="LTM EN STATUS 2 H" H1=GND B1="+3V B16U1 H" A1="LTRB MSC IN 03 H"
+GATE A16 K1 @3600,2750 H2="LGP GP 01 (1)H" J2="LTRF TAC 10 (1)H" K2="LIN RDE H" L2=GND J1="+3V B16U1 H" K1="LTRB MSC IN 02 H"
+GATE C26 E1 @3000,2650 A1="LTMR MAINT (1)H" B1="PRE AC 09 (1)H" C1="LTMR MAINT (0)H" D1="LTR D1 READ H" E1="LTRB RWB 03 SERIAL IN H"
+
+NOTE M222 AB18 (printed A18, B18) holds bits 02 and 03. Test-point contacts BN1, AN2, BB1, BB2 and the unlabelled BN2 are not placed. BE1 is drawn with a capacitor stub and is not placed.
+NOTE Bit 03 gate is printed LRE EN EX OP BUS H on BL1; BL1 is the shared LRE EN EX OP BUF H contact.
+NOTE A16 E2 (shared enable) is printed LTRF EN INSTR H on the K1 section with a pencilled "LTM ?", and LTM EN INSTR H on the A1 section; taken as LTM EN INSTR H.
+NOTE AV1 (RWB 03 serial input) comes from C26 E1: MAINT * AC 09 or not MAINT * LTR D1 READ.
+NOTE The print draws the TBN 02 flop twice.
+NOTE BE1 is drawn with a GND symbol turned on its side; tied to GND.
+NOTE 2026-12-13: M222 AB18 redrawn as the one-symbol dec-m M222 (was 15 separate gates, now dec-m M222X); SCALE 2.0 (D size) to fit it.
+NOTE 2026-12-13: the C26 -> AV1 RWB serial-input wire is unnamed on the print; named "LTRB RWB 03 SERIAL IN H" here, since on the D-size sheet AV1 sits inside the one-symbol M222 and is reached by label.
