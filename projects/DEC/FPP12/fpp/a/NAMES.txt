@@ -112,3 +112,12 @@ Batch 19 (SPI1-3):
   CI1-2 B08 J2/L2/N2 CI1 DATA ADD 00-02 L -> H (M101 output is true high).
   Owner's Eagle layout edit (2026-12-23), layout only: CAR1 J06 F2 @4150,2680; CAR7 J28 G$2 @3100,2850;
   EXT F21 E2/N2 y 2730; IOC-2 two dashed boxes extended to y 2110; MQG-2 and RG6 supply symbols placed (SUPPLYAT).
+
+2026-12-24  M129 pin re-read (owner: the labels sit above the line they name; the shared input drawn into the
+            lower AND is unlabeled). All 50 M129 sections were checked on the FPP12A print; changed:
+  CAR6 J20 G$3  J1 = TMSC EPM EN L (printed ~TMSC EPM EN H), H1 = CAR6 +23 TO M H, B1 spare (+3V H20V1)
+  CAR6 J17 G$4, J20 G$4  T2 grounded, S1 spare (+3V H20V1)   (were T2 +3V, S1 GND)
+  CAR7 J28 G$1  E2 = CAR7 FPIR 07 (0)H, D2 = CAR7 SELECT 6-8 H   (were swapped)
+  CAR7 J28 G$2  P2 = CAR7 FPIR 08 (0)H, R2 = CAR7 SELECT 6-8 H, P1 spare   (were P1 select, R2 FPIR 08)
+  CAR8 D32 G$3  H1 = CAR8 ENAB STROBE H, B1 spare   (were swapped)
+  CAR4, CAR5, CAR6 D32, EXT (E22, F23, D32) and MQR1 (D06-D09, E10, E11) already follow the rule.

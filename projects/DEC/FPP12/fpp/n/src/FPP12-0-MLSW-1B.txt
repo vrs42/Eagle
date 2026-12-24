@@ -1,0 +1,15 @@
+# FPP12 copy of fpp/a/src/FPP12-A-MLSW-1B.txt (made by tools/make_n.py; same drawing on both print sets, edit the FPP12A source).
+# Source: FPP12_schem_Sep73, PDF page 57 (D-BS-FPP12-0-MLSW sheet 1). One M178 per Eagle sheet (the printed sheet has four).
+
+SHEET FPP12-0-MLSW-1B A "MULTIPLEXER LSW - A 12-17 (H30)"
+SCALE 1.0
+
+PART H30 M178
+GATE H30 G$1 @1150,650 AD1="RG7 ENAB 0-A H" BR1="RG8 ENABLE DIV SHFT H" BP2="RG9 ENABLE FAC TO A H" AF1="RG7 ENABLE MB-ALSW H" AH2="RG9 ENABLE FAC EXP TO A H" BU2="RG8 ENABLE MQ TO A H" AB1="RG8 ENABLE IR TO A H" BV1="MLSW PLUS (4000)8 H" AH1="ALSW OUT 12 H" AE2="ALSW OUT 13 H" AF2="CAR2 FAC 12 (1)H" AE1="CI1 BMB 00 (1)H" AJ1="CAR3 FAC EXP 00 (1)H" AK1="MQR1 12 H" AC1=GND AA1="MLSW PLUS (4000)8 H" AD2="MLSW A 12 L"
+GATE H30 G$2 @2200,650 AL2="ALSW OUT 13 H" AM2="ALSW OUT 14 H" AN2="CAR2 FAC 13 (1)H" AK2="CI1 BMB 01 (1)H" AP1="CAR3 FAC EXP 01 (1)H" AR1="MQR1 13 H" AJ2=GND AL1="DEP3 0-B L" AM1="MLSW A 13 L"
+GATE H30 G$3 @3250,650 AT2="ALSW OUT 14 H" AU2="ALSW OUT 15 H" AV2="CAR2 FAC 14 (1)H" AS2="CI1 BMB 02 (1)H" AU1="CAR3 FAC EXP 02 (1)H" AV1="MQR1 14 H" AR2=GND AP2="DEP3 0-B L" AS1="MLSW A 14 L"
+GATE H30 G$4 @1150,1830 BD1="ALSW OUT 15 H" BE1="ALSW OUT 16 H" BF1="CAR2 FAC 15 (1)H" BC1="CI1 BMB 03 (1)H" BE2="CAR3 FAC EXP 03 (1)H" BF2="MQR1 15 H" BB1=GND BA1="DEP3 0-B L" BD2="MLSW A 15 L"
+GATE H30 G$5 @2200,1830 BJ2="ALSW OUT 16 H" BK2="ALSW OUT 17 H" BL2="CAR2 FAC 16 (1)H" BJ1="CI1 BMB 04 (1)H" BM1="CAR3 FAC EXP 04 (1)H" BN1="MQR1 16 H" BH1=GND BH2="DEP3 0-B L" BK1="MLSW A 16 L"
+GATE H30 G$6 @3250,1830 BS2="ALSW OUT 17 H" BR2="ALSW OUT 18 H" BU1="CAR2 FAC 17 (1)H" BP1="CI1 BMB 05 (1)H" BT2="CAR3 FAC EXP 05 (1)H" BV2="MQR1 17 H" BN2="CAR7 GATED IR 05 (1)H" BM2="DEP3 0-B L" BS1="MLSW A 17 L"
+NOTE M178 (8-input multiplexer, H/J double slot; pads A.. = print H.., B.. = print J..). The eight select lines are on gate G$1; each of the six bit gates ORs its eight data inputs gated by the selects, output inverted. Print columns, left to right, are SEL7..SEL0.
+NOTE SEL6 (RG8 ENABLE IR TO A H) brings only CAR7 GATED IR 05 (1)H into bit 17; its other five data inputs are grounded on the print. SEL7 (MLSW PLUS (4000)8 H, from H23 V2 on sheet 1A) puts DEP3 0-B L (drawn with inverting bubbles, i.e. the low-true wire) into bits 13-17 and MLSW PLUS (4000)8 H itself into bit 12.

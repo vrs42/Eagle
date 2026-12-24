@@ -1,0 +1,46 @@
+# FPP12 copy of fpp/a/src/FPP12-A-CAR4.txt (made by tools/make_n.py; same drawing on both print sets, edit the FPP12A source).
+# Transcription of D-BS-FPP12-0-CAR4  "COUNTERS AND REGISTERS 4"
+# Source: FPP12_schem_Sep73, PDF page 31
+
+SHEET FPP12-0-CAR4 - "COUNTERS AND REGISTERS 4"
+SCALE 1.0
+
+PART F16 M139
+PART H05 M112
+PART J06 M611
+PART J11 M216
+PART J12 M216
+PART J13 M216
+PART J14 M129
+
+GATE J11 E1 @650,680 C1="CAR4 00 H" B1="RG3 LOAD X0-ADD TOP L" E1="CAR4 X0 00 (1)H" F1="CAR4 X0 00 (0)H" D1="+3V H05V1 H" A1="+3V H05V1 H"
+GATE J11 H2 @650,1510 E2="CAR4 01 H" D2="RG3 LOAD X0-ADD TOP L" H2="CAR4 X0 01 (1)H" J2="CAR4 X0 01 (0)H" F2="+3V H05V1 H"
+GATE J11 L1 @650,2340 J1="CAR4 02 H" H1="RG3 LOAD X0-ADD TOP L" L1="CAR4 X0 02 (1)H" M1="CAR4 X0 02 (0)H" K1="+3V H05V1 H"
+GATE J11 P2 @1400,680 M2="CI1 BMB 00 (1)L" L2="RG3 LOAD X0-ADD LSW L" R2="CAR4 X0 03 (1)H" P2="CAR4 X0 03 (0)H" K2="+3V H05V1 H" N2="+3V H05V1 H"
+GATE J11 S1 @1400,1510 P1="CI1 BMB 01 (1)L" N1="RG3 LOAD X0-ADD LSW L" U1="CAR4 X0 04 (1)H" S1="CAR4 X0 04 (0)H" R1="+3V H05V1 H"
+GATE J11 V2 @1400,2340 T2="CI1 BMB 02 (1)L" S2="RG3 LOAD X0-ADD LSW L" V1="CAR4 X0 05 (1)H" V2="CAR4 X0 05 (0)H" U2="+3V H05V1 H"
+GATE J12 E1 @2150,680 C1="CI1 BMB 03 (1)L" B1="RG3 LOAD X0-ADD LSW L" F1="CAR4 X0 06 (1)H" E1="CAR4 X0 06 (0)H" A1="+3V F16U1 H" D1="+3V F16U1 H"
+GATE J12 H2 @2150,1510 E2="CI1 BMB 04 (1)L" D2="RG3 LOAD X0-ADD LSW L" J2="CAR4 X0 07 (1)H" H2="CAR4 X0 07 (0)H" F2="+3V F16U1 H"
+GATE J12 L1 @2150,2340 J1="CI1 BMB 05 (1)L" H1="RG3 LOAD X0-ADD LSW L" M1="CAR4 X0 08 (1)H" L1="CAR4 X0 08 (0)H" K1="+3V F16U1 H"
+GATE J12 P2 @2900,680 M2="CI1 BMB 06 (1)L" L2="RG3 LOAD X0-ADD LSW L" R2="CAR4 X0 09 (1)H" P2="CAR4 X0 09 (0)H" K2="+3V F16U1 H" N2="+3V F16U1 H"
+GATE J12 S1 @2900,1510 P1="CI1 BMB 07 (1)L" N1="RG3 LOAD X0-ADD LSW L" U1="CAR4 X0 10 (1)H" S1="CAR4 X0 10 (0)H" R1="+3V F16U1 H"
+GATE J12 V2 @2900,2340 T2="CI1 BMB 08 (1)L" S2="RG3 LOAD X0-ADD LSW L" V1="CAR4 X0 11 (1)H" V2="CAR4 X0 11 (0)H" U2="+3V F16U1 H"
+GATE J13 E1 @3650,680 C1="CI1 BMB 11 (1)L" B1="RG3 LOAD X0-ADD LSW L" F1="CAR4 X0 14 (1)H" E1="CAR4 X0 14 (0)H" A1="+3V F16U1 H" D1="+3V H05V1 H"
+GATE J13 H2 @3650,1510 E2="CI1 BMB 10 (1)L" D2="RG3 LOAD X0-ADD LSW L" J2="CAR4 X0 13 (1)H" H2="CAR4 X0 13 (0)H" F2="+3V H05V1 H"
+GATE J13 L1 @3650,2340 J1="CI1 BMB 09 (1)L" H1="RG3 LOAD X0-ADD LSW L" M1="CAR4 X0 12 (1)H" L1="CAR4 X0 12 (0)H" K1="+3V H05V1 H"
+GATE J14 G$3 @4500,450 L2="+3V F16V1 H" K2="+3V F16V1 H" J2="CAR4 SEL H" K1="CI1 BMB 06 (1)H" J1="CAR7 FPIR 09 (0)H" H1="CAR4 NORM H" B1="+3V F16V1 H" B2="CAR4 00 H"
+GATE J14 G$1 @4500,1150 H2="+3V F16V1 H" F2="+3V F16V1 H" E2="CAR4 SEL H" D2="CI1 BMB 07 (1)H" F1="CAR7 FPIR 10 (0)H" E1="CAR4 NORM H" D1="+3V F16V1 H" C1="CAR4 01 H"
+GATE J14 G$2 @4500,2000 N1="+3V F16V1 H" P2="+3V F16V1 H" P1="CAR4 SEL H" R2="CI1 BMB 08 (1)H" N2="CAR7 FPIR 11 (0)H" M1="+3V F16V1 H" M2="CAR4 NORM H" L1="CAR4 02 H"
+GATE J06 R2 @1000,2900 P2="CNR INITIATE (0)H" R2="CAR4 SEL H"
+GATE J06 T2 @1750,2900 S2="CAR4 SEL H" T2="CAR4 NORM H"
+GATE H05 V1 @2300,2900 V1="+3V H05V1 H"
+GATE F16 U1 @2800,2900 U1="+3V F16U1 H"
+GATE F16 V1 @3300,2900 V1="+3V F16V1 H"
+
+NOTE X0 (index register 0 address) bits 00-14 on M216 flops J11 (00-05), J12 (06-11), J13 (12-14; printed top to bottom as 14, 13, 12). Bits 00-02 load from CAR4 00-02 H (the J14 selector) on "~RG3 LOAD X0-ADD TOP H"; bits 03-14 from CI1 BMB 00-11 L on "~RG3 LOAD X0-ADD LSW H" (J12 prints it without the "~" as RG3 LOAD X0-ADD LSW L; same line). Both written as the L wire. Bits written CAR4 X0 nn.
+NOTE Direct set/clear inputs: J11 all on +3V H05V1; J12 all on +3V F16U1 (its last flop's top contact is lettered U2 on the print, K2 meant); J13 top A1 on +3V F16U1, bottoms D1 F2 K1 on +3V H05V1.
+NOTE Flop outputs are unlabelled stubs, named by the printed 1/0 marks: J11 is drawn 1 = E1, H2, L1, R2, U1, V1; J12 and J13 are drawn 1 = F1, J2, M1, R2, U1, V1. Wired as printed (REVIEW item 9 covers the same inconsistency on CAR3).
+NOTE J14 (M129): the three AND-OR-invert sections select the top three X0 bits: CAR4 SEL H with CI1 BMB 06/07/08 (1)H, or CAR4 NORM H with CAR7 FPIR 09/10/11 (0)H; the common X input and the spare AND inputs go to +3V F16V1. Outputs printed "~CAR4 00/01/02 L" (= CAR4 00/01/02 H, the J11 D inputs). Which spare inputs go to +3V and which share a select line is read from where the lines cross the vertical bus; the printed ties are ambiguous at a few junctions.
+NOTE J06 R2 (input printed "CNR INITIATE FLOP (1)L" = CNR INITIATE (0)H) gives CAR4 SEL H; J06 T2 inverts it to CAR4 NORM H (printed "~CAR4 NORM L").
+NOTE Pull-ups H05 V1, F16 U1, F16 V1 placed here. No revision letter printed.
+NOTE The D inputs printed "CI1 BMB nn L" are written CI1 BMB nn (1)L, the CI1 receiver outputs (CAR5 prints them that way).

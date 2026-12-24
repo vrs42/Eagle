@@ -38,8 +38,8 @@ GATE H22 K2 @4650,1950 H2="FTH2 FPIR 6-8-ALSW L" J2="SPI1 CAL X ADDRS L" K2="CAR
 GATE C14 V1 @4650,2250 T2="CAR7 FPIR 09 (1)L" U2="CAR7 FPIR 10 (1)L" V2="CAR7 FPIR 11 (1)L" V1="CAR7 FPIR 9-11 NEQ 0 H"
 GATE B23 V1 @4650,2550 T2="FTH1 FPIR 9-11-ALSW L" U2="FTH1 FPIR 5-11-ALSW L" V2="SPI2 CLASS1 GET X L" V1="CAR7 SELECT 9-11 H"
 GATE J28 G$3 @3850,1750 L2="+3V J19V1 H" K2="+3V J19V1 H" J2="CAR7 FPIR 06 (0)H" K1="CAR7 SELECT 6-8 H" J1="CAR7 FPIR 09 (0)H" H1="CAR7 SELECT 9-11 H" B1="+3V J19V1 H" B2="CAR7 IR C H"
-GATE J28 G$1 @3850,2300 H2="+3V J19V1 H" F2="+3V J19V1 H" E2="CAR7 SELECT 6-8 H" D2="CAR7 FPIR 07 (0)H" F1="CAR7 FPIR 10 (0)H" E1="CAR7 SELECT 9-11 H" D1="+3V J19V1 H" C1="CAR7 IR B H"
-GATE J28 G$2 @3100,2850 N1="+3V J19V1 H" P2="+3V J19V1 H" P1="CAR7 SELECT 6-8 H" R2="CAR7 FPIR 08 (0)H" N2="CAR7 FPIR 11 (0)H" M1="CAR7 SELECT 9-11 H" M2="+3V J19V1 H" L1="CAR7 IR A H"
+GATE J28 G$1 @3850,2300 H2="+3V J19V1 H" F2="+3V J19V1 H" E2="CAR7 FPIR 07 (0)H" D2="CAR7 SELECT 6-8 H" F1="CAR7 FPIR 10 (0)H" E1="CAR7 SELECT 9-11 H" D1="+3V J19V1 H" C1="CAR7 IR B H"
+GATE J28 G$2 @3100,2850 N1="+3V J19V1 H" P2="CAR7 FPIR 08 (0)H" P1="+3V J19V1 H" R2="CAR7 SELECT 6-8 H" N2="CAR7 FPIR 11 (0)H" M1="CAR7 SELECT 9-11 H" M2="+3V J19V1 H" L1="CAR7 IR A H"
 GATE F12 U1 @700,3000 U1="+3V F12U1 H"
 GATE F12 V1 @1200,3000 V1="+3V F12V1 H"
 
@@ -48,3 +48,5 @@ NOTE F14 (M112): CAR7 GATED IR 05-08 (1)H = FPIR 05-08 gated by FTH1 FPIR 5-11-A
 NOTE J28 (M129): CAR7 IR C/B/A (printed "~CAR7 IR C L" etc.) = FPIR 06/07/08 (0)H with "~CAR7 SELECT 6-8 H", or FPIR 09/10/11 (0)H with "~CAR7 SELECT 9-11 H"; the "~" inputs are written as the L wires (CAR7 SELECT 6-8 L / 9-11 L), which no sheet drives so far (H22 K2 and B23 V1 here drive the H wires). Spare inputs and common X on +3V J19V1 (placed on CAR6). Which select line feeds which AND input within a section is read from the bus crossings.
 NOTE No revision letter printed.
 NOTE 2026-12-21: J28 select inputs (printed "~CAR7 SELECT 6-8 H" / "~CAR7 SELECT 9-11 H") now joined to H22 K2 / B23 V1, CAR7 SELECT 6-8 H / 9-11 H. The selects must be high to pass FPIR 06-11 (0)H through the M129 AND-NOR, and those are the only drivers; the "~" on the inputs does not fit (it does on the J28 outputs and F18 T2).
+
+NOTE 2026-12-24: M129 labels sit above the line they name (owner): J28 G$1 E2 = FPIR 07, D2 = SELECT 6-8; J28 G$2 P2 = FPIR 08, R2 = SELECT 6-8, P1 spare (+3V).

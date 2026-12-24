@@ -1,0 +1,63 @@
+FPP12 (non-A) print set compared with the FPP12A set                                   2026-12-23
+FPP12_schem_Sep73 (N, 106 pp.) against FPP12A_schem_Sep73 (A, 116 pp.)
+
+Method: each N logic page was rendered at 100 dpi and aligned to its A counterpart (affine fit on ORB features,
+then tile-by-tile shift). The two were then diffed in ink, ignoring the title block and border; flagged tiles were
+inspected by eye. Scripts and pictures: /tmp/cmp (pair.py, tile2.py, tscores2.txt, r/t_*.png).
+
+1. The 58 BS pages the sets share are the same base drawings, but the FPP12A versions carry the EPM changes
+   CORRECTION (2026-12-24): the first pass said "identical". It is not. A finer check shows the FPP12A pages are the
+   FPP12 drawings with the EPM option drawn in. They add gates in the K/L rows and K05 M906 boxes, rename inputs to
+   EPM-drawing signals, and change the notes. The first diff hid this, because its threshold and dilation swallowed
+   relettered labels, and one added gate was taken for a pen mark. Checked by (a) side-by-side crops at every
+   EPM-named pin of the copied sources (/tmp/cmp/ep*.png) and (b) the 290 largest ink-difference clusters
+   (/tmp/cmp/pp*.png). Still to read at full resolution, sheet by sheet:
+
+   ALSW     F24 V2: FPP12 "EXT OUT 00 L" (A: AMLA MUXED EXT 00 L). Function table printed on the FPP12 only (note).
+   ARS1     B13: no 4th input (A: ~SSG EXIT INC ACTIVE on H2). K05 box: A only.
+   AST2     K10 M126 (MQ23 OR MQ59): A only. On the FPP12, D17 takes ~MQR1 23 H directly.
+   AT1      F16 U2 (ATLS FAC LSWS EQ 0 H) and J22 S1 -> F18: A only. Check what feeds F18 on the FPP12.
+   AT2      F12: M1 = +3V F12U1, U2 = ~EXT OUT 00 H on the FPP12. J22 S2: A only.
+   CAR6     K10/K14/K18 gates and TMSC EPM inputs: A only. J20 inputs grounded on the FPP12. K05 box: A only.
+   CAR8     D29 E1 / F05 S2 (TMSC inputs) and H24 M611: A only.
+   CI2      L03 M137 and the CI2 READ OLSW gating on F04/H05: A only.   CI2-2: K08 M205 and L15 M133: A only.
+   CI3      H05 M112 (CI3 ENABLE CLR+LD AC) area and the K05 box differ.
+   DBC1     Notes differ (CI1 ADD ACC, notes 1/2).
+   DBC2     F07 N1 = ARS1 FB-TBL L and F06 T2 = +3V F06V1 on the FPP12; no K05 box; notes differ.
+   DBC3     H02 AU1/AV1 (TMSC SPECIAL ST/EXECUTE) and F08 M2/N2 (SSG/DBL): A only; no K05 box; notes differ.
+   EXT      F21 inputs: FPP12 ALSW/EXT PROP, GEN, RG6 CARRY IN (A: AMLA MUXED EXT ...). EXT-2: K20 M135 and K05 box: A only.
+   ID1      A09 F1 = CAR7 FPIR 11 (1) H on the FPP12 (A: AMLA GATED IR11 H).
+   MQR1-1B  K23 M126 (MQ 24): A only. The E10 input differs.
+   RG1      H12: the FPP12 has no ADEN 0-A TOP L input (check the pin order).
+   RG2      SGB inputs on H14, H18, D22, H20 and K14 V2: A only. The FPP12 uses +3V / RG2 A DEC ACTIV H etc.
+   RG6      E12 A1 = FTH1 A PLUS A-0 L on the FPP12 (A: ADEN ...). H24/C30 area differs (M135 vs M627).
+   RG7      E19 D1 = +3V E19V1 on the FPP12 (A: SSG 0 TO A TOP L).
+   STG      C23 input list, the C26/C27 M204 area, B17 U1 (TMSC EPM TMG ON), C21 and K05: differ.
+            STG2: H27 M611 (STG 10MHZ CLK DLYD): A only.
+   MLSW     chart: H?? R2 = EXT OUT 00 H (A: AMLA MUXED EXT 00 H); HA1 = CAR6 SC-0 H? (A: CAR6 SIGN OR MSB H).
+   MMSW     chart: one input differs near RG10 SIGN EXTEND BMSW (to read).
+   Pages with only scan or label noise: AMSW ARS2 AST0 AST1 AST3 CAR1-5 CAR7 CI1 CNR DEP1-3 FTH1-3 ID2 MQR1-2
+   RG3-5 RG8-10 SPI1-3 STG1 (to be confirmed as each is checked).
+   So the copied sources (fpp/n/src, tools/make_n.py) need these sheets edited to the FPP12 print. That will be a
+   per-sheet patch list applied by make_n.py, so later FPP12A fixes still flow through.
+
+2. New on the N set
+   - MLSW (6 pages) and MMSW (6 pages), against 2 + 2 on the A:
+     1/6 is the multiplexer chart, the same layout as A's 1/2 (A 1/2 has "AMLA MUXED EXT 00 L" where N has the
+     non-EPM input). 6/6 is the buffer page, like A's 2/2. 2/6-5/6 (8 pages) draw the M178-style
+     multiplexer slots gate by gate (six bit-muxes per page, as far as the thumbnails show), with the "connect all inputs shown with ... to +3V" note.
+     These 8 pages repeat the chart's connections at gate level. They are useful to check the A chart
+     readings, and must be compared with the chart, but probably add no new nets.
+   - MU FPP12-0-02 (4 pages, rows A-J only; no K/L rows). Notes on -N (negative bus: M101->M100, M623->M633) and
+     the -A/-B add/delete lists on CAR8, CI1, DBC1 (and an ECO rev B note).
+   - IC FPP12-0-IOC (p96), ML/DI/FD/UA/AD/power pages: notes or reference only, as on the A.
+
+3. Not on the N set: the 26 EPM pages (ADEN ... TMSC), and with them rows K-N.
+   (The FPP12A versions of the shared pages name EPM-drawing signals (TMSC EPM L, TMSC EPM EN H/L, ATLS ... EQ 0 H, AMLA STF ROUND
+   (0)H, SSG EXIT INC ACTIV L, DBL BRK REQ ..., MQ 59 H, ADEN, SGB, ...); per section 1 the FPP12 pages use
+   ordinary signals, +3V or ground there instead.) The A's spare gates in A-J slots
+   that were drawn only on EPM pages (D14, D16, D24, F04, H04, H27, B15, B30) aren't on any N page.
+
+Revised estimate (2026-12-24, after the correction)
+   About 2.5-4 sessions: the ~22 EPM-touched sheets above read and patched from the FPP12 print (the main work);
+   MLSW/MMSW from the chart sheets, checked against the 8 gate-level pages; notes; ERC rounds. The rest copy over.

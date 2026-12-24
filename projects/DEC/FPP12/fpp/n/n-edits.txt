@@ -1,0 +1,234 @@
+# FPP12 (non-A) print: edits to the copied FPP12A sources (applied by tools/make_n.py). One [FPP12-0-x] section per
+# sheet; "- regex" deletes lines, "s/regex/repl/" substitutes, "+ line" appends. Read from FPP12_schem_Sep73.
+
+[FPP12-0-ARS1]
+# N p20: the "ARS1 DEC ARS REG L" gate is B12 U1 (M135, 3 inputs). The FPP12A moved it to B13 J2 to add the EPM's
+# ~SSG EXIT INC ACTIVE input and the K05 terminator.
+- ^GATE B13 J2 
++ GATE B12 U1 @2700,650 P1="ARS1 STR REG H" R1="STG MINI STATE 2 H" S1="STG ST7 L" U1="ARS1 DEC ARS REG L"
+- ^NOTE (B13 H2|K05)
+- ^MARKAT .*"\*\*"
+- ^DECNOTE "(\*\* EPM DISABLE MODULE)?"$
+
+[FPP12-0-AST2]
+# N p24: C06 A1 and D17 P2 are printed "~MQR1 23 H" (the FPP12A's K10 MQ23-OR-MQ59 gate is EPM).
+s/"AST2 MQ23 OR MQ59 L"/"MQR1 23 L"/
+- ^NOTE (K10|"Owner continuity 2026-12-20: D17 P2)
+
+[FPP12-0-AT1]
+# N p26: F16 U2 is "CAR3 FAC 23 (0)H" (driver spelling CAR2 FAC 23 (0)H); F15 J1 goes straight to F18 V1 as
+# AT1 OREG EQ 0 L (the FPP12A's H27 / J22 AND with ATLS OREG LSWS EQ 0 H is EPM).
+s/U2="ATLS FAC LSWS EQ 0 H"/U2="CAR2 FAC 23 (0)H"/
+s/J1="AT1 OMOST EQ 0 L"/J1="AT1 OREG EQ 0 L"/
+- ^(GATE|PART) (H27|J22)\b
+
+[FPP12-0-AT2]
+# N p27: F12 M1 is "+3V F12U1", U2 is "~EXT OUT 00 H" (the FPP12A's J22 S2 and ATLS input are EPM).
+s/M1="ATLS OREG LSWS EQ 0 H"/M1="+3V F12U1 H"/
+s/U2=\$J22_S2/U2="EXT OUT 00 L"/
+- ^(GATE|PART) J22\b
+- ^NOTE J22 S2
+
+[FPP12-0-CAR6]
+# N p33: no K10/K14/K18 EPM gating. J19 M1 is "IDI DIV H" (bit 21's +23 term; the FPP12A's K14 N2). J18 (shift counter)
+# E2 is grounded and K1 comes straight from D32 C1 (CAR6 0-18 TO SC L). The J20 B1-J1 / D1-F1 second inputs that
+# the FPP12A gives TMSC EPM EN: J1 (SHIFT 1) is left unwired (spare, +3V) and F1 (SHIFT 2) is grounded (read at 400 dpi).
+s/M1=\$K14_N2/M1="ID1 DIV H"/
+s/E2="CAR6 0-17 TO SC L" K1="CAR6 18 L"/E2=GND K1="CAR6 0-18 TO SC L"/
+s/J1="TMSC EPM EN L"/J1="+3V H20V1 H"/
+s/F1="TMSC EPM EN H"/F1=GND/
+- ^NOTE (K14 N2|K10 S1|K05)
++ NOTE FPP12 print (p33): J19 M1 = ID1 DIV H, J18 E2 grounded and K1 = CAR6 0-18 TO SC L (D32 C1), J20 J1 unwired (+3V) and F1 grounded; the FPP12A's K10/K14/K18 and K05 are EPM.
+
+[FPP12-0-CAR8]
+# N p35: CR0 (D29) is clocked straight from J28 R1 (no H24 inverter) and both direct inputs are on +3V C27V1 (the
+# FPP12A's D1 = TMSC EPM L is EPM). The FPP12 print letters D29's direct inputs and outputs the other way round
+# (D1 at the top, E1 = 1 side); the FPP12A lettering, which the source follows, is kept. F05 S2/V2 (EXT AC BUS 09 L
+# from TMSC) is EPM: left unused.
+- ^(GATE|PART) H24\b
+s/C1=\$H24_V2/C1=$J28_R1/
+s/D1="TMSC EPM L"/D1="+3V C27V1 H"/
+s/ S2="TMSC L05 K1 L" V2="EXT AC BUS 09 L"/ S2=NC/
+- ^NOTE F05 S2/V2
+
+[FPP12-0-CI2]
+# N p38: no OLSW read or CLA AC IOT. D25 R1 is CI2 READ APT L directly (no H05 V2); the M107's 7-1 output is
+# CI2 LOAD SC L (7-2 and 7-4 unused), buffered by F04 B1 to CI2 LOAD SC H (no L03/H05 AC-OK gating). F03 H1 (CLA AC)
+# and F04 T2 (READ OLSWS) are not on the print.
+- ^(GATE|PART) H05\b
+- ^GATE F0[34] (H1|T2)\b
+s/R1=\$H05_V2/R1="CI2 READ APT L"/
+s/BL2="CI2 LD SC\/RD OLSWS L"/BL2="CI2 LOAD SC L"/
+s/BR2="CI2 CLA AC L"/BR2=NC/
+s/BV2="CI2 READ OLSWS L"/BV2=NC/
+s/A1="CI2 LOAD SC H" B1="CI2 LOAD SC L"/A1="CI2 LOAD SC L" B1="CI2 LOAD SC H"/
+
+[FPP12-0-CI2-2]
+# N p39: only the A05 KM11 connector; the K08 OLSW EN flops and L15 read gates are EPM.
+- ^NOTE (K08|L15)
+
+[FPP12-0-CI3]
+# N p40: the E08 R2 clear enable is on the CI3 ENABLE CLR + LD AC L line (E02 F2), as on the FPP12 rev B print
+# noted before; H05 S2 / CI2 CLA AC and the K05 box are EPM.
+- ^(GATE|PART) H05\b
+s/R2="CI3 CLR AC L"/R2="CI3 ENABLE CLR+LD AC L"/
+- ^NOTE (New on the A|K05)
+- ^MARKAT 3255,255
+
+[FPP12-0-DBC1]
+# N p42: the notes block is worded differently, and the two inputs are marked "(SEE NOTES 1 OR 2)".
+- ^DECNOTE 
+s/^MARK D04 D1 .*/MARK D04 D1 "(SEE NOTES 1 OR 2)"/
+s/^MARK D30 N1 .*/MARK D30 N1 "(SEE NOTES 1 OR 2)"/
++ DECNOTE "NOTES:"
++ DECNOTE "  1. ON PDP-8 POS. BUS COMPUTERS"
++ DECNOTE "     MAKE THE FOLLOWING CHANGES"
++ DECNOTE "     (FPP12-B)"
++ DECNOTE "     CI1 ADD ACC (1) L - A11V2 - D04D1   DEL"
++ DECNOTE "                         D30N1 - D04D1   DEL"
++ DECNOTE "     CI1 BTS 05 (1) H - D30N1 - A11T2    ADD"
++ DECNOTE "     CI1 BREAK (0) H - D04D1 - F03V2     ADD"
++ DECNOTE "  2. ON PDP-8 NEG BUS COMPUTERS"
++ DECNOTE "     REPLACE "CI1 ADD ACC (0)H" WITH"
++ DECNOTE "     "CI1 BREAK (0) H. SEE ADD/DEL ON"
++ DECNOTE "     CI1 PRINT."
+
+[FPP12-0-DBC2]
+# N p43: one note only (M633 for the neg bus); the "*" markers carry no note number. F07 N1 is printed
+# "ARS1 FB-TBL L" (driver spelling ARS1 FB TO TBL L) and F06 T2 is on +3V F06V1: no EPM wiring.
+- ^DECNOTE 
+- ^MARKAT .*"(\* SEE NOTE 2|SEE NOTE 3)"
+s/^(MARKAT \S+) "\* SEE NOTE 1"/\1 "*"/
+s/^MARKAT 65,2400 "\*"//
+s/N1="DBL BRK REQ ACTIV L"/N1="ARS1 FB TO TBL L"/
+s/T2="DBL BRK REQ OPADDR L"/T2="+3V F06V1 H"/
+- ^NOTE (Note 2 on the print|K05 D1|"2026-12-20: owner reads continuity F07 M1)
++ DECNOTE "NOTE: REPLACE M623 WITH M633 WHEN USING NEG BUS."
++ DECNOTE "      (SLOTS D05, C03)"
+
+[FPP12-0-DBC2-1B]
+# N p43: one note only (M633 for the neg bus); the "*" markers carry no note number. F07 N1 is printed
+# "ARS1 FB-TBL L" (driver spelling ARS1 FB TO TBL L) and F06 T2 is on +3V F06V1: no EPM wiring.
+- ^DECNOTE 
+- ^MARKAT .*"(\* SEE NOTE 2|SEE NOTE 3)"
+s/^(MARKAT \S+) "\* SEE NOTE 1"/\1 "*"/
+s/^MARKAT 65,2400 "\*"//
+s/N1="DBL BRK REQ ACTIV L"/N1="ARS1 FB TO TBL L"/
+s/T2="DBL BRK REQ OPADDR L"/T2="+3V F06V1 H"/
+- ^NOTE (Note 2 on the print|K05 D1|"2026-12-20: owner reads continuity F07 M1)
++ DECNOTE "NOTE: REPLACE M623 WITH M633 WHEN USING NEG BUS."
++ DECNOTE "      (SLOTS D05, C03)"
+
+[FPP12-0-DBC2-1B]
++ GATE F06 V1 @500,2250 V1="+3V F06V1 H"
+
+[FPP12-0-DBC3-1B]
+# N p45: H02 AU1/AV1 (the FPP12A's TMSC SPECIAL ST / TMSC EXECUTE, note 3) are not drawn.
+s/AU1="TMSC SPECIAL ST \(1\)H"/AU1=NC/
+s/AV1="TMSC EXECUTE \(1\)H"/AV1=NC/
+- ^MARK H02 AV1
+- ^NOTE H02 \(M734\)
+
+[FPP12-0-DBC3-1C]
+# N p45: F08 M2 and N2 are on +3V F08U1 (the FPP12A's SSG/DBL EPM terms); one note only.
+s/M2="SSG EXIT 0 TO MEM L" N2="DBL EPM IN BRK L"/M2="+3V F08U1 H" N2="+3V F08U1 H"/
+- ^MARKAT .*"(\*|SEE NOTE 2)"$
+- ^DECNOTE "        [23]\.|^DECNOTE "           (TO AC|MODULES)
+s/^DECNOTE "NOTES: 1. REPLACE M623 WITH M633"/DECNOTE "NOTE: REPLACE M623 WITH M633"/
+
+[FPP12-0-EXT]
+# N p50: F21's EXT carry-in terms are EXT PROP L, EXT CGEN L (K2, L2) and RG6 CARRY IN H (F1, and P1 of section N2);
+# the FPP12A's AMLA MUXED EXT ... inputs are EPM.
+s/K2="AMLA MUXED EXT PROP L"/K2="EXT PROP L"/
+s/L2="AMLA MUXED EXT GEN L"/L2="EXT CGEN L"/
+s/(F1|P1)="AMLA MUXED EXT CARRY H"/\1="RG6 CARRY IN H"/
+
+[FPP12-0-EXT-2]
+# N p51: EXT LD B3 H comes from J22 S1 (M133: J22 N2 and EXT LD BIT B3 L); the FPP12A's K20 M135 with
+# AMLA FAC 24 TO BEXT L and the K05 box are EPM.
++ GATE J22 S1 @1800,2150 P1=$J22_N2 R1="EXT LD BIT B3 L" S1="EXT LD B3 H"
+- ^MARKAT 1655,2555|^DECNOTES? |^NOTE J22/K20
+
+[FPP12-0-ID1]
+# N p55: A09 2^0 (F1) is CAR7 FPIR 11 (1) H (the FPP12A's AMLA GATED IR11 H is EPM).
+s/F1="AMLA GATED IR11 H"/F1="CAR7 FPIR 11 (1)H"/
+- ^NOTE A09 2\^0
+
+[FPP12-0-RG1]
+# N p71: H12 C1 is AST0 FAC FRAC-A L (the FPP12A puts ADEN 0-A TOP L there).
+s/C1="ADEN 0 TO A TOP L"/C1="AST0 FAC FRAC-A L"/
+- ^NOTE H12 C1 is typed
+
+[FPP12-0-MQR1-1A]
+# N p69: E10 K1 is printed "~MQR1 24 H" (= MQR1 24 L); the FPP12A's K23 MQ-24 select is EPM.
+s/K1="MQR1 MQ 24 L"/K1="MQR1 24 L"/
+
+[FPP12-0-MQR1-1B]
+- ^NOTE K23 U1
+
+[FPP12-0-RG2]
+# N p72: no SGB/SSG terms. H14 U2 on +3V H14U1, H18 K1 = DEP2 DEC OP ADD (13) L, D22 K2 on +3V D23U1; D22 M2's
+# RG2 A INC ACTIV H goes straight to H16 P2 (the FPP12A's K14 / H27 EN INC ACTIV gating is EPM); H20 A1 is
+# RG2 A DEC ACTIV H from D16 M1 (M611) on ARS1 DEC ARS REG L.
+s/U2="SGB INC OP ADDRS L"/U2="+3V H14U1 H"/
+s/K1="SGB DEC OP ADDRS L"/K1="DEP2 DEC OP ADD (13)L"/
+s/K2="SGB INC ACTIV L"/K2="+3V D23U1 H"/
+s/P2="RG2 EN INC ACTIV H"/P2="RG2 A INC ACTIV H"/
+s/A1="SGB DEC ACTIV H"/A1="RG2 A DEC ACTIV H"/
++ GATE D16 M1 @3300,1300 L1="ARS1 DEC ARS REG L" M1="RG2 A DEC ACTIV H"
+- ^(GATE|PART) H27\b
+- ^NOTE A-print additions
+- ^MARKAT 655,2655|^DECNOTES? 
+
+[FPP12-0-RG6]
+# N p76: RG6 S0 and S2 are made by M135 gates H26 U1 and H26 H2 (the FPP12A redraws them as C30 M627 gates with
+# a +3V input); E12 L1's K1 is on the line from H26 S1 (RG6 MINUS 1 L) instead of +3V C30U1 (read at 160 dpi);
+# E12 A1 is FTH1 A PLUS A-0 L (driver spelling FTH1 A PLUS A TO O L).
+- ^GATE C30 [PV]2\b
+- ^PART C30\b
++ GATE H26 U1 @4000,350 P1="RG6 A PLUS B L" R1="RG6 A L" S1="RG6 MINUS 1 L" U1="RG6 S0 H"
++ GATE H26 H2 @3000,1000 D2="RG6 A MINUS B-1 L" E2="RG6 A PLUS A L" F2="RG6 A L" H2="RG6 S2 H"
+s/K1="\+3V C30U1 H" L1="RG6 S1 H"/K1="RG6 MINUS 1 L" L1="RG6 S1 H"/
+s/A1="ADEN A PLUS A TO 0 L"/A1="FTH1 A PLUS A TO O L"/
+- ^NOTE E12 A1 is typed
+
+[FPP12-0-RG7]
+# N p77: E19 D1 is on +3V E19V1 (the FPP12A's SSG 0 TO A TOP L is EPM).
+s/D1="SSG 0 TO A TOP L"/D1="+3V E19V1 H"/
+- ^NOTE E19 E1 D1 is
+
+[FPP12-0-STG]
+# N p85: no EPM timing. C23 K1 is printed "ARS2 NOT X0 L" (cf. Q25: the FPP12A's ARS2 NOT P0 L input on K2 reads
+# +3V C23U1 on the owner's board; this one is kept as printed). STG PULSE 1 H and STG STATE CHANGE H go into
+# C20 C1 (M133; the FPP12A redraws it as B17 U1 with ~TMSC EPM TMG ON H). C21 N2 and S1 have both inputs on
+# STG MINI STATE 3 / 4 BUF H (the FPP12A's STG 10 MHZ CLK DLYD H is EPM). C26 G2 (M2) is tied to G1 (STG D (1)H).
+s/K1="TMSC EPM START TMG L"/K1="ARS2 NOT X0 L"/
+- ^(GATE|PART) B17\b
++ GATE C20 C1 @2420,2300 A1="STG PULSE 1 H" B1="STG STATE CHANGE H" C1=$B17_U1
+s/M2="STG 10 MHZ CLK DLYD H"/M2="STG MINI STATE 3 BUF H"/
+s/R1="STG 10 MHZ CLK DLYD H"/R1="STG MINI STATE 4 BUF H"/
+s/M2="TMSC EPM TMG ON H"/M2="STG D (1)H"/
+- ^NOTE (C26 enables|K05|"~X" inputs written)
+
+[FPP12-0-STG2]
+# N p86: no STG 10 MHZ CLK DLYD inverters (H27 B1/E1 are EPM).
+- ^(GATE|PART) H27\b
+- ^NOTE H27 B1
+
+[FPP12-0-MLSW-1A]
+# N p57 (MLSW 1/6): the chart's AA1 is CAR6 SC-0 H and BR2 is EXT OUT 00 H (the FPP12A's CAR6 SIGN OR MSB H and
+# AMLA MUXED EXT 00 H are EPM).
+s/AA1="CAR6 SIGN OR MSB H"/AA1="CAR6 SC-0 H"/
+s/BR2="AMLA MUXED EXT 00 H"/BR2="EXT OUT 00 H"/
+
+[FPP12-0-RG2]
++ PART D16 M611
+
+[FPP12-0-RG5]
+# N p75: H23 M2 is STG 10 MHZ CLOCK H (the FPP12A's delayed clock, STG2 H27, is EPM).
+s/M2="STG 10 MHZ CLK DLYD H"/M2="STG 10 MHZ CLOCK H"/
+
+[FPP12-0-ALSW]
+# N p18: F24 V2 (the A3 input of the bit 20-23 M190) is "EXT OUT 00 L" (the FPP12A's AMLA MUXED EXT 00 L is EPM).
+# The function table on the FPP12 page is hand-lettered on the copy (a pen note): left out.
+s/V2="AMLA MUXED EXT 00 L"/V2="EXT OUT 00 L"/

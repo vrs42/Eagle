@@ -42,7 +42,7 @@ GATE D31 V2 @2750,1800 T2="DEP3 SET UNDERFLOW L" S2="DEP3 CLOCK H" U2="CI3 7-4 R
 GATE H15 N1 @1650,2950 L1="CI3 INT REQ (1)H" M1="CI3 7-4 RSET H" N1=$H15_N1
 GATE D30 P2 @2000,2550 M2=GND L2="CI3 RESET STG L" K2="+3V C30V1 H" N2=$H15_N1 R2="CAR8 SR0 (1)H" P2="CAR8 SR0 (0)H"
 GATE F13 V2 @3600,200 T2="SPI3 SET DPM L" U2="SPI3 RST DPM L" V2="CAR8 ENAB STROBE H"
-GATE D32 G$3 @3700,1350 L2="+3V J19V1 H" K2="+3V J19V1 H" J2="CI3 LOAD COM REG H" K1="CAR8 SR0 (0)H" J1="CAR8 SR0 (1)H" H1="+3V J19V1 H" B1="CAR8 ENAB STROBE H" B2="CAR8 CLOCK SR0 L"
+GATE D32 G$3 @3700,1350 L2="+3V J19V1 H" K2="+3V J19V1 H" J2="CI3 LOAD COM REG H" K1="CAR8 SR0 (0)H" J1="CAR8 SR0 (1)H" H1="CAR8 ENAB STROBE H" B1="+3V J19V1 H" B2="CAR8 CLOCK SR0 L"
 GATE J28 G$4 @3500,2150 V2="+3V J19V1 H" V1="+3V J19V1 H" U2="SPI3 SET DPM L" U1="CAR8 SR0 (1)H" T2="CAR8 SR0 (0)H" S1="+3V J19V1 H" S2="CI1 BAC 00 (0)H" R1=$J28_R1
 GATE H24 V2 @3950,1850 U2=$J28_R1 V2=$H24_V2
 GATE D29 E1 @4300,2200 C1=$H24_V2 B1="CAR8 CLOCK SR0 L" A1="+3V C27V1 H" D1="TMSC EPM L" F1="CAR8 CR0 (1)H" E1="CAR8 CR0 (0)H"
@@ -61,3 +61,19 @@ NOTE Flop outputs are unlabelled and named by the printed 1/0 marks (SR1-SR6 and
 NOTE F05 U2 (M623, enable T2 grounded) drives EXT ENAB INT PAUSE H from CR8 (1), SR0 (1) and SPI3 CONTINUE (1) via D22 N1 and E14 ("used to lock out PDP-12 proc mem cycles"); printed note: on PDP-8 computers remove the EXT ENAB INT PAUSE H signal, delete F05U2 to B03V2. F05 S2/V2 unused.
 NOTE No revision letter printed.
 NOTE F05 S2/V2 (the other half of the U2 gate, common T2 = GND) is drawn on the EPM sheet TMSC: S2 from L05 K1 (EPM slot; K05 E2 terminator), V2 to "EXT AC 09 BUS L" (written EXT AC BUS 09 L as on the other sheets). Added here so the gate is drawn once; with T2 grounded it never drives the bus.
+
+# DEC print markers
+MARK D29 S1 "*"
+MARK F05 U2 "*"
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 2234,2122
+DECNOTE "* NOTE: CR4 SET BY AC 05"
+DECNOTE "            CR5 SET BY AC 06"
+DECNOTE "            CR6 SET BY AC 04"
+DECNOTES 3805,2122
+DECNOTE "NOTE: ON PDP-8 COMPUTERS, REMOVE THE"
+DECNOTE "   'EXT ENAB INT PAUSE H' SIGNAL."
+DECNOTE "   DELETE F05U2 TO B03V2."
+
+NOTE 2026-12-24: M129 labels sit above the line they name (owner): D32 G$3 H1 is CAR8 ENAB STROBE H and B1 the spare (+3V).

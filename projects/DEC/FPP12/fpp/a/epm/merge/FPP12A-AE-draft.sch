@@ -6631,8 +6631,8 @@ In this library the device names are the same as the pin names of the symbols, t
             <text x="308.61" y="35.56" size="2.54" layer="94">ADDER ENABLES (EXTENDED MODE)</text>
             <text x="308.61" y="26.67" size="2.54" layer="94">D-BS-FPP12-A-ADEN  REV -</text>
             <text x="308.61" y="17.78" size="1.778" layer="94">Transcribed from FPP12A drawings (FPP12-A set, Sep 73)</text>
-            <text x="48.26" y="245.11" size="1.778" layer="97">* M906 K05</text>
-            <text x="205.74" y="173.99" size="1.778" layer="97">* M906 K05 P1</text>
+            <text x="48.26" y="246.38" size="1.778" layer="97">* M906 K05</text>
+            <text x="205.74" y="175.26" size="1.778" layer="97">* M906 K05 P1</text>
             <text x="238.76" y="86.9" size="1.778" layer="97" font="fixed">* EPM DISABLE MODULE</text>
           </plain>
           <instances>
@@ -10752,7 +10752,7 @@ In this library the device names are the same as the pin names of the symbols, t
             <text x="177.8" y="83.44" size="1.778" layer="97" font="fixed">        K21N2</text>
             <text x="177.8" y="80.44" size="1.778" layer="97" font="fixed">        K21C1</text>
             <text x="177.8" y="77.44" size="1.778" layer="97" font="fixed">        K23L1</text>
-            <text x="266.7" y="76.74" size="1.778" layer="97" font="fixed">* EPM DISABLE MODULE</text>
+            <text x="266.7" y="74.2" size="1.778" layer="97" font="fixed">* EPM DISABLE MODULE</text>
           </plain>
           <instances>
             <instance part="K25" gate="E2" x="63.5" y="226.06" />
@@ -12501,11 +12501,11 @@ In this library the device names are the same as the pin names of the symbols, t
             <text x="139.7" y="22.86" size="1.778" layer="94">+5V</text>
             <text x="139.7" y="15.24" size="1.778" layer="94">GND</text>
             <text x="132.08" y="50.8" size="1.778" layer="97">**</text>
-            <text x="241.3" y="33.56" size="1.778" layer="97" font="fixed">* NOTE: CR4 SET BY AC 05</text>
-            <text x="241.3" y="30.56" size="1.778" layer="97" font="fixed">            CR5 SET BY AC 06</text>
-            <text x="241.3" y="27.56" size="1.778" layer="97" font="fixed">            CR6 SET BY AC 04</text>
-            <text x="241.3" y="24.56" size="1.778" layer="97" font="fixed" />
-            <text x="241.3" y="21.56" size="1.778" layer="97" font="fixed">** EPM DISABLE MODULE</text>
+            <text x="243.84" y="31.02" size="1.778" layer="97" font="fixed">* NOTE: CR4 SET BY AC 05</text>
+            <text x="243.84" y="28.02" size="1.778" layer="97" font="fixed">            CR5 SET BY AC 06</text>
+            <text x="243.84" y="25.02" size="1.778" layer="97" font="fixed">            CR6 SET BY AC 04</text>
+            <text x="243.84" y="22.02" size="1.778" layer="97" font="fixed" />
+            <text x="243.84" y="19.02" size="1.778" layer="97" font="fixed">** EPM DISABLE MODULE</text>
           </plain>
           <instances>
             <instance part="B32" gate="K1" x="55.88" y="236.22" />
@@ -23944,11 +23944,11 @@ In this library the device names are the same as the pin names of the symbols, t
             <text x="93.98" y="139.7" size="1.778" layer="94">gnd</text>
             <text x="93.98" y="132.08" size="1.778" layer="94">gnd</text>
             <text x="93.98" y="124.46" size="1.778" layer="94">term</text>
-            <text x="256.54" y="242.57" size="1.778" layer="97">*</text>
-            <text x="236.22" y="71.66" size="1.778" layer="97" font="fixed">* THE SIG. CAR6 STATE DONE (0) L</text>
-            <text x="236.22" y="68.66" size="1.778" layer="97" font="fixed">   IS USED TO MAINTAIN CAR6 DONE H</text>
-            <text x="236.22" y="65.66" size="1.778" layer="97" font="fixed">   FOR 1/2 CLOCK CYCLE AFTER STG</text>
-            <text x="236.22" y="62.66" size="1.778" layer="97" font="fixed">   STATE CHANGE L VANISHES</text>
+            <text x="259.08" y="242.57" size="1.778" layer="97">*</text>
+            <text x="238.76" y="71.66" size="1.778" layer="97" font="fixed">* THE SIG. CAR6 STATE DONE (0) L</text>
+            <text x="238.76" y="68.66" size="1.778" layer="97" font="fixed">   IS USED TO MAINTAIN CAR6 DONE H</text>
+            <text x="238.76" y="65.66" size="1.778" layer="97" font="fixed">   FOR 1/2 CLOCK CYCLE AFTER STG</text>
+            <text x="238.76" y="62.66" size="1.778" layer="97" font="fixed">   STATE CHANGE L VANISHES</text>
           </plain>
           <instances>
             <instance part="J19" gate="J2" x="71.12" y="241.3" />
@@ -24050,9 +24050,9 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="218.44" y="124.46" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
-                <pinref part="J17" gate="G$4" pin="INA1" />
-                <wire x1="363.22" y1="218.44" x2="370.84" y2="218.44" width="0.1524" layer="91" />
-                <label x="363.22" y="218.44" size="1.778" layer="95" rot="R180" />
+                <pinref part="J17" gate="G$4" pin="INA3" />
+                <wire x1="363.22" y1="213.36" x2="370.84" y2="213.36" width="0.1524" layer="91" />
+                <label x="363.22" y="213.36" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
                 <pinref part="J20" gate="G$2" pin="INA3" />
@@ -24060,9 +24060,9 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="363.22" y="111.76" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
-                <pinref part="J20" gate="G$4" pin="INA1" />
-                <wire x1="363.22" y1="81.28" x2="370.84" y2="81.28" width="0.1524" layer="91" />
-                <label x="363.22" y="81.28" size="1.778" layer="95" rot="R180" />
+                <pinref part="J20" gate="G$4" pin="INA3" />
+                <wire x1="363.22" y1="76.2" x2="370.84" y2="76.2" width="0.1524" layer="91" />
+                <label x="363.22" y="76.2" size="1.778" layer="95" rot="R180" />
               </segment>
             </net>
             <net name="+3V_J19V1_H" class="0">
@@ -24911,9 +24911,9 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="363.22" y="215.9" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
-                <pinref part="J20" gate="G$3" pin="INA1" />
-                <wire x1="363.22" y1="182.88" x2="370.84" y2="182.88" width="0.1524" layer="91" />
-                <label x="363.22" y="182.88" size="1.778" layer="95" rot="R180" />
+                <pinref part="J20" gate="G$3" pin="INA2" />
+                <wire x1="363.22" y1="180.34" x2="370.84" y2="180.34" width="0.1524" layer="91" />
+                <label x="363.22" y="180.34" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
                 <pinref part="J20" gate="G$1" pin="INA2" />
@@ -24993,6 +24993,11 @@ In this library the device names are the same as the pin names of the symbols, t
                 <wire x1="287.02" y1="170.18" x2="294.64" y2="170.18" width="0.1524" layer="91" />
                 <label x="287.02" y="170.18" size="1.778" layer="95" rot="R180" />
               </segment>
+              <segment>
+                <pinref part="J20" gate="G$3" pin="INA3" />
+                <wire x1="363.22" y1="177.8" x2="370.84" y2="177.8" width="0.1524" layer="91" />
+                <label x="363.22" y="177.8" size="1.778" layer="95" rot="R180" />
+              </segment>
             </net>
             <net name="CAR6_SIGN_OR_MSB_H" class="0">
               <segment>
@@ -25050,9 +25055,9 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="363.22" y="203.2" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
-                <pinref part="J17" gate="G$4" pin="INA3" />
-                <wire x1="363.22" y1="213.36" x2="370.84" y2="213.36" width="0.1524" layer="91" />
-                <label x="363.22" y="213.36" size="1.778" layer="95" rot="R180" />
+                <pinref part="J17" gate="G$4" pin="INA1" />
+                <wire x1="363.22" y1="218.44" x2="370.84" y2="218.44" width="0.1524" layer="91" />
+                <label x="363.22" y="218.44" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
                 <pinref part="J20" gate="G$3" pin="INAB" />
@@ -25065,9 +25070,9 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="363.22" y="167.64" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
-                <pinref part="J20" gate="G$3" pin="INA2" />
-                <wire x1="363.22" y1="180.34" x2="370.84" y2="180.34" width="0.1524" layer="91" />
-                <label x="363.22" y="180.34" size="1.778" layer="95" rot="R180" />
+                <pinref part="J20" gate="G$3" pin="INA1" />
+                <wire x1="363.22" y1="182.88" x2="370.84" y2="182.88" width="0.1524" layer="91" />
+                <label x="363.22" y="182.88" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
                 <pinref part="J20" gate="G$1" pin="INAB" />
@@ -25110,9 +25115,9 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="363.22" y="66.04" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
-                <pinref part="J20" gate="G$4" pin="INA3" />
-                <wire x1="363.22" y1="76.2" x2="370.84" y2="76.2" width="0.1524" layer="91" />
-                <label x="363.22" y="76.2" size="1.778" layer="95" rot="R180" />
+                <pinref part="J20" gate="G$4" pin="INA1" />
+                <wire x1="363.22" y1="81.28" x2="370.84" y2="81.28" width="0.1524" layer="91" />
+                <label x="363.22" y="81.28" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
                 <pinref part="H20" gate="V1" pin="P$1" />
@@ -25127,12 +25132,14 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="408.94" y="208.28" size="1.778" layer="95" />
               </segment>
             </net>
-            <net name="TMSC_EPM_EN_H" class="0">
+            <net name="CAR6_SHIFT_1_H" class="0">
               <segment>
-                <pinref part="J20" gate="G$3" pin="INA3" />
-                <wire x1="363.22" y1="177.8" x2="370.84" y2="177.8" width="0.1524" layer="91" />
-                <label x="363.22" y="177.8" size="1.778" layer="95" rot="R180" />
+                <pinref part="J20" gate="G$3" pin="OUT" />
+                <wire x1="401.32" y1="172.72" x2="408.94" y2="172.72" width="0.1524" layer="91" />
+                <label x="408.94" y="172.72" size="1.778" layer="95" />
               </segment>
+            </net>
+            <net name="TMSC_EPM_EN_H" class="0">
               <segment>
                 <pinref part="J20" gate="G$1" pin="INA3" />
                 <wire x1="363.22" y1="144.78" x2="370.84" y2="144.78" width="0.1524" layer="91" />
@@ -25142,13 +25149,6 @@ In this library the device names are the same as the pin names of the symbols, t
                 <pinref part="K05" gate="N1" pin="P$2" />
                 <wire x1="124.46" y1="142.24" x2="132.08" y2="142.24" width="0.1524" layer="91" />
                 <label x="132.08" y="142.24" size="1.778" layer="95" />
-              </segment>
-            </net>
-            <net name="CAR6_SHIFT_1_H" class="0">
-              <segment>
-                <pinref part="J20" gate="G$3" pin="OUT" />
-                <wire x1="401.32" y1="172.72" x2="408.94" y2="172.72" width="0.1524" layer="91" />
-                <label x="408.94" y="172.72" size="1.778" layer="95" />
               </segment>
             </net>
             <net name="CAR6_SHIFT_2_H" class="0">
@@ -25637,9 +25637,9 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="299.72" y="165.1" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
-                <pinref part="J28" gate="G$1" pin="INB3" />
-                <wire x1="302.26" y1="73.66" x2="309.88" y2="73.66" width="0.1524" layer="91" />
-                <label x="302.26" y="73.66" size="1.778" layer="95" rot="R180" />
+                <pinref part="J28" gate="G$1" pin="INB2" />
+                <wire x1="302.26" y1="76.2" x2="309.88" y2="76.2" width="0.1524" layer="91" />
+                <label x="302.26" y="76.2" size="1.778" layer="95" rot="R180" />
               </segment>
             </net>
             <net name="CI1_BMB_08_(1)H" class="0">
@@ -25673,9 +25673,9 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="299.72" y="162.56" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
-                <pinref part="J28" gate="G$2" pin="INB3" />
-                <wire x1="238.76" y1="27.94" x2="246.38" y2="27.94" width="0.1524" layer="91" />
-                <label x="238.76" y="27.94" size="1.778" layer="95" rot="R180" />
+                <pinref part="J28" gate="G$2" pin="INB2" />
+                <wire x1="238.76" y1="30.48" x2="246.38" y2="30.48" width="0.1524" layer="91" />
+                <label x="238.76" y="30.48" size="1.778" layer="95" rot="R180" />
               </segment>
             </net>
             <net name="CI1_BMB_09_(1)H" class="0">
@@ -25874,14 +25874,14 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="302.26" y="121.92" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
-                <pinref part="J28" gate="G$1" pin="INB2" />
-                <wire x1="302.26" y1="76.2" x2="309.88" y2="76.2" width="0.1524" layer="91" />
-                <label x="302.26" y="76.2" size="1.778" layer="95" rot="R180" />
+                <pinref part="J28" gate="G$1" pin="INB3" />
+                <wire x1="302.26" y1="73.66" x2="309.88" y2="73.66" width="0.1524" layer="91" />
+                <label x="302.26" y="73.66" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
-                <pinref part="J28" gate="G$2" pin="INB1" />
-                <wire x1="238.76" y1="33.02" x2="246.38" y2="33.02" width="0.1524" layer="91" />
-                <label x="238.76" y="33.02" size="1.778" layer="95" rot="R180" />
+                <pinref part="J28" gate="G$2" pin="INB3" />
+                <wire x1="238.76" y1="27.94" x2="246.38" y2="27.94" width="0.1524" layer="91" />
+                <label x="238.76" y="27.94" size="1.778" layer="95" rot="R180" />
               </segment>
             </net>
             <net name="CAR7_FPIR_9-11_NEQ_0_H" class="0">
@@ -25964,9 +25964,9 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="238.76" y="38.1" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
-                <pinref part="J28" gate="G$2" pin="INB2" />
-                <wire x1="238.76" y1="30.48" x2="246.38" y2="30.48" width="0.1524" layer="91" />
-                <label x="238.76" y="30.48" size="1.778" layer="95" rot="R180" />
+                <pinref part="J28" gate="G$2" pin="INB1" />
+                <wire x1="238.76" y1="33.02" x2="246.38" y2="33.02" width="0.1524" layer="91" />
+                <label x="238.76" y="33.02" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
                 <pinref part="J28" gate="G$2" pin="INA2" />
@@ -26748,9 +26748,9 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="322.58" y="261.62" size="1.778" layer="95" />
               </segment>
               <segment>
-                <pinref part="D32" gate="G$3" pin="INA1" />
-                <wire x1="289.56" y1="175.26" x2="297.18" y2="175.26" width="0.1524" layer="91" />
-                <label x="289.56" y="175.26" size="1.778" layer="95" rot="R180" />
+                <pinref part="D32" gate="G$3" pin="INA2" />
+                <wire x1="289.56" y1="172.72" x2="297.18" y2="172.72" width="0.1524" layer="91" />
+                <label x="289.56" y="172.72" size="1.778" layer="95" rot="R180" />
               </segment>
             </net>
             <net name="+3V_J19V1_H" class="0">
@@ -26765,9 +26765,9 @@ In this library the device names are the same as the pin names of the symbols, t
                 <label x="289.56" y="160.02" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
-                <pinref part="D32" gate="G$3" pin="INA2" />
-                <wire x1="289.56" y1="172.72" x2="297.18" y2="172.72" width="0.1524" layer="91" />
-                <label x="289.56" y="172.72" size="1.778" layer="95" rot="R180" />
+                <pinref part="D32" gate="G$3" pin="INA1" />
+                <wire x1="289.56" y1="175.26" x2="297.18" y2="175.26" width="0.1524" layer="91" />
+                <label x="289.56" y="175.26" size="1.778" layer="95" rot="R180" />
               </segment>
               <segment>
                 <pinref part="J28" gate="G$4" pin="INAB" />
@@ -27767,11 +27767,11 @@ In this library the device names are the same as the pin names of the symbols, t
             <text x="308.61" y="26.67" size="2.54" layer="94">D-BS-FPP12-A-CI1-2  REV A</text>
             <text x="308.61" y="17.78" size="1.778" layer="94">Transcribed from FPP12A drawings (FPP12-A set, Sep 73)</text>
             <text x="208.28" y="234.95" size="1.778" layer="97">*</text>
-            <text x="246.38" y="234.95" size="1.778" layer="97">**</text>
-            <text x="236.22" y="222.25" size="1.778" layer="97">**</text>
-            <text x="246.38" y="209.55" size="1.778" layer="97">**</text>
-            <text x="246.38" y="184.15" size="1.778" layer="97">**</text>
-            <text x="281.94" y="173.99" size="1.778" layer="97">**</text>
+            <text x="246.38" y="236.22" size="1.778" layer="97">**</text>
+            <text x="236.22" y="223.52" size="1.778" layer="97">**</text>
+            <text x="246.38" y="210.82" size="1.778" layer="97">**</text>
+            <text x="246.38" y="185.42" size="1.778" layer="97">**</text>
+            <text x="281.94" y="175.26" size="1.778" layer="97">**</text>
             <text x="322.58" y="135.16" size="1.778" layer="97" font="fixed">* REPLACE M101 WITH M100 WHEN USING</text>
             <text x="322.58" y="132.16" size="1.778" layer="97" font="fixed">   NEG BUS.</text>
             <text x="322.58" y="129.16" size="1.778" layer="97" font="fixed">** ON THE NEG BUS, THE COMPLEMENT IS USED.</text>
@@ -31363,20 +31363,20 @@ In this library the device names are the same as the pin names of the symbols, t
             <wire x1="330.2" y1="198.12" x2="330.2" y2="248.92" width="0.254" layer="94" style="shortdash" />
             <text x="332.74" y="246.38" size="1.778" layer="94">A04 M904</text>
             <text x="332.74" y="241.3" size="1.778" layer="94">CABLE TO AIP D32</text>
-            <text x="243.84" y="212.09" size="1.778" layer="97">* (NOTE 2)</text>
+            <text x="243.84" y="213.36" size="1.778" layer="97">* (NOTE 2)</text>
             <text x="160.02" y="68.58" size="1.778" layer="97">* (NOTE 1)</text>
-            <text x="365.76" y="198.66" size="1.778" layer="97" font="fixed">* NOTES:</text>
-            <text x="365.76" y="195.66" size="1.778" layer="97" font="fixed">  1. ON PDP-8 POS. BUS COMPUTERS</text>
-            <text x="365.76" y="192.66" size="1.778" layer="97" font="fixed">     REMOVE 'CI1 ADD ACC (1) L' (D30N1</text>
-            <text x="365.76" y="189.66" size="1.778" layer="97" font="fixed">     TO D04D1) AND ADD 'CI1 BTS 5 (1) H'</text>
-            <text x="365.76" y="186.66" size="1.778" layer="97" font="fixed">     (D30N1 TO A11T2) (FPP12-AB) ALSO</text>
-            <text x="365.76" y="183.66" size="1.778" layer="97" font="fixed">     DO PART OF NOTE 2 DELETE A11V2-</text>
-            <text x="365.76" y="180.66" size="1.778" layer="97" font="fixed">     D04D1 AND ADD F03V2-D04D1</text>
-            <text x="365.76" y="177.66" size="1.778" layer="97" font="fixed">     ONLY.</text>
-            <text x="365.76" y="174.66" size="1.778" layer="97" font="fixed">  2. ON PDP-8 NEG BUS COMPUTERS</text>
-            <text x="365.76" y="171.66" size="1.778" layer="97" font="fixed">     (FPP12-AN) REPLACE CI1 ADD</text>
-            <text x="365.76" y="168.66" size="1.778" layer="97" font="fixed">     ACC (0) H WITH CI1 BREAK 0 H.</text>
-            <text x="365.76" y="165.66" size="1.778" layer="97" font="fixed">     SEE ADD/DELETES ON CI1.</text>
+            <text x="365.76" y="196.12" size="1.778" layer="97" font="fixed">* NOTES:</text>
+            <text x="365.76" y="193.12" size="1.778" layer="97" font="fixed">  1. ON PDP-8 POS. BUS COMPUTERS</text>
+            <text x="365.76" y="190.12" size="1.778" layer="97" font="fixed">     REMOVE 'CI1 ADD ACC (1) L' (D30N1</text>
+            <text x="365.76" y="187.12" size="1.778" layer="97" font="fixed">     TO D04D1) AND ADD 'CI1 BTS 5 (1) H'</text>
+            <text x="365.76" y="184.12" size="1.778" layer="97" font="fixed">     (D30N1 TO A11T2) (FPP12-AB) ALSO</text>
+            <text x="365.76" y="181.12" size="1.778" layer="97" font="fixed">     DO PART OF NOTE 2 DELETE A11V2-</text>
+            <text x="365.76" y="178.12" size="1.778" layer="97" font="fixed">     D04D1 AND ADD F03V2-D04D1</text>
+            <text x="365.76" y="175.12" size="1.778" layer="97" font="fixed">     ONLY.</text>
+            <text x="365.76" y="172.12" size="1.778" layer="97" font="fixed">  2. ON PDP-8 NEG BUS COMPUTERS</text>
+            <text x="365.76" y="169.12" size="1.778" layer="97" font="fixed">     (FPP12-AN) REPLACE CI1 ADD</text>
+            <text x="365.76" y="166.12" size="1.778" layer="97" font="fixed">     ACC (0) H WITH CI1 BREAK 0 H.</text>
+            <text x="365.76" y="163.12" size="1.778" layer="97" font="fixed">     SEE ADD/DELETES ON CI1.</text>
           </plain>
           <instances>
             <instance part="F03" gate="S1" x="83.82" y="241.3" />
@@ -60331,12 +60331,12 @@ In this library the device names are the same as the pin names of the symbols, t
             <text x="308.61" y="35.56" size="2.54" layer="94">REGISTER GATING 1</text>
             <text x="308.61" y="26.67" size="2.54" layer="94">D-BS-FPP12-A-RG1  REV -</text>
             <text x="308.61" y="17.78" size="1.778" layer="94">Transcribed from FPP12A drawings (FPP12-A set, Sep 73)</text>
-            <text x="227.33" y="167.64" size="1.778" layer="97">*</text>
-            <text x="43.18" y="84.36" size="1.778" layer="97" font="fixed">* NOTE:</text>
-            <text x="43.18" y="81.36" size="1.778" layer="97" font="fixed">   SIGNALS DEP3 0-B L AND AST3 ENAB SHFT B L</text>
-            <text x="43.18" y="78.36" size="1.778" layer="97" font="fixed">   WERE SWAPPED SUCH THAT THE LATTER</text>
-            <text x="43.18" y="75.36" size="1.778" layer="97" font="fixed">   WAS PLACED ON H13 L2 TO REDUCE</text>
-            <text x="43.18" y="72.36" size="1.778" layer="97" font="fixed">   GATE DELAYS.</text>
+            <text x="215.9" y="157.48" size="1.778" layer="97">*</text>
+            <text x="38.1" y="114.84" size="1.778" layer="97" font="fixed">* NOTE:</text>
+            <text x="38.1" y="111.84" size="1.778" layer="97" font="fixed">   SIGNALS DEP3 0-B L AND AST3 ENAB SHFT B L</text>
+            <text x="38.1" y="108.84" size="1.778" layer="97" font="fixed">   WERE SWAPPED SUCH THAT THE LATTER</text>
+            <text x="38.1" y="105.84" size="1.778" layer="97" font="fixed">   WAS PLACED ON H13 L2 TO REDUCE</text>
+            <text x="38.1" y="102.84" size="1.778" layer="97" font="fixed">   GATE DELAYS.</text>
           </plain>
           <instances>
             <instance part="J25" gate="P2" x="83.82" y="241.3" />
@@ -72755,8 +72755,8 @@ In this library the device names are the same as the pin names of the symbols, t
             <text x="308.61" y="35.56" size="2.54" layer="94">SPECIAL STATE GATING (EXTENDED MODE)</text>
             <text x="308.61" y="26.67" size="2.54" layer="94">D-BS-FPP12-A-SSG  REV -</text>
             <text x="308.61" y="17.78" size="1.778" layer="94">Transcribed from FPP12A drawings (FPP12-A set, Sep 73)</text>
-            <text x="203.2" y="43.72" size="1.778" layer="97" font="fixed">NOTE: IN LOCATION L07, PINS C1, M2 AND</text>
-            <text x="203.2" y="40.72" size="1.778" layer="97" font="fixed">        N2 ARE GROUNDED.</text>
+            <text x="190.5" y="43.72" size="1.778" layer="97" font="fixed">NOTE: IN LOCATION L07, PINS C1, M2 AND</text>
+            <text x="190.5" y="40.72" size="1.778" layer="97" font="fixed">        N2 ARE GROUNDED.</text>
           </plain>
           <instances>
             <instance part="L06" gate="F1" x="63.5" y="256.54" />
@@ -76502,9 +76502,9 @@ In this library the device names are the same as the pin names of the symbols, t
             <text x="266.7" y="121.92" size="1.778" layer="97">* M906 K05 F1</text>
             <text x="266.7" y="55.88" size="1.778" layer="97">* M906 K05 R1</text>
             <text x="266.7" y="38.1" size="1.778" layer="97">* M906 K05 D2</text>
-            <text x="264.16" y="81.82" size="1.778" layer="97" font="fixed">NOTE: FOLLOWING PINS ARE</text>
-            <text x="264.16" y="78.82" size="1.778" layer="97" font="fixed">   GROUNDED: K19E1, L1, S1</text>
-            <text x="264.16" y="75.82" size="1.778" layer="97" font="fixed">* EPM DISABLE MODULE</text>
+            <text x="226.06" y="46.26" size="1.778" layer="97" font="fixed">NOTE: FOLLOWING PINS ARE</text>
+            <text x="226.06" y="43.26" size="1.778" layer="97" font="fixed">   GROUNDED: K19E1, L1, S1</text>
+            <text x="226.06" y="40.26" size="1.778" layer="97" font="fixed">* EPM DISABLE MODULE</text>
           </plain>
           <instances>
             <instance part="L03" gate="J2" x="63.5" y="246.38" />
