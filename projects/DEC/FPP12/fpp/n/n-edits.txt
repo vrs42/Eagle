@@ -123,9 +123,10 @@ s/T2="DBL BRK REQ OPADDR L"/T2="+3V F06V1 H"/
 + GATE F06 V1 @500,2250 V1="+3V F06V1 H"
 
 [FPP12-0-DBC3-1B]
-# N p45: H02 AU1/AV1 (the FPP12A's TMSC SPECIAL ST / TMSC EXECUTE, note 3) are not drawn.
-s/AU1="TMSC SPECIAL ST \(1\)H"/AU1=NC/
-s/AV1="TMSC EXECUTE \(1\)H"/AV1=NC/
+# N p45: H02 HU1 is AST0 SHFT FAC FRAC H and HV1 is AST1 NO SHFT (1) H (driver spelling AST1 NO SHIFT (1)H):
+# the state word reads those two where the FPP12A reads TMSC SPECIAL ST / TMSC EXECUTE (note 3).
+s/AU1="TMSC SPECIAL ST \(1\)H"/AU1="AST0 SHFT FAC FRAC H"/
+s/AV1="TMSC EXECUTE \(1\)H"/AV1="AST1 NO SHIFT (1)H"/
 - ^MARK H02 AV1
 - ^NOTE H02 \(M734\)
 
@@ -203,6 +204,9 @@ s/D1="SSG 0 TO A TOP L"/D1="+3V E19V1 H"/
 # C20 C1 (M133; the FPP12A redraws it as B17 U1 with ~TMSC EPM TMG ON H). C21 N2 and S1 have both inputs on
 # STG MINI STATE 3 / 4 BUF H (the FPP12A's STG 10 MHZ CLK DLYD H is EPM). C26 G2 (M2) is tied to G1 (STG D (1)H).
 s/K1="TMSC EPM START TMG L"/K1="ARS2 NOT X0 L"/
+# owner moved E13 S1 right 0.2in in Eagle (2026-12-24)
+s/GATE E13 S1 @1400,1035/GATE E13 S1 @1460,1035/
++ NOTE C23 K1 "ARS2 NOT X0 L" is left as printed and undriven (floats high = inactive); the owner approves it in the ERC (2026-12-24). Assumptions: C23 J2/P2 are the STG "advance with no break" gates; the ARS1 NOT FAC/OP/P0/X0 inputs are the EXIT save skips (flow diagram sheet 3, states 0-5, CR7-CR4). The ARS2 inputs look like matching INITIATE load skips that were planned but not built: the flow diagram sheet 1 loads OP, X0 and P0 unconditionally, and the ARS2 print makes no NOT signals. Not measured: the owner has an FPP12A, not an FPP12. On the FPP12A, Q25 found C23 H2/K2 (ARS2 NOT FAC/P0) on the C23 U1 pull-up, and K1 was reused for TMSC EPM START TMG L.
 - ^(GATE|PART) B17\b
 + GATE C20 C1 @2420,2300 A1="STG PULSE 1 H" B1="STG STATE CHANGE H" C1=$B17_U1
 s/M2="STG 10 MHZ CLK DLYD H"/M2="STG MINI STATE 3 BUF H"/

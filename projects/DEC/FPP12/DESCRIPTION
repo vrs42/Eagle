@@ -1,3 +1,5 @@
 FPP-12
 <UL>
-<LI><b>fpp12</b> is a drawing of DEC's FPP-12 computer backplane.</LI>
+<LI><b>fpp12-N-draft</b> is a drawing of DEC's FPP-12 computer backplane.</LI>
+<LI><b>fpp12-AE-draft</b> is a drawing of DEC's FPP-12A computer backplane with EPM.</LI>
+<LI><b>fpp12-AB-draft</b> is a drawing of DEC's FPP-12A computer backplane without EPM.</LI>

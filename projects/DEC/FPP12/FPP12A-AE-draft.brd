@@ -69,7 +69,7 @@
 <layer number="94" name="Symbols" color="4" fill="1" visible="no" active="no"/>
 <layer number="95" name="Names" color="7" fill="1" visible="no" active="no"/>
 <layer number="96" name="Values" color="7" fill="1" visible="no" active="no"/>
-<layer number="97" name="Info" color="7" fill="1" visible="no" active="no"/>
+<layer number="97" name="Info" color="12" fill="1" visible="no" active="no"/>
 <layer number="98" name="Guide" color="6" fill="1" visible="no" active="no"/>
 <layer number="100" name="Muster" color="7" fill="1" visible="yes" active="yes"/>
 <layer number="101" name="Patch_Top" color="7" fill="1" visible="yes" active="yes"/>
@@ -2749,9 +2749,9 @@ design rules under a new name.</description>
 <contactref element="J18" pad="D2"/>
 <contactref element="J18" pad="H1"/>
 <contactref element="J18" pad="R1"/>
-<contactref element="J17" pad="S1"/>
+<contactref element="J17" pad="T2"/>
 <contactref element="J20" pad="N2"/>
-<contactref element="J20" pad="S1"/>
+<contactref element="J20" pad="T2"/>
 <contactref element="D31" pad="C1"/>
 <contactref element="D31" pad="J1"/>
 <contactref element="D31" pad="E2"/>
@@ -3541,14 +3541,14 @@ design rules under a new name.</description>
 <wire x1="230.1875" y1="-452.4375" x2="217.4875" y2="-452.4375" width="0" layer="19" extent="1-1"/>
 <wire x1="242.8875" y1="-452.4375" x2="230.1875" y2="-452.4375" width="0" layer="19" extent="1-1"/>
 <wire x1="204.7875" y1="-522.2875" x2="217.4875" y2="-522.2875" width="0" layer="19" extent="1-1"/>
-<wire x1="195.2625" y1="-519.1125" x2="204.7875" y2="-522.2875" width="0" layer="19" extent="1-1"/>
-<wire x1="192.0875" y1="-522.2875" x2="195.2625" y2="-519.1125" width="0" layer="19" extent="1-1"/>
-<wire x1="179.3875" y1="-522.2875" x2="192.0875" y2="-522.2875" width="0" layer="19" extent="1-1"/>
+<wire x1="192.0875" y1="-522.2875" x2="204.7875" y2="-522.2875" width="0" layer="19" extent="1-1"/>
+<wire x1="185.7375" y1="-522.2875" x2="192.0875" y2="-522.2875" width="0" layer="19" extent="1-1"/>
+<wire x1="179.3875" y1="-522.2875" x2="185.7375" y2="-522.2875" width="0" layer="19" extent="1-1"/>
 <wire x1="179.3875" y1="-515.9375" x2="179.3875" y2="-522.2875" width="0" layer="19" extent="1-1"/>
 <wire x1="166.6875" y1="-522.2875" x2="179.3875" y2="-522.2875" width="0" layer="19" extent="1-1"/>
-<wire x1="157.1625" y1="-519.1125" x2="166.6875" y2="-522.2875" width="0" layer="19" extent="1-1"/>
-<wire x1="153.9875" y1="-522.2875" x2="157.1625" y2="-519.1125" width="0" layer="19" extent="1-1"/>
-<wire x1="147.6375" y1="-509.5875" x2="157.1625" y2="-519.1125" width="0" layer="19" extent="1-1"/>
+<wire x1="153.9875" y1="-522.2875" x2="166.6875" y2="-522.2875" width="0" layer="19" extent="1-1"/>
+<wire x1="147.6375" y1="-522.2875" x2="153.9875" y2="-522.2875" width="0" layer="19" extent="1-1"/>
+<wire x1="147.6375" y1="-509.5875" x2="147.6375" y2="-522.2875" width="0" layer="19" extent="1-1"/>
 <wire x1="58.7375" y1="-439.7375" x2="65.0875" y2="-452.4375" width="0" layer="19" extent="1-1"/>
 <wire x1="61.9125" y1="-436.5625" x2="58.7375" y2="-439.7375" width="0" layer="19" extent="1-1"/>
 <wire x1="96.8375" y1="-439.7375" x2="103.1875" y2="-452.4375" width="0" layer="19" extent="1-1"/>
@@ -4542,7 +4542,6 @@ design rules under a new name.</description>
 <contactref element="K23" pad="M1"/>
 <contactref element="K23" pad="K1"/>
 <contactref element="K10" pad="A1"/>
-<contactref element="J20" pad="J1"/>
 <contactref element="J20" pad="F1"/>
 <contactref element="K05" pad="N1"/>
 <contactref element="K06" pad="J2"/>
@@ -4551,7 +4550,6 @@ design rules under a new name.</description>
 <wire x1="119.0625" y1="-569.9125" x2="119.0625" y2="-563.5625" width="0" layer="19" extent="1-1"/>
 <wire x1="80.9625" y1="-576.2625" x2="119.0625" y2="-569.9125" width="0" layer="19" extent="1-1"/>
 <wire x1="153.9875" y1="-490.5375" x2="80.9625" y2="-576.2625" width="0" layer="19" extent="1-1"/>
-<wire x1="153.9875" y1="-496.8875" x2="153.9875" y2="-490.5375" width="0" layer="19" extent="1-1"/>
 <wire x1="284.1625" y1="-538.1625" x2="119.0625" y2="-563.5625" width="0" layer="19" extent="1-1"/>
 <wire x1="325.4375" y1="-560.3875" x2="284.1625" y2="-538.1625" width="0" layer="19" extent="1-1"/>
 <wire x1="344.4875" y1="-573.0875" x2="325.4375" y2="-560.3875" width="0" layer="19" extent="1-1"/>
@@ -7083,13 +7081,15 @@ design rules under a new name.</description>
 <contactref element="K23" pad="N1"/>
 <contactref element="K10" pad="B1"/>
 <contactref element="K10" pad="R1"/>
+<contactref element="J20" pad="J1"/>
 <contactref element="L11" pad="V2"/>
 <wire x1="109.5375" y1="-554.0375" x2="119.0625" y2="-557.2125" width="0" layer="19" extent="1-1"/>
 <wire x1="115.8875" y1="-573.0875" x2="119.0625" y2="-557.2125" width="0" layer="19" extent="1-1"/>
 <wire x1="109.5375" y1="-573.0875" x2="115.8875" y2="-573.0875" width="0" layer="19" extent="1-1"/>
 <wire x1="280.9875" y1="-541.3375" x2="119.0625" y2="-557.2125" width="0" layer="19" extent="1-1"/>
 <wire x1="280.9875" y1="-579.4375" x2="280.9875" y2="-541.3375" width="0" layer="19" extent="1-1"/>
-<wire x1="261.9375" y1="-661.9875" x2="109.5375" y2="-573.0875" width="0" layer="19" extent="1-1"/>
+<wire x1="153.9875" y1="-496.8875" x2="109.5375" y2="-573.0875" width="0" layer="19" extent="1-1"/>
+<wire x1="261.9375" y1="-661.9875" x2="153.9875" y2="-496.8875" width="0" layer="19" extent="1-1"/>
 </signal>
 <signal name="N$6_K23_F1">
 <contactref element="K23" pad="F1"/>
@@ -7694,13 +7694,11 @@ design rules under a new name.</description>
 <contactref element="C29" pad="E2"/>
 <contactref element="E27" pad="K1"/>
 <contactref element="C06" pad="L1"/>
-<contactref element="E32" pad="AC1"/>
 <contactref element="F09" pad="H1"/>
 <wire x1="296.8625" y1="-360.3625" x2="36.5125" y2="-150.8125" width="0" layer="19" extent="1-1"/>
 <wire x1="68.2625" y1="-296.8625" x2="296.8625" y2="-360.3625" width="0" layer="19" extent="1-1"/>
 <wire x1="84.1375" y1="-306.3875" x2="68.2625" y2="-296.8625" width="0" layer="19" extent="1-1"/>
 <wire x1="331.7875" y1="-166.6875" x2="84.1375" y2="-306.3875" width="0" layer="19" extent="1-1"/>
-<wire x1="4.7625" y1="-277.8125" x2="331.7875" y2="-166.6875" width="0" layer="19" extent="1-1"/>
 </signal>
 <signal name="AMSW_GEN_5_L">
 <contactref element="E25" pad="M2"/>
@@ -7986,6 +7984,8 @@ design rules under a new name.</description>
 </signal>
 <signal name="AMSW_CARRY_FF_(1)H">
 <contactref element="E27" pad="M1"/>
+<contactref element="E32" pad="AC1"/>
+<wire x1="68.2625" y1="-303.2125" x2="4.7625" y2="-277.8125" width="0" layer="19" extent="1-1"/>
 </signal>
 <signal name="AMSW_CARRY_FF_(0)H">
 <contactref element="E27" pad="N1"/>
@@ -13749,18 +13749,18 @@ design rules under a new name.</description>
 <contactref element="J28" pad="F2"/>
 <contactref element="J28" pad="D1"/>
 <contactref element="J28" pad="N1"/>
-<contactref element="J28" pad="P2"/>
+<contactref element="J28" pad="P1"/>
 <contactref element="J28" pad="M2"/>
 <contactref element="D32" pad="L2"/>
 <contactref element="D32" pad="K2"/>
-<contactref element="D32" pad="H1"/>
+<contactref element="D32" pad="B1"/>
 <contactref element="J28" pad="V2"/>
 <contactref element="J28" pad="V1"/>
 <contactref element="J28" pad="S1"/>
 <wire x1="52.3875" y1="-528.6375" x2="46.0375" y2="-528.6375" width="0" layer="19" extent="1-1"/>
 <wire x1="55.5625" y1="-519.1125" x2="52.3875" y2="-528.6375" width="0" layer="19" extent="1-1"/>
-<wire x1="49.2125" y1="-512.7625" x2="55.5625" y2="-519.1125" width="0" layer="19" extent="1-1"/>
-<wire x1="52.3875" y1="-509.5875" x2="49.2125" y2="-512.7625" width="0" layer="19" extent="1-1"/>
+<wire x1="55.5625" y1="-512.7625" x2="55.5625" y2="-519.1125" width="0" layer="19" extent="1-1"/>
+<wire x1="52.3875" y1="-509.5875" x2="55.5625" y2="-512.7625" width="0" layer="19" extent="1-1"/>
 <wire x1="49.2125" y1="-506.4125" x2="52.3875" y2="-509.5875" width="0" layer="19" extent="1-1"/>
 <wire x1="46.0375" y1="-503.2375" x2="49.2125" y2="-506.4125" width="0" layer="19" extent="1-1"/>
 <wire x1="49.2125" y1="-500.0625" x2="46.0375" y2="-503.2375" width="0" layer="19" extent="1-1"/>
@@ -13773,9 +13773,9 @@ design rules under a new name.</description>
 <wire x1="166.6875" y1="-503.2375" x2="169.8625" y2="-519.1125" width="0" layer="19" extent="1-1"/>
 <wire x1="166.6875" y1="-490.5375" x2="166.6875" y2="-503.2375" width="0" layer="19" extent="1-1"/>
 <wire x1="169.8625" y1="-474.6625" x2="166.6875" y2="-490.5375" width="0" layer="19" extent="1-1"/>
-<wire x1="-4.7625" y1="-236.5375" x2="166.6875" y2="-528.6375" width="0" layer="19" extent="1-1"/>
-<wire x1="-1.5875" y1="-233.3625" x2="-4.7625" y2="-236.5375" width="0" layer="19" extent="1-1"/>
-<wire x1="4.7625" y1="-227.0125" x2="-1.5875" y2="-233.3625" width="0" layer="19" extent="1-1"/>
+<wire x1="1.5875" y1="-211.1375" x2="166.6875" y2="-528.6375" width="0" layer="19" extent="1-1"/>
+<wire x1="-1.5875" y1="-233.3625" x2="1.5875" y2="-211.1375" width="0" layer="19" extent="1-1"/>
+<wire x1="-4.7625" y1="-236.5375" x2="-1.5875" y2="-233.3625" width="0" layer="19" extent="1-1"/>
 </signal>
 <signal name="CAR6+23_TO_SC_H">
 <contactref element="J19" pad="B1"/>
@@ -14094,7 +14094,7 @@ design rules under a new name.</description>
 <contactref element="F20" pad="T2"/>
 <contactref element="K10" pad="P1"/>
 <contactref element="J17" pad="S2"/>
-<contactref element="J20" pad="B1"/>
+<contactref element="J20" pad="H1"/>
 <contactref element="J20" pad="E1"/>
 <contactref element="J20" pad="M2"/>
 <contactref element="J20" pad="S2"/>
@@ -14104,8 +14104,8 @@ design rules under a new name.</description>
 <wire x1="188.9125" y1="-519.1125" x2="147.6375" y2="-388.9375" width="0" layer="19" extent="1-1"/>
 <wire x1="150.8125" y1="-519.1125" x2="188.9125" y2="-519.1125" width="0" layer="19" extent="1-1"/>
 <wire x1="150.8125" y1="-506.4125" x2="150.8125" y2="-519.1125" width="0" layer="19" extent="1-1"/>
-<wire x1="157.1625" y1="-487.3625" x2="150.8125" y2="-506.4125" width="0" layer="19" extent="1-1"/>
-<wire x1="153.9875" y1="-477.8375" x2="157.1625" y2="-487.3625" width="0" layer="19" extent="1-1"/>
+<wire x1="157.1625" y1="-493.7125" x2="150.8125" y2="-506.4125" width="0" layer="19" extent="1-1"/>
+<wire x1="157.1625" y1="-487.3625" x2="157.1625" y2="-493.7125" width="0" layer="19" extent="1-1"/>
 </signal>
 <signal name="CAR6_SC_TO_M_L">
 <contactref element="F18" pad="J2"/>
@@ -14150,10 +14150,10 @@ design rules under a new name.</description>
 <signal name="+3V_H20V1_H">
 <contactref element="J17" pad="V2"/>
 <contactref element="J17" pad="V1"/>
-<contactref element="J17" pad="T2"/>
+<contactref element="J17" pad="S1"/>
 <contactref element="J20" pad="L2"/>
 <contactref element="J20" pad="K2"/>
-<contactref element="J20" pad="H1"/>
+<contactref element="J20" pad="B1"/>
 <contactref element="J20" pad="H2"/>
 <contactref element="J20" pad="F2"/>
 <contactref element="J20" pad="D1"/>
@@ -14162,23 +14162,23 @@ design rules under a new name.</description>
 <contactref element="J20" pad="M1"/>
 <contactref element="J20" pad="V2"/>
 <contactref element="J20" pad="V1"/>
-<contactref element="J20" pad="T2"/>
+<contactref element="J20" pad="S1"/>
 <contactref element="H20" pad="V1"/>
 <wire x1="153.9875" y1="-528.6375" x2="147.6375" y2="-528.6375" width="0" layer="19" extent="1-1"/>
-<wire x1="147.6375" y1="-522.2875" x2="147.6375" y2="-528.6375" width="0" layer="19" extent="1-1"/>
-<wire x1="157.1625" y1="-512.7625" x2="147.6375" y2="-522.2875" width="0" layer="19" extent="1-1"/>
+<wire x1="157.1625" y1="-519.1125" x2="153.9875" y2="-528.6375" width="0" layer="19" extent="1-1"/>
+<wire x1="157.1625" y1="-512.7625" x2="157.1625" y2="-519.1125" width="0" layer="19" extent="1-1"/>
 <wire x1="153.9875" y1="-509.5875" x2="157.1625" y2="-512.7625" width="0" layer="19" extent="1-1"/>
 <wire x1="157.1625" y1="-506.4125" x2="153.9875" y2="-509.5875" width="0" layer="19" extent="1-1"/>
 <wire x1="147.6375" y1="-503.2375" x2="153.9875" y2="-509.5875" width="0" layer="19" extent="1-1"/>
 <wire x1="150.8125" y1="-500.0625" x2="147.6375" y2="-503.2375" width="0" layer="19" extent="1-1"/>
 <wire x1="150.8125" y1="-493.7125" x2="150.8125" y2="-500.0625" width="0" layer="19" extent="1-1"/>
 <wire x1="147.6375" y1="-490.5375" x2="150.8125" y2="-493.7125" width="0" layer="19" extent="1-1"/>
-<wire x1="157.1625" y1="-493.7125" x2="150.8125" y2="-493.7125" width="0" layer="19" extent="1-1"/>
 <wire x1="153.9875" y1="-484.1875" x2="147.6375" y2="-490.5375" width="0" layer="19" extent="1-1"/>
-<wire x1="185.7375" y1="-522.2875" x2="157.1625" y2="-512.7625" width="0" layer="19" extent="1-1"/>
-<wire x1="185.7375" y1="-528.6375" x2="185.7375" y2="-522.2875" width="0" layer="19" extent="1-1"/>
+<wire x1="153.9875" y1="-477.8375" x2="153.9875" y2="-484.1875" width="0" layer="19" extent="1-1"/>
+<wire x1="185.7375" y1="-528.6375" x2="157.1625" y2="-519.1125" width="0" layer="19" extent="1-1"/>
 <wire x1="192.0875" y1="-528.6375" x2="185.7375" y2="-528.6375" width="0" layer="19" extent="1-1"/>
-<wire x1="153.9875" y1="-458.7875" x2="192.0875" y2="-528.6375" width="0" layer="19" extent="1-1"/>
+<wire x1="195.2625" y1="-519.1125" x2="192.0875" y2="-528.6375" width="0" layer="19" extent="1-1"/>
+<wire x1="153.9875" y1="-458.7875" x2="195.2625" y2="-519.1125" width="0" layer="19" extent="1-1"/>
 </signal>
 <signal name="CAR6_SHIFT_0_H">
 <contactref element="J17" pad="R1"/>
@@ -14520,8 +14520,8 @@ design rules under a new name.</description>
 <contactref element="J27" pad="M1"/>
 <contactref element="F14" pad="L2"/>
 <contactref element="C14" pad="P2"/>
-<contactref element="J28" pad="D2"/>
-<wire x1="46.0375" y1="-484.1875" x2="68.2625" y2="-506.4125" width="0" layer="19" extent="1-1"/>
+<contactref element="J28" pad="E2"/>
+<wire x1="49.2125" y1="-487.3625" x2="68.2625" y2="-506.4125" width="0" layer="19" extent="1-1"/>
 <wire x1="223.8375" y1="-369.8875" x2="68.2625" y2="-506.4125" width="0" layer="19" extent="1-1"/>
 <wire x1="227.0125" y1="-176.2125" x2="223.8375" y2="-369.8875" width="0" layer="19" extent="1-1"/>
 </signal>
@@ -14538,8 +14538,8 @@ design rules under a new name.</description>
 <contactref element="J27" pad="J2"/>
 <contactref element="F14" pad="P1"/>
 <contactref element="C14" pad="R2"/>
-<contactref element="J28" pad="R2"/>
-<wire x1="58.7375" y1="-496.8875" x2="46.0375" y2="-515.9375" width="0" layer="19" extent="1-1"/>
+<contactref element="J28" pad="P2"/>
+<wire x1="58.7375" y1="-496.8875" x2="49.2125" y2="-512.7625" width="0" layer="19" extent="1-1"/>
 <wire x1="233.3625" y1="-379.4125" x2="58.7375" y2="-496.8875" width="0" layer="19" extent="1-1"/>
 <wire x1="223.8375" y1="-179.3875" x2="233.3625" y2="-379.4125" width="0" layer="19" extent="1-1"/>
 </signal>
@@ -14719,10 +14719,10 @@ design rules under a new name.</description>
 <signal name="CAR7_SELECT_6-8_H">
 <contactref element="H22" pad="K2"/>
 <contactref element="J28" pad="K1"/>
-<contactref element="J28" pad="E2"/>
-<contactref element="J28" pad="P1"/>
-<wire x1="55.5625" y1="-500.0625" x2="55.5625" y2="-512.7625" width="0" layer="19" extent="1-1"/>
-<wire x1="49.2125" y1="-487.3625" x2="55.5625" y2="-500.0625" width="0" layer="19" extent="1-1"/>
+<contactref element="J28" pad="D2"/>
+<contactref element="J28" pad="R2"/>
+<wire x1="55.5625" y1="-500.0625" x2="46.0375" y2="-515.9375" width="0" layer="19" extent="1-1"/>
+<wire x1="46.0375" y1="-484.1875" x2="55.5625" y2="-500.0625" width="0" layer="19" extent="1-1"/>
 <wire x1="125.4125" y1="-430.2125" x2="55.5625" y2="-500.0625" width="0" layer="19" extent="1-1"/>
 </signal>
 <signal name="CAR7_FPIR_9-11_NEQ_0_H">
@@ -15089,9 +15089,9 @@ design rules under a new name.</description>
 </signal>
 <signal name="CAR8_ENAB_STROBE_H">
 <contactref element="F13" pad="V2"/>
-<contactref element="D32" pad="B1"/>
+<contactref element="D32" pad="H1"/>
 <contactref element="K18" pad="S2"/>
-<wire x1="1.5875" y1="-211.1375" x2="236.5375" y2="-395.2875" width="0" layer="19" extent="1-1"/>
+<wire x1="4.7625" y1="-227.0125" x2="236.5375" y2="-395.2875" width="0" layer="19" extent="1-1"/>
 <wire x1="176.2125" y1="-582.6125" x2="236.5375" y2="-395.2875" width="0" layer="19" extent="1-1"/>
 </signal>
 <signal name="CAR8_CLOCK_SR0_L">

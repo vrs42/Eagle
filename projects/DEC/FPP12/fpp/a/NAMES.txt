@@ -121,3 +121,5 @@ Batch 19 (SPI1-3):
   CAR7 J28 G$2  P2 = CAR7 FPIR 08 (0)H, R2 = CAR7 SELECT 6-8 H, P1 spare   (were P1 select, R2 FPIR 08)
   CAR8 D32 G$3  H1 = CAR8 ENAB STROBE H, B1 spare   (were swapped)
   CAR4, CAR5, CAR6 D32, EXT (E22, F23, D32) and MQR1 (D06-D09, E10, E11) already follow the rule.
+2026-12-24  MMSW-1D E32 AC1 (bit 00, MUL SHFT): "AMSW CARRY OUT (1) H" -> AMSW CARRY FF (1)H (E27 M1, the carry flop;
+            it had no load). Was AMSW CARRY OUT H. Agreed with the owner.

@@ -24,7 +24,8 @@ inspected by eye. Scripts and pictures: /tmp/cmp (pair.py, tile2.py, tscores2.tx
    CI3      H05 M112 (CI3 ENABLE CLR+LD AC) area and the K05 box differ.
    DBC1     Notes differ (CI1 ADD ACC, notes 1/2).
    DBC2     F07 N1 = ARS1 FB-TBL L and F06 T2 = +3V F06V1 on the FPP12; no K05 box; notes differ.
-   DBC3     H02 AU1/AV1 (TMSC SPECIAL ST/EXECUTE) and F08 M2/N2 (SSG/DBL): A only; no K05 box; notes differ.
+   DBC3     H02 AU1/AV1: FPP12 AST0 SHFT FAC FRAC H / AST1 NO SHFT (1) H (A: TMSC SPECIAL ST/EXECUTE);
+            F08 M2/N2 (SSG/DBL): A only; no K05 box; notes differ.
    EXT      F21 inputs: FPP12 ALSW/EXT PROP, GEN, RG6 CARRY IN (A: AMLA MUXED EXT ...). EXT-2: K20 M135 and K05 box: A only.
    ID1      A09 F1 = CAR7 FPIR 11 (1) H on the FPP12 (A: AMLA GATED IR11 H).
    MQR1-1B  K23 M126 (MQ 24): A only. The E10 input differs.

@@ -37,7 +37,7 @@ GATE C21 K1 @2090,655 H1="STG D (1)H" J1="STG 10 MHZ CLOCK H" K1="STG RSET CHANG
 # ---- advance: serial input of the mini-state shift register
 GATE C23 J2 @1150,925 A1="DEP1 ADVANCE L" B1="FTH3 ADV L" C1="DEP1 NORMALIZE DONE L" D1="STG ST12 L" D2="ARS1 ZRO FAC L" E2="ARS1 NOT FAC L" F2="DEP3 ADV NO DEP L" H2="+3V C23U1 H" J2=$C23_J2
 GATE C23 P2 @1150,1195 F1="ARS1 NOT P0 ADDRS L" H1="ARS1 NOT OP ADDRS L" J1="ARS1 NOT X0 ADDRS L" K1="ARS2 NOT X0 L" K2="+3V C23U1 H" L2="SPI1 ADV L" M2="STG1 ADVANCE L" N2="SPI2 TM ADV L" P2=$C23_P2
-GATE E13 S1 @1400,1035 P1=$C23_J2 R1=$C23_P2 S1=$E13_S1
+GATE E13 S1 @1460,1035 P1=$C23_J2 R1=$C23_P2 S1=$E13_S1
 GATE E13 S2 @1450,760 P2="STG STATE CHANGE H" R2="STG D (0)L" S2=$E13_S2
 GATE C22 V2 @2150,875 M1="CI3 RESET (1)L" N1="DBC1 DONE (1)L" P1="STG1 ADVANCE L" R1="AST2 START CHG (MUL+DIV) L" R2="FTH1 ENAB L" S2="FTH1 ST2 L" T2=$E13_S1 U2="FTH2 ADV L" V2=$C22_V2
 GATE C20 S1 @2500,860 P1=$E13_S2 R1=$C22_V2 S1=$C20_S1
@@ -103,4 +103,5 @@ NOTE C23 J2 H2 "ARS2 NOT FAC L" and C23 P2 K2 "ARS2 NOT P0 L" kept as printed (2
 NOTE "C22 P2 inputs corrected by the owner (2026-12-20): F1-L2 carry the six signals, M2 and N2 tied to the C22 U1 pull-up."
 NOTE 2026-12-22, owner continuity: C22 J1 (printed ARS1 0-TBL L) goes to ARS1 B18 N1 = ARS1 FB TO TBL L (Q24). C23 H2 and K2 (printed ARS2 NOT FAC L / ARS2 NOT P0 L) both go to C23 U1, the M139 pull-up: spare inputs (Q25). Pull-up gate C23 U1 placed here.
 
+NOTE C23 K1 "ARS2 NOT X0 L" is left as printed and undriven (floats high = inactive); the owner approves it in the ERC (2026-12-24). Assumptions: C23 J2/P2 are the STG "advance with no break" gates; the ARS1 NOT FAC/OP/P0/X0 inputs are the EXIT save skips (flow diagram sheet 3, states 0-5, CR7-CR4). The ARS2 inputs look like matching INITIATE load skips that were planned but not built: the flow diagram sheet 1 loads OP, X0 and P0 unconditionally, and the ARS2 print makes no NOT signals. Not measured: the owner has an FPP12A, not an FPP12. On the FPP12A, Q25 found C23 H2/K2 (ARS2 NOT FAC/P0) on the C23 U1 pull-up, and K1 was reused for TMSC EPM START TMG L.
 GATE C20 C1 @2420,2300 A1="STG PULSE 1 H" B1="STG STATE CHANGE H" C1=$B17_U1
