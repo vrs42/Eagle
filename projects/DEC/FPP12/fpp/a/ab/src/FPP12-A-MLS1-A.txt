@@ -1,0 +1,21 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-MLS1-A.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: M21
+# Source: FPP12A_schem_Sep73, PDF page 69 (D-BS-FPP12-A-MLS1). One M178 per Eagle sheet (the printed sheet has four).
+
+SHEET FPP12-A-MLS1-A - "MULTIPLEXER LEAST SIG WORD 1 - A 35-30 (MN21)"
+SCALE 1.0
+
+NOTE "M178 in M/N21 (print pins M.. = library A.., N.. = library B..). Columns 1-4 have the select grounded and the data inputs open."
+NOTE "ALS1 OUT 36 H printed for bit 36; written ALS2 OUT 36 H"
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 2397,2462
+DECNOTE "NOTE: THESE PINS ARE GROUNDED"
+DECNOTE "        M21N1"
+DECNOTE "        N21L1"
+DECNOTE "        M22N1"
+DECNOTE "        N22L1"
+DECNOTE "        M23N1"
+DECNOTE "        N23L1"
+DECNOTE "        M24N1"
+DECNOTE "        N24L1"

@@ -1,0 +1,77 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/src/FPP12-A-CI1-2.txt; do not edit, edit the -AE source).
+# Transcription of D-BS-FPP12-A-CI1  "COMPUTER INTERFACE 1" sheet 2 of 2
+# Source: FPP12A_schem_Sep73 (FPP12-A print set, Sep 73), PDF page 44
+# "~X L" on this print is the complement, i.e. the X H wire.
+
+SHEET FPP12-A-CI1-2 A "COMPUTER INTERFACE 1 (SHEET 2)"
+SCALE 1.0
+
+PART A10 M611
+PART A11 M611
+PART A21 M611
+PART B06 M216
+PART B08 M101
+PART F03 M611
+
+GATE B08 B1 @2345,535 A1="IOO BIOP 1 H" C1="+3V C08U1 H" B1="CI1 IOP 1 L"
+GATE A10 H1 @3000,540 F1="CI1 IOP 1 L" H1="CI1 IOP 1 H"
+GATE B08 E1 @2345,680 D1="IOO BIOP 2 H" E1="CI1 IOP 2 L"
+GATE A10 P1 @2870,685 N1="CI1 IOP 2 L" P1="CI1 IOP 2 H"
+GATE B08 H1 @2345,825 F1="IOO BIOP 4 H" H1="CI1 IOP 4 L"
+GATE A10 S1 @3000,830 R1="CI1 IOP 4 L" S1="CI1 IOP 4 H"
+GATE B08 K1 @2345,970 J1="IOO BTS 2 (1)H" K1="CI1 BTS 2 (1)L"
+GATE B08 M1 @2345,1115 L1="IOO BTS 5 (1)H" M1="CI1 BTS 5 (1)L"
+GATE A11 T2 @3000,1130 S2="CI1 BTS 5 (1)L" T2="CI1 BTS 5 (1)H"
+GATE B08 P1 @2345,1260 N1="IOO BA INITIALIZE H" P1="CI1 INIT L"
+GATE A21 E1 @3240,1260 D1="CI1 INIT L" E1="CI1 INIT H"
+GATE B08 S1 @2345,1405 R1="IOO B ADD ACCEPTED (0)H" S1="CI1 ADD ACC (0)L"
+GATE A11 V2 @3000,1415 U2="CI1 ADD ACC (0)L" V2="CI1 ADD ACC (0)H"
+GATE B08 U1 @2345,1555 V1="IOO B WC OVERFLOW (0)H" U1="CI1 WC OVERFLOW H"
+GATE B08 F2 @2345,1700 E2="IOO B BREAK (0)H" F2="CI1 BREAK (0)L"
+GATE F03 V2 @3000,1720 U2="CI1 BREAK (0)L" V2="CI1 BREAK (0)H"
+GATE B08 J2 @2345,1850 H2="EXT EXT DATA ADD 00 L" J2="CI1 DATA ADD 00 H"
+GATE B08 L2 @2345,1995 K2="EXT EXT DATA ADD 01 L" L2="CI1 DATA ADD 01 H"
+GATE B08 N2 @2345,2145 M2="EXT EXT DATA ADD 02 L" N2="CI1 DATA ADD 02 H"
+GATE B06 V2 @3860,765 T2=GND S2="CI1 WC OVERFLOW H" U2="SPI1 INC BRK H" V1="CI1 WC OVERFLOW (1)H" V2="CI1 WC OVERFLOW (0)H"
+
+NOTE Receivers B08 (M101, common C1 on +3V C08U1) and inverters, as sheet 1. Outputs printed with "~": B08 U1 "~CI1 WC OVERFLOW L" = CI1 WC OVERFLOW H; B08 J2, L2, N2 printed "~CI1 DATA ADD 00/01/02 H": named CI1 DATA ADD 00/01/02 H (see the Q30 note).
+NOTE B06 (M216, sixth flop, the WC OVERFLOW flop): D (T2) grounded, clock S2 CI1 WC OVERFLOW H, direct set U2 printed "~SPI2 INC BRK L" (= SPI2 INC BRK H), direct clear K2 CNR RESET STATES L (the second-set clear, already on CNR). The print puts V1 on the 1 output (CI1 WC OVERFLOW (1)H) and V2 on the 0 output (CI1 WC OVERFLOW (0)H); dec-m's M216 has 1 = V2, 0 = V1 for this flop. Wired as printed (contacts); library to be checked.
+NOTE Printed notes: * replace M101 with M100 when using the negative bus; ** on the negative bus the complement is used, with a list of backplane wire changes for FPP12-AN. This is the -AB set: drawn as printed.
+NOTE Revision A.
+NOTE "B08 H2/K2/M2 printed EXT EXT DATA ADD 00-02 H; the only drivers are the DBC2 D05 M623 open-collector drivers, so the line is active low: named EXT EXT DATA ADD 00-02 L (driver spelling)."
+NOTE "2026-12-22 (Q30, owner continuity): B08 J2/L2/N2 go to the KM11 socket A05 C1/T2/U2. The M101 gate is NAND(EXT EXT DATA ADD n L, +3V) = true high, so named CI1 DATA ADD 00-02 H."
+
+# DEC print markers
+MARK B08 B1 "*"
+MARK A10 F1 "**"
+MARK A10 N1 "**"
+MARK A10 R1 "**"
+MARK A11 S2 "**"
+MARK A21 E1 "**"
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 3805,1690
+DECNOTE "* REPLACE M101 WITH M100 WHEN USING"
+DECNOTE "   NEG BUS."
+DECNOTE "** ON THE NEG BUS, THE COMPLEMENT IS USED."
+DECNOTE "   MAKE THESE CHANGES: (FPP12-AN)"
+DECNOTE ""
+DECNOTE "   CI1 IOP 1 H           C01M2 - E01M2   DEL"
+DECNOTE "   CI1 IOP 1 H           A01H1 - C01M2   DEL"
+DECNOTE "   CI1 IOP 1 H           C01M2 - E01M2   ADD"
+DECNOTE "   CI1 IOP 1 H           C01M2 - A01F1   ADD"
+DECNOTE "   CI1 IOP 2 H           C01N2 - E01N2   DEL"
+DECNOTE "   CI1 IOP 2 H           C01N2 - A01P1   DEL"
+DECNOTE "   CI1 IOP 2 H           C01N2 - E01N2   ADD"
+DECNOTE "   CI1 IOP 2 H           C01N2 - A01N1   ADD"
+DECNOTE "   CI1 IOP 4 H           C01P2 - E01P2   DEL"
+DECNOTE "   CI1 IOP 4 H           C01P2 - A01S1   DEL"
+DECNOTE "   CI1 IOP 4 H           C01P2 - E01P2   ADD"
+DECNOTE "   CI1 IOP 4 H           C01P2 - A01R1   ADD"
+DECNOTE "   CI1 INIT L            B31P2 - A21D1   DEL"
+DECNOTE "   CI1 INIT H            B31P2 - A21E1   ADD"
+DECNOTE "   CI1 ADD ACC (1) L     A11V2 - D04D1   DEL"
+DECNOTE "   CI1 ADD ACC (1) L     D04D1 - D30N1   DEL"
+DECNOTE "   "
+DECNOTE "   CI1 BTS 05 (1) L      D30N1 - A11S2   ADD"
+DECNOTE "   CI1 BREAK (0) H       D04D1 - F03V2   ADD"

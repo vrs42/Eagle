@@ -1,0 +1,19 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-DBL-1.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: K06 L04 L05
+# Source: FPP12A_schem_Sep73, PDF page 54 (D-BS-FPP12-A-DBL). Full (-AE) drawing; the K/L02 M734 is on FPP12-A-DBL-2.
+
+SHEET FPP12-A-DBL-1 - "DATA BREAK LOGIC (EXTENDED MODE)"
+SCALE 1.0
+
+PART L03 M117 M137
+
+GATE L03 E1 @750,2852 A1="SSG DEP OLS1 TO MB L" B1="SSG EXIT FAC1 TO MB L" C1="CI2 READ OLSW1 L" D1="DRI STR FAC1 TO MB L" E1="DBL ENAB 1 H"
+GATE L03 L1 @1900,402 F1="SSG DEP OLS2 TO MB L" H1="SSG EXIT FAC2 TO MB L" J1="CI2 READ OLSW2 L" K1="DRI STR FAC2 TO MB L" L1="DBL ENAB 2 H"
+GATE L03 S1 @1900,892 M1="SSG DEP OLS3 TO MB L" N1="SSG EXIT FAC3 TO MB L" P1="CI2 READ OLSW3 L" R1="DRI STR FAC3 TO MB L" S1="DBL ENAB 3 H"
+NOTE "Printed note: in location K06, pins C1, M2 and N2 are grounded."
+NOTE "Print spellings: ARS1 FB-TBL L written ARS1 FB TO TBL L; SSB INITIATE H written SGB INITIATE H; SSG EXIT FAC BRK REQ L written SSG EXIT FAC BRKREQ L (SSG driver); DBL EPM INBRK L written DBL EPM IN BRK L (as on the base sheets, K05 H1); K06 H1 output printed DBL BRK REQ OPADDR L."
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 1860,2360
+DECNOTE "NOTE: IN LOCATION K06, PINS C1, M2"
+DECNOTE "        AND N2 ARE GROUNDED"

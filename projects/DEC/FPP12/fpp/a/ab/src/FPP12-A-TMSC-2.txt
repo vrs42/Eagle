@@ -1,0 +1,18 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-TMSC-2.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: K06 K11 K12 L05 L07 M08
+# Source: FPP12A_schem_Sep73, PDF page 101 (D-BS-FPP12-A-TMSC). Full (-AE) drawing. The K05 M906 (EPM disable) pins and F05 S2/V2 are drawn on the base sheets. Sheet 2 of 2.
+
+SHEET FPP12-A-TMSC-2 - "TIMING AND STATE CONTROL (EXTENDED MODE)"
+SCALE 1.0
+
+PART K21 M611
+
+GATE K21 V2 @1900,2280 U2="TMSC EPM TMG ON H" V2="TMSC EPM TMG ON L"
+GATE K21 T2 @1900,2680 S2="TMSC EPM START TMG H" T2="TMSC EPM START TMG L"
+
+# DEC print markers
+MARK K21 U2 "* M906 K05 C1"
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 2866,2485
+DECNOTE "* EPM DISABLE MODULE"

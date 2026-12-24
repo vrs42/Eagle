@@ -1,0 +1,21 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-ALS1.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: L21 L22 L23 L24
+# Transcription of D-BS-FPP12-A-ALS1  "ADDER-LSW1"
+# Source: FPP12A_schem_Sep73 (FPP12-A print set, Sep 73), PDF page 20
+
+SHEET FPP12-A-ALS1 - "ADDER-LSW1"
+SCALE 1.0
+
+PART K26 M133
+
+GATE K26 U1 @3500,3000 U1="+3V K26U1 H"
+
+NOTE Three M190 4-bit arithmetic elements (L22 bits 24-27, L23 28-31, L24 32-35): A inputs MLS1 A nn L, B inputs MLS1 B nn L (A3/B3 = the lowest-numbered bit of each group), F0-F3 = ALS1 OUT (group+3 .. group) L, G/P = ALS1 GEN/PROP 8, 7, 6 L. The B shift register chains B-LSB to the next element's B SER (ALS1 BREG LSB8 L, LSB7 L, LSB6 L); L22's B SER is ALSW BREG LSB 0 H, L24's B-LSB is ALS1 BREG LSB6 L. O-register serial inputs: L22 ALS1 OUT 28 L, L23 ALS1 OUT 32 L, L24 ALS2 OUT 36 L. Carry in: L22 AMLA CARRY 1 H, L23 AMLA C5 H, L24 AMLA C4 H. CN+4, A-MSB and COMP are not used on this sheet. A CLOCK on "+3 K26U1 H" (written +3V K26U1 H).
+NOTE Select and control inputs as printed: "ADEN S3/S2/S1/S0 1 H" (written ADEN Sn 1 H until ADEN is done), ADEN INVERT A H (L22) / "ADEN INVERT A 1 H" (L23, L24). Printed note: in location L21, pins C1 and M2 are grounded (not drawn).
+NOTE L21 (M611): ALS1 OUT 24-35 L inverted to ALS1 OUT 24-35 H. Title "ADDER-LSW1"; no revision letter printed.
+NOTE +3V K26U1 (K26 is the ADEN M133) placed here, its first use.
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 1200,2280
+DECNOTE "NOTE: IN LOCATION L21, PINS C1, M2"
+DECNOTE "        AND N2 ARE GROUNDED"

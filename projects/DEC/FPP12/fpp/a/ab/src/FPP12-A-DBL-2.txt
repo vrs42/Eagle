@@ -1,0 +1,20 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-DBL-2.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: K02
+# Source: FPP12A_schem_Sep73, PDF page 54 (D-BS-FPP12-A-DBL), the M734 in K/L02. Print pins K.. = library A.., L.. = library B..
+
+SHEET FPP12-A-DBL-2 - "DATA BREAK LOGIC (EXTENDED MODE) - EPM WORD MULTIPLEXER"
+SCALE 1.0
+
+
+NOTE "Printed note 1: DBC1 ENAB DATA H qualifies the outputs ENAB 1, 2 or 3 H as qualified by the inputs KM2, KN2 or KP2. Code inputs KE2-KK2 drawn unconnected."
+NOTE "The strobes are printed KA1 ENAB 1 H, KB1 ENAB 2 H, KC1 ENAB 3 H at the word blocks, but KC1 ENAB 2 H / KB1 ENAB 3 H at the decoder box; named DBL STROBE 1-3 H after the word blocks (A, B, C)."
+NOTE "Bus outputs LA1-LN1 are the DBC3 DATA 00-11 L lines shared with H02/H03 on DBC3."
+
+# DEC print markers
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 4100,2125
+DECNOTE "NOTE: 1. DBC1 ENAB DATA H QUALIFIES"
+DECNOTE "          THE OUTPUTS ENAB 1, 2 OR 3"
+DECNOTE "          H AS QUALIFIED BY THE INPUTS"
+DECNOTE "          KM2, KN2 OR KP2."

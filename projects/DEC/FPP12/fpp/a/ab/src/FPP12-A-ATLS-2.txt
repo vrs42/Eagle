@@ -1,0 +1,14 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-ATLS-2.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: K11 L11 M16 M18 N12 N19 N20
+# Source: FPP12A_schem_Sep73, PDF page 34 (D-BS-FPP12-A-ATLS). Full (-AE) drawing; replaces the -AB extract. Sheet 2 of 2 (FAC 24-59 zero).
+
+SHEET FPP12-A-ATLS-2 - "ARITHMETIC TESTS LSWS (EXTENDED MODE)"
+SCALE 1.0
+
+PART K10 M126
+
+GATE K10 D1 @1900,2695 H1=NC A1="TMSC EPM EN H" B1="TMSC EPM EN L" C1="CAR2 FAC 23 (1)H" D1="ATLS FAC LSWS EQ 0 H"
+NOTE "EAC1/EAC2 FAC 24-59 (0)H zero detect: N12 J2/P2/V2, M18 P2 and K11 J2 (FAC 55-59 plus CAR3 FAC 23 (0)H, written CAR2 FAC 23 (0)H as elsewhere; F2/H2 on +3V K11U1) through N19/N20/L11 inverters into M16 L1, then the K10 D1 mux (EPM: M16 L1; base: CAR2 FAC 23 (1)H)."
+NOTE "The -AB name ATLS M18 L1 L for the K10 H1 input is now the local net from M16 L1 (the -AB extract read the slot as M18). Pull-up +3V N12U1 (used on EAC1) drawn here."
+
+NOTE -AB: pins left open because their other end is on a gate in an EPM slot (drawn NC): $M16_L1

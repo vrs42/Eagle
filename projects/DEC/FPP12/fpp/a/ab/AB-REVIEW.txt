@@ -1,0 +1,220 @@
+FPP12A -AB (no EPM) draft, made from the full -AE sources                    2026-12-23
+
+How it is made: sh fpp/a/ab/rollup-ab.sh. tools/ab_extract.py filters every -AE source (fpp/a/src + fpp/a/epm/src)
+to the slots fitted on an -AB: rows A-J, plus K05 K08 K10 K14 K18 K20 K21 K23 K26 L03 L15 (the row K/L slots without
+the EPM delta on the module utilization drawing, PDF p.106; rows M and N are all EPM). Sheets keep their -AE layout
+with the EPM gates left out; 13 sheets with no fitted gates are dropped (ALS3, EAC1, EAC2, MLS1-B/C/D, MLS2-B/C/D,
+MLS3-B/C/D, MQG-1). 99 sheets. The -AB sources (fpp/a/ab/src) are generated: edit the -AE sources and rerun.
+The old hand-made -AB extracts (fpp/a/src/FPP12-A-AMLA.txt etc., replaced by the EPM sheets) are no longer used.
+
+Configuration difference: the backplane wire K06 E1 - L04 R1 (DBC2 note 2, Q32) puts F07 N1 on ARS1 FB TO TBL L.
+
+Check against the -AE netlist (net by net): no pin in a fitted slot lost or moved to another net; the only added pin
+is F07 N1 on ARS1 FB TO TBL L. Batchcheck: 0 slot conflicts, 0 pin conflicts, 0 gates drawn twice.
+Pins whose other end was only on an EPM gate are drawn NC (each sheet's last NOTE lists them); their 202s are approved.
+
+ERC: the owner's -AE approvals carried over where they still apply. Everything left below is new on the -AB and comes
+from EPM slots not being fitted (inputs fed only from EPM slots, outputs whose loads were all on EPM slots):
+
+ONLY INPUT PINS (37)
+  ALS1_GEN_8_L: K23.IN2B(s8)
+  ALS1_OUT_24_H: K23.IN2B(s8)
+  ALS1_PROP_8_L: K23.IN2B(s8)
+  AMLA_CARRY_1_H: K23.IN2B(s8)
+  ATLS_LSWS_EQ_0_L: K26.IN2(s18)
+  DRI_EXC1_MIN_ST_1_H: K14.IN2(s47)
+  DRI_EXC2_MIN_ST_1_H: K14.IN2(s47)
+  DRI_LDA_INC_OPAD_L: L03.IN2(s100), L03.IN2(s100)
+  DRI_STR_FAC1_TO_MB_L: L03.IN4(s42)
+  DRI_STR_FAC2_TO_MB_L: L03.IN4(s42)
+  DRI_STR_FAC3_TO_MB_L: L03.IN4(s42)
+  DRI_STR_INC_OP_ADDRS_L: L03.IN3(s100)
+  MQ_24_H: K23.IN2B(s73)
+  MQ_59_H: K10.IN2B(s14)
+  SGB_10MHZ_CLOCK_H: K26.IN2(s4), K26.IN2(s4), K26.IN2(s4), K26.IN2(s4), K26.IN2(s4), K26.IN2(s4)
+  SGB_AST0_ENABLE_H: K20.IN1(s47)
+  SGB_FETCH_H: L15.IN1(s96)
+  SGB_MINI_STATE_2_H: K14.IN2(s96), K18.IN(s88)
+  SGB_MINI_STATE_3_H: K18.IN(s88)
+  SGB_XTA_CLR_FAC_L: K20.IN3(s89)
+  SSG_0_TO_A_TOP_L: E19.IN4(s85), K26.IN1(s4)
+  SSG_ALN_SET_EPM_EN_L: L03.IN1(s100)
+  SSG_A_PLUS_A_TO_0_L: K26.IN1(s4)
+  SSG_DEP_OLS1_TO_MB_L: L03.IN1(s42)
+  SSG_DEP_OLS2_TO_MB_L: L03.IN1(s42)
+  SSG_DEP_OLS3_TO_MB_L: L03.IN1(s42)
+  SSG_ENABLE_0_H: L15.IN2(s96)
+  SSG_EXIT_FAC1_TO_MB_L: L03.IN2(s42)
+  SSG_EXIT_FAC2_TO_MB_L: L03.IN2(s42)
+  SSG_EXIT_FAC3_TO_MB_L: L03.IN2(s42)
+  SSG_INIT_INC_ACTIV_L: L03.IN3(s100), L15.IN1(s89)
+  TMSC_CLK_EPM_L: K08.C(s100)
+  TMSC_EPM_EN_L: K10.IN2A(s19), K10.IN2B(s25), K23.IN1A(s8), K23.IN1A(s8), K23.IN1A(s8), K23.IN1A(s8)
+  TMSC_EXECUTE_(1)H: H02.AV1(s39)
+  TMSC_K19_V2_H: K08.C(s100)
+  TMSC_L04_M2_L: K08.S(s100)
+  TMSC_SPECIAL_ST_(1)H: H02.AU1(s39)
+
+ONLY ONE PIN (85)   (-15V on the index is the known one Eagle ignores)
+  +3V_K26U1_H: K26.P$1(pas,s5)
+  +3V_L03U1_H: L03.P$1(pas,s8)
+  -15V: SUPPLY_IDX_3.-15V(sup,s1)
+  ADEN_STROBE_ALSW1_L: K26.OUT(out,s4)
+  ADEN_STROBE_ALSW2_L: K26.OUT(out,s4)
+  ADEN_STROBE_ALSW3_L: K26.OUT(out,s4)
+  ALS1_GEN_8_L: K23.IN2B(in,s8)
+  ALS1_OUT_24_H: K23.IN2B(in,s8)
+  ALS1_PROP_8_L: K23.IN2B(in,s8)
+  AMLA_CARRY_1_H: K23.IN2B(in,s8)
+  AMLA_H27_M1_H: H27.OUT(out,s8)
+  AMLA_NRM_LD_B_H: H27.OUT(out,s8)
+  ATLS_LSWS_EQ_0_L: K26.IN2(in,s18)
+  CAR2_FAC_23_(0)H: J08.1(out,s22)
+  DBL_ENAB_1_H: L03.OUT(out,s42)
+  DBL_ENAB_2_H: L03.OUT(out,s42)
+  DBL_ENAB_3_H: L03.OUT(out,s42)
+  DRI_AST0_CLR_EPM_EN_L: K14.OUT(out,s47)
+  DRI_EXC1_MIN_ST_1_H: K14.IN2(in,s47)
+  DRI_EXC2_MIN_ST_1_H: K14.IN2(in,s47)
+  DRI_MULDIV_MB_TO_BLSW2_L: K14.OUT(out,s47)
+  DRI_MULDIV_MB_TO_BLSW3_L: K14.OUT(out,s47)
+  DRI_STR_FAC1_TO_MB_L: L03.IN4(in,s42)
+  DRI_STR_FAC2_TO_MB_L: L03.IN4(in,s42)
+  DRI_STR_FAC3_TO_MB_L: L03.IN4(in,s42)
+  DRI_STR_INC_OP_ADDRS_L: L03.IN3(in,s100)
+  FTH3_A_PLUS_B-O_1_L: B23.OUT(out,s52)
+  MQG_DIVIDE_SHFT_1_H: K21.OUT(out,s71)
+  MQG_DIVIDE_SHFT_2_H: K21.OUT(out,s71)
+  MQ_24_H: K23.IN2B(in,s73)
+  MQ_59_H: K10.IN2B(in,s14)
+  MQ_LD_MQLSWS_H: K21.OUT(out,s75)
+  MQ_ZERO_MQ_L: K21.OUT(out,s75)
+  SGB_AST0_ENABLE_H: K20.IN1(in,s47)
+  SGB_DEPOSIT_H: H04.OUT(out,s88)
+  SGB_D_H: D24.OUT(out,s88)
+  SGB_ENAB_STROBE_L: K18.OUT(out,s89)
+  SGB_EXIT_H: H04.OUT(out,s88)
+  SGB_FADD_SUB_H: D24.OUT(out,s88)
+  SGB_FETCH_H: L15.IN1(in,s96)
+  SGB_FSUB_H: D24.OUT(out,s88)
+  SGB_IGNR_TRAP_H: D24.OUT(out,s89)
+  SGB_INITIATE_H: H04.OUT(out,s88)
+  SGB_JUMP_L: D24.OUT(out,s89)
+  SGB_LDA_L: K18.OUT(out,s88)
+  SGB_MINI_STATE_2_L: K18.OUT(out,s88)
+  SGB_MINI_STATE_3_H: K18.IN(in,s88)
+  SGB_MINI_STATE_3_L: K18.OUT(out,s88)
+  SGB_MINI_STATE_4_L: K18.OUT(out,s88)
+  SGB_PULSE_4_H: D24.OUT(out,s88)
+  SGB_PULSE_D_H: D24.OUT(out,s88)
+  SGB_RESULTS_TO_MEM_H: H04.OUT(out,s88)
+  SGB_SHFT_FAC_FRAC_L: H04.OUT(out,s89)
+  SGB_ST0_H: K18.OUT(out,s88)
+  SGB_ST11_H: D24.OUT(out,s88)
+  SGB_ST13_H: D24.OUT(out,s88)
+  SGB_STE_H: H04.OUT(out,s88)
+  SGB_STR_L: K18.OUT(out,s88)
+  SGB_STR_REG_H: D24.OUT(out,s89)
+  SGB_XCT2_LDA_H: D24.OUT(out,s89)
+  SGB_XCT_3_SHFT_H: D24.OUT(out,s89)
+  SGB_XTA_CLR_FAC_L: K20.IN3(in,s89)
+  SGB_XTA_L: D24.OUT(out,s88)
+  SSG_ALN_CLR_EPM_EN_L: B30.OUT(out,s96)
+  SSG_ALN_SET_EPM_EN_L: L03.IN1(in,s100)
+  SSG_A_PLUS_A_TO_0_L: K26.IN1(in,s4)
+  SSG_DEP_CLR_EPM_EN_L: K14.OUT(out,s96)
+  SSG_DEP_OLS1_TO_MB_L: L03.IN1(in,s42)
+  SSG_DEP_OLS2_TO_MB_L: L03.IN1(in,s42)
+  SSG_DEP_OLS3_TO_MB_L: L03.IN1(in,s42)
+  SSG_ENABLE_0_H: L15.IN2(in,s96)
+  SSG_EXIT_FAC1_TO_MB_L: L03.IN2(in,s42)
+  SSG_EXIT_FAC2_TO_MB_L: L03.IN2(in,s42)
+  SSG_EXIT_FAC3_TO_MB_L: L03.IN2(in,s42)
+  SSG_EXIT_SET_SPECIAL_L: K20.OUT(out,s96)
+  SSG_EXIT_TRAPPED_L: K20.OUT(out,s96)
+  SSG_FETCH_START_TMG_L: L15.OUT(out,s96)
+  TMSC_CLK_EPM_L: K08.C(in,s100)
+  TMSC_ENABLE_CLR+LD_AC_H: H04.OUT(out,s100)
+  TMSC_EPM_EN_(0)H: K08.0(out,s100)
+  TMSC_EXECUTE_(1)H: H02.AV1(in,s39)
+  TMSC_K19_V2_H: K08.C(in,s100)
+  TMSC_L04_M2_L: K08.S(in,s100)
+  TMSC_SET_EXECUTE_H: L03.OUT(out,s100)
+  TMSC_SPECIAL_ST_(1)H: H02.AU1(in,s39)
+
+NO OUTPUT USED (74)   (15 of these are the same as on the -AE: Q31 and other known spares)
+  A11 T2 (M611, s29): OUT=CI1_BTS_5_(1)H
+  A21 E1 (M611, s29): OUT=CI1_INIT_H
+  B07 F2 (M611, s33): OUT=CNR_PROCESS_(1)_BUF_L
+  B07 J2 (M611, s33): OUT=CNR_FETCH_(0)_BUF_L
+  B07 L2 (M611, s33): OUT=CNR_EXECUTE_(0)_BUF_L
+  B07 T2 (M611, s33): OUT=CNR_INITIATE_(0)_BUF_L
+  B07 V2 (M611, s33): OUT=CNR_PROCESS_(0)_BUF_L
+  B08 K1 (M101, s29): OUT=CI1_BTS_2_(0)H
+  B23 U1 (M135, s52): OUT=FTH3_A_PLUS_B-O_1_L
+  B30 C1 (M133, s96): OUT=SSG_ALN_CLR_EPM_EN_L
+  C18 H1 (M611, s97): OUT=STG_ST8_H
+  C18 K1 (M611, s97): OUT=STG_ST9_H
+  C18 M1 (M611, s97): OUT=STG_ST10_H
+  D10 T2 (M611, s74): OUT=MQR1_24_L
+  D20 N2 (M112, s16): OUT=AT1_0_GT_0_H
+  D24 B1 (M611, s88): OUT=SGB_ST11_H
+  D24 E1 (M611, s88): OUT=SGB_ST13_H
+  D24 F2 (M611, s88): OUT=SGB_PULSE_4_H
+  D24 H1 (M611, s88): OUT=SGB_PULSE_D_H
+  D24 J2 (M611, s88): OUT=SGB_FADD_SUB_H
+  D24 K1 (M611, s88): OUT=SGB_D_H
+  D24 L2 (M611, s88): OUT=SGB_XTA_L
+  D24 P1 (M611, s89): OUT=SGB_JUMP_L
+  D24 R2 (M611, s89): OUT=SGB_STR_REG_H
+  D24 S1 (M611, s89): OUT=SGB_XCT_3_SHFT_H
+  D24 T2 (M611, s89): OUT=SGB_IGNR_TRAP_H
+  D24 U1 (M611, s89): OUT=SGB_XCT2_LDA_H
+  D24 V2 (M611, s88): OUT=SGB_FSUB_H
+  E27 M1 (M205, s9): 1=AMSW_CARRY_FF_(1)H, 0=AMSW_CARRY_FF_(0)H
+  F03 E1 (M611, s30): OUT=CI2_DEVICE_ENABLE_L
+  H04 F2 (M611, s88): OUT=SGB_EXIT_H
+  H04 H1 (M611, s88): OUT=SGB_INITIATE_H
+  H04 K1 (M611, s88): OUT=SGB_DEPOSIT_H
+  H04 L2 (M611, s88): OUT=SGB_STE_H
+  H04 P1 (M611, s88): OUT=SGB_RESULTS_TO_MEM_H
+  H04 R2 (M611, s89): OUT=SGB_SHFT_FAC_FRAC_L
+  H04 U1 (M611, s100): OUT=TMSC_ENABLE_CLR+LD_AC_H
+  H27 L2 (M611, s8): OUT=AMLA_NRM_LD_B_H
+  H27 M1 (M611, s8): OUT=AMLA_H27_M1_H
+  K14 C1 (M133, s47): OUT=DRI_AST0_CLR_EPM_EN_L
+  K14 F1 (M133, s47): OUT=DRI_MULDIV_MB_TO_BLSW2_L
+  K14 F2 (M133, s47): OUT=DRI_MULDIV_MB_TO_BLSW3_L
+  K14 S2 (M133, s96): OUT=SSG_DEP_CLR_EPM_EN_L
+  K18 F2 (M611, s88): OUT=SGB_ST0_H
+  K18 H1 (M611, s47): OUT=open
+  K18 J2 (M611, s88): OUT=SGB_MINI_STATE_2_L
+  K18 L2 (M611, s88): OUT=SGB_MINI_STATE_4_L
+  K18 M1 (M611, s88): OUT=SGB_MINI_STATE_3_L
+  K18 P1 (M611, s88): OUT=SGB_LDA_L
+  K18 S1 (M611, s88): OUT=SGB_STR_L
+  K18 T2 (M611, s89): OUT=SGB_ENAB_STROBE_L
+  K20 D1 (M135, s4): OUT=open
+  K20 J1 (M135, s96): OUT=SSG_EXIT_TRAPPED_L
+  K20 M2 (M135, s89): OUT=open
+  K20 N1 (M135, s96): OUT=SSG_EXIT_SET_SPECIAL_L
+  K21 J2 (M611, s71): OUT=MQG_DIVIDE_SHFT_1_H
+  K21 L2 (M611, s75): OUT=MQ_ZERO_MQ_L
+  K21 M1 (M611, s71): OUT=MQG_DIVIDE_SHFT_2_H
+  K21 P1 (M611, s75): OUT=MQ_LD_MQLSWS_H
+  K21 U1 (M611, s4): OUT=open
+  K26 F1 (M133, s4): OUT=ADEN_STROBE_ALSW1_L
+  K26 F2 (M133, s4): OUT=ADEN_STROBE_ALSW2_L
+  K26 K1 (M133, s4): OUT=ADEN_STROBE_ALSW3_L
+  K26 K2 (M133, s4): OUT=open
+  K26 N1 (M133, s4): OUT=open
+  K26 N2 (M133, s4): OUT=open
+  K26 S1 (M133, s4): OUT=open
+  L03 E1 (M117, s42): OUT=DBL_ENAB_1_H
+  L03 J2 (M117, s100): OUT=open
+  L03 L1 (M117, s42): OUT=DBL_ENAB_2_H
+  L03 P2 (M117, s100): OUT=TMSC_SET_EXECUTE_H
+  L03 S1 (M117, s42): OUT=DBL_ENAB_3_H
+  L15 N1 (M133, s96): OUT=SSG_FETCH_START_TMG_L
+  L15 N2 (M133, s89): OUT=open
+

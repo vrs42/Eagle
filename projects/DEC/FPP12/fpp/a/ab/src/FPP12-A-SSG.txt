@@ -1,0 +1,28 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-SSG.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: K06 L06 L07 L08 L09 L10 L11 L12 L13
+# Source: FPP12A_schem_Sep73, PDF page 97 (D-BS-FPP12-A-SSG). Full (-AE) drawing.
+
+SHEET FPP12-A-SSG - "SPECIAL STATE GATING (EXTENDED MODE)"
+SCALE 1.0
+
+PART B15 M135
+PART B30 M133
+PART K14 M133
+PART K20 M135
+PART L15 M133
+
+GATE L15 N1 @750,2280 L1="SGB FETCH H" M1="SSG ENABLE 0 H" N1="SSG FETCH START TMG L"
+GATE K14 S2 @1900,2480 P2="SGB ST14 H" R2="SGB MINI STATE 2 H" S2="SSG DEP CLR EPM EN L"
+GATE K20 N1 @3050,1280 K1="SGB ENAB SET EXIT H" L1="CAR8 CR7 (0)H" M1="-ARS1 SET IGNR TRAP H" N1="SSG EXIT SET SPECIAL L"
+GATE K20 J1 @4200,480 E1="SGB ENBL 0 TO MEM H" F1="SGB MINI STATE 4 H" H1="SGB ST1 H" J1="SSG EXIT TRAPPED L"
+GATE B15 V1 @4200,1680 T2="SPI2 ALN ON X H" U2="SPI2 LD SHFT CNTR H" V2="ID1 ATX H" V1="SSG ALN SET EPM EN 1 L"
+GATE B30 C1 @4200,1880 A1="SPI2 XCT2 SHFT H" B1="STG MINI STATE 4 BUF H" C1="SSG ALN CLR EPM EN L"
+NOTE "Printed note: in location L07, pins C1, M2 and N2 are grounded (unused inputs; not drawn)."
+NOTE "K20 J1: third input printed H1 over an erasure (SGB ST1 H). SPI2 LD SHFT CNR H printed; written SPI2 LD SHFT CNTR H (SPI2 driver)."
+NOTE "SGB ST 11 H / ST 13 H / ST 0 H written SGB ST11 H, SGB ST13 H, SGB ST0 H (SGB driver spelling)."
+NOTE "K14 P2 printed SGB ST 14 L; owner continuity 2026-12-22: goes to SGB D16 V2, so SGB ST14 H (CONTINUITY Q19/Q27)."
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 2433,2630
+DECNOTE "NOTE: IN LOCATION L07, PINS C1, M2 AND"
+DECNOTE "        N2 ARE GROUNDED."

@@ -1,0 +1,29 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-ATLS-1.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: K11 L11 M16 M18 M19 M20
+# Source: FPP12A_schem_Sep73, PDF page 34 (D-BS-FPP12-A-ATLS). Full (-AE) drawing; replaces the -AB extract. Sheet 1 of 2 (ALS outputs 24-59 zero).
+
+SHEET FPP12-A-ATLS-1 - "ARITHMETIC TESTS LSWS (EXTENDED MODE)"
+SCALE 1.0
+
+PART K26 M133
+
+GATE K26 V2 @1900,2810 T2="TMSC EPM EN (0)L" U2="ATLS LSWS EQ 0 L" V2="ATLS OREG LSWS EQ 0 H"
+NOTE "ALS1-3 OUT 24-59 zero detect: M19/M18 M139 and M16 E1 (bits 56-59) through L11/M20 inverters into K11 P2. The print labels the K11 output F2; the library M139 gate with inputs F1-N2 outputs on P2, taken as P2. K11 L2/M2/N2 tied to "+3V K11 V1" (the M139 V1 pull-up). "-ALSn OUT nn H" written ALSn OUT nn L."
+NOTE "K26 V2: "TMSC EPM EN (0)L" kept as printed. Pull-ups +3V M18U1/M19U1 (used on EAC1/EAC2) are drawn here with their slots. Printed grounded-pin list (K10 L1, L11 N2, L11 C1, M19 E1, M17 L1, M19 S1, M18 E1, M18 L1, M18 S1, K11 E1, K11 L1, K11 S1) not drawn."
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 2625,2317
+DECNOTE "NOTE: THESE PINS ARE GROUNDED"
+DECNOTE "        K10L1"
+DECNOTE "        L11M2"
+DECNOTE "        L11C1"
+DECNOTE "        L11N2"
+DECNOTE "        M19E1"
+DECNOTE "        M19L1"
+DECNOTE "        M19S1"
+DECNOTE "        M18E1"
+DECNOTE "        M18L1"
+DECNOTE "        M18S1"
+DECNOTE "        K11E1"
+DECNOTE "        K11L1"
+DECNOTE "        K11S1"

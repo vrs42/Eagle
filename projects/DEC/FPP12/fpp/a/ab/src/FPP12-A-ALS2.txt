@@ -1,0 +1,18 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-ALS2.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: L25 L26 L27 L28
+# Transcription of D-BS-FPP12-A-ALS2  "ADDER-LSW2"
+# Source: FPP12A_schem_Sep73 (FPP12-A print set, Sep 73), PDF page 21
+
+SHEET FPP12-A-ALS2 - "ADDER-LSW2"
+SCALE 1.0
+
+
+
+NOTE Three M190 elements (L26 bits 36-39, L27 40-43, L28 44-47), arranged as on ALS1: A/B from MLS2 A/B nn L, F0-F3 = ALS2 OUT (group+3 .. group) L, G/P = ALS2 GEN/PROP 5, 4, 3 L; B shift chain ALS1 BREG LSB6 L -> LSB5 -> LSB4 -> ALS2 BREG LSB3 L; O serial inputs ALS2 OUT 40 L, ALS2 OUT 44 L, ALS3 OUT 48 L; carry in AMLA C3 H, AMLA CARRY 0 H, AMLA C2 H. Controls ADEN CLOCK BLSW2 H, ADEN STROBE ALSW2 L (the -2 versions; ALS1 uses -1).
+NOTE L26/L27 selects are printed "ADEN Sn 1 H" and INVERT "ADEN INVERT A 1 H"; L28's are printed "ADEN S3/S2/S1/S0 H" (no "1") and "ADEN INVERT A 2 H". Kept as printed until ADEN is done. Printed note: in location L25, pins C1, M2 and N2 are grounded (not drawn).
+NOTE L25 (M611): ALS2 OUT 36-47 L inverted to ALS2 OUT 36-47 H. Title "ADDER-LSW2"; no revision letter printed.
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 1580,2370
+DECNOTE "NOTE: IN LOCATION L25, PINS C1, M2"
+DECNOTE "        AND N2 ARE GROUNDED."

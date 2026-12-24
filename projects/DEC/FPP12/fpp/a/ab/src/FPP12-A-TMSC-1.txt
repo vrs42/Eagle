@@ -1,0 +1,38 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-TMSC-1.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: K06 K09 K19 K27 L04 L05 L07 L11 L12 M07
+# Source: FPP12A_schem_Sep73, PDF page 101 (D-BS-FPP12-A-TMSC). Full (-AE) drawing. The K05 M906 (EPM disable) pins and F05 S2/V2 are drawn on the base sheets. Sheet 1 of 2.
+
+SHEET FPP12-A-TMSC-1 - "TIMING AND STATE CONTROL (EXTENDED MODE)"
+SCALE 1.0
+
+PART H04 M611
+PART K08 M205
+PART L03 M117 M137
+
+GATE L03 J2 @750,380 D2="SSG ALN SET EPM EN L" E2="DRI LDA INC OPAD L" F2="SSG INIT INC ACTIV L" H2="SSG ALN SET EPM EN 1 L" J2=NC
+GATE K08 J2 @750,2580 F2="TMSC EPM (1)H" E2="TMSC K19 V2 H" H2="+3V K08U1 H" D2="TMSC CLR EPM EN L" J2="TMSC EPM EN (1)H" K2="TMSC EPM EN (0)H"
+GATE K08 U1 @750,2880 U1="+3V K08U1 H"
+GATE L03 P2 @1900,2380 K2="DRI MULDIV INC OPAD L" L2="DRI LDA INC OPAD L" M2="DRI STR INC OP ADDRS L" N2="DRI ADSUB INC OPAD L" P2="TMSC SET EXECUTE H"
+GATE H04 U1 @3050,1080 V1="CI3 ENABLE CLR+LD AC L" U1="TMSC ENABLE CLR+LD AC H"
+GATE K08 R2 @3050,2180 N2="+3V K08V1 H" M2="TMSC CLK EPM L" P2="TMSC L04 M2 L" L2="TMSC L07 R2 L" R2="TMSC EPM (1)H" S2="TMSC EPM (0)H"
+NOTE "L03 J2 feeds an inverter printed "M611 K08", but K08 is the M205; drawn as K06 F2 (free M611 gate). Check."
+NOTE "K19 U2 printed SSG AMP SET EPM EN L; taken as SSG JMP SET EPM EN L (SSG L12 E1)."
+NOTE "The SGB D L inverter (TMSC D H) has no pins printed; drawn as L07 T2 (S2), the only L07 gate not used elsewhere. Check."
+NOTE "M08 M245 RD (U1) printed TMSC CLR STATE H with an inverting input; the driver is K12 N1, TMSC CLR STATE L. Parallel inputs R1 S1 V1 V2 unconnected, LD (N2) grounded."
+NOTE "K09 (M202): K inputs S1/U1 and C1/D1 and the set inputs R2/D2 printed +3 K08U1 H. Printed J and K and the 1/0 sides follow the print, not the library pin names."
+NOTE "K12 N1 L1 printed ~TMSC EPM TMG ON H, taken as TMSC EPM TMG ON L (K21 V2). SGB ENABLE STROBE L written SGB ENAB STROBE L (SGB driver). CI2 CLR AC H written CI2 CLA AC H."
+NOTE "L03 M2/N2 printed DRI STR INC OP ADDR L and DRI ADD ADSUB OPAD L; written DRI STR INC OP ADDRS L and DRI ADSUB INC OPAD L (DRI drivers)."
+NOTE "Unnamed nets that reach base sheets keep the -AB placeholder names: TMSC K19 V2 H, TMSC L04 M2 L, TMSC L07 R2 L, TMSC L05 K1 L."
+NOTE "K11 N1/P1 printed +3VK21U1; K21 U1 is an inverter output (ADEN), so taken as the K11 M139 pull-up, +3V K11U1 H."
+NOTE "Printed note: pins K19 E1, L1, S1 grounded on the EPM disable module (K05 M906)."
+
+# DEC print markers
+MARK K08 J2 "* M906 K05 S1"
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 2866,2485
+DECNOTE "NOTE: FOLLOWING PINS ARE"
+DECNOTE "   GROUNDED: K19E1, L1, S1"
+DECNOTE "* EPM DISABLE MODULE"
+
+NOTE -AB: pins left open because their other end is on a gate in an EPM slot (drawn NC): $L03_J2

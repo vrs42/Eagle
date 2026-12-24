@@ -1,0 +1,13 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-MQ-1.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: M08 N08 N09 N10 N11
+# Source: FPP12A_schem_Sep73, PDF page 76 (D-BS-FPP12-A-MQ). Full (-AE) drawing. Sheet 1 of 2 (registers).
+
+SHEET FPP12-A-MQ-1 - "MULTIPLIER QUOTIENT"
+SCALE 1.0
+
+PART K21 M611
+
+GATE K21 L2 @2600,3040 K2="SGB FTH1 ENABLE H" L2="MQ ZERO MQ L"
+GATE K21 P1 @3650,280 N1="RG4 LD MQ MSW L" P1="MQ LD MQLSWS H"
+NOTE "M245 4-bit shift registers, MQ 24-59 (M08 D1 section, N08-N11 both sections; M08 M1 is the TMSC state register). Each section shifts up: its serial input DS takes the top bit of the section below (MQ 27-24 take MQR1 23 H)."
+NOTE "Data inputs printed MQG LD nn H (from the MQG gating). Printed note: in locations M09 and M10, pins C1, M2 and N2 are grounded."

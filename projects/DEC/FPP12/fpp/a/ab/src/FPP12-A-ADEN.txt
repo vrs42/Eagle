@@ -1,0 +1,47 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-ADEN.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: K22 K27 K30 L18 L19 L21 M16
+# Transcription of D-BS-FPP12-A-ADEN  "ADDER ENABLES (EXTENDED MODE)"
+# Source: FPP12A_schem_Sep73 (FPP12-A print set, Sep 73), PDF page 19
+
+SHEET FPP12-A-ADEN - "ADDER ENABLES (EXTENDED MODE)"
+SCALE 1.0
+
+PART K20 M135
+PART K21 M611
+PART K26 M133
+
+# ---- A reg control
+GATE K26 C1 @700,450 A1="SSG 0 TO A TOP L" B1="AST0 FAC FRAC-A L" C1="ADEN 0 TO A TOP H"
+GATE K21 S1 @1300,450 R1="ADEN 0 TO A TOP H" S1="ADEN 0 TO A TOP L"
+GATE K26 F1 @1300,850 D1=NC E1="SGB 10MHZ CLOCK H" F1="ADEN STROBE ALSW1 L"
+GATE K26 F2 @1300,1200 D2=NC E2="SGB 10MHZ CLOCK H" F2="ADEN STROBE ALSW2 L"
+GATE K26 K1 @1300,1550 H1=NC J1="SGB 10MHZ CLOCK H" K1="ADEN STROBE ALSW3 L"
+GATE K21 U1 @500,2200 V1="RG1 INV A H" U1=NC
+# ---- B reg control
+GATE K26 K2 @1100,2650 H2=NC J2="SGB 10MHZ CLOCK H" K2=NC
+GATE K26 N1 @1100,2900 L1=NC M1="SGB 10MHZ CLOCK H" N1=NC
+GATE K26 N2 @3100,2650 L2=NC M2="SGB 10MHZ CLOCK H" N2=NC
+GATE K20 D1 @2650,2950 A1="RG1 C CLOCK B LSW L" B1="RG1 STROBE B LEAST L" C1="AST3 ENAB SHFT B L" D1=NC
+# ---- O reg control
+GATE K26 S1 @2550,500 P1="TMSC EPM EN H" R1="RG1 CLOCK 0 1 H" S1=NC
+GATE K26 S2 @2550,1300 P2="SSG A PLUS A TO 0 L" R2="FTH1 A PLUS A TO O L" S2="ADEN A PLUS A TO 0 H"
+GATE K21 R2 @3100,1300 P2="ADEN A PLUS A TO 0 H" R2="ADEN A PLUS A TO 0 L"
+# ---- select and control buffers
+
+NOTE The register names use the letter O for the O register ("ADEN 0 TO A TOP", "ADEN CLOCK 0 LSWS", "ADEN A PLUS A TO 0", "RG1 CLOCK 0 1 H", "RG1 ENAB SHFT 0 H"), written with 0 as elsewhere in this set. "AST0 FAC FRAC A L" written AST0 FAC FRAC-A L (the AST0 driver). "SGB 10MHZ CLOCK H" kept as printed (STG has STG 10 MHZ CLOCK H).
+NOTE K20 A1 is printed "?G1 C CLOCK BLSW L" and B1 "RO' STROBE B LEAST L" (partly legible); written RG1 C CLOCK BLSW L and RG4 STROBE B LEAST L (cf. RG4 STROBE A MOST L on L18) until the RG sheets are done (REVIEW item 16).
+NOTE Dashed "* M906 K05" EPM disable module boxes: one (pin L1) drawn near K26 A1 (SSG 0 TO A TOP L), one (pin P1) joined to K26 P2 (SSG A PLUS A TO 0 L). Not wired (REVIEW item 6).
+NOTE ADEN INVERT A H is the M16 V2 output (used by ALS1 L22); L21 V2 gives ADEN INVERT A L, and K27 H1/F2 give ADEN INVERT A 1 H / 2 H. The selects come in two sets of buffers: ADEN S0-S3 H (K30 R2, K30 S1, K27 M1, K27 P1) and ADEN S0-S3 1 H (K27 J2, K1, L2, S1).
+NOTE Title "ADDER ENABLES (EXTENDED MODE)"; no revision letter printed.
+NOTE K26 R2 written FTH1 A PLUS A TO O L (the FTH1 driver spelling, letter O).
+NOTE K20 B1 (printed RG4?) written RG1 STROBE B LEAST L: the same three signals (RG1 C CLOCK B LSW L, RG1 STROBE B LEAST L, AST3 ENAB SHFT B L) feed RG1 H13 P2 and RG4 H25 P2.
+
+# DEC print markers
+MARK K26 A1 "* M906 K05"
+MARK K26 P2 "* M906 K05 P1"
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 2835,2250
+DECNOTE "* EPM DISABLE MODULE"
+
+NOTE -AB: pins left open because their other end is on a gate in an EPM slot (drawn NC): $K20_D1 $K21_U1 $K26_K2 $K26_N1 $K26_N2 $K26_S1 $L19_H2 $L19_M2 $L19_U1 $M16_J2 $M16_P2 $M16_S1

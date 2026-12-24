@@ -1,0 +1,13 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-MQ-2.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: M09 M10
+# Source: FPP12A_schem_Sep73, PDF page 76 (D-BS-FPP12-A-MQ). Full (-AE) drawing. Sheet 2 of 2 (inverters).
+
+SHEET FPP12-A-MQ-2 - "MULTIPLIER QUOTIENT"
+SCALE 1.0
+
+
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 1860,2485
+DECNOTE "NOTE: IN LOCATIONS M09 AND M10, PINS"
+DECNOTE "        C1, M2 AND N2 ARE GROUNDED"

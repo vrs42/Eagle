@@ -1,0 +1,16 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-MXEN.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: K30 L18 L19 L21 M15 M17
+# Source: FPP12A_schem_Sep73, PDF page 80 (D-BS-FPP12-A-MXEN). Full (-AE) drawing.
+
+SHEET FPP12-A-MXEN - "MULTIPLEXER ENABLES (EXTENDED MODE)"
+SCALE 1.0
+
+
+NOTE "Printed note: in locations M15 and M17, pins C1, M2 and N2 are grounded."
+NOTE "Print spellings: RG7 ENAB O TO A H written RG7 ENAB 0-A H; RG8 ENABLE MQ TO BMSW H written RG8 ENABLE MQ BMSW H (RG8 driver); MXEN M1 TO BLS3 H written MXEN MQ TO BLS3 H; DBL BRK REQ ACTIVADD L written DBL BRK REQ ACTIV L; -DBL REQ IN BRK H taken as DBL EPM IN BRK L (the DBL K06 B1 output). Check the last two."
+NOTE "The MLS sheets print the MQ selects as MXEN MQ TO BMLSn H; the driver names here are MXEN MQ TO BLSn H."
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 1153,2446
+DECNOTE "NOTE: IN LOCATIONS M15 AND M17, PINS C1,"
+DECNOTE "        M2 AND N2 ARE GROUNDED."

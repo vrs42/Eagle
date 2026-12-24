@@ -1,0 +1,24 @@
+# -AB extract (made by tools/ab_extract.py from fpp/a/epm/src/FPP12-A-MQG-2.txt; do not edit, edit the -AE source).
+# Not fitted on an -AB (EPM slots), left out: M11 M12
+# Source: FPP12A_schem_Sep73, PDF page 77 (D-BS-FPP12-A-MQG). Full (-AE) drawing. Sheet 2 of 2 (MQG LD 41-24, divide shift enables).
+
+SHEET FPP12-A-MQG-2 - "MULTIPLIER QUOTIENT GATING"
+SCALE 1.0
+
+PART K21 M611
+
+GATE K21 F2 @1900,1890 E2="AST2 ENAB MSB SHFT H" F2="MQG DIVIDE SHFT 1 L"
+GATE K21 J2 @1900,2120 H2="MQG DIVIDE SHFT 1 L" J2="MQG DIVIDE SHFT 1 H"
+GATE K21 K1 @1900,2350 J1="AST2 ENAB MSB SHFT H" K1="MQG DIVIDE SHFT 2 L"
+GATE K21 M1 @1900,2580 L1="MQG DIVIDE SHFT 2 L" M1="MQG DIVIDE SHFT 2 H"
+# Layout from the owner's Eagle edit (2026-12-23)
+SUPPLYAT 1 396.24,27.94
+SUPPLYAT 2 408.94,17.78
+
+# DEC print notes (verbatim from the print; drawn on layer 97 Info)
+DECNOTES 2860,2493
+DECNOTE "NOTE: THESE PINS ARE GROUNDED"
+DECNOTE "        M11N2"
+DECNOTE "        M12N2"
+DECNOTE "        M13N2"
+DECNOTE "        M14N2"
