@@ -1,0 +1,32 @@
+dec-m.lbr review - modules used on EP12-0-RCC
+==============================================
+
+Checked: M111, M112, M113, M115, M121, M160, M617
+  - every gate's pads match the DEC pin letters printed on the sheet
+  - pin directions are set throughout (in / out / pwr / pas), so Eagle's ERC can use them
+  - power gates (VCC/GND) are addlevel "request", so they connect implicitly and need not be placed
+
+Proposed change (not applied - would affect existing schematics that use the gate):
+  1. M617: the sixth gate is named "U2" but its output pad is V2 (inputs R2 S2 T2 U2).
+     Every other gate in dec-m is named after its output pin; renaming it to V2 would make
+     "slot + output pin" always identify the gate.
+
+Not a library bug, but affects "looks like DEC":
+  2. DEC draws many gates in their DeMorgan (negative-logic) form: on RCC, M113 H24 F2/K1/F1 and
+     H10 S1 as OR with bubbled inputs, all of M617 H23/K23 the same, M112 J10 as AND with bubbled
+     inputs, M111 H34 M1 as a buffer with a bubbled input. dec-m has only the positive-logic symbol
+     for each gate, and an Eagle 6 part cannot switch symbol per instance. The options are
+     (a) accept positive-logic shapes (what the pilot does), or
+     (b) add alternate-form devicesets (e.g. M113-NEG) and give DeMorgan-drawn gates a second part
+         name such as H24' - which splits one physical module into two Eagle parts.
+
+Added after EP12-0-INS (modules M161, M627, M119 checked as well - pins and directions correct)
+------------------------------------------------------------------------------------------------
+  3. M161: the symbol lists outputs 0 at the top down to 9 at the bottom; DEC draws 9 at the top.
+     The inputs (enables, then *, 2^2, 2^1, 2^0 top to bottom) already match DEC.
+     Reordering the outputs in the symbol would make the decoders read like the prints.
+  4. M161 is about 15-30% larger than DEC's drawn decoder (enable gate 1.3 in left of the outputs,
+     0.1 in output pitch). INS is laid out at SCALE 1.3 so labels of neighbouring decoders don't
+     collide; a slightly more compact M161 symbol would let decoder-heavy sheets stay at DEC's scale.
+  5. The "+3V J33U1 H" style of signal (a module's pull-up pin used as logic 1) works as-is:
+     the PULL-UP gate (U1/V1) is placed and its pin joins the net.
